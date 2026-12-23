@@ -1,0 +1,210 @@
+{
+  "task_attempts": 7,
+  "protected_files": 11114,
+  "changed_protected_files": [],
+  "source_fingerprints_unchanged": true,
+  "collection_started": false,
+  "P01": {
+    "status": "completed_physical_failure",
+    "J": 0.0,
+    "initial_arm_qpos": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "initial_arm_ctrl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "initial_qvel_max": 0.0,
+    "frames": 1931,
+    "required_replay_files_present": true
+  },
+  "P02": {
+    "status": "completed",
+    "J": 1.0,
+    "initial_arm_qpos": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "initial_arm_ctrl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "initial_qvel_max": 0.0,
+    "frames": 1673,
+    "required_replay_files_present": true
+  },
+  "P03": {
+    "status": "physical_stop",
+    "J": null,
+    "initial_arm_qpos": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "initial_arm_ctrl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "initial_qvel_max": 0.0,
+    "frames": 1303,
+    "required_replay_files_present": true
+  },
+  "P04": {
+    "status": "completed",
+    "J": 0.3826939427273227,
+    "initial_arm_qpos": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "initial_arm_ctrl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "initial_qvel_max": 0.0,
+    "frames": 1826,
+    "required_replay_files_present": true
+  },
+  "P05": {
+    "status": "completed_physical_failure",
+    "J": 0.0,
+    "initial_arm_qpos": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "initial_arm_ctrl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "initial_qvel_max": 0.0,
+    "frames": 1612,
+    "required_replay_files_present": true,
+    "stored_left_vertex_ids": [
+      0,
+      4,
+      8,
+      12
+    ],
+    "stored_right_vertex_ids": [
+      48,
+      52,
+      56,
+      60
+    ],
+    "final_effective_depth_from_saved_vertices_m": 0.024727085318569153,
+    "evaluated_depth_matches_saved_vertices": true
+  },
+  "P06": {
+    "status": "completed",
+    "J": 0.0,
+    "initial_arm_qpos": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "initial_arm_ctrl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "initial_qvel_max": 0.0,
+    "frames": 3317,
+    "required_replay_files_present": true,
+    "stored_left_vertex_ids": [
+      0,
+      4,
+      8,
+      12
+    ],
+    "stored_right_vertex_ids": [
+      48,
+      52,
+      56,
+      60
+    ],
+    "final_effective_depth_from_saved_vertices_m": -0.004086131064034437,
+    "evaluated_depth_matches_saved_vertices": true
+  },
+  "P07": {
+    "status": "completed_physical_failure",
+    "J": 0.0,
+    "initial_arm_qpos": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "initial_arm_ctrl": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "initial_qvel_max": 0.0,
+    "frames": 1698,
+    "required_replay_files_present": true,
+    "stored_left_vertex_ids": [
+      0,
+      4,
+      8,
+      12
+    ],
+    "stored_right_vertex_ids": [
+      48,
+      52,
+      56,
+      60
+    ],
+    "final_effective_depth_from_saved_vertices_m": 0.02472894579423396,
+    "evaluated_depth_matches_saved_vertices": true
+  }
+}

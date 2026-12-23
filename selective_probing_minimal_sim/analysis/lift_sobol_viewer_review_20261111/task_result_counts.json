@@ -1,0 +1,121 @@
+{
+  "lift": {
+    "total": 1024,
+    "valid": 1024,
+    "zero": 683,
+    "missing": 0,
+    "null_reasons": []
+  },
+  "push": {
+    "total": 1024,
+    "valid": 748,
+    "zero": 0,
+    "missing": 276,
+    "null_reasons": [
+      {
+        "status": "physical_stop",
+        "reason": "robot_environment_contact",
+        "phase": "push",
+        "count": 198
+      },
+      {
+        "status": "numerical_invalid",
+        "reason": "None",
+        "phase": "push",
+        "count": 50
+      },
+      {
+        "status": "physical_stop",
+        "reason": "release_not_observed",
+        "phase": "post_release",
+        "count": 28
+      }
+    ]
+  },
+  "insertion": {
+    "total": 1024,
+    "valid": 720,
+    "zero": 719,
+    "missing": 304,
+    "null_reasons": [
+      {
+        "status": "execution_error",
+        "reason": "None",
+        "phase": "align",
+        "count": 90
+      },
+      {
+        "status": "execution_error",
+        "reason": "None",
+        "phase": "lift",
+        "count": 87
+      },
+      {
+        "status": "physical_stop",
+        "reason": "release_not_observed",
+        "phase": "release",
+        "count": 81
+      },
+      {
+        "status": "geometry_blocked",
+        "reason": "geometry_blocked_insert",
+        "phase": "align",
+        "count": 18
+      },
+      {
+        "status": "numerical_invalid",
+        "reason": "None",
+        "phase": "insert",
+        "count": 12
+      },
+      {
+        "status": "numerical_invalid",
+        "reason": "None",
+        "phase": "release",
+        "count": 5
+      },
+      {
+        "status": "physical_stop",
+        "reason": "robot_environment_contact",
+        "phase": "insert",
+        "count": 2
+      },
+      {
+        "status": "numerical_invalid",
+        "reason": "None",
+        "phase": "align",
+        "count": 2
+      },
+      {
+        "status": "physical_stop",
+        "reason": "release_not_observed",
+        "phase": "post_release",
+        "count": 2
+      },
+      {
+        "status": "physical_stop",
+        "reason": "robot_environment_contact",
+        "phase": "release",
+        "count": 2
+      },
+      {
+        "status": "numerical_invalid",
+        "reason": "bilateral_contact_lost_transport",
+        "phase": "post_release",
+        "count": 1
+      },
+      {
+        "status": "numerical_invalid",
+        "reason": "None",
+        "phase": "tilt",
+        "count": 1
+      },
+      {
+        "status": "numerical_invalid",
+        "reason": "bilateral_contact_lost_tilt",
+        "phase": "post_release",
+        "count": 1
+      }
+    ]
+  }
+}

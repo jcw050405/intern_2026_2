@@ -1,0 +1,47 @@
+{
+  "columns": [
+    "mass_kg",
+    "keff_N_mm",
+    "mu_table",
+    "grip_force_N",
+    "height_ratio",
+    "acceleration_m_s2"
+  ],
+  "units": [
+    "kg",
+    "N/mm",
+    "dimensionless",
+    "N",
+    "H ratio",
+    "m/s^2"
+  ],
+  "bounds": [
+    [
+      0.01,
+      0.2
+    ],
+    [
+      0.3,
+      1.0
+    ],
+    [
+      0.1,
+      1.0
+    ],
+    [
+      0.3,
+      3.0
+    ],
+    [
+      0.55,
+      1.0
+    ],
+    [
+      0.05,
+      0.2
+    ]
+  ],
+  "formula": "(physical_input-low)/(high-low)",
+  "stiffness_coordinate": "design target k_eff, not calibrated realized k_eff",
+  "target": "original continuous J"
+}

@@ -1,0 +1,10 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "settle", "time_s": 0.0}
+{"type": "phase_enter", "phase": "preapproach_raise", "time_s": 0.49999999999997263}
+{"type": "phase_enter", "phase": "approach", "time_s": 1.5000000000000846}
+{"type": "phase_enter", "phase": "close", "time_s": 2.4667499999999927}
+{"type": "phase_enter", "phase": "grasp_settle", "time_s": 4.89750000000024}
+{"type": "phase_enter", "phase": "lift", "time_s": 7.059250000002882}
+{"type": "phase_enter", "phase": "transport", "time_s": 9.059250000001562}
+{"type": "phase_enter", "phase": "tilt", "time_s": 11.126999999996743}
+{"type": "execution_error", "phase": "tilt", "error": "IKError('IK target not reached: [0.09535275540405788, -0.0017646807532179197, 0.24349237703186452] err=0.00022723090270837374')", "time_s": 13.749249999990631}

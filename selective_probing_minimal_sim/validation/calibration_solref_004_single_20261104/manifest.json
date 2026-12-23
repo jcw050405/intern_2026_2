@@ -1,0 +1,18 @@
+{
+  "baseline": "/home/rllab/selective_probing_minimal_sim/validation/extreme_pilot_7cases_20261104/calibrations/m010g_k0.4",
+  "mass_kg": 0.01,
+  "target_keff_N_mm": 0.4,
+  "initial_young_pa": 25000.000000000004,
+  "plate_solref": [
+    0.004,
+    1.0
+  ],
+  "timestep_s": 0.0005,
+  "gap_speed_m_s": 0.002,
+  "task_runs": 0,
+  "compression_trial_calls": 1,
+  "automatic_E_updates": 0,
+  "source_sha256": "46a38460e4b0366d33b35e681f6139844d64cfb4f654ae5e7e3880cc052f63db",
+  "diagnostics": "sys.settrace reads existing post-position scratch at each original persist line; no live-state writes",
+  "baseline_pose_metrics": "Unavailable in original trial; new metrics cannot be compared retrospectively"
+}

@@ -1,0 +1,127 @@
+{
+  "lift": {
+    "seed": 20261103,
+    "rows": 1024,
+    "columns": [
+      "mass_kg",
+      "keff_N_mm",
+      "mu_table",
+      "grip_force_N",
+      "height_ratio",
+      "acceleration_m_s2"
+    ],
+    "bounds": [
+      [
+        0.01,
+        0.2
+      ],
+      [
+        0.4,
+        1.0
+      ],
+      [
+        0.1,
+        1.0
+      ],
+      [
+        0.3,
+        2.0
+      ],
+      [
+        0.3,
+        0.7
+      ],
+      [
+        0.05,
+        0.2
+      ]
+    ],
+    "npz_sha256": "61a60ba8a83b79a149bc25bbeacfbaecf0444510a7d4f4106b5a71e8abfeee56"
+  },
+  "push": {
+    "seed": 20261104,
+    "rows": 1024,
+    "columns": [
+      "mass_kg",
+      "keff_N_mm",
+      "mu_table",
+      "speed_m_s",
+      "height_ratio",
+      "lateral_offset_ratio"
+    ],
+    "bounds": [
+      [
+        0.01,
+        0.2
+      ],
+      [
+        0.4,
+        1.0
+      ],
+      [
+        0.1,
+        1.0
+      ],
+      [
+        0.01,
+        0.05
+      ],
+      [
+        0.2,
+        0.8
+      ],
+      [
+        -0.15,
+        0.15
+      ]
+    ],
+    "npz_sha256": "ecb46287bac14ee90de234223888f9a2f94ca040cbaa21d72c5a69f02b5a2c65"
+  },
+  "insertion": {
+    "seed": 20261105,
+    "rows": 1024,
+    "columns": [
+      "mass_kg",
+      "keff_N_mm",
+      "mu_table",
+      "grip_force_N",
+      "height_ratio",
+      "tilt_deg"
+    ],
+    "bounds": [
+      [
+        0.01,
+        0.2
+      ],
+      [
+        0.4,
+        1.0
+      ],
+      [
+        0.1,
+        1.0
+      ],
+      [
+        0.3,
+        3.0
+      ],
+      [
+        0.5,
+        0.9
+      ],
+      [
+        -10.0,
+        10.0
+      ]
+    ],
+    "npz_sha256": "eb69bad7428ceb3eef8e00a19c65ec4172c3c0e578abc8e381def3c2fa353aa8"
+  },
+  "N": 128,
+  "D": 6,
+  "calc_second_order": false,
+  "order": "per base row: A,AB_0..AB_5,B; AB_i=A with column i from B",
+  "distribution": "independent uniform input coordinates",
+  "scipy": "1.16.3",
+  "generator": "scipy.stats.qmc.Sobol(d=12,scramble=True,bits=30,seed=task_seed)",
+  "samples_sha256": "bb70f165f10c9c505f12da38abe7b91e31979a4d399919d758cc24784ff16a9c"
+}

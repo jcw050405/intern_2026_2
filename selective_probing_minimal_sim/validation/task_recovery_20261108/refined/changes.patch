@@ -1,0 +1,78 @@
+--- before/minimal_scene/grasp_insertion_geometry.py
++++ after/minimal_scene/grasp_insertion_geometry.py
+@@ -97,7 +97,7 @@
+ def task_pose_segment(m,seed,p0,R0,target,Rtarget,gap,phase):
+     # Reuse the proven bounded joint route when Cartesian intermediate poses
+     # cross the wrist singularity. End pose and collision checks are unchanged.
+-    if phase in ['tilt','transport']:
++    if phase in ['tilt','transport','push_preapproach']:
+         segment=joint_tilt_segment(m,seed,target,Rtarget,gap,phase)
+         segment['max_orientation_deviation_rad']=max(float(np.linalg.norm(rotation_vector(np.asarray(i['R'])@Rtarget.T))) for i in segment['items'])
+         return segment
+--- before/minimal_scene/initial_layout.py
++++ after/minimal_scene/initial_layout.py
+@@ -79,7 +79,7 @@
+         forward=np.asarray(layout['forward_horizontal_world']);dev=material['piper_scene_development_only']
+         shifted_table=np.asarray(dev['table_center_m'])+center-old_center
+         edge=float(shifted_table@forward-np.abs(forward)@np.asarray(dev['table_halfsize_m']))
+-        forward_shift=max(0.,layout['pad_front_projection_m']+clearance-edge)
++        forward_shift=max(0.,layout['pad_front_projection_m']+clearance-edge,push_working_clearance_m/2)
+         center+=forward*forward_shift;center[2]+=push_working_clearance_m
+     delta=center-old_center;dev=material['piper_scene_development_only']
+     dev['block_center_m']=center.tolist();dev['table_center_m']=(np.asarray(dev['table_center_m'])+delta).tolist()
+@@ -87,6 +87,7 @@
+     forward=np.asarray(layout['forward_horizontal_world'])
+     layout.update(mode='home_contact_frames',task=task,placement_height_ratio=height_ratio,
+                   push_working_clearance_m=push_working_clearance_m if task=='push' else 0.,
++                  push_preapproach_m=push_working_clearance_m/2 if task=='push' else 0.,
+                   contact_reference_world_m=pad_target.tolist(),required_grasp_R_world=Rtarget.tolist(),
+                   home_alignment_translation_m=float(np.linalg.norm(pad_target-Rtarget@local-wrist)),
+                   object_center_world_m=center.tolist(),translation_from_legacy_m=delta.tolist(),
+--- before/minimal_scene/test_recovery_ik.py
++++ after/minimal_scene/test_recovery_ik.py
+@@ -29,5 +29,16 @@
+         from research_spec import insertion_slot_width
+         self.assertAlmostEqual(insertion_slot_width(.045),.04275)
+ 
++    def test_push_noncontact_approach_crosses_singularity_before_contact(self):
++        from grasp_insertion_geometry import task_pose_segment
++        p=Path(__file__).resolve().parents[1]/'validation/task_recovery_20261108/push'
++        m=mujoco.MjModel.from_xml_path(str(p/'scene.xml'))
++        with np.load(p/'trajectory.npz') as a:
++            j=np.flatnonzero(a['phase']=='contact_height_align')[-1]
++            seed=a['qpos'][j,:6];origin=a['wrist_pos'][j];R=a['wrist_R'][j]
++        segment=task_pose_segment(m,seed,origin,R,origin+[.02,0,0],R,0.,'push_preapproach')
++        self.assertLess(np.linalg.norm(np.asarray(segment['items'][-1]['p'])-origin-[.02,0,0]),2e-5)
++        self.assertGreater(abs(segment['items'][-1]['q'][4]),.05)
++
+ 
+ if __name__=='__main__':unittest.main()
+--- before/minimal_scene/research_tasks.py
++++ after/minimal_scene/research_tasks.py
+@@ -283,6 +283,16 @@
+                 q=np.array(items[j]['q'])*(1-w)+np.array(items[j+1]['q'])*w
+                 state=advance(q,np.array(items[j]['p'])*(1-w)+np.array(items[j+1]['p'])*w)
+                 if grasp_required and not all(state['counts']):record(state);raise PhysicalStop('bilateral_contact_lost_'+name)
++            if grasp_required and name in ['lift','transport','tilt','align']:
++                stable=0.
++                for _ in range(round(2./dt)):
++                    state=advance(q,np.asarray(items[-1]['p']))
++                    if not all(state['counts']):record(state);raise PhysicalStop('bilateral_contact_lost_'+name+'_settle')
++                    stable=stable+dt if float(np.max(np.abs(d.qvel[:6])))<.02 else 0.
++                    if stable>=.1:break
++                log.event(dict(type='motion_settle',phase=name,time_s=float(d.time),
++                    velocity_max_rad_s=float(np.max(np.abs(d.qvel[:6]))),settled=stable>=.1))
++                if stable<.1:raise ExpectedTaskError('Joint motion did not settle after '+name)
+             record(state);return state
+         transition('initial');record(obs.state(d),False)
+         state=hold(q,.5,'settle');baseline=state['center'].copy()
+@@ -298,6 +308,9 @@
+                 p=obs.s.xpos[wrist].copy();R=obs.s.xmat[wrist].reshape(3,3).copy();pad=obs.pads[0]
+                 target=p+[0,0,top+a['height_ratio']*H-obs.s.geom_xpos[pad,2]]
+                 state=move(target,R,'contact_height_align',.02)
++                if layout.get('push_preapproach_m'):
++                    p=obs.s.xpos[wrist].copy();R=obs.s.xmat[wrist].reshape(3,3).copy()
++                    state=move(p+[layout['push_preapproach_m'],0,0],R,'push_preapproach',.02)
+             p=obs.s.xpos[wrist].copy();R=obs.s.xmat[wrist].reshape(3,3).copy();p[1]+=a['lateral_offset_ratio']*W
+             if a['lateral_offset_ratio']:state=move(p,R,'lateral_align',.02)
+             transition('approach');p=obs.s.xpos[wrist].copy();startp=p.copy();first=None

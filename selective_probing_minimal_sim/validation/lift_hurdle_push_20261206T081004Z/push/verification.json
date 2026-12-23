@@ -1,0 +1,53 @@
+{
+  "attempt_count": 6,
+  "expected_speed_count": 6,
+  "normalized_initial_scene_and_referenced_mesh_bytes": "identical across P1 and prior 3/5/7",
+  "initial_layout_scene_config_calibration": "identical across P1 and prior 3/5/7",
+  "initial_state_integration_qpos_qvel_ctrl_time": "exactly identical across P1 and prior 3/5/7",
+  "new_physics_steps_in_analysis": 0,
+  "native_replays": [
+    {
+      "episode": "/home/rllab/selective_probing_minimal_sim/validation/lift_hurdle_push_20261206T081004Z/push/push_0p05",
+      "frames": 1103,
+      "max_flex_coordinate_error_m": 0.0,
+      "existing_viewer_labels": "Final J terms: Push\nTarget +X (mm) / XY error (mm)\ne (mm)\nPosition r / s (mm) / cap\nPosition exponent / num / den\nQ_pos\nOutside / total vertices\nCenter z / table top (m)\nFallen / multiplier\nRelease / no-contact (s)\nRecontact recorded\nStored raw J\nJ recalculated",
+      "existing_viewer_values": "fall multiplier * Q_pos\n70 / -3.004131618, 0.2557488511\n3.0149982182\n5 / 2 / 700\n-0.99250089092 / 1.0820849986 / 1.3706485793\n0.78946931765\n0 / 64\n0.25132303191 / 0.229119829\nno / 1\n10.649 / 0.3\nno\n0.78946931765\n0.78946931765"
+    },
+    {
+      "episode": "/home/rllab/selective_probing_minimal_sim/validation/lift_hurdle_push_20261206T081004Z/push/push_0p10",
+      "frames": 1035,
+      "max_flex_coordinate_error_m": 0.0,
+      "existing_viewer_labels": "Final J terms: Push\nTarget +X (mm) / XY error (mm)\ne (mm)\nPosition r / s (mm) / cap\nPosition exponent / num / den\nQ_pos\nOutside / total vertices\nCenter z / table top (m)\nFallen / multiplier\nRelease / no-contact (s)\nRecontact recorded\nStored raw J\nJ recalculated",
+      "existing_viewer_values": "fall multiplier * Q_pos\n70 / -3.123745219, 1.2757569\n3.3742169253\n5 / 2 / 700\n-0.81289153736 / 1.0820849986 / 1.4435736004\n0.7495876887\n0 / 64\n0.25133772593 / 0.229119829\nno / 1\n9.961 / 0.3\nno\n0.7495876887\n0.7495876887"
+    },
+    {
+      "episode": "/home/rllab/selective_probing_minimal_sim/validation/lift_hurdle_push_20261206T081004Z/push/push_0p20",
+      "frames": 999,
+      "max_flex_coordinate_error_m": 0.0,
+      "existing_viewer_labels": "Final J terms: Push\nTarget +X (mm) / XY error (mm)\ne (mm)\nPosition r / s (mm) / cap\nPosition exponent / num / den\nQ_pos\nOutside / total vertices\nCenter z / table top (m)\nFallen / multiplier\nRelease / no-contact (s)\nRecontact recorded\nStored raw J\nJ recalculated",
+      "existing_viewer_values": "fall multiplier * Q_pos\n70 / -3.033253351, 2.152328461\n3.7192934397\n5 / 2 / 700\n-0.64035328015 / 1.0820849986 / 1.527106175\n0.70858530752\n0 / 64\n0.25132733235 / 0.229119829\nno / 1\n9.6065 / 0.3\nno\n0.70858530752\n0.70858530752"
+    },
+    {
+      "episode": "/home/rllab/selective_probing_minimal_sim/validation/lift_hurdle_push_20261206T081004Z/push/push_0p50",
+      "frames": 979,
+      "max_flex_coordinate_error_m": 0.0,
+      "existing_viewer_labels": "Final J terms: Push\nTarget +X (mm) / XY error (mm)\ne (mm)\nPosition r / s (mm) / cap\nPosition exponent / num / den\nQ_pos\nOutside / total vertices\nCenter z / table top (m)\nFallen / multiplier\nRelease / no-contact (s)\nRecontact recorded\nStored raw J\nJ recalculated",
+      "existing_viewer_values": "fall multiplier * Q_pos\n70 / -3.458359268, 1.815264581\n3.9058205698\n5 / 2 / 700\n-0.54708971512 / 1.0820849986 / 1.5786313444\n0.6854576925\n0 / 64\n0.25133046144 / 0.229119829\nno / 1\n9.4055 / 0.3\nno\n0.6854576925\n0.6854576925"
+    },
+    {
+      "episode": "/home/rllab/selective_probing_minimal_sim/validation/lift_hurdle_push_20261206T081004Z/push/push_1p00",
+      "frames": 967,
+      "max_flex_coordinate_error_m": 0.0,
+      "existing_viewer_labels": "Final J terms: Push\nTarget +X (mm) / XY error (mm)\ne (mm)\nPosition r / s (mm) / cap\nPosition exponent / num / den\nQ_pos\nOutside / total vertices\nCenter z / table top (m)\nFallen / multiplier\nRelease / no-contact (s)\nRecontact recorded\nStored raw J\nJ recalculated",
+      "existing_viewer_values": "fall multiplier * Q_pos\n70 / -2.642860086, 2.179064997\n3.4253516164\n5 / 2 / 700\n-0.78732419179 / 1.0820849986 / 1.4550608231\n0.74366994248\n0 / 64\n0.25129894181 / 0.229119829\nno / 1\n9.288 / 0.3\nno\n0.74366994248\n0.74366994248"
+    },
+    {
+      "episode": "/home/rllab/selective_probing_minimal_sim/validation/lift_hurdle_push_20261206T081004Z/push/push_2p00",
+      "frames": 964,
+      "max_flex_coordinate_error_m": 0.0,
+      "existing_viewer_labels": "Final J terms: Push\nTarget +X (mm) / XY error (mm)\ne (mm)\nPosition r / s (mm) / cap\nPosition exponent / num / den\nQ_pos\nOutside / total vertices\nCenter z / table top (m)\nFallen / multiplier\nRelease / no-contact (s)\nRecontact recorded\nStored raw J\nJ recalculated",
+      "existing_viewer_values": "fall multiplier * Q_pos\n70 / -2.786545146, 2.890356606\n4.0148468417\n5 / 2 / 700\n-0.49257657913 / 1.0820849986 / 1.6110499456\n0.67166446427\n0 / 64\n0.25129723927 / 0.229119829\nno / 1\n9.251 / 0.3\nno\n0.67166446427\n0.67166446427"
+    }
+  ],
+  "figure_count": 5
+}

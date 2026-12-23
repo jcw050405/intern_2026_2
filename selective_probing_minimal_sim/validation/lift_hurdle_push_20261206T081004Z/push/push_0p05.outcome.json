@@ -1,0 +1,11 @@
+{
+  "status": "completed",
+  "J": 0.789469317648713,
+  "steps": 21898,
+  "score_valid": true,
+  "termination_phase": "done",
+  "telemetry": "/home/rllab/selective_probing_minimal_sim/validation/lift_hurdle_push_20261206T081004Z/push/push_0p05_steps.csv.gz",
+  "episode_provenance": "/home/rllab/selective_probing_minimal_sim/validation/lift_hurdle_push_20261206T081004Z/push/push_0p05/provenance.json",
+  "engineering_result": "evaluated",
+  "error": null
+}

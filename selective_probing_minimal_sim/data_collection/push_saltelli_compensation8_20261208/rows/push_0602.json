@@ -1,0 +1,110 @@
+{
+  "sample": {
+    "task": "push",
+    "sample_id": "push_0602",
+    "row_index": 602,
+    "base_index": 75,
+    "matrix": "AB",
+    "swap_index": 1,
+    "swap_variable": "keff_N_mm",
+    "seed": 2026112204,
+    "columns": [
+      "mass_kg",
+      "keff_N_mm",
+      "mu_table",
+      "speed_m_s",
+      "height_ratio",
+      "lateral_offset_ratio"
+    ],
+    "values": [
+      0.19564948816783728,
+      0.4404325196519494,
+      0.9390491965226829,
+      0.8308694031555206,
+      0.6491628949064762,
+      -0.012866123300045718
+    ],
+    "normalized": [
+      0.9771025693044066,
+      0.20061788521707058,
+      0.9322768850252032,
+      0.4004458477720618,
+      0.2833225568756461,
+      0.4571129223331809
+    ]
+  },
+  "state": "finished",
+  "valid_score_row": false,
+  "submitted_at_unix": 1796714899.1903634,
+  "coordinator_pid": 161144,
+  "result": {
+    "stage": "episode",
+    "config_path": "/home/rllab/selective_probing_minimal_sim/data_collection/push_saltelli_compensation8_20261208/inputs/push_0602.json",
+    "calibration_path": "/home/rllab/selective_probing_minimal_sim/data_collection/push_saltelli_compensation8_20261208/calibrations/6f0131e558c551b004a568508e8e0df86e20cc6a535c1067a944798863f509df/calibration.json",
+    "calibration_key": "6f0131e558c551b004a568508e8e0df86e20cc6a535c1067a944798863f509df",
+    "task_executed": true,
+    "calibrated_keff_N_mm": 0.45007743039078135,
+    "young_pa": 10933.15843223559,
+    "episode_path": "/home/rllab/selective_probing_minimal_sim/data_collection/push_saltelli_compensation8_20261208/episodes/push/push_0602",
+    "returncode": 1,
+    "status": "numerical_invalid",
+    "J": null,
+    "numerically_valid": false,
+    "score_valid": false,
+    "evaluation_complete": false,
+    "error": "FloatingPointError('Observed tetrahedron inversion')",
+    "error_kind": "numerical",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/rllab/selective_probing_minimal_sim/data_collection/push_saltelli_compensation8_20261208/source_frozen/minimal_scene/research_tasks.py\", line 419, in _run\n    state=advance(q,target)\n          ^^^^^^^^^^^^^^^^^\n  File \"/home/rllab/selective_probing_minimal_sim/data_collection/push_saltelli_compensation8_20261208/source_frozen/minimal_scene/research_tasks.py\", line 237, in advance\n    if steps%stride==0:record(state)\n                       ^^^^^^^^^^^^^\n  File \"/home/rllab/selective_probing_minimal_sim/data_collection/push_saltelli_compensation8_20261208/source_frozen/minimal_scene/research_tasks.py\", line 210, in record\n    if row['inverted_tetrahedra']:raise FloatingPointError('Observed tetrahedron inversion')\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFloatingPointError: Observed tetrahedron inversion\n",
+    "failure_reason": null,
+    "simulated_seconds": 9.800000000000486,
+    "termination_phase": "push",
+    "input_verified": true,
+    "mass_verification": {
+      "requested_kg": 0.19564948816783728,
+      "xml_kg": 0.195649488,
+      "compiled_flex_kg": 0.19564948799999998,
+      "xml_error_kg": -1.6783727185831765e-10,
+      "compiled_error_kg": -1.6783729961389326e-10,
+      "tolerance_kg": 1.957494881678373e-09,
+      "passed": true
+    },
+    "actual_mass_kg": 0.19564948799999998,
+    "actual_mu_table": 0.9390491965226829,
+    "actual_mu_grip": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "actual_young_xml_pa": 10933.1584,
+    "dt": 0.0005,
+    "calibration_spec": {
+      "object": "squishy",
+      "dimensions": [
+        0.045,
+        0.045,
+        0.045
+      ],
+      "mass_kg": 0.19564948816783728,
+      "keff_N_mm": 0.4404325196519494,
+      "calibration_source": "59f77f50e0db61db1572e97fe176021944c1c1b31095f3e062457ae7b34b360e",
+      "mujoco": "3.13.0"
+    },
+    "ended_at_unix": 1796714946.3494236,
+    "wall_seconds": 47.15762874498614,
+    "worker_pid": 161146,
+    "cache_hit": true,
+    "calibration_wall_seconds": 0.0,
+    "worker_peak_rss_kib": 838376,
+    "children_peak_rss_kib": 838376,
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    },
+    "episode_complete": "episodes/push/push_0602/episode_complete.json",
+    "episode_J": null
+  },
+  "ended_at_unix": 1796714946.3494236
+}

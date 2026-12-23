@@ -1,0 +1,5 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "settle", "time_s": 0.0}
+{"type": "phase_enter", "phase": "close", "time_s": 0.5000000000000003}
+{"type": "phase_enter", "phase": "contact_height_align", "time_s": 7.499999999998563}
+{"type": "execution_error", "phase": "contact_height_align", "error": "IKError('IK target not reached: [0.054955516113558506, 0.0023164744048796127, 0.203410921266131] err=0.000898634301185746')", "time_s": 7.500499999998563}

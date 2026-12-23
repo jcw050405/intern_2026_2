@@ -1,0 +1,839 @@
+{
+  "environment": {
+    "python": "3.12.3",
+    "numpy": "2.5.3",
+    "platform": "Linux-6.8.0-151-generic-x86_64-with-glibc2.39",
+    "blas_threads": 1,
+    "runs_per_condition": 1
+  },
+  "cases": {
+    "C0": {
+      "task": "push",
+      "condition": "C0",
+      "input_estimates": {},
+      "known_properties": [],
+      "c2_property": "mu_table",
+      "c2_selection": {
+        "task": "push",
+        "N": 128,
+        "D": 6,
+        "design_seed": 2026112204,
+        "bootstrap_seed": 20261116,
+        "bootstrap_resamples": 20000,
+        "bootstrap_unit": "128 complete A/AB_0..AB_5/B blocks",
+        "calc_second_order": false,
+        "source": "data_collection/push_saltelli_compensation8_20261208",
+        "score_counts": {
+          "rows": 1024,
+          "complete_blocks": 128,
+          "raw_valid": 772,
+          "raw_zero": 0,
+          "raw_positive": 772,
+          "raw_one": 0,
+          "raw_partial": 772,
+          "raw_null": 252,
+          "raw_null_causes": {
+            "tetrahedron_inversion": 175,
+            "robot_environment_contact": 77
+          },
+          "derived_zero": 252,
+          "derived_positive": 772
+        },
+        "score_definition": "Observed J retained. Approved null rows receive zero in the derived array.",
+        "estimator_source": "analysis/lift_revision_resaltelli_20261122T105958Z/analyze_sobol.py",
+        "estimator_sha256": "c82a6bc4de839f7d10793664b528309ea098608dc96b5a1d43b7bd1a9938d1d8",
+        "estimates": [
+          {
+            "variable": "mass_kg",
+            "S1": -0.024961193215291527,
+            "ST": 0.35320475366252974,
+            "S1_CI95": [
+              -0.13418702447369793,
+              0.07349257677390338
+            ],
+            "ST_CI95": [
+              0.19133545783482223,
+              0.5770396061849838
+            ]
+          },
+          {
+            "variable": "keff_N_mm",
+            "S1": 0.06261447990027794,
+            "ST": 0.21223833189397998,
+            "S1_CI95": [
+              -0.03344844854560915,
+              0.17285279988742067
+            ],
+            "ST_CI95": [
+              0.10090616768322605,
+              0.36878811679234275
+            ]
+          },
+          {
+            "variable": "mu_table",
+            "S1": 0.019295778654479654,
+            "ST": 0.827029598426899,
+            "S1_CI95": [
+              -0.1778427309048819,
+              0.20504716949523838
+            ],
+            "ST_CI95": [
+              0.5695901732106677,
+              1.176982083981733
+            ]
+          },
+          {
+            "variable": "speed_m_s",
+            "S1": 0.23150344915896442,
+            "ST": 0.4552726172835924,
+            "S1_CI95": [
+              0.08106322187180395,
+              0.4074024726401363
+            ],
+            "ST_CI95": [
+              0.28409284330059265,
+              0.6711619006616816
+            ]
+          },
+          {
+            "variable": "height_ratio",
+            "S1": -0.005477567694232959,
+            "ST": 0.4212415588237496,
+            "S1_CI95": [
+              -0.12242786063939627,
+              0.10587458566617733
+            ],
+            "ST_CI95": [
+              0.22629349376279193,
+              0.6785060799894775
+            ]
+          },
+          {
+            "variable": "lateral_offset_ratio",
+            "S1": 0.05515963832630083,
+            "ST": 0.36965406206783685,
+            "S1_CI95": [
+              -0.09422309659563433,
+              0.20958869883852263
+            ],
+            "ST_CI95": [
+              0.23097422245416194,
+              0.5485620499534267
+            ]
+          }
+        ],
+        "property_ST_rank": [
+          "mu_table",
+          "mass_kg",
+          "keff_N_mm"
+        ],
+        "selected_C2_property": "mu_table",
+        "top_minus_second_ST": 0.4738248447643693,
+        "top_minus_second_CI95": [
+          0.17700059338008137,
+          0.8147452618524098
+        ],
+        "property_top1_bootstrap_fraction": {
+          "mass_kg": 0.00055,
+          "keff_N_mm": 0.0,
+          "mu_table": 0.99945
+        }
+      },
+      "property_units": {
+        "mass_kg": "kg",
+        "keff_N_mm": "N/mm",
+        "mu_table": "dimensionless"
+      },
+      "property_bounds": {
+        "mass_kg": [
+          0.01,
+          0.2
+        ],
+        "keff_N_mm": [
+          0.3,
+          1.0
+        ],
+        "mu_table": [
+          0.1,
+          1.0
+        ]
+      },
+      "property_combinations": 1000,
+      "grid": {
+        "points_per_unknown": 10,
+        "endpoints_included": true,
+        "weighting": "equal discrete mean",
+        "prior": "independent uniform over each unmeasured property bound"
+      },
+      "action_normalized": {
+        "speed_m_s": 0.0,
+        "height_ratio": 0.36368779349426983,
+        "lateral_offset_ratio": 0.0
+      },
+      "action_physical": {
+        "speed_m_s": 0.05,
+        "height_ratio": 0.6772907277229945,
+        "lateral_offset_ratio": -0.15
+      },
+      "action_units": {
+        "speed_m_s": "m/s",
+        "height_ratio": "H ratio",
+        "lateral_offset_ratio": "W ratio"
+      },
+      "action_bounds": {
+        "speed_m_s": [
+          0.05,
+          2.0
+        ],
+        "height_ratio": [
+          0.55,
+          0.9
+        ],
+        "lateral_offset_ratio": [
+          -0.15,
+          0.15
+        ]
+      },
+      "predicted_expected_score": 0.6602526408070637,
+      "actual_task_score": null,
+      "selected_start": 4,
+      "selected_step": 50,
+      "seed": 20261124,
+      "settings": {
+        "starts": 8,
+        "updates": 50,
+        "learning_rate": 0.03,
+        "beta1": 0.9,
+        "beta2": 0.999,
+        "epsilon": 1e-08
+      },
+      "selection_rule": "Highest score among all visited points, with ties resolved by earliest start and step",
+      "model_name": "M0",
+      "model_type": "single-output MSE MLP",
+      "model_version": "push_compensation8_20261208",
+      "architecture": [
+        6,
+        64,
+        32,
+        1
+      ],
+      "score_version": "Push horizontal orientation, fixed 8 mm terminal rise, unchanged J",
+      "model_path": "push_final.npz",
+      "checkpoint_sha256": "b755d58f512a0b33bfc4f34a8d22a2de294cf70873972732e6e5df03249a6b00",
+      "package_version": "lift_push_selector_hardware_20261208",
+      "selector_version": "projected_adam_20261117T112513Z",
+      "source_hashes": {
+        "_lift_push_core/selector.py": "45059e200e58d00e89c3766028922193352b39af01b76ef890da71651038b0fc",
+        "_lift_push_core/mlp.py": "23dad68cb10d37b9945b077d45cc877cd75c6371fdc6710d6b907e51b2179b5e"
+      },
+      "normalization": {
+        "columns": [
+          "mass_kg",
+          "keff_N_mm",
+          "mu_table",
+          "speed_m_s",
+          "height_ratio",
+          "lateral_offset_ratio"
+        ],
+        "units": [
+          "kg",
+          "N/mm",
+          "dimensionless",
+          "m/s command",
+          "H ratio",
+          "W ratio"
+        ],
+        "bounds": [
+          [
+            0.01,
+            0.2
+          ],
+          [
+            0.3,
+            1.0
+          ],
+          [
+            0.1,
+            1.0
+          ],
+          [
+            0.05,
+            2.0
+          ],
+          [
+            0.55,
+            0.9
+          ],
+          [
+            -0.15,
+            0.15
+          ]
+        ],
+        "formula": "(physical_input-low)/(high-low)",
+        "stiffness_coordinate": "design target k_eff, not calibrated realized k_eff",
+        "target": "continuous J; approved raw null -> 0 only in derived data",
+        "data_score_version": "Push horizontal orientation, fixed 8 mm terminal rise, unchanged J"
+      },
+      "selector_elapsed_s": 0.8816684070043266,
+      "evaluation_status": "Offline prediction of expected simulation task score J",
+      "score_formula": "mean(predicted J) over the property grid",
+      "speed_semantics": "commanded Push speed"
+    },
+    "C1": {
+      "task": "push",
+      "condition": "C1",
+      "input_estimates": {
+        "mass_kg": 0.105,
+        "keff_N_mm": 0.65,
+        "mu_table": 0.55
+      },
+      "known_properties": [
+        "mass_kg",
+        "keff_N_mm",
+        "mu_table"
+      ],
+      "c2_property": "mu_table",
+      "c2_selection": {
+        "task": "push",
+        "N": 128,
+        "D": 6,
+        "design_seed": 2026112204,
+        "bootstrap_seed": 20261116,
+        "bootstrap_resamples": 20000,
+        "bootstrap_unit": "128 complete A/AB_0..AB_5/B blocks",
+        "calc_second_order": false,
+        "source": "data_collection/push_saltelli_compensation8_20261208",
+        "score_counts": {
+          "rows": 1024,
+          "complete_blocks": 128,
+          "raw_valid": 772,
+          "raw_zero": 0,
+          "raw_positive": 772,
+          "raw_one": 0,
+          "raw_partial": 772,
+          "raw_null": 252,
+          "raw_null_causes": {
+            "tetrahedron_inversion": 175,
+            "robot_environment_contact": 77
+          },
+          "derived_zero": 252,
+          "derived_positive": 772
+        },
+        "score_definition": "Observed J retained. Approved null rows receive zero in the derived array.",
+        "estimator_source": "analysis/lift_revision_resaltelli_20261122T105958Z/analyze_sobol.py",
+        "estimator_sha256": "c82a6bc4de839f7d10793664b528309ea098608dc96b5a1d43b7bd1a9938d1d8",
+        "estimates": [
+          {
+            "variable": "mass_kg",
+            "S1": -0.024961193215291527,
+            "ST": 0.35320475366252974,
+            "S1_CI95": [
+              -0.13418702447369793,
+              0.07349257677390338
+            ],
+            "ST_CI95": [
+              0.19133545783482223,
+              0.5770396061849838
+            ]
+          },
+          {
+            "variable": "keff_N_mm",
+            "S1": 0.06261447990027794,
+            "ST": 0.21223833189397998,
+            "S1_CI95": [
+              -0.03344844854560915,
+              0.17285279988742067
+            ],
+            "ST_CI95": [
+              0.10090616768322605,
+              0.36878811679234275
+            ]
+          },
+          {
+            "variable": "mu_table",
+            "S1": 0.019295778654479654,
+            "ST": 0.827029598426899,
+            "S1_CI95": [
+              -0.1778427309048819,
+              0.20504716949523838
+            ],
+            "ST_CI95": [
+              0.5695901732106677,
+              1.176982083981733
+            ]
+          },
+          {
+            "variable": "speed_m_s",
+            "S1": 0.23150344915896442,
+            "ST": 0.4552726172835924,
+            "S1_CI95": [
+              0.08106322187180395,
+              0.4074024726401363
+            ],
+            "ST_CI95": [
+              0.28409284330059265,
+              0.6711619006616816
+            ]
+          },
+          {
+            "variable": "height_ratio",
+            "S1": -0.005477567694232959,
+            "ST": 0.4212415588237496,
+            "S1_CI95": [
+              -0.12242786063939627,
+              0.10587458566617733
+            ],
+            "ST_CI95": [
+              0.22629349376279193,
+              0.6785060799894775
+            ]
+          },
+          {
+            "variable": "lateral_offset_ratio",
+            "S1": 0.05515963832630083,
+            "ST": 0.36965406206783685,
+            "S1_CI95": [
+              -0.09422309659563433,
+              0.20958869883852263
+            ],
+            "ST_CI95": [
+              0.23097422245416194,
+              0.5485620499534267
+            ]
+          }
+        ],
+        "property_ST_rank": [
+          "mu_table",
+          "mass_kg",
+          "keff_N_mm"
+        ],
+        "selected_C2_property": "mu_table",
+        "top_minus_second_ST": 0.4738248447643693,
+        "top_minus_second_CI95": [
+          0.17700059338008137,
+          0.8147452618524098
+        ],
+        "property_top1_bootstrap_fraction": {
+          "mass_kg": 0.00055,
+          "keff_N_mm": 0.0,
+          "mu_table": 0.99945
+        }
+      },
+      "property_units": {
+        "mass_kg": "kg",
+        "keff_N_mm": "N/mm",
+        "mu_table": "dimensionless"
+      },
+      "property_bounds": {
+        "mass_kg": [
+          0.01,
+          0.2
+        ],
+        "keff_N_mm": [
+          0.3,
+          1.0
+        ],
+        "mu_table": [
+          0.1,
+          1.0
+        ]
+      },
+      "property_combinations": 1,
+      "grid": {
+        "points_per_unknown": 10,
+        "endpoints_included": true,
+        "weighting": "equal discrete mean",
+        "prior": "independent uniform over each unmeasured property bound"
+      },
+      "action_normalized": {
+        "speed_m_s": 0.0,
+        "height_ratio": 0.4761420384614297,
+        "lateral_offset_ratio": 0.0
+      },
+      "action_physical": {
+        "speed_m_s": 0.05,
+        "height_ratio": 0.7166497134615004,
+        "lateral_offset_ratio": -0.15
+      },
+      "action_units": {
+        "speed_m_s": "m/s",
+        "height_ratio": "H ratio",
+        "lateral_offset_ratio": "W ratio"
+      },
+      "action_bounds": {
+        "speed_m_s": [
+          0.05,
+          2.0
+        ],
+        "height_ratio": [
+          0.55,
+          0.9
+        ],
+        "lateral_offset_ratio": [
+          -0.15,
+          0.15
+        ]
+      },
+      "predicted_expected_score": 0.8472417848421461,
+      "actual_task_score": null,
+      "selected_start": 1,
+      "selected_step": 46,
+      "seed": 20261124,
+      "settings": {
+        "starts": 8,
+        "updates": 50,
+        "learning_rate": 0.03,
+        "beta1": 0.9,
+        "beta2": 0.999,
+        "epsilon": 1e-08
+      },
+      "selection_rule": "Highest score among all visited points, with ties resolved by earliest start and step",
+      "model_name": "M0",
+      "model_type": "single-output MSE MLP",
+      "model_version": "push_compensation8_20261208",
+      "architecture": [
+        6,
+        64,
+        32,
+        1
+      ],
+      "score_version": "Push horizontal orientation, fixed 8 mm terminal rise, unchanged J",
+      "model_path": "push_final.npz",
+      "checkpoint_sha256": "b755d58f512a0b33bfc4f34a8d22a2de294cf70873972732e6e5df03249a6b00",
+      "package_version": "lift_push_selector_hardware_20261208",
+      "selector_version": "projected_adam_20261117T112513Z",
+      "source_hashes": {
+        "_lift_push_core/selector.py": "45059e200e58d00e89c3766028922193352b39af01b76ef890da71651038b0fc",
+        "_lift_push_core/mlp.py": "23dad68cb10d37b9945b077d45cc877cd75c6371fdc6710d6b907e51b2179b5e"
+      },
+      "normalization": {
+        "columns": [
+          "mass_kg",
+          "keff_N_mm",
+          "mu_table",
+          "speed_m_s",
+          "height_ratio",
+          "lateral_offset_ratio"
+        ],
+        "units": [
+          "kg",
+          "N/mm",
+          "dimensionless",
+          "m/s command",
+          "H ratio",
+          "W ratio"
+        ],
+        "bounds": [
+          [
+            0.01,
+            0.2
+          ],
+          [
+            0.3,
+            1.0
+          ],
+          [
+            0.1,
+            1.0
+          ],
+          [
+            0.05,
+            2.0
+          ],
+          [
+            0.55,
+            0.9
+          ],
+          [
+            -0.15,
+            0.15
+          ]
+        ],
+        "formula": "(physical_input-low)/(high-low)",
+        "stiffness_coordinate": "design target k_eff, not calibrated realized k_eff",
+        "target": "continuous J; approved raw null -> 0 only in derived data",
+        "data_score_version": "Push horizontal orientation, fixed 8 mm terminal rise, unchanged J"
+      },
+      "selector_elapsed_s": 0.00561408101930283,
+      "evaluation_status": "Offline prediction of expected simulation task score J",
+      "score_formula": "mean(predicted J) over the property grid",
+      "speed_semantics": "commanded Push speed"
+    },
+    "C2": {
+      "task": "push",
+      "condition": "C2",
+      "input_estimates": {
+        "mu_table": 0.55
+      },
+      "known_properties": [
+        "mu_table"
+      ],
+      "c2_property": "mu_table",
+      "c2_selection": {
+        "task": "push",
+        "N": 128,
+        "D": 6,
+        "design_seed": 2026112204,
+        "bootstrap_seed": 20261116,
+        "bootstrap_resamples": 20000,
+        "bootstrap_unit": "128 complete A/AB_0..AB_5/B blocks",
+        "calc_second_order": false,
+        "source": "data_collection/push_saltelli_compensation8_20261208",
+        "score_counts": {
+          "rows": 1024,
+          "complete_blocks": 128,
+          "raw_valid": 772,
+          "raw_zero": 0,
+          "raw_positive": 772,
+          "raw_one": 0,
+          "raw_partial": 772,
+          "raw_null": 252,
+          "raw_null_causes": {
+            "tetrahedron_inversion": 175,
+            "robot_environment_contact": 77
+          },
+          "derived_zero": 252,
+          "derived_positive": 772
+        },
+        "score_definition": "Observed J retained. Approved null rows receive zero in the derived array.",
+        "estimator_source": "analysis/lift_revision_resaltelli_20261122T105958Z/analyze_sobol.py",
+        "estimator_sha256": "c82a6bc4de839f7d10793664b528309ea098608dc96b5a1d43b7bd1a9938d1d8",
+        "estimates": [
+          {
+            "variable": "mass_kg",
+            "S1": -0.024961193215291527,
+            "ST": 0.35320475366252974,
+            "S1_CI95": [
+              -0.13418702447369793,
+              0.07349257677390338
+            ],
+            "ST_CI95": [
+              0.19133545783482223,
+              0.5770396061849838
+            ]
+          },
+          {
+            "variable": "keff_N_mm",
+            "S1": 0.06261447990027794,
+            "ST": 0.21223833189397998,
+            "S1_CI95": [
+              -0.03344844854560915,
+              0.17285279988742067
+            ],
+            "ST_CI95": [
+              0.10090616768322605,
+              0.36878811679234275
+            ]
+          },
+          {
+            "variable": "mu_table",
+            "S1": 0.019295778654479654,
+            "ST": 0.827029598426899,
+            "S1_CI95": [
+              -0.1778427309048819,
+              0.20504716949523838
+            ],
+            "ST_CI95": [
+              0.5695901732106677,
+              1.176982083981733
+            ]
+          },
+          {
+            "variable": "speed_m_s",
+            "S1": 0.23150344915896442,
+            "ST": 0.4552726172835924,
+            "S1_CI95": [
+              0.08106322187180395,
+              0.4074024726401363
+            ],
+            "ST_CI95": [
+              0.28409284330059265,
+              0.6711619006616816
+            ]
+          },
+          {
+            "variable": "height_ratio",
+            "S1": -0.005477567694232959,
+            "ST": 0.4212415588237496,
+            "S1_CI95": [
+              -0.12242786063939627,
+              0.10587458566617733
+            ],
+            "ST_CI95": [
+              0.22629349376279193,
+              0.6785060799894775
+            ]
+          },
+          {
+            "variable": "lateral_offset_ratio",
+            "S1": 0.05515963832630083,
+            "ST": 0.36965406206783685,
+            "S1_CI95": [
+              -0.09422309659563433,
+              0.20958869883852263
+            ],
+            "ST_CI95": [
+              0.23097422245416194,
+              0.5485620499534267
+            ]
+          }
+        ],
+        "property_ST_rank": [
+          "mu_table",
+          "mass_kg",
+          "keff_N_mm"
+        ],
+        "selected_C2_property": "mu_table",
+        "top_minus_second_ST": 0.4738248447643693,
+        "top_minus_second_CI95": [
+          0.17700059338008137,
+          0.8147452618524098
+        ],
+        "property_top1_bootstrap_fraction": {
+          "mass_kg": 0.00055,
+          "keff_N_mm": 0.0,
+          "mu_table": 0.99945
+        }
+      },
+      "property_units": {
+        "mass_kg": "kg",
+        "keff_N_mm": "N/mm",
+        "mu_table": "dimensionless"
+      },
+      "property_bounds": {
+        "mass_kg": [
+          0.01,
+          0.2
+        ],
+        "keff_N_mm": [
+          0.3,
+          1.0
+        ],
+        "mu_table": [
+          0.1,
+          1.0
+        ]
+      },
+      "property_combinations": 100,
+      "grid": {
+        "points_per_unknown": 10,
+        "endpoints_included": true,
+        "weighting": "equal discrete mean",
+        "prior": "independent uniform over each unmeasured property bound"
+      },
+      "action_normalized": {
+        "speed_m_s": 0.0,
+        "height_ratio": 0.5092289360441917,
+        "lateral_offset_ratio": 0.0
+      },
+      "action_physical": {
+        "speed_m_s": 0.05,
+        "height_ratio": 0.7282301276154671,
+        "lateral_offset_ratio": -0.15
+      },
+      "action_units": {
+        "speed_m_s": "m/s",
+        "height_ratio": "H ratio",
+        "lateral_offset_ratio": "W ratio"
+      },
+      "action_bounds": {
+        "speed_m_s": [
+          0.05,
+          2.0
+        ],
+        "height_ratio": [
+          0.55,
+          0.9
+        ],
+        "lateral_offset_ratio": [
+          -0.15,
+          0.15
+        ]
+      },
+      "predicted_expected_score": 0.7352781718042474,
+      "actual_task_score": null,
+      "selected_start": 1,
+      "selected_step": 25,
+      "seed": 20261124,
+      "settings": {
+        "starts": 8,
+        "updates": 50,
+        "learning_rate": 0.03,
+        "beta1": 0.9,
+        "beta2": 0.999,
+        "epsilon": 1e-08
+      },
+      "selection_rule": "Highest score among all visited points, with ties resolved by earliest start and step",
+      "model_name": "M0",
+      "model_type": "single-output MSE MLP",
+      "model_version": "push_compensation8_20261208",
+      "architecture": [
+        6,
+        64,
+        32,
+        1
+      ],
+      "score_version": "Push horizontal orientation, fixed 8 mm terminal rise, unchanged J",
+      "model_path": "push_final.npz",
+      "checkpoint_sha256": "b755d58f512a0b33bfc4f34a8d22a2de294cf70873972732e6e5df03249a6b00",
+      "package_version": "lift_push_selector_hardware_20261208",
+      "selector_version": "projected_adam_20261117T112513Z",
+      "source_hashes": {
+        "_lift_push_core/selector.py": "45059e200e58d00e89c3766028922193352b39af01b76ef890da71651038b0fc",
+        "_lift_push_core/mlp.py": "23dad68cb10d37b9945b077d45cc877cd75c6371fdc6710d6b907e51b2179b5e"
+      },
+      "normalization": {
+        "columns": [
+          "mass_kg",
+          "keff_N_mm",
+          "mu_table",
+          "speed_m_s",
+          "height_ratio",
+          "lateral_offset_ratio"
+        ],
+        "units": [
+          "kg",
+          "N/mm",
+          "dimensionless",
+          "m/s command",
+          "H ratio",
+          "W ratio"
+        ],
+        "bounds": [
+          [
+            0.01,
+            0.2
+          ],
+          [
+            0.3,
+            1.0
+          ],
+          [
+            0.1,
+            1.0
+          ],
+          [
+            0.05,
+            2.0
+          ],
+          [
+            0.55,
+            0.9
+          ],
+          [
+            -0.15,
+            0.15
+          ]
+        ],
+        "formula": "(physical_input-low)/(high-low)",
+        "stiffness_coordinate": "design target k_eff, not calibrated realized k_eff",
+        "target": "continuous J; approved raw null -> 0 only in derived data",
+        "data_score_version": "Push horizontal orientation, fixed 8 mm terminal rise, unchanged J"
+      },
+      "selector_elapsed_s": 0.07556821501930244,
+      "evaluation_status": "Offline prediction of expected simulation task score J",
+      "score_formula": "mean(predicted J) over the property grid",
+      "speed_semantics": "commanded Push speed"
+    }
+  }
+}

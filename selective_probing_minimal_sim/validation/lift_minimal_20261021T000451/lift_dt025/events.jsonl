@@ -1,0 +1,11 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "initial_settle", "time_s": 0.0}
+{"type": "bilateral_contact_state", "time_s": 0.00025, "present": false, "phase": "initial_settle"}
+{"type": "phase_enter", "phase": "approach", "time_s": 0.49999999999997263}
+{"type": "phase_enter", "phase": "close", "time_s": 0.5042499999999722}
+{"type": "bilateral_contact_state", "time_s": 6.12475000000174, "present": true, "phase": "close"}
+{"type": "phase_enter", "phase": "grasp_settle", "time_s": 6.647000000002378}
+{"type": "phase_enter", "phase": "rise", "time_s": 7.147000000002989}
+{"type": "phase_enter", "phase": "observe_failure", "time_s": 9.647000000000192}
+{"type": "late_target_crossing_raw", "time_s": 9.647250000000192, "height_m": 0.050001673477791615}
+{"type": "phase_enter", "phase": "done", "time_s": 13.64699999999087}

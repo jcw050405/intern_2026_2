@@ -1,0 +1,33 @@
+{
+  "minimal_results": {
+    "lift": {
+      "status": "completed",
+      "J": 1.0,
+      "valid": true,
+      "returncode": 0,
+      "error": null,
+      "phase": "done",
+      "wall_seconds": 106.9189992180327
+    },
+    "push": {
+      "status": "completed",
+      "J": 8.438066796133907e-15,
+      "valid": true,
+      "returncode": 0,
+      "error": null,
+      "phase": "done",
+      "wall_seconds": 44.520391431986354
+    },
+    "insertion": {
+      "status": "execution_error",
+      "J": null,
+      "valid": false,
+      "returncode": 1,
+      "error": "IKError('IK target not reached: [0.41332735607806526, 0.0011194637487266486, 0.4201394053344767] err=4.370629134731799e-05')",
+      "phase": "grasp_settle",
+      "wall_seconds": 101.6008305879077
+    }
+  },
+  "collection_started": false,
+  "gate": "halted_minimal"
+}

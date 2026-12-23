@@ -1,0 +1,10 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "settle", "time_s": 0.0}
+{"type": "phase_enter", "phase": "lateral_align", "time_s": 0.5000000000000003}
+{"type": "phase_enter", "phase": "approach", "time_s": 0.7249999999999756}
+{"type": "first_contact", "time_s": 1.6789999999998706}
+{"type": "phase_enter", "phase": "push", "time_s": 1.6789999999998706}
+{"type": "phase_enter", "phase": "release", "time_s": 5.178999999999849}
+{"type": "phase_enter", "phase": "post_release", "time_s": 5.2434999999998135}
+{"type": "actual_release", "time_s": 5.2434999999998135, "confirmed_at_s": 5.543499999999647}
+{"type": "phase_enter", "phase": "done", "time_s": 5.543499999999647}

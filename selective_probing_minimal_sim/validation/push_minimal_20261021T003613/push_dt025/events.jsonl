@@ -1,0 +1,44 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "settle", "time_s": 0.0}
+{"type": "robot_object_contact_state", "time_s": 0.00025, "phase": "settle", "tool_count": 0, "other_robot_count": 0}
+{"type": "phase_enter", "phase": "approach", "time_s": 0.49999999999997263}
+{"type": "robot_object_contact_state", "time_s": 1.8267500000001937, "phase": "approach", "tool_count": 1, "other_robot_count": 0}
+{"type": "first_tool_contact_raw", "time_s": 1.8267500000001937}
+{"type": "phase_enter", "phase": "push", "time_s": 1.8267500000001937}
+{"type": "robot_object_contact_state", "time_s": 1.8270000000001938, "phase": "push", "tool_count": 5, "other_robot_count": 0}
+{"type": "robot_object_contact_state", "time_s": 1.8327500000001957, "phase": "push", "tool_count": 6, "other_robot_count": 0}
+{"type": "robot_object_contact_state", "time_s": 1.8955000000002167, "phase": "push", "tool_count": 7, "other_robot_count": 0}
+{"type": "robot_object_contact_state", "time_s": 1.8960000000002168, "phase": "push", "tool_count": 10, "other_robot_count": 0}
+{"type": "robot_object_contact_state", "time_s": 1.8990000000002178, "phase": "push", "tool_count": 11, "other_robot_count": 0}
+{"type": "robot_object_contact_state", "time_s": 1.9035000000002193, "phase": "push", "tool_count": 14, "other_robot_count": 0}
+{"type": "robot_object_contact_state", "time_s": 1.9072500000002206, "phase": "push", "tool_count": 13, "other_robot_count": 0}
+{"type": "robot_object_contact_state", "time_s": 1.9075000000002207, "phase": "push", "tool_count": 14, "other_robot_count": 0}
+{"type": "robot_object_contact_state", "time_s": 1.9545000000002364, "phase": "push", "tool_count": 15, "other_robot_count": 0}
+{"type": "robot_object_contact_state", "time_s": 1.9807500000002451, "phase": "push", "tool_count": 16, "other_robot_count": 0}
+{"type": "robot_object_contact_state", "time_s": 1.9812500000002453, "phase": "push", "tool_count": 17, "other_robot_count": 0}
+{"type": "robot_object_contact_state", "time_s": 1.9815000000002454, "phase": "push", "tool_count": 20, "other_robot_count": 0}
+{"type": "robot_object_contact_state", "time_s": 1.983250000000246, "phase": "push", "tool_count": 21, "other_robot_count": 0}
+{"type": "robot_object_contact_state", "time_s": 1.9880000000002476, "phase": "push", "tool_count": 25, "other_robot_count": 0}
+{"type": "robot_object_contact_state", "time_s": 2.049500000000224, "phase": "push", "tool_count": 26, "other_robot_count": 0}
+{"type": "phase_enter", "phase": "release", "time_s": 5.326750000000764}
+{"type": "robot_object_contact_state", "time_s": 5.563250000001053, "phase": "release", "tool_count": 25, "other_robot_count": 0}
+{"type": "robot_object_contact_state", "time_s": 5.5862500000010815, "phase": "release", "tool_count": 22, "other_robot_count": 0}
+{"type": "robot_object_contact_state", "time_s": 5.586750000001082, "phase": "release", "tool_count": 21, "other_robot_count": 0}
+{"type": "robot_object_contact_state", "time_s": 5.590000000001086, "phase": "release", "tool_count": 20, "other_robot_count": 0}
+{"type": "robot_object_contact_state", "time_s": 5.591000000001087, "phase": "release", "tool_count": 16, "other_robot_count": 0}
+{"type": "robot_object_contact_state", "time_s": 5.593750000001091, "phase": "release", "tool_count": 15, "other_robot_count": 0}
+{"type": "robot_object_contact_state", "time_s": 5.622000000001125, "phase": "release", "tool_count": 14, "other_robot_count": 0}
+{"type": "robot_object_contact_state", "time_s": 5.663500000001176, "phase": "release", "tool_count": 12, "other_robot_count": 0}
+{"type": "robot_object_contact_state", "time_s": 5.6640000000011765, "phase": "release", "tool_count": 11, "other_robot_count": 0}
+{"type": "robot_object_contact_state", "time_s": 5.66650000000118, "phase": "release", "tool_count": 10, "other_robot_count": 0}
+{"type": "robot_object_contact_state", "time_s": 5.669250000001183, "phase": "release", "tool_count": 7, "other_robot_count": 0}
+{"type": "robot_object_contact_state", "time_s": 5.670000000001184, "phase": "release", "tool_count": 6, "other_robot_count": 0}
+{"type": "robot_object_contact_state", "time_s": 5.727250000001254, "phase": "release", "tool_count": 5, "other_robot_count": 0}
+{"type": "robot_object_contact_state", "time_s": 5.737000000001266, "phase": "release", "tool_count": 4, "other_robot_count": 0}
+{"type": "robot_object_contact_state", "time_s": 5.7392500000012685, "phase": "release", "tool_count": 3, "other_robot_count": 0}
+{"type": "robot_object_contact_state", "time_s": 5.74025000000127, "phase": "release", "tool_count": 2, "other_robot_count": 0}
+{"type": "robot_object_contact_state", "time_s": 5.74050000000127, "phase": "release", "tool_count": 1, "other_robot_count": 0}
+{"type": "robot_object_contact_state", "time_s": 5.743750000001274, "phase": "release", "tool_count": 0, "other_robot_count": 0}
+{"type": "robot_object_release_raw", "time_s": 5.743750000001274, "premature": false}
+{"type": "phase_enter", "phase": "post_release", "time_s": 5.743750000001274}
+{"type": "phase_enter", "phase": "done", "time_s": 6.043750000001641}

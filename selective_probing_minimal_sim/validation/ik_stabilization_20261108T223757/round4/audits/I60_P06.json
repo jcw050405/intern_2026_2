@@ -1,0 +1,114 @@
+{
+  "initial": {
+    "observation_calls": 1,
+    "min_node_z_world_m": 0.247610921,
+    "min_collision_envelope_above_wall_top_m": -0.02480000026615875,
+    "wall_contact_observations": 0,
+    "first_wall_contact_s": null,
+    "min_wrist_z_m": 0.20341092126615884
+  },
+  "settle": {
+    "observation_calls": 2000,
+    "min_node_z_world_m": 0.24728363514998034,
+    "min_collision_envelope_above_wall_top_m": -0.025127286116178427,
+    "wall_contact_observations": 0,
+    "first_wall_contact_s": null,
+    "min_wrist_z_m": 0.20341092126615884
+  },
+  "preapproach_raise": {
+    "observation_calls": 18741,
+    "min_node_z_world_m": 0.24737405791338424,
+    "min_collision_envelope_above_wall_top_m": -0.025036863352774524,
+    "wall_contact_observations": 0,
+    "first_wall_contact_s": null,
+    "min_wrist_z_m": 0.2034109212950479
+  },
+  "approach": {
+    "observation_calls": 20353,
+    "min_node_z_world_m": 0.24737466552234788,
+    "min_collision_envelope_above_wall_top_m": -0.02503625574381088,
+    "wall_contact_observations": 0,
+    "first_wall_contact_s": null,
+    "min_wrist_z_m": 0.2821585293055673
+  },
+  "close": {
+    "observation_calls": 9755,
+    "min_node_z_world_m": 0.24737508419456677,
+    "min_collision_envelope_above_wall_top_m": -0.025035837071591988,
+    "wall_contact_observations": 0,
+    "first_wall_contact_s": null,
+    "min_wrist_z_m": 0.2844680735996242
+  },
+  "grasp_settle": {
+    "observation_calls": 8201,
+    "min_node_z_world_m": 0.24735468080454234,
+    "min_collision_envelope_above_wall_top_m": -0.02505624046161642,
+    "wall_contact_observations": 0,
+    "first_wall_contact_s": null,
+    "min_wrist_z_m": 0.2876061328064774
+  },
+  "lift": {
+    "observation_calls": 15266,
+    "min_node_z_world_m": 0.24735461961571711,
+    "min_collision_envelope_above_wall_top_m": -0.025056301650441648,
+    "wall_contact_observations": 0,
+    "first_wall_contact_s": null,
+    "min_wrist_z_m": 0.2878386220553176
+  },
+  "transport": {
+    "observation_calls": 12399,
+    "min_node_z_world_m": 0.29788460516151277,
+    "min_collision_envelope_above_wall_top_m": 0.025473683895353982,
+    "wall_contact_observations": 0,
+    "first_wall_contact_s": null,
+    "min_wrist_z_m": 0.3453276712996895
+  },
+  "tilt": {
+    "observation_calls": 9861,
+    "min_node_z_world_m": 0.2988190851726393,
+    "min_collision_envelope_above_wall_top_m": 0.026408163906480486,
+    "wall_contact_observations": 0,
+    "first_wall_contact_s": null,
+    "min_wrist_z_m": 0.3471828011091561
+  },
+  "align": {
+    "observation_calls": 4915,
+    "min_node_z_world_m": 0.2962908460020031,
+    "min_collision_envelope_above_wall_top_m": 0.023879924735844327,
+    "wall_contact_observations": 0,
+    "first_wall_contact_s": null,
+    "min_wrist_z_m": 0.3659742201173037
+  },
+  "insert": {
+    "observation_calls": 16880,
+    "min_node_z_world_m": 0.26379833548692305,
+    "min_collision_envelope_above_wall_top_m": -0.008612585779235737,
+    "wall_contact_observations": 9267,
+    "first_wall_contact_s": 27.27525000003922,
+    "min_wrist_z_m": 0.32826390752464935
+  },
+  "release": {
+    "observation_calls": 12646,
+    "min_node_z_world_m": 0.2541193186103635,
+    "min_collision_envelope_above_wall_top_m": -0.01829160265579527,
+    "wall_contact_observations": 12646,
+    "first_wall_contact_s": 29.592000000050284,
+    "min_wrist_z_m": 0.32406744342602434
+  },
+  "post_release": {
+    "observation_calls": 1200,
+    "min_node_z_world_m": 0.2539232924648359,
+    "min_collision_envelope_above_wall_top_m": -0.018487628801322875,
+    "wall_contact_observations": 1200,
+    "first_wall_contact_s": 32.75350000006538,
+    "min_wrist_z_m": 0.32405594460492826
+  },
+  "done": {
+    "observation_calls": 1,
+    "min_node_z_world_m": 0.2539232924648359,
+    "min_collision_envelope_above_wall_top_m": -0.018487628801322875,
+    "wall_contact_observations": 1,
+    "first_wall_contact_s": 33.05325000006681,
+    "min_wrist_z_m": 0.32405594460492826
+  }
+}

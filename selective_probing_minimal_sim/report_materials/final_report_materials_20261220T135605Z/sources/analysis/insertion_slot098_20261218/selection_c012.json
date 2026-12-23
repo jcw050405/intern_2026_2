@@ -1,0 +1,122 @@
+{
+  "C0": {
+    "task": "insertion",
+    "condition": "C0",
+    "input_estimates": {},
+    "c2_property": "mass_kg",
+    "property_combinations": 1000,
+    "action_normalized": {
+      "grip_force_N": 1.0,
+      "height_ratio": 0.056049610945325394,
+      "tilt_deg": 0.0
+    },
+    "action_physical": {
+      "grip_force_N": 6.0,
+      "height_ratio": 0.5224198443781302,
+      "tilt_deg": -15.0
+    },
+    "action_units": {
+      "grip_force_N": "N (bilateral sum)",
+      "height_ratio": "H ratio",
+      "tilt_deg": "degree"
+    },
+    "predicted_expected_score": 0.6139448251299675,
+    "actual_task_score": null,
+    "selector_elapsed_s": 0.4986975340289064,
+    "seed": 20261124,
+    "settings": {
+      "starts": 8,
+      "updates": 50,
+      "learning_rate": 0.03,
+      "beta1": 0.9,
+      "beta2": 0.999,
+      "epsilon": 1e-08
+    },
+    "selected_start": 3,
+    "selected_step": 50,
+    "checkpoint_sha256": "5a9aca0df1fd33e840bc6833480c7eb4f62ed3c2e55e6a8cba479f1728b070d1",
+    "score_formula": "mean(gate * quality) over the fixed property grid"
+  },
+  "C1": {
+    "task": "insertion",
+    "condition": "C1",
+    "input_estimates": {
+      "mass_kg": 0.105,
+      "keff_N_mm": 0.65,
+      "mu_table": 0.55
+    },
+    "c2_property": "mass_kg",
+    "property_combinations": 1,
+    "action_normalized": {
+      "grip_force_N": 0.831361690357087,
+      "height_ratio": 0.03924868933633368,
+      "tilt_deg": 0.0
+    },
+    "action_physical": {
+      "grip_force_N": 5.494085071071261,
+      "height_ratio": 0.5156994757345335,
+      "tilt_deg": -15.0
+    },
+    "action_units": {
+      "grip_force_N": "N (bilateral sum)",
+      "height_ratio": "H ratio",
+      "tilt_deg": "degree"
+    },
+    "predicted_expected_score": 0.949918053104791,
+    "actual_task_score": null,
+    "selector_elapsed_s": 0.006263526971451938,
+    "seed": 20261124,
+    "settings": {
+      "starts": 8,
+      "updates": 50,
+      "learning_rate": 0.03,
+      "beta1": 0.9,
+      "beta2": 0.999,
+      "epsilon": 1e-08
+    },
+    "selected_start": 6,
+    "selected_step": 38,
+    "checkpoint_sha256": "5a9aca0df1fd33e840bc6833480c7eb4f62ed3c2e55e6a8cba479f1728b070d1",
+    "score_formula": "mean(gate * quality) over the fixed property grid"
+  },
+  "C2": {
+    "task": "insertion",
+    "condition": "C2",
+    "input_estimates": {
+      "mass_kg": 0.105
+    },
+    "c2_property": "mass_kg",
+    "property_combinations": 100,
+    "action_normalized": {
+      "grip_force_N": 0.9356668877023798,
+      "height_ratio": 0.025629285935791335,
+      "tilt_deg": 0.0
+    },
+    "action_physical": {
+      "grip_force_N": 5.807000663107139,
+      "height_ratio": 0.5102517143743165,
+      "tilt_deg": -15.0
+    },
+    "action_units": {
+      "grip_force_N": "N (bilateral sum)",
+      "height_ratio": "H ratio",
+      "tilt_deg": "degree"
+    },
+    "predicted_expected_score": 0.8385852303916334,
+    "actual_task_score": null,
+    "selector_elapsed_s": 0.05417767900507897,
+    "seed": 20261124,
+    "settings": {
+      "starts": 8,
+      "updates": 50,
+      "learning_rate": 0.03,
+      "beta1": 0.9,
+      "beta2": 0.999,
+      "epsilon": 1e-08
+    },
+    "selected_start": 6,
+    "selected_step": 45,
+    "checkpoint_sha256": "5a9aca0df1fd33e840bc6833480c7eb4f62ed3c2e55e6a8cba479f1728b070d1",
+    "score_formula": "mean(gate * quality) over the fixed property grid"
+  }
+}

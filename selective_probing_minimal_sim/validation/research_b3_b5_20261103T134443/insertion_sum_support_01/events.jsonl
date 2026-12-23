@@ -1,0 +1,8 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "settle", "time_s": 0.0}
+{"type": "phase_enter", "phase": "preapproach_raise", "time_s": 0.5000000000000003}
+{"type": "phase_enter", "phase": "approach", "time_s": 1.4999999999998903}
+{"type": "phase_enter", "phase": "close", "time_s": 2.8575000000001216}
+{"type": "phase_enter", "phase": "grasp_settle", "time_s": 5.280499999999793}
+{"type": "phase_enter", "phase": "lift", "time_s": 7.784999999998405}
+{"type": "physical_stop", "reason": "bilateral_contact_lost_lift", "phase": "lift", "time_s": 9.176499999999724}

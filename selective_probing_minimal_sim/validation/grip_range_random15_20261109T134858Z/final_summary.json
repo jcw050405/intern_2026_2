@@ -1,0 +1,24 @@
+{
+  "seed": 2026110915,
+  "planned": 15,
+  "finished": 15,
+  "valid_scores": 12,
+  "statuses": {
+    "completed_physical_failure": 7,
+    "completed": 5,
+    "numerical_invalid": 1,
+    "physical_stop": 2
+  },
+  "workers": 6,
+  "total_wall_seconds": 546.1469483699184,
+  "all_replay_available": true,
+  "production_preserved": {
+    "all_production_files_hash_equal": true,
+    "production_file_count": 170,
+    "production_started": false
+  },
+  "previous20_preserved": {
+    "all_previous20_files_hash_equal": true,
+    "previous_file_count": 858
+  }
+}

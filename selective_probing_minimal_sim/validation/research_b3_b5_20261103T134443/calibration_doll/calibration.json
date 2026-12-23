@@ -1,0 +1,21 @@
+{
+  "status": "calibration_failed",
+  "profile": {
+    "dimensions_xyz_m": [
+      0.05,
+      0.06,
+      0.05
+    ],
+    "mass_kg": 0.035,
+    "box_approximation": true,
+    "role": "core",
+    "name": "silicone_doll",
+    "axes": "world x=fore-aft, y=closing width W, z=initial height H",
+    "geometry_note": "rectangular bounding-box approximation; real doll mesh unavailable"
+  },
+  "target_keff_N_mm": 0.5,
+  "trials": [],
+  "failed_trial": 0,
+  "error": "RuntimeError('Insufficient actual 2\u201310% compression; no calibration fabricated')",
+  "wall_seconds": 17.638472913065925
+}

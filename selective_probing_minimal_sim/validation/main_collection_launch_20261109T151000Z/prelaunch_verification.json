@@ -1,0 +1,59 @@
+{
+  "collection": "/home/rllab/selective_probing_minimal_sim/data_collection/saltelli_main_20261109T151700Z",
+  "rows": 3072,
+  "per_task": {
+    "lift": 1024,
+    "push": 1024,
+    "insertion": 1024
+  },
+  "D": 6,
+  "N": 128,
+  "calc_second_order": false,
+  "original_AB_AB_ids_normalized_properties_preserved": true,
+  "source_config_design_fingerprints_match": true,
+  "bounds": {
+    "lift": {
+      "grip_force_N": [
+        0.3,
+        3.0
+      ],
+      "height_ratio": [
+        0.55,
+        1.0
+      ],
+      "acceleration_m_s2": [
+        0.05,
+        0.2
+      ]
+    },
+    "push": {
+      "speed_m_s": [
+        0.01,
+        0.05
+      ],
+      "height_ratio": [
+        0.5,
+        0.9
+      ],
+      "lateral_offset_ratio": [
+        -0.15,
+        0.15
+      ]
+    },
+    "insertion": {
+      "grip_force_N": [
+        1.0,
+        5.0
+      ],
+      "height_ratio": [
+        0.5,
+        0.9
+      ],
+      "tilt_deg": [
+        -10.0,
+        10.0
+      ]
+    }
+  },
+  "base_relative_insertion_lift_m": 0.078
+}

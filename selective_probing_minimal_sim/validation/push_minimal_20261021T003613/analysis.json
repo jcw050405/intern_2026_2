@@ -1,0 +1,202 @@
+{
+  "mujoco": "3.13.0",
+  "episodes": {
+    "push_dt05_a": {
+      "object_displacement_m": [
+        0.06654573940080993,
+        -0.00032167613586996774,
+        -1.824933522354133e-06
+      ],
+      "target_planar_error_raw_m": 0.0034692062238363976,
+      "first_contact_s": 1.8259999999998544,
+      "release_s": 5.743499999999536,
+      "post_release_displacement_m": [
+        -5.979615042228659e-06,
+        -5.961014339062563e-08,
+        -2.27321542761727e-06
+      ],
+      "actual_wrist_push_travel_m": 0.0701424894045442,
+      "steps": 12087,
+      "max_applied_penetration_m": 0.0011679860701078618,
+      "max_outside_table_vertices": 0,
+      "wall_seconds_excluding_archive": 32.02349502898869,
+      "frames": 641,
+      "contact_records": 28972,
+      "max_force_projection_error_N": 2.801085232563043e-16,
+      "max_momentum_error_N": 2.9953237402846757e-05,
+      "max_deformation_rms_m": 0.00048799970042574467,
+      "minimum_collision_bottom_m": -0.0008165372363846089,
+      "post_release_mean_table_support_z_N": 0.29383528779296003,
+      "push_mean_tool_x_N": 0.1398777573273662,
+      "push_mean_table_x_N": -0.13963692169973393,
+      "weight_N": 0.2943,
+      "table_mu": [
+        0.5
+      ],
+      "tool_mu": [
+        0.5
+      ]
+    },
+    "push_dt05_b": {
+      "object_displacement_m": [
+        0.06654573940080993,
+        -0.00032167613586996774,
+        -1.824933522354133e-06
+      ],
+      "target_planar_error_raw_m": 0.0034692062238363976,
+      "first_contact_s": 1.8259999999998544,
+      "release_s": 5.743499999999536,
+      "post_release_displacement_m": [
+        -5.979615042228659e-06,
+        -5.961014339062563e-08,
+        -2.27321542761727e-06
+      ],
+      "actual_wrist_push_travel_m": 0.0701424894045442,
+      "steps": 12087,
+      "max_applied_penetration_m": 0.0011679860701078618,
+      "max_outside_table_vertices": 0,
+      "wall_seconds_excluding_archive": 33.978374587983126,
+      "frames": 641,
+      "contact_records": 28972,
+      "max_force_projection_error_N": 2.801085232563043e-16,
+      "max_momentum_error_N": 2.9953237402846757e-05,
+      "max_deformation_rms_m": 0.00048799970042574467,
+      "minimum_collision_bottom_m": -0.0008165372363846089,
+      "post_release_mean_table_support_z_N": 0.29383528779296003,
+      "push_mean_tool_x_N": 0.1398777573273662,
+      "push_mean_table_x_N": -0.13963692169973393,
+      "weight_N": 0.2943,
+      "table_mu": [
+        0.5
+      ],
+      "tool_mu": [
+        0.5
+      ]
+    },
+    "push_dt05_c": {
+      "object_displacement_m": [
+        0.06654573940080993,
+        -0.00032167613586996774,
+        -1.824933522354133e-06
+      ],
+      "target_planar_error_raw_m": 0.0034692062238363976,
+      "first_contact_s": 1.8259999999998544,
+      "release_s": 5.743499999999536,
+      "post_release_displacement_m": [
+        -5.979615042228659e-06,
+        -5.961014339062563e-08,
+        -2.27321542761727e-06
+      ],
+      "actual_wrist_push_travel_m": 0.0701424894045442,
+      "steps": 12087,
+      "max_applied_penetration_m": 0.0011679860701078618,
+      "max_outside_table_vertices": 0,
+      "wall_seconds_excluding_archive": 33.707331979996525,
+      "frames": 641,
+      "contact_records": 28972,
+      "max_force_projection_error_N": 2.801085232563043e-16,
+      "max_momentum_error_N": 2.9953237402846757e-05,
+      "max_deformation_rms_m": 0.00048799970042574467,
+      "minimum_collision_bottom_m": -0.0008165372363846089,
+      "post_release_mean_table_support_z_N": 0.29383528779296003,
+      "push_mean_tool_x_N": 0.1398777573273662,
+      "push_mean_table_x_N": -0.13963692169973393,
+      "weight_N": 0.2943,
+      "table_mu": [
+        0.5
+      ],
+      "tool_mu": [
+        0.5
+      ]
+    },
+    "push_dt025": {
+      "object_displacement_m": [
+        0.06656467682009437,
+        -0.00031664936998205607,
+        -4.280775778298107e-07
+      ],
+      "target_planar_error_raw_m": 0.003449885820416001,
+      "first_contact_s": 1.8267500000001937,
+      "release_s": 5.743750000001274,
+      "post_release_displacement_m": [
+        1.2007958123394502e-06,
+        7.11666803295246e-06,
+        -4.4884241280906956e-06
+      ],
+      "actual_wrist_push_travel_m": 0.07014066224320814,
+      "steps": 24175,
+      "max_applied_penetration_m": 0.001168064040992688,
+      "max_outside_table_vertices": 0,
+      "wall_seconds_excluding_archive": 60.64018917697831,
+      "frames": 644,
+      "contact_records": 29106,
+      "max_force_projection_error_N": 3.0315161454024113e-16,
+      "max_momentum_error_N": 3.3358455799905965e-05,
+      "max_deformation_rms_m": 0.00048588827758063775,
+      "minimum_collision_bottom_m": -0.0008090603583059928,
+      "post_release_mean_table_support_z_N": 0.29435962148106254,
+      "push_mean_tool_x_N": 0.13969205710026364,
+      "push_mean_table_x_N": -0.13938136703281623,
+      "weight_N": 0.2943,
+      "table_mu": [
+        0.5
+      ],
+      "tool_mu": [
+        0.5
+      ]
+    }
+  },
+  "checks": {
+    "six_episodes_passed": true,
+    "record_integrity": true,
+    "three_dt05_trajectories_exactly_equal": true,
+    "lift_trajectory_exactly_equal_to_previous": true,
+    "compiled_legacy_physics_identical_except_dt": true
+  },
+  "lift_regression": {
+    "engineering_result": "target_not_reached",
+    "final_bottom_m": 0.03921364436210501
+  },
+  "model_compared_fields": [
+    "body_mass",
+    "body_inertia",
+    "body_gravcomp",
+    "geom_size",
+    "geom_friction",
+    "geom_solref",
+    "geom_solimp",
+    "geom_priority",
+    "geom_contype",
+    "geom_conaffinity",
+    "flex_radius",
+    "flex_damping",
+    "flex_stiffness",
+    "flex_edgestiffness",
+    "flex_edgedamping",
+    "eq_solref",
+    "eq_solimp",
+    "actuator_gainprm",
+    "actuator_biasprm",
+    "actuator_forcerange",
+    "actuator_ctrlrange",
+    "dof_damping",
+    "dof_frictionloss"
+  ],
+  "dt025_minus_dt05": {
+    "target_planar_error_raw_m": -1.932040342039667e-05,
+    "first_contact_s": 0.0007500000003393126,
+    "release_s": 0.0002500000017375825,
+    "max_applied_penetration_m": 7.797088482633038e-08,
+    "max_deformation_rms_m": -2.111422845106918e-06,
+    "final_center_delta_m": [
+      2.6297216839776816e-05,
+      2.9689151489987933e-06,
+      5.3391024413818045e-06
+    ],
+    "displacement_delta_m": [
+      1.893741928443715e-05,
+      5.026765887911674e-06,
+      1.3968559445243223e-06
+    ]
+  }
+}

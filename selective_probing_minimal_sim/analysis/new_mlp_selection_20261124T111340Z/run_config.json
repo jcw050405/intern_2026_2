@@ -1,0 +1,32 @@
+{
+  "seed": 20261124,
+  "candidates": [
+    {
+      "hidden": [
+        64,
+        32
+      ],
+      "lr": 0.003
+    },
+    {
+      "hidden": [
+        64,
+        32
+      ],
+      "lr": 0.001
+    }
+  ],
+  "common": {
+    "l2": 0.0001,
+    "batch_size": 64,
+    "max_epochs": 2000,
+    "patience": 150,
+    "eval_every": 10
+  },
+  "architecture_policy": "Reuse approved 6-64-32-1; compare two learning rates only",
+  "old_training_source": "/home/rllab/selective_probing_minimal_sim/analysis/a1_a4_20261117T103914Z/run.py",
+  "old_mlp_source": "/home/rllab/selective_probing_minimal_sim/analysis/a1_a4_20261117T103914Z/mlp.py",
+  "no_simulation": true,
+  "score_policy": "valid J unchanged; explicitly approved null types become 0 in derived targets only",
+  "independent_evaluation": false
+}

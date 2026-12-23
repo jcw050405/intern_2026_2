@@ -1,0 +1,17 @@
+{
+  "original_sources_not_modified": true,
+  "complete_rows_per_task": {
+    "lift": 1024,
+    "push": 1024,
+    "insertion": 1024
+  },
+  "full_128_by_8_structure_verified": true,
+  "configuration_inputs_verified": true,
+  "raw_and_existing_derived_scores_verified": true,
+  "new_simulations": 0,
+  "new_training_runs": 0,
+  "new_model_predictions": 0,
+  "new_Sobol_runs": 0,
+  "new_PCA_runs": 0,
+  "new_Viewer_captures": 0
+}

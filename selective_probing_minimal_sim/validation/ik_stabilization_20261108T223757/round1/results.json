@@ -1,0 +1,222 @@
+{
+  "REP_I60": {
+    "task": "insertion",
+    "status": "completed",
+    "J": 0.02789440270280682,
+    "score_valid": true,
+    "error": null,
+    "error_kind": null,
+    "failure_reason": null,
+    "termination_phase": "done",
+    "simulated_seconds": 21.686500000012536,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_applied_penetration_m": 0.0005091440671331994,
+    "wall_seconds": 291.4526393560227
+  },
+  "I60_P01": {
+    "task": "lift",
+    "status": "physical_stop",
+    "J": null,
+    "score_valid": false,
+    "error": null,
+    "error_kind": null,
+    "failure_reason": "robot_environment_contact",
+    "termination_phase": "approach",
+    "simulated_seconds": 3.6150000000003746,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_applied_penetration_m": 0.00013681754427081832,
+    "wall_seconds": 18.900609833886847
+  },
+  "I60_P02": {
+    "task": "lift",
+    "status": "completed",
+    "J": 1.0,
+    "score_valid": true,
+    "error": null,
+    "error_kind": null,
+    "failure_reason": null,
+    "termination_phase": "done",
+    "simulated_seconds": 16.067500000007904,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_applied_penetration_m": 0.0005273488171718804,
+    "wall_seconds": 93.51710830093361
+  },
+  "I60_P03": {
+    "task": "push",
+    "status": "geometry_blocked",
+    "J": null,
+    "score_valid": false,
+    "error": null,
+    "error_kind": null,
+    "failure_reason": "geometry_blocked_push_preapproach",
+    "termination_phase": "contact_height_align",
+    "simulated_seconds": 10.985500000001934,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_applied_penetration_m": 0.00013759016963186234,
+    "wall_seconds": 49.268341636052355
+  },
+  "I60_P04": {
+    "task": "push",
+    "status": "completed",
+    "J": 0.3826939427273227,
+    "score_valid": true,
+    "error": null,
+    "error_kind": null,
+    "failure_reason": null,
+    "termination_phase": "done",
+    "simulated_seconds": 18.172000000003,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_applied_penetration_m": 0.00018461898835031747,
+    "wall_seconds": 109.74080204893835
+  },
+  "I60_P05": {
+    "task": "insertion",
+    "status": "physical_stop",
+    "J": null,
+    "score_valid": false,
+    "error": null,
+    "error_kind": null,
+    "failure_reason": "robot_environment_contact",
+    "termination_phase": "approach",
+    "simulated_seconds": 3.9232499999991854,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_applied_penetration_m": 0.00011886166604162306,
+    "wall_seconds": 40.62895219703205
+  },
+  "I60_P06": {
+    "task": "insertion",
+    "status": "execution_error",
+    "J": null,
+    "score_valid": false,
+    "error": "IKError('IK target not reached: [0.15284532642781798, -2.3431141530055877e-05, 0.3004651162411061] residuals(position_m,rotation_rad)=[[0.00035368852668222816, 0.0001470051272371278], [0.00036420152224149504, 8.082227876533127e-05], [0.0010923173032373107, 0.00022848678093117278], [0.0004519364217847998, 0.0044936203246425], [0.0002513238009637075, 0.0008449468943438448], [0.00028974578717226525, 0.0008013046037131133]]')",
+    "error_kind": "ik",
+    "failure_reason": null,
+    "termination_phase": "align",
+    "simulated_seconds": 18.598749999997793,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_applied_penetration_m": 0.0008813212273536264,
+    "wall_seconds": 243.31663430808112
+  },
+  "I60_P07": {
+    "task": "insertion",
+    "status": "physical_stop",
+    "J": null,
+    "score_valid": false,
+    "error": null,
+    "error_kind": null,
+    "failure_reason": "robot_environment_contact",
+    "termination_phase": "approach",
+    "simulated_seconds": 3.4052499999994725,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_applied_penetration_m": 0.00012225203067043515,
+    "wall_seconds": 33.954254779964685
+  },
+  "REP_LIFT": {
+    "task": "lift",
+    "status": "physical_stop",
+    "J": null,
+    "score_valid": false,
+    "error": null,
+    "error_kind": null,
+    "failure_reason": "robot_environment_contact",
+    "termination_phase": "approach",
+    "simulated_seconds": 4.96049999999997,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_applied_penetration_m": 0.0001646787610774681,
+    "wall_seconds": 22.62844258500263
+  },
+  "REP_PUSH": {
+    "task": "push",
+    "status": "completed",
+    "J": 0.6105431873400429,
+    "score_valid": true,
+    "error": null,
+    "error_kind": null,
+    "failure_reason": null,
+    "termination_phase": "done",
+    "simulated_seconds": 19.69099999999946,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_applied_penetration_m": 0.0005567654328774993,
+    "wall_seconds": 114.78166511305608
+  }
+}

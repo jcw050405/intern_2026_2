@@ -1,0 +1,13 @@
+{
+  "software_tests_passed": 12,
+  "software_test_command": "python -B -m unittest test_preliminary_collection test_saltelli_collection.CollectionTests -v",
+  "physics_tests_run": 0,
+  "existing_files_unchanged": true,
+  "protected_files": 228,
+  "frozen_design_identical": true,
+  "planned_rows": 3072,
+  "mujoco": "3.13.0",
+  "disk_free_bytes": 331645202432,
+  "headless": true,
+  "minimum_free_bytes": 10737418240
+}

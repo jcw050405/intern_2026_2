@@ -1,0 +1,14 @@
+{
+  "command": [
+    "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/.venv-gpu/bin/python",
+    "-B",
+    "benchmarks/20261017T214053_minimal_gpu_validation/replay_probe.py",
+    "--label",
+    "cpu316_replay",
+    "--backend",
+    "cpu"
+  ],
+  "start_unix": 1792241148.7903402,
+  "end_unix": 1792241152.511315,
+  "returncode": 0
+}

@@ -1,0 +1,39 @@
+{
+  "python": "3.12.3",
+  "mujoco": "3.13.0",
+  "numpy": "2.5.3",
+  "systemd_user_auth": "codex login status returned Logged in using ChatGPT under a transient user service",
+  "pilot_report": "/home/rllab/selective_probing_minimal_sim/validation/insertion_slot098_pilot_20261217/verified_pilot.json",
+  "pilot_score_check": [
+    0,
+    0,
+    1
+  ],
+  "pilot_compiled_gap_mm": 44.1,
+  "code_diff_check": "Slot constant, config ratio and validation message only in physical task configuration. Collector-only changes add recovery/receipt eligibility.",
+  "synthetic_check": "Hurdle B wiring, block split, direct Sobol incl. zero-variance path, group evaluation, joint C0/C1/C2 and all seven plots",
+  "interruption_check": "Temporary artifacts archived and finished receipt-protected row preserved",
+  "collection_started": 1797512800.3701425,
+  "coordinator_pid_at_verification": 145447,
+  "collection_counts_at_verification": {
+    "planned": 1024,
+    "pending": 1015,
+    "running": 5,
+    "finished": 4,
+    "interrupted": 0,
+    "valid": 4,
+    "failed": 0
+  },
+  "main_input_rows_reused_from_frozen_design": 1024,
+  "old_episode_count_reused": 0,
+  "timer": "insertion-overnight-20261217.timer",
+  "timer_kst": "2026-12-18T04:00:00+09:00",
+  "first_formal_episode": {
+    "sample_id": "insertion_0000",
+    "status": "completed",
+    "J": 0.0,
+    "hashes_verified": true,
+    "episode_path": "/home/rllab/selective_probing_minimal_sim/data_collection/insertion_saltelli_slot098_20261217/episodes/insertion/insertion_0000"
+  },
+  "ac_auto_suspend": "nothing"
+}

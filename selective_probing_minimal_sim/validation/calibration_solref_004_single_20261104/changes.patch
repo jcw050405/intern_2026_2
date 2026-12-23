@@ -1,0 +1,11 @@
+--- before/material_calibration.py
++++ after/material_calibration.py
+@@ -34,7 +34,7 @@
+     ET.SubElement(block,'elasticity',young=str(young),poisson='.2',damping='.01')
+     for name,sign in [('left',-1),('right',1)]:
+         body=ET.SubElement(world,'body',name=name,mocap='true',pos=f'0 {sign*(w/2+.003)} 0')
+-        ET.SubElement(body,'geom',name=name,type='box',size=f'{padx} .0025 {padz}',friction='.5 .005 .0001',priority='1',solref='.02 1')
++        ET.SubElement(body,'geom',name=name,type='box',size=f'{padx} .0025 {padz}',friction='.5 .005 .0001',priority='1',solref='.004 1')
+     xml=ET.tostring(root,encoding='unicode')
+     (output/'scene.xml').write_text(xml)
+     m=mujoco.MjModel.from_xml_string(xml);d=mujoco.MjData(m);s=mujoco.MjData(m);mujoco.mj_forward(m,d)

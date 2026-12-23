@@ -1,0 +1,59 @@
+{
+  "baseline_curve": "validation/extreme_pilot_7cases_20261104/calibrations/m010g_k0.4/trial_00/curve.csv",
+  "new_curve": "validation/calibration_solref_004_single_20261104/trial_00/curve.csv",
+  "same_time": {
+    "baseline": {
+      "time_state_s": 3.5405000000003497,
+      "time_force_s": 3.5400000000003495,
+      "young_pa": 25000.000000000004,
+      "command_gap_m": 0.038918999999999995,
+      "actual_width_m": 0.04461537775219099,
+      "full_envelope_width_m": 0.04509028187164922,
+      "compression_m": 0.00038462224780901055,
+      "normal_left_N": 0.4733994518038055,
+      "normal_right_N": 0.47894409407477884,
+      "per_finger_normal_N": 0.47617177293929214,
+      "min_volume_ratio": 0.9938709234447484,
+      "penetration_m": 0.0032475777944091385
+    },
+    "modified": {
+      "time_state_s": 3.5405000000003497,
+      "time_force_s": 3.5400000000003495,
+      "young_pa": 25000.000000000004,
+      "command_gap_m": 0.038918999999999995,
+      "actual_width_m": 0.04026707943776968,
+      "full_envelope_width_m": 0.04359735370168619,
+      "compression_m": 0.004732920562230319,
+      "normal_left_N": 4.534785920971649,
+      "normal_right_N": 4.525613757617736,
+      "per_finger_normal_N": 4.530199839294692,
+      "min_volume_ratio": 0.9308025129399193,
+      "penetration_m": 0.0016657599961199254
+    }
+  },
+  "baseline": {
+    "max_compression_m": 0.000476354070991121,
+    "max_penetration_m": 0.010227774684493702,
+    "fit_points": 0,
+    "pose_metrics": null
+  },
+  "modified": {
+    "max_compression_m": 0.004732920562230319,
+    "max_penetration_m": 0.0016657599961199254,
+    "fit_points": 234,
+    "max_center_displacement_m": 4.96433042432783e-06,
+    "final_center_displacement_m": [
+      -1.7514211424757197e-06,
+      2.161349768809195e-06,
+      -1.8529065934698519e-06
+    ],
+    "max_rigid_fit_rotation_deg": 1.7450801146789567,
+    "min_initial_face_vertices_inside_pad_projection": [
+      4,
+      4
+    ]
+  },
+  "interpretation": "Single fixed-E trial supports contact-compliance hypothesis; not calibrated to target .4 N/mm. No E updates or further trials.",
+  "limitation": "Baseline center/rotation/footprint unavailable. Inversion checks are sampled, footprint is initial face-node projection, not full contact-area proof.",
+  "metadata_followup": "calibrate() protocol.contact_solref_s remains .02 by explicit one-line scope; must be corrected under approval before future full-calibration reports."
+}

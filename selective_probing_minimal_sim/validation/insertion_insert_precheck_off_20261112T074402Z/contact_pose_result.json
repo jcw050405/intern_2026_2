@@ -1,0 +1,70 @@
+{
+  "status": "numerical_invalid",
+  "J": null,
+  "failure_reason": null,
+  "error_kind": "numerical",
+  "error": "FloatingPointError('Observed tetrahedron inversion')",
+  "insert_entered": true,
+  "termination_phase": "insert",
+  "evaluation_complete": false,
+  "numerically_valid": false,
+  "first_current_robot_slot_contact_time_s": null,
+  "final_current_actual_contacts": [],
+  "final_left_depth_mm": -3.4952623943962924,
+  "final_right_depth_mm": -0.30492051288844024,
+  "final_effective_depth_mm": -3.4952623943962924,
+  "depth_source": "last saved state; not a completed post-release evaluation",
+  "final_object_center_world_m": [
+    0.26531742443133427,
+    0.004396514045132537,
+    0.2820574056781998
+  ],
+  "final_object_fit_R_world": [
+    [
+      0.999056086623573,
+      -0.006341431390664971,
+      0.042973503793720474
+    ],
+    [
+      0.018903631176254567,
+      0.954168502486333,
+      -0.2986722645163777
+    ],
+    [
+      -0.03910995408771987,
+      0.2992026990368011,
+      0.9533877261536096
+    ]
+  ],
+  "final_object_rpy_ZYX_deg": [
+    17.423478343106424,
+    2.2414069590637946,
+    1.0839922484401234
+  ],
+  "object_pose_definition": "best-fit rigid orientation from deformed vertices; roll/pitch/yaw with R=Rz(yaw)Ry(pitch)Rx(roll)",
+  "preceding_trajectory_bitwise_equal_to_previous": {
+    "time_s": true,
+    "phase": true,
+    "qpos": true,
+    "vertices": true,
+    "arm_reference_qpos": true
+  },
+  "frames_unchanged_before_insert": 2584,
+  "path_insert_gate": {
+    "pass": true,
+    "max_ik_position_error_m": 0.0,
+    "max_ik_rotation_error_rad": 5.575503985246929e-08,
+    "min_robot_fixture_distance_m": -8.765802019257146e-05,
+    "min_robot_table_distance_m": 0.0026193788107281464,
+    "first_fixture_collision": {
+      "phase": "insert",
+      "robot_geom_id": 91,
+      "robot_geom": "link8_collision_1",
+      "fixture": "insertion_wall_right",
+      "distance_m": -8.679195934655492e-05
+    },
+    "first_self_collision": null,
+    "scope": "<=1mm/1deg sampled collision geometry, robot geometry only; actual Flex contact and deformation require physics audit"
+  },
+  "path_insert_policy": "record prediction only; do not block tool-slot overlap"
+}

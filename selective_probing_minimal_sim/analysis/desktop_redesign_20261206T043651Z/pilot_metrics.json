@@ -1,0 +1,296 @@
+[
+  {
+    "requested_m_s": 3,
+    "J": 0.6657075414130333,
+    "status": "completed",
+    "score_valid": true,
+    "error_mm": 4.061483501690162,
+    "actual_displacement_mm": [
+      67.83262852055194,
+      3.4348433886534746,
+      -0.013730564361769115
+    ],
+    "fallen": false,
+    "release_s": 9.217499999999774,
+    "recontacts": 1,
+    "post_release_s": 0.30000000000036664,
+    "push_samples": 2,
+    "sampled_peak_vx_m_s": 0.31088754272576746,
+    "sampled_peak_wrist_speed_m_s": 0.3119225292118716,
+    "sampled_peak_wrist_speed_through_25ms_after_push_m_s": 0.7878621604054701,
+    "sampled_peak_abs_joint_rad_s": 2.4282751175957733,
+    "step_s": 0.0005,
+    "push_phase_s": 0.02350000000002872,
+    "peak_applied_penetration_mm": 0.7690927666370949,
+    "min_sampled_volume_ratio": 0.4774888655512553,
+    "sampled_lowest_collision_envelope_mm": -0.17223291012810274,
+    "sampled_max_vertices_outside_table": 0,
+    "sampled_max_inverted_tetrahedra": 0,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "table_half_sizes_m": [
+      0.13,
+      0.08,
+      0.01
+    ],
+    "joint_ranges_rad": [
+      [
+        -2.618,
+        2.618
+      ],
+      [
+        0.0,
+        3.14
+      ],
+      [
+        -2.697,
+        0.0
+      ],
+      [
+        -1.832,
+        1.832
+      ],
+      [
+        -1.22,
+        1.22
+      ],
+      [
+        -3.14,
+        3.14
+      ]
+    ],
+    "actuator_force_ranges": [
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -10.0,
+        10.0
+      ]
+    ]
+  },
+  {
+    "requested_m_s": 5,
+    "J": 0.49155850043485505,
+    "status": "completed",
+    "score_valid": true,
+    "error_mm": 5.36686710399914,
+    "actual_displacement_mm": [
+      66.85365896941614,
+      4.347850116005906,
+      -0.007838918872848932
+    ],
+    "fallen": false,
+    "release_s": 9.25499999999982,
+    "recontacts": 5,
+    "post_release_s": 0.30000000000036664,
+    "push_samples": 1,
+    "sampled_peak_vx_m_s": 0.08989075802006695,
+    "sampled_peak_wrist_speed_m_s": 0.0913275301881932,
+    "sampled_peak_wrist_speed_through_25ms_after_push_m_s": 0.804147261121035,
+    "sampled_peak_abs_joint_rad_s": 0.7340651426950231,
+    "step_s": 0.0005,
+    "push_phase_s": 0.01400000000001711,
+    "peak_applied_penetration_mm": 0.6702988827450328,
+    "min_sampled_volume_ratio": 0.5098102781931511,
+    "sampled_lowest_collision_envelope_mm": -0.15370822913290608,
+    "sampled_max_vertices_outside_table": 0,
+    "sampled_max_inverted_tetrahedra": 0,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "table_half_sizes_m": [
+      0.13,
+      0.08,
+      0.01
+    ],
+    "joint_ranges_rad": [
+      [
+        -2.618,
+        2.618
+      ],
+      [
+        0.0,
+        3.14
+      ],
+      [
+        -2.697,
+        0.0
+      ],
+      [
+        -1.832,
+        1.832
+      ],
+      [
+        -1.22,
+        1.22
+      ],
+      [
+        -3.14,
+        3.14
+      ]
+    ],
+    "actuator_force_ranges": [
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -10.0,
+        10.0
+      ]
+    ]
+  },
+  {
+    "requested_m_s": 7,
+    "J": 0.4628864691495182,
+    "status": "completed",
+    "score_valid": true,
+    "error_mm": 5.581888260790445,
+    "actual_displacement_mm": [
+      66.73938553322823,
+      4.530548515911596,
+      -0.00688297827483586
+    ],
+    "fallen": false,
+    "release_s": 9.258999999999824,
+    "recontacts": 6,
+    "post_release_s": 0.30000000000036664,
+    "push_samples": 1,
+    "sampled_peak_vx_m_s": 0.11698443120402194,
+    "sampled_peak_wrist_speed_m_s": 0.1184130895077811,
+    "sampled_peak_wrist_speed_through_25ms_after_push_m_s": 0.8058454552523182,
+    "sampled_peak_abs_joint_rad_s": 0.9533340927693238,
+    "step_s": 0.0005,
+    "push_phase_s": 0.010000000000012221,
+    "peak_applied_penetration_mm": 0.6540986666300376,
+    "min_sampled_volume_ratio": 0.5109715286262,
+    "sampled_lowest_collision_envelope_mm": -0.1429926129716507,
+    "sampled_max_vertices_outside_table": 0,
+    "sampled_max_inverted_tetrahedra": 0,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "table_half_sizes_m": [
+      0.13,
+      0.08,
+      0.01
+    ],
+    "joint_ranges_rad": [
+      [
+        -2.618,
+        2.618
+      ],
+      [
+        0.0,
+        3.14
+      ],
+      [
+        -2.697,
+        0.0
+      ],
+      [
+        -1.832,
+        1.832
+      ],
+      [
+        -1.22,
+        1.22
+      ],
+      [
+        -3.14,
+        3.14
+      ]
+    ],
+    "actuator_force_ranges": [
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -10.0,
+        10.0
+      ]
+    ]
+  }
+]

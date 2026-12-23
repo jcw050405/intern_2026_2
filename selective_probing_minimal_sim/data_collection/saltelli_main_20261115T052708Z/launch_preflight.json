@@ -1,0 +1,26 @@
+{
+  "collection": "/home/rllab/selective_probing_minimal_sim/data_collection/saltelli_main_20261115T052708Z",
+  "preparation": "/home/rllab/selective_probing_minimal_sim/validation/saltelli_launch_preparation_20261115T052514Z",
+  "planned": 3072,
+  "per_task": 1024,
+  "N": 128,
+  "D": 6,
+  "calc_second_order": false,
+  "seed_per_task": {
+    "lift": 20261103,
+    "push": 20261104,
+    "insertion": 20261105
+  },
+  "source_config_design_fingerprints_verified": true,
+  "block_order_and_swaps_verified": true,
+  "all_inputs_within_latest_bounds": true,
+  "formal_not_exploratory": true,
+  "scores_and_force_servo_AST_unchanged": true,
+  "tests_passed": 66,
+  "insertion_common_descent_scale": 0.6,
+  "disk_free_bytes": 292221956096,
+  "initial_projected_required_bytes": 268435456000,
+  "estimated_episode_mib": 80,
+  "original_normalized_structure": "/home/rllab/selective_probing_minimal_sim/data_collection/saltelli_main_20261109T151700Z/design",
+  "no_old_results_inherited": true
+}

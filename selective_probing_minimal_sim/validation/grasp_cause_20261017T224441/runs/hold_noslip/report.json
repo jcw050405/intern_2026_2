@@ -1,0 +1,14 @@
+{
+  "args": {
+    "label": "hold_noslip",
+    "prepare": false,
+    "weld": "none",
+    "variant": "noslip"
+  },
+  "version": "3.13.0",
+  "status": "failed",
+  "diagnostic_only": true,
+  "error": "FatalError('mj_checkDiscrete: discrete integrator: PGS and noslip not yet supported with flex')",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/rllab/selective_probing_minimal_sim/validation/grasp_cause_20261017T224441/run_causes.py\", line 186, in main\n    before=d.qvel[-m.nflexvert*3:].reshape(-1,3).copy();mujoco.mj_step(m,d)\n                                                        ^^^^^^^^^^^^^^^^^^^\nmujoco.FatalError: mj_checkDiscrete: discrete integrator: PGS and noslip not yet supported with flex\n",
+  "wall_s": 0.30173168699548114
+}

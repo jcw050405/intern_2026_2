@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "finished": 18,
+  "initial_state": {
+    "verified_triples": [
+      {
+        "task": "lift",
+        "scenario_id": "S011"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S029"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S041"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S011"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S029"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S041"
+      }
+    ],
+    "unverified_triples": []
+  },
+  "no_duplicate_rows": true,
+  "protected_files_unchanged": true,
+  "phase": "limited",
+  "outcome_semantics": "physical failure and approved numerical invalidity are recorded outcomes, not automatically system defects"
+}

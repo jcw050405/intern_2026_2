@@ -1,0 +1,23 @@
+	Command being timed: "/home/rllab/selective_probing_sim/.venv/bin/python -B /home/rllab/selective_probing_minimal_sim/validation/collection_optimization_20261109T080341Z/source_frozen/research_tasks.py --task lift --config /home/rllab/selective_probing_minimal_sim/validation/action_depth_7cases_20261109T054038Z/P02/configuration.json --output /home/rllab/selective_probing_minimal_sim/validation/collection_optimization_20261109T080341Z/lift_optimized"
+	User time (seconds): 77.11
+	System time (seconds): 0.36
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:16.50
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 823592
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 238042
+	Voluntary context switches: 207
+	Involuntary context switches: 464
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 71880
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

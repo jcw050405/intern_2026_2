@@ -1,0 +1,9 @@
+{
+  "requested_kg": 0.08,
+  "xml_kg": 0.08,
+  "compiled_flex_kg": 0.08,
+  "xml_error_kg": 0.0,
+  "compiled_error_kg": 0.0,
+  "tolerance_kg": 8.01e-10,
+  "passed": true
+}

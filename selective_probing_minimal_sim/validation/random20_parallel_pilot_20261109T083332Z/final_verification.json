@@ -1,0 +1,171 @@
+{
+  "initial_input_calibration_checks": [
+    {
+      "sample_id": "lift_random_01",
+      "initial_pose_correct": true,
+      "input_verified": true,
+      "timestep_correct": true,
+      "score_valid": true,
+      "calibration_relative_error": 0.002719803881756633
+    },
+    {
+      "sample_id": "lift_random_02",
+      "initial_pose_correct": true,
+      "input_verified": true,
+      "timestep_correct": true,
+      "score_valid": true,
+      "calibration_relative_error": 0.023381485057118345
+    },
+    {
+      "sample_id": "lift_random_03",
+      "initial_pose_correct": true,
+      "input_verified": true,
+      "timestep_correct": true,
+      "score_valid": true,
+      "calibration_relative_error": 0.024514304131007858
+    },
+    {
+      "sample_id": "lift_random_04",
+      "initial_pose_correct": true,
+      "input_verified": true,
+      "timestep_correct": true,
+      "score_valid": true,
+      "calibration_relative_error": 0.033257597705673936
+    },
+    {
+      "sample_id": "lift_random_05",
+      "initial_pose_correct": true,
+      "input_verified": true,
+      "timestep_correct": true,
+      "score_valid": true,
+      "calibration_relative_error": 0.008149254673796236
+    },
+    {
+      "sample_id": "lift_random_06",
+      "initial_pose_correct": true,
+      "input_verified": true,
+      "timestep_correct": true,
+      "score_valid": true,
+      "calibration_relative_error": 0.002439371265191115
+    },
+    {
+      "sample_id": "lift_random_07",
+      "initial_pose_correct": true,
+      "input_verified": true,
+      "timestep_correct": true,
+      "score_valid": true,
+      "calibration_relative_error": 0.03344933051631016
+    },
+    {
+      "sample_id": "push_random_01",
+      "initial_pose_correct": true,
+      "input_verified": true,
+      "timestep_correct": true,
+      "score_valid": true,
+      "calibration_relative_error": 0.0024801429705922917
+    },
+    {
+      "sample_id": "push_random_02",
+      "initial_pose_correct": true,
+      "input_verified": true,
+      "timestep_correct": true,
+      "score_valid": true,
+      "calibration_relative_error": 0.024686736254985853
+    },
+    {
+      "sample_id": "push_random_03",
+      "initial_pose_correct": true,
+      "input_verified": true,
+      "timestep_correct": true,
+      "score_valid": true,
+      "calibration_relative_error": 0.0062283042075501616
+    },
+    {
+      "sample_id": "push_random_04",
+      "initial_pose_correct": true,
+      "input_verified": true,
+      "timestep_correct": true,
+      "score_valid": true,
+      "calibration_relative_error": 0.0015985180458997217
+    },
+    {
+      "sample_id": "push_random_05",
+      "initial_pose_correct": true,
+      "input_verified": true,
+      "timestep_correct": true,
+      "score_valid": false,
+      "calibration_relative_error": 0.03263252233246727
+    },
+    {
+      "sample_id": "push_random_06",
+      "initial_pose_correct": true,
+      "input_verified": true,
+      "timestep_correct": true,
+      "score_valid": true,
+      "calibration_relative_error": 0.00324623227325338
+    },
+    {
+      "sample_id": "push_random_07",
+      "initial_pose_correct": true,
+      "input_verified": true,
+      "timestep_correct": true,
+      "score_valid": true,
+      "calibration_relative_error": 0.009203543229888922
+    },
+    {
+      "sample_id": "insertion_random_01",
+      "initial_pose_correct": true,
+      "input_verified": true,
+      "timestep_correct": true,
+      "score_valid": true,
+      "calibration_relative_error": 0.017585400011321806
+    },
+    {
+      "sample_id": "insertion_random_02",
+      "initial_pose_correct": true,
+      "input_verified": true,
+      "timestep_correct": true,
+      "score_valid": true,
+      "calibration_relative_error": 0.0257821775344782
+    },
+    {
+      "sample_id": "insertion_random_03",
+      "initial_pose_correct": true,
+      "input_verified": true,
+      "timestep_correct": true,
+      "score_valid": true,
+      "calibration_relative_error": 0.020341088289443032
+    },
+    {
+      "sample_id": "insertion_random_04",
+      "initial_pose_correct": true,
+      "input_verified": true,
+      "timestep_correct": true,
+      "score_valid": true,
+      "calibration_relative_error": 0.01866809889571175
+    },
+    {
+      "sample_id": "insertion_random_05",
+      "initial_pose_correct": true,
+      "input_verified": true,
+      "timestep_correct": true,
+      "score_valid": true,
+      "calibration_relative_error": 0.0008337932632132006
+    },
+    {
+      "sample_id": "insertion_random_06",
+      "initial_pose_correct": true,
+      "input_verified": true,
+      "timestep_correct": true,
+      "score_valid": false,
+      "calibration_relative_error": 0.01718407691368884
+    }
+  ],
+  "max_concurrent_task_children": 6,
+  "unique_workers": 6,
+  "worker_receipts": 20,
+  "finished_rows": 20,
+  "production_fingerprints_match": true,
+  "production_collection_started": false,
+  "production_original_hashes_preserved": true
+}

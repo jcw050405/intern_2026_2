@@ -1,0 +1,34 @@
+{
+  "representative": {
+    "source": "/home/rllab/selective_probing_minimal_sim/validation/failure_evaluation_20261103T201659/calibration_80g/calibration.json",
+    "sha256": "2509a69472bcd1362fb2cf3a75f15a17cb2683567bda799faad3545b2316581d",
+    "target": 0.5,
+    "measured": 0.5005845080171684,
+    "mass": 0.08,
+    "solref": 0.02
+  },
+  "m200_k04": {
+    "source": "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/calibrations/m200g_k0.4/calibration.json",
+    "sha256": "185a72524e6033040b0d33bbef8bc235f61d33d20872255a962a3cdf08184955",
+    "target": 0.4,
+    "measured": 0.40877550748122754,
+    "mass": 0.2,
+    "solref": 0.004
+  },
+  "m010_k10": {
+    "source": "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/calibrations/m010g_k1.0/calibration.json",
+    "sha256": "eb48cae11aa137428b4e045666bb854f6b4e5ffc3e6c75ea9721deb093497569",
+    "target": 1.0,
+    "measured": 1.0128588193494772,
+    "mass": 0.01,
+    "solref": 0.004
+  },
+  "m200_k10": {
+    "source": "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/C02/calibration.json",
+    "sha256": "f7174db0fbaad45f2845526296893f4c2da17eb8f338ecdc4b129c4b95bcad24",
+    "target": 1.0,
+    "measured": 1.0230880605531063,
+    "mass": 0.2,
+    "solref": 0.004
+  }
+}

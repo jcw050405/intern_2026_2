@@ -1,0 +1,71 @@
+{
+  "planned": 20,
+  "finished": 20,
+  "status_counts": {
+    "geometry_blocked": 12,
+    "numerical_invalid": 5,
+    "physical_stop": 2,
+    "completed": 1
+  },
+  "score_counts": {
+    "J_gt_0": 0,
+    "J_equal_1": 0,
+    "J_equal_0": 1,
+    "J_null": 19
+  },
+  "joint6_return_status_counts": {
+    "not_reached": 15,
+    "completed": 3,
+    "started": 2
+  },
+  "joint6_return_completed": [
+    "I07",
+    "I08",
+    "I19"
+  ],
+  "joint6_return_execution_recorded": [
+    "I07",
+    "I08",
+    "I19"
+  ],
+  "ik_error": [],
+  "numerical_invalid": [
+    "I03",
+    "I04",
+    "I09",
+    "I10",
+    "I20"
+  ],
+  "planned_path_gate_rejected": [
+    "I01",
+    "I02",
+    "I05",
+    "I06",
+    "I11",
+    "I12",
+    "I13",
+    "I14",
+    "I15",
+    "I16",
+    "I17",
+    "I18"
+  ],
+  "all20_inputs_correspondence_verified": true,
+  "all20_scene_summary_trajectory_present": true,
+  "all20_trajectory_crc_and_finite_numeric_arrays": true,
+  "viewer_commands": {
+    "all20": "/home/rllab/selective_probing_sim/.venv/bin/python -B /home/rllab/selective_probing_minimal_sim/minimal_scene/replay_episode.py /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I01 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I02 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I03 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I04 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I05 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I06 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I07 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I08 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I09 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I10 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I11 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I12 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I13 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I14 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I15 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I16 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I17 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I18 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I19 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I20",
+    "negative_odd10": "/home/rllab/selective_probing_sim/.venv/bin/python -B /home/rllab/selective_probing_minimal_sim/minimal_scene/replay_episode.py /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I01 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I03 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I05 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I07 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I09 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I11 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I13 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I15 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I17 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I19",
+    "positive_even10": "/home/rllab/selective_probing_sim/.venv/bin/python -B /home/rllab/selective_probing_minimal_sim/minimal_scene/replay_episode.py /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I02 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I04 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I06 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I08 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I10 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I12 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I14 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I16 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I18 /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I20",
+    "single_I01": "/home/rllab/selective_probing_sim/.venv/bin/python -B /home/rllab/selective_probing_minimal_sim/minimal_scene/replay_episode.py /home/rllab/selective_probing_minimal_sim/validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I01"
+  },
+  "notes": [
+    "This directory only; historical m15/p15 runs are not included.",
+    "No simulations, integration, retries or source edits during summarization.",
+    "J is preserved verbatim; null remains unscored and zero is not reinterpreted.",
+    "Return performed means recorded joint6_return.status=completed. Started and not_reached are retained separately.",
+    "Return started metadata can precede a failed path precheck; phase-enter event and saved tilt_return frame count separately establish recorded execution.",
+    "Actual end is the recorded return summary value; terminal saved joint6 is separate and does not imply return completion.",
+    "Planned gate rejection is recorded separately from IK/numerical errors. No contact/depth/pose analysis requested or performed."
+  ]
+}

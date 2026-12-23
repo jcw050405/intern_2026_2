@@ -1,0 +1,39 @@
+{
+  "lift": {
+    "finished": 1024,
+    "valid": 1010,
+    "raw_J0": 415,
+    "raw_J1": 44,
+    "raw_partial": 551,
+    "raw_null": 14,
+    "derived_J0": 429,
+    "derived_nonmissing": 1024,
+    "null_causes": {
+      "numerical_invalid:None:FloatingPointError('Observed tetrahedron inversion')": 11,
+      "numerical_invalid:grip_force_target_not_settled:FloatingPointError('Observed tetrahedron inversion')": 1,
+      "numerical_invalid:height_tracking_travel_limit:FloatingPointError('Observed tetrahedron inversion')": 1,
+      "numerical_invalid:bilateral_contact_lost_rise:FloatingPointError('Observed tetrahedron inversion')": 1
+    },
+    "valid_Q_below1": 699,
+    "planned": 1024,
+    "Sobol": "computed"
+  },
+  "push": {
+    "finished": 1024,
+    "valid": 815,
+    "raw_J0": 0,
+    "raw_J1": 0,
+    "raw_partial": 815,
+    "raw_null": 209,
+    "derived_J0": 209,
+    "derived_nonmissing": 1024,
+    "null_causes": {
+      "numerical_invalid:None:FloatingPointError('Observed tetrahedron inversion')": 91,
+      "physical_stop:robot_environment_contact:None": 82,
+      "physical_stop:release_not_observed:None": 36
+    },
+    "valid_Q_below1": 0,
+    "planned": 1024,
+    "Sobol": "computed"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "requested_kg": 0.12323854013346135,
+  "xml_kg": 0.12323854,
+  "compiled_flex_kg": 0.12323854,
+  "xml_error_kg": -1.3346135308012208e-10,
+  "compiled_error_kg": -1.3346135308012208e-10,
+  "tolerance_kg": 1.2333854013346135e-09,
+  "passed": true
+}

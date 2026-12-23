@@ -1,0 +1,1110 @@
+--- /dev/null
++++ minimal_scene/collect_parallel.py
+@@ -0,0 +1,359 @@
++"""Prepare a separate current-domain Saltelli design; run only with explicit --run.
++
++One coordinator owns the ledger. Workers write independent episode directories
++and durable receipts; full-row failures stay missing, never imputed as zero.
++"""
++import argparse
++import concurrent.futures as cf
++import csv
++import fcntl
++import hashlib
++import json
++import math
++import multiprocessing as mp
++import os
++from pathlib import Path
++import shutil
++import resource
++import sys
++import time
++import traceback
++
++# Set before importing NumPy/MuJoCo in spawned workers as well as coordinator.
++for _name in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','NUMEXPR_NUM_THREADS'):
++    os.environ[_name]='1'
++
++import numpy as np
++from collect_saltelli import EpisodeExecutor, ROOT, atomic_json, digest
++from research_spec import PROPERTY_BOUNDS, ACTION_BOUNDS
++from saltelli_design import TASKS, assemble_rows
++
++MIN_FREE_BYTES=10*1024**3
++_HASH_CACHE={}
++
++
++def fingerprints():
++    """Stat-checked hashes: cache file contents only while identity is unchanged."""
++    from collect_preliminary import source_files
++    result={}
++    for p in source_files():
++        s=p.stat();identity=(s.st_dev,s.st_ino,s.st_size,s.st_mtime_ns,s.st_ctime_ns)
++        old=_HASH_CACHE.get(p)
++        if old is None or old[0]!=identity:_HASH_CACHE[p]=(identity,digest(p))
++        result[str(p.relative_to(ROOT.parent))]=_HASH_CACHE[p][1]
++    return result
++
++
++def remap_design(original, destination):
++    """Reuse original normalized A/B/AB and IDs, never old physical action values."""
++    original=Path(original).resolve();destination=Path(destination).resolve()
++    if destination==original:raise ValueError('New design must have a separate path')
++    old_manifest=json.loads((original/'manifest.json').read_text())
++    if digest(original/'samples.jsonl')!=old_manifest['samples_sha256']:raise ValueError('Original sample hash mismatch')
++    old_rows=[json.loads(line) for line in (original/'samples.jsonl').read_text().splitlines()]
++    if len(old_rows)!=3072:raise ValueError('Original design must contain 3072 rows')
++    destination.mkdir(parents=True,exist_ok=False);all_rows=[];manifest={}
++    for task in TASKS:
++        src=original/(task+'.npz')
++        if digest(src)!=old_manifest[task]['npz_sha256']:raise ValueError('Original archive hash mismatch')
++        with np.load(src,allow_pickle=False) as a:
++            au=a['A_unit'].copy();bu=a['B_unit'].copy();abu=a['AB_unit'].copy()
++            old=[r for r in old_rows if r['task']==task]
++            if au.shape!=(128,6) or bu.shape!=(128,6) or abu.shape!=(128,6,6):raise ValueError('Original A/B/AB shape mismatch')
++            if len(old)!=1024 or not np.array_equal(a['X'],np.array([r['values'] for r in old])):raise ValueError('Original archive/sample mismatch')
++            rows=assemble_rows(task,au,bu,old_manifest[task]['seed'])
++            for before,after in zip(old,rows):
++                for key in ('task','sample_id','row_index','base_index','matrix','swap_index','swap_variable','seed','columns','normalized'):
++                    if before[key]!=after[key]:raise ValueError('Original structured row mismatch: '+key)
++            expected=np.stack([au.copy() for _ in range(6)],axis=1)
++            for j in range(6):expected[:,j,j]=bu[:,j]
++            if not np.array_equal(abu,expected):raise ValueError('Original AB exchange mismatch')
++        dst=destination/(task+'.npz')
++        np.savez_compressed(dst,A_unit=au,B_unit=bu,AB_unit=abu,X=np.array([r['values'] for r in rows]),columns=np.array(rows[0]['columns']))
++        manifest[task]=dict(seed=old_manifest[task]['seed'],rows=1024,columns=rows[0]['columns'],
++             bounds=[*PROPERTY_BOUNDS.tolist(),*map(list,ACTION_BOUNDS[task].values())],npz_sha256=digest(dst))
++        with (destination/(task+'.csv')).open('x',newline='') as stream:
++            fields=['sample_id','row_index','base_index','matrix','swap_index','swap_variable','seed',*rows[0]['columns']]
++            writer=csv.DictWriter(stream,fields);writer.writeheader()
++            for row in rows:writer.writerow({**{k:row[k] for k in fields if k in row},**dict(zip(row['columns'],row['values']))})
++        all_rows.extend(rows)
++    with (destination/'samples.jsonl').open('x') as stream:
++        for row in all_rows:stream.write(json.dumps(row,allow_nan=False)+'\n')
++    manifest.update(N=128,D=6,calc_second_order=False,order='per base row: A,AB_0..AB_5,B; AB_i=A with column i from B',
++                    distribution='independent uniform input coordinates',generator='explicit remapping of original frozen normalized A/B/AB',
++                    original_design=str(original),original_samples_sha256=old_manifest['samples_sha256'],
++                    samples_sha256=digest(destination/'samples.jsonl'))
++    atomic_json(destination/'manifest.json',manifest)
++    return all_rows
++
++
++def verify_frozen(path):
++    path=Path(path);m=json.loads((path/'collection_manifest.json').read_text())
++    if m['source_fingerprints']!=fingerprints():raise RuntimeError('Source/config fingerprint changed; mixed-version execution prohibited')
++    for name,h in m.get('design_fingerprints',{}).items():
++        if digest(path/'design'/name)!=h:raise RuntimeError('Frozen design changed: '+name)
++    if m.get('base_config_sha256') and digest(path/'base_config.json')!=m['base_config_sha256']:raise RuntimeError('Frozen base config changed')
++    return m
++
++
++def prepare(path, original):
++    path=Path(path).resolve();original=Path(original).resolve()
++    path.mkdir(parents=True,exist_ok=True)
++    manifest=path/'collection_manifest.json'
++    if manifest.exists():
++        verify_frozen(path)
++    else:
++        unexpected=[p.name for p in path.iterdir() if p.name not in ('collector.lock','workers.lock')]
++        if unexpected:raise RuntimeError('Partial/unrelated preparation preserved; choose a new output path: '+str(unexpected))
++        before=fingerprints();rows=remap_design(original,path/'design')
++        shutil.copy2(ROOT/'config/research_b3_b5.json',path/'base_config.json')
++        frozen=path/'source_frozen'
++        for name in before:
++            src=ROOT.parent/name;dst=frozen/name;dst.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(src,dst)
++        if before!=fingerprints():raise RuntimeError('Source changed during preparation; output preserved')
++        m=dict(mode='parallel_coordinator_v1',N=128,D=6,planned_total=3072,planned_per_task=1024,
++               source_fingerprints=before,base_config_sha256=digest(path/'base_config.json'),
++               design_fingerprints={p.name:digest(p) for p in (path/'design').iterdir() if p.is_file()},
++               original_design=str(original),workers_max=6,worker_threads=1,collection_started=False,
++               execution_requires_explicit_run=True,score_version='fixed_initial_end_edges_min_depth_v1',
++               cache_policy='exact mass/stiffness key + frozen full-source/base identity; per-key flock; incomplete caches never overwritten',
++               resume_policy='reconcile durable worker receipts; preserve interrupted output without automatic duplicate execution',
++               bounds={t:{k:list(v) for k,v in ACTION_BOUNDS[t].items()} for t in TASKS})
++        atomic_json(manifest,m)
++        for name in ('rows','worker_results','row_locks','calibration_locks'):(path/name).mkdir()
++    from collect_preliminary import validate_design
++    return validate_design(path/'design')
++
++
++def calibration_call(object_name, stiffness, output, mass_kg):
++    from material_calibration import calibrate
++    return calibrate(object_name,stiffness,output,mass_kg=mass_kg)
++
++
++def ensure_calibration(path, key, cache_spec):
++    """Only the key's first worker calibrates. Other workers reuse its result."""
++    path=Path(path);locks=path/'calibration_locks';locks.mkdir(exist_ok=True)
++    cache=path/'calibrations'/key;report=cache/'calibration.json'
++    identity=path/'calibrations'/(key+'.identity.json')
++    with (locks/(key+'.lock')).open('a') as lock:
++        fcntl.flock(lock,fcntl.LOCK_EX)
++        cache.parent.mkdir(exist_ok=True)
++        if cache.exists():
++            if not report.exists():return dict(status='interrupted_calibration',J=None,error='Incomplete calibration retained; no automatic retry',task_executed=False)
++            if not identity.exists() or json.loads(identity.read_text())!=cache_spec:raise RuntimeError('Calibration identity mismatch')
++            return dict(status='cached',cache_hit=True,calibration_path=str(report))
++        if identity.exists() and json.loads(identity.read_text())!=cache_spec:raise RuntimeError('Calibration identity changed')
++        atomic_json(identity,cache_spec)
++        start=time.monotonic()
++        try:calibration_call(cache_spec['object'],cache_spec['keff_N_mm'],cache,mass_kg=cache_spec['mass_kg'])
++        except Exception as exc:
++            from execution_failures import CalibrationFailure
++            import mujoco
++            if not isinstance(exc,(CalibrationFailure,FloatingPointError,mujoco.FatalError,np.linalg.LinAlgError)):raise
++            if not report.exists():raise
++            # Only explicitly expected numerical/physical calibration failures
++            # may become missing-score rows. OS/programming failures propagate.
++        if not report.exists():return dict(status='interrupted_calibration',J=None,error='Calibration produced no report',task_executed=False)
++        return dict(status='created',cache_hit=False,calibration_path=str(report),calibration_wall_seconds=time.monotonic()-start)
++
++
++def normalize_result(result):
++    result=dict(result)
++    j=result.get('J')
++    valid=bool(result.get('status') in ('completed','completed_physical_failure')
++        and result.get('numerically_valid') is True and result.get('evaluation_complete') is True
++        and result.get('score_valid') is True and result.get('input_verified') is True
++        and j is not None and math.isfinite(j) and 0<=j<=1+1e-12)
++    result['episode_J']=j
++    if not valid:result['J']=None
++    return result,valid
++
++
++def calibration_identity(path, row):
++    """Return the exact key and frozen identity used by workers for cache setup."""
++    path=Path(path);manifest=verify_frozen(path)
++    from research_spec import object_profile
++    import mujoco
++    base=json.loads((path/'base_config.json').read_text());values=dict(zip(row['columns'],row['values']))
++    legacy_spec=dict(object=base['object'],dimensions=object_profile(base['object'])['dimensions_xyz_m'],mass_kg=values['mass_kg'],keff_N_mm=values['keff_N_mm'],
++                     calibration_source=digest(ROOT/'material_calibration.py'),mujoco=mujoco.__version__)
++    key=hashlib.sha256(json.dumps(legacy_spec,sort_keys=True).encode()).hexdigest()
++    identity=dict(**legacy_spec,frozen_source_sha256=hashlib.sha256(json.dumps(manifest['source_fingerprints'],sort_keys=True).encode()).hexdigest(),
++                  base_config_sha256=manifest['base_config_sha256'])
++    return key,identity
++
++
++def execute_worker(path, row):
++    """An independent row lease plus shared orphan-worker barrier covers physics."""
++    path=Path(path);sid=row['sample_id'];start=time.monotonic()
++    with (path/'workers.lock').open('a') as worker_lease,(path/'row_locks'/(sid+'.lock')).open('a') as row_lease:
++        fcntl.flock(worker_lease,fcntl.LOCK_SH);fcntl.flock(row_lease,fcntl.LOCK_EX|fcntl.LOCK_NB)
++        manifest=verify_frozen(path)
++        ledger=path/'rows'/(sid+'.json')
++        if ledger.exists():
++            scheduled=json.loads(ledger.read_text())
++            if scheduled.get('state')!='running':raise RuntimeError('Row is no longer scheduled; stale worker must not run')
++            if scheduled.get('coordinator_pid',os.getppid())!=os.getppid():raise RuntimeError('Coordinator exited; stale worker must not run')
++        receipt=path/'worker_results'/(sid+'.json')
++        if receipt.exists():
++            saved=json.loads(receipt.read_text())
++            if saved['sample']!=row or saved.get('source_fingerprints')!=manifest['source_fingerprints']:raise RuntimeError('Worker receipt belongs to a different input/source')
++            return saved['result']
++        key,identity=calibration_identity(path,row)
++        cache=ensure_calibration(path,key,identity)
++        if cache['status']=='interrupted_calibration':result=cache
++        else:result=EpisodeExecutor(path)(row)
++        if verify_frozen(path)['source_fingerprints']!=manifest['source_fingerprints']:raise RuntimeError('Source changed during row')
++        result.update(wall_seconds=time.monotonic()-start,worker_pid=os.getpid(),cache_hit=cache.get('cache_hit'),
++                      calibration_wall_seconds=cache.get('calibration_wall_seconds',0.),
++                      worker_peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,
++                      children_peak_rss_kib=resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss,
++                      thread_environment={name:os.environ[name] for name in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','NUMEXPR_NUM_THREADS')})
++        atomic_json(receipt,dict(sample=row,result=result,source_fingerprints=manifest['source_fingerprints']))
++        return result
++
++
++def _checkpoint(path, rows, records, phase, submitted):
++    counts=dict(planned=len(rows),pending=0,running=0,finished=0,interrupted=0,valid=0,failed=0)
++    for row in rows:
++        r=records.get(row['sample_id']);state=r.get('state') if r else 'pending'
++        counts[state]+=1
++        if state=='finished':counts['valid' if r['valid_score_row'] else 'failed']+=1
++    ready=counts['valid']==len(rows)
++    report=dict(phase=phase,counts=counts,sobol_ready=ready,mlp_dataset_complete=ready,
++                submitted_this_run=submitted,unscored_rows_are_missing_never_zero=True)
++    atomic_json(path/'progress.json',report)
++    tmp=path/'results.csv.tmp'
++    with tmp.open('w',newline='') as stream:
++        fields=['sample_id','task','state','status','J','valid_score_row','wall_seconds','worker_pid','error']
++        writer=csv.DictWriter(stream,fields);writer.writeheader()
++        for row in rows:
++            r=records.get(row['sample_id'],{});result=r.get('result',{})
++            writer.writerow(dict(sample_id=row['sample_id'],task=row['task'],state=r.get('state','pending'),status=result.get('status'),
++                J=result.get('J'),valid_score_row=r.get('valid_score_row',False),wall_seconds=result.get('wall_seconds'),worker_pid=result.get('worker_pid'),error=result.get('error')))
++        stream.flush();os.fsync(stream.fileno())
++    os.replace(tmp,path/'results.csv');return report
++
++
++def _run_coordinator(path, rows, workers=6, limit=None, worker_fn=execute_worker, estimated_episode_bytes=64*1024**2):
++    """Coordinator lock must be held by caller. No running row is silently rerun."""
++    path=Path(path)
++    if not 1<=workers<=6:raise ValueError('Worker count must be between 1 and 6')
++    if limit is not None and limit<1:raise ValueError('Limit must be positive')
++    if estimated_episode_bytes<1:raise ValueError('Positive disk estimate required')
++    verify_frozen(path)
++    # A dead coordinator can leave workers alive. Refuse overlap until they exit.
++    with (path/'workers.lock').open('a') as barrier:
++        try:fcntl.flock(barrier,fcntl.LOCK_EX|fcntl.LOCK_NB)
++        except BlockingIOError:raise RuntimeError('Previous workers still active; wait for their exit before resume')
++    records={};expected={r['sample_id']:r for r in rows}
++    if len(expected)!=len(rows):raise ValueError('Duplicate sample IDs')
++    for file in (path/'rows').glob('*.json'):
++        r=json.loads(file.read_text());sid=file.stem
++        if sid not in expected or r['sample']!=expected[sid]:raise RuntimeError('Foreign/mutated ledger row')
++        if r['state'] not in ('pending','running','interrupted','finished'):raise RuntimeError('Invalid ledger state')
++        if r['state']=='finished':
++            normalized,valid=normalize_result(r['result'])
++            if r.get('valid_score_row') is not valid or normalized.get('J')!=r['result'].get('J'):
++                raise RuntimeError('Corrupt finished score/validity flags')
++            receipt=path/'worker_results'/(sid+'.json')
++            if receipt.exists():
++                saved=json.loads(receipt.read_text())
++                expected_fingerprints=json.loads((path/'collection_manifest.json').read_text())['source_fingerprints']
++                if saved['sample']!=r['sample'] or saved.get('source_fingerprints')!=expected_fingerprints:
++                    raise RuntimeError('Finished receipt fingerprint/input mismatch')
++                expected_result,expected_valid=normalize_result(saved['result'])
++                if expected_result!=r['result'] or expected_valid!=valid:raise RuntimeError('Finished ledger does not match durable receipt')
++            elif worker_fn is execute_worker:
++                raise RuntimeError('Finished row is missing its durable worker receipt')
++        if r['state'] in ('running','interrupted'):
++            receipt=path/'worker_results'/(sid+'.json')
++            if receipt.exists():
++                saved=json.loads(receipt.read_text())
++                if saved['sample']!=r['sample'] or saved.get('source_fingerprints')!=json.loads((path/'collection_manifest.json').read_text())['source_fingerprints']:raise RuntimeError('Receipt fingerprint/input mismatch')
++                result,valid=normalize_result(saved['result']);r.update(state='finished',result=result,valid_score_row=valid,recovered_from_receipt=True)
++            else:
++                # A worker exception can already carry the original traceback.
++                # Preserve it across resume rather than replacing it with a
++                # generic interruption message.
++                r.update(state='interrupted',valid_score_row=False)
++                r.setdefault('result',dict(status='interrupted',J=None,error='No durable completion receipt; raw output preserved; explicit recovery required'))
++                r.setdefault('interruption',dict(reason='No durable completion receipt; explicit recovery required',recorded_at_unix=time.time()))
++            atomic_json(file,r)
++        records[sid]=r
++    pending=[r for r in rows if records.get(r['sample_id'],{}).get('state','pending')=='pending']
++    if limit is not None:pending=pending[:limit]
++    required=MIN_FREE_BYTES+max(1,len(pending))*estimated_episode_bytes
++    if pending and shutil.disk_usage(path).free<required:raise OSError(28,f'Projected outputs + 10GiB reserve require {required} free bytes')
++    if pending:
++        manifest=json.loads((path/'collection_manifest.json').read_text())
++        manifest['collection_started']=True
++        manifest.setdefault('first_started_at_unix',time.time())
++        atomic_json(path/'collection_manifest.json',manifest)
++    submitted=0;phase='complete' if not pending else 'running';iterator=iter(pending);futures={};stop=False
++    context=mp.get_context('spawn')
++    with cf.ProcessPoolExecutor(max_workers=workers,mp_context=context) as pool:
++        def submit_next():
++            nonlocal submitted
++            try:row=next(iterator)
++            except StopIteration:return False
++            verify_frozen(path)
++            if shutil.disk_usage(path).free<MIN_FREE_BYTES+workers*estimated_episode_bytes:raise OSError(28,'Insufficient output reserve; stop before next row')
++            sid=row['sample_id'];record=dict(sample=row,state='running',valid_score_row=False,submitted_at_unix=time.time(),coordinator_pid=os.getpid())
++            atomic_json(path/'rows'/(sid+'.json'),record);records[sid]=record
++            futures[pool.submit(worker_fn,str(path),row)]=row;submitted+=1;return True
++        try:
++            for _ in range(min(workers,len(pending))):submit_next()
++            _checkpoint(path,rows,records,phase,submitted)
++            while futures:
++                done,_=cf.wait(futures,timeout=1,return_when=cf.FIRST_COMPLETED)
++                if not done:continue
++                for future in done:
++                    row=futures.pop(future);sid=row['sample_id']
++                    try:raw=future.result()
++                    except Exception as exc:
++                        raw=dict(status='worker_error',J=None,error=repr(exc),traceback=traceback.format_exc());stop=True
++                    result,valid=normalize_result(raw)
++                    # No receipt exists when a worker raises before returning.
++                    # Keep that row interrupted so remaining pending IDs can
++                    # safely resume without pretending it is a finished row.
++                    state='interrupted' if result.get('status')=='worker_error' else 'finished'
++                    records[sid].update(state=state,result=result,valid_score_row=valid)
++                    atomic_json(path/'rows'/(sid+'.json'),records[sid]);_checkpoint(path,rows,records,'running',submitted)
++                    if result.get('status') in ('interrupted_calibration','interrupted_episode','worker_error') or result.get('error_kind') in ('unexpected_programming_error','unexpected_error'):stop=True
++                    if not stop:submit_next()
++            phase='halted_system_error' if stop else ('limited' if any(records.get(row['sample_id'],{}).get('state','pending')=='pending' for row in rows) else 'attempts_finished')
++        except BaseException:
++            # Stop scheduling and drain already submitted workers. Their durable
++            # receipts allow resume even if a second signal terminates parent.
++            _checkpoint(path,rows,records,'interrupted_coordinator',submitted)
++            raise
++    return _checkpoint(path,rows,records,phase,submitted)
++
++
++def run_coordinator(path, rows, workers=6, limit=None, worker_fn=execute_worker, estimated_episode_bytes=64*1024**2):
++    """Own the exclusive coordinator lock for the entire scheduling lifetime."""
++    path=Path(path)
++    with (path/'collector.lock').open('a') as lock:
++        fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
++        return _run_coordinator(path,rows,workers,limit,worker_fn,estimated_episode_bytes)
++
++
++prepare_collection=prepare
++
++
++def main():
++    p=argparse.ArgumentParser(description=__doc__)
++    p.add_argument('--output',type=Path,required=True);p.add_argument('--original-design',type=Path,required=True)
++    p.add_argument('--workers',type=int,default=6);p.add_argument('--run',action='store_true');p.add_argument('--limit',type=int)
++    p.add_argument('--estimated-episode-mib',type=float,default=64.)
++    args=p.parse_args();out=args.output.resolve();out.mkdir(parents=True,exist_ok=True)
++    with (out/'collector.lock').open('a') as lock:
++        fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
++        rows=prepare(out,args.original_design)
++        if not args.run:
++            print(json.dumps(dict(status='prepared_only',planned_rows=len(rows),workers=args.workers,collection_started=False,output=str(out))));return 0
++    result=run_coordinator(out,rows,args.workers,args.limit,estimated_episode_bytes=int(args.estimated_episode_mib*1024**2))
++    print(json.dumps(result));return 0 if result['sobol_ready'] else 2
++
++if __name__=='__main__':raise SystemExit(main())
+--- validation/collection_optimization_20261109T080341Z/source_before/episode_log.py
++++ minimal_scene/episode_log.py
+@@ -1,7 +1,11 @@
+ """Task-independent local artifacts. An existing run directory is never reused."""
+ import csv
++import gzip
+ import hashlib
++import io
+ import json
++import time
++import zipfile
+ from pathlib import Path
+ import numpy as np
+ 
+@@ -10,13 +14,35 @@
+     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+ 
+ 
++class _GzipTextWriter(io.TextIOWrapper):
++    """Text stream owning its raw output; deterministic gzip header."""
++    def __init__(self,path):
++        self.raw_output=Path(path).open('xb')
++        compressed=gzip.GzipFile(filename='',mode='wb',fileobj=self.raw_output,compresslevel=3,mtime=0)
++        super().__init__(compressed,encoding='utf-8',newline='\n')
++
++    def close(self):
++        try:super().close()
++        finally:self.raw_output.close()
++
++
++def open_contacts(path):
++    """Read contact JSONL from an episode or explicit legacy/plain/gzip path."""
++    path=Path(path)
++    if path.is_dir():
++        compressed=path/'contacts.jsonl.gz'
++        path=compressed if compressed.exists() else path/'contacts.jsonl'
++    return gzip.open(path,'rt',encoding='utf-8') if path.suffix=='.gz' else path.open(encoding='utf-8')
++
++
+ class EpisodeLog:
+     def __init__(self, path):
+         self.path=Path(path);self.path.mkdir(parents=True,exist_ok=False)
+         self.events=(self.path/'events.jsonl').open('x',encoding='utf-8')
+         self.metrics=(self.path/'metrics.csv').open('x',newline='');self.writer=None
+-        self.contacts=(self.path/'contacts.jsonl').open('x',encoding='utf-8')
++        self.contacts=_GzipTextWriter(self.path/'contacts.jsonl.gz')
+         self.arrays=[]
++        self.record_write_wall_seconds=0.
+ 
+     def write_json(self,name,value):
+         with (self.path/name).open('x',encoding='utf-8') as f:json.dump(value,f,indent=2,allow_nan=False)
+@@ -25,14 +51,28 @@
+         self.events.write(json.dumps(value,allow_nan=False)+'\n');self.events.flush()
+ 
+     def frame(self,row,arrays,contacts=()):
++        start=time.perf_counter()
+         if self.writer is None:self.writer=csv.DictWriter(self.metrics,list(row));self.writer.writeheader()
+         self.writer.writerow(row)
+         self.arrays.append({k:np.asarray(v).copy() for k,v in arrays.items()})
+-        for contact in contacts:self.contacts.write(json.dumps(contact,allow_nan=False)+'\n')
++        for contact in contacts:self.contacts.write(json.dumps(contact,allow_nan=False,separators=(',',':'))+'\n')
++        self.record_write_wall_seconds+=time.perf_counter()-start
+ 
+     def close(self,summary):
++        start=time.perf_counter()
+         for f in [self.events,self.metrics,self.contacts]:f.close()
+         if self.arrays:
+-            np.savez_compressed(self.path/'trajectory.npz',**{k:np.asarray([x[k] for x in self.arrays]) for k in self.arrays[0]})
++            # Standard NPZ with the same keys, values, dtypes and frame order.
++            # Stack one field at a time instead of holding all stacked copies.
++            with zipfile.ZipFile(self.path/'trajectory.npz','x',compression=zipfile.ZIP_DEFLATED,allowZip64=True) as archive:
++                for key in self.arrays[0]:
++                    values=np.asarray([x[key] for x in self.arrays])
++                    with archive.open(key+'.npy','w',force_zip64=True) as stream:
++                        np.lib.format.write_array(stream,values,allow_pickle=True)
++        summary['storage']=dict(contact_format='gzip JSONL; lossless float64 JSON representation',
++            contact_compression_level=3,record_write_wall_seconds=self.record_write_wall_seconds,
++            close_wall_seconds=time.perf_counter()-start,
++            contact_bytes=(self.path/'contacts.jsonl.gz').stat().st_size,
++            trajectory_bytes=(self.path/'trajectory.npz').stat().st_size if self.arrays else 0)
+         self.write_json('summary.json',summary)
+ 
+--- validation/collection_optimization_20261109T080341Z/source_before/grasp_insertion_geometry.py
++++ minimal_scene/grasp_insertion_geometry.py
+@@ -1,10 +1,31 @@
+ """Actual PiPER IK/collision queries for distal upper-pad vertical Insertion."""
+ import math
++import threading
+ import numpy as np
+ import mujoco
+ from execution_failures import IKError
+ from push_observation import contact_group
+ from insertion_scene import FIXTURE_NAMES
++
++
++_scratch_local=threading.local()
++
++
++def _ik_scratch(m):
++    """One reusable model-bound scratch per thread, bounded across episodes.
++
++    Holding the actual model prevents pointer/ID reuse bugs. Replacing the
++    last model releases its scratch; no unbounded global model registry.
++    """
++    cached=getattr(_scratch_local,'ik',None)
++    if cached is None or cached['model'] is not m:
++        cached=dict(model=m,data=mujoco.MjData(m),
++                    wrist=mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_BODY,'link6'),
++                    jp=np.zeros((3,m.nv)),jr=np.zeros((3,m.nv)),J=np.empty((6,6)),eye=np.eye(6))
++        _scratch_local.ik=cached
++    # Preserve the original fresh-MjData starting state on every solve.
++    mujoco.mj_resetData(m,cached['data'])
++    return cached
+ 
+ 
+ def action_gap(width,precompression):return width*(1-precompression)
+@@ -49,7 +70,11 @@
+  configuration, never command a discontinuous live robot state.
+  """
+  tolp=position_tolerance;tolr=rotation_tolerance
+- d=mujoco.MjData(m);bid=mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_BODY,'link6');low=m.jnt_range[:6,0]+1e-6;high=m.jnt_range[:6,1]-1e-6
++ scratch=_ik_scratch(m);d=scratch['data'];bid=scratch['wrist'];low=m.jnt_range[:6,0]+1e-6;high=m.jnt_range[:6,1]-1e-6
++ jp=scratch['jp'];jr=scratch['jr'];J=scratch['J'];eye=scratch['eye']
++ def jacobian():
++  jp.fill(0.);jr.fill(0.);mujoco.mj_jacBody(m,d,jp,jr,bid);J[:3]=jp[:,:6];J[3:]=jr[:,:6]
++  return J
+  def err(q):
+   d.qpos[:6]=q;mujoco.mj_fwdPosition(m,d);return np.r_[target-d.xpos[bid],rotation_vector(R@d.xmat[bid].reshape(3,3).T)]
+  # Preserve the historical local DLS branch on already working paths.
+@@ -57,8 +82,8 @@
+  for _ in range(400):
+   e=err(q)
+   if np.linalg.norm(e[:3])<tolp and np.linalg.norm(e[3:])<tolr:return q
+-  jp=np.zeros((3,m.nv));jr=jp.copy();mujoco.mj_jacBody(m,d,jp,jr,bid);J=np.vstack([jp[:,:6],jr[:,:6]])
+-  dq=J.T@np.linalg.solve(J@J.T+1e-6*np.eye(6),e)
++  J=jacobian()
++  dq=J.T@np.linalg.solve(J@J.T+1e-6*eye,e)
+   q=np.clip(q+np.clip(dq,-.08,.08),low,high)
+  candidates=[np.asarray(seed).copy(),q.copy()]
+  for sign in [-1,1]:
+@@ -70,10 +95,10 @@
+   for it in range(250):
+    e=err(q);cost=e@e;hist.append([float(np.linalg.norm(e[:3])),float(np.linalg.norm(e[3:]))])
+    if hist[-1][0]<tolp and hist[-1][1]<tolr:return q
+-   jp=np.zeros((3,m.nv));jr=jp.copy();mujoco.mj_jacBody(m,d,jp,jr,bid);J=np.vstack([jp[:,:6],jr[:,:6]])
++   J=jacobian()
+    active=np.ones(6,bool);dq=np.zeros(6)
+    for z in range(7):
+-    A=J[:,active];dq[:]=0;dq[active]=A.T@np.linalg.solve(A@A.T+lam*np.eye(6),e)
++    A=J[:,active];dq[:]=0;dq[active]=A.T@np.linalg.solve(A@A.T+lam*eye,e)
+     outward=((q<=low+1e-7)&(dq<0))|((q>=high-1e-7)&(dq>0))
+     if not np.any(outward&active):break
+     active[outward]=False
+@@ -177,6 +202,18 @@
+         return segment
+ 
+ 
++def closed_pad_roundoff_contact(m,contact,gap,pad_fingers):
++    """Only machine-roundoff overlap at intentionally touching CLOSED pads.
++
++    No physical clearance tolerance: the bound is a floating point error scale,
++    and all other robot contacts and fixture/table distances remain unchanged.
++    """
++    sides={pad_fingers.get(int(g)) for g in contact.geom}
++    if gap!=0. or sides!={7,8}:return False
++    scale=max(1.,float(np.max(np.abs(contact.pos))),float(np.max(m.geom_size[contact.geom])))
++    return contact.dist>=-32*np.finfo(float).eps*scale
++
++
+ def collision_gate(m,initial,segments):
+     d=mujoco.MjData(m);mujoco.mj_copyData(d,m,initial)
+     fixtures=[i for n in FIXTURE_NAMES if (i:=mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_GEOM,n))>=0]
+@@ -184,6 +221,7 @@
+     robots=[g for g in range(m.ngeom) if contact_group(m,g) in ['tool','other_robot'] and (m.geom_contype[g] or m.geom_conaffinity[g])]
+     minfix=1.;mintable=1.;first=None;self_first=None;position_error=0.;rotation_error=0.
+     wrist=mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_BODY,'link6')
++    pad_fingers={g:i for i in (7,8) for j in (0,1) if (g:=mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_GEOM,f'link{i}_collision_{j}'))>=0}
+     for seg in segments:
+         for item in seg['items']:
+             d.qpos[:6]=item['q'];d.qpos[6:8]=[item['gap_m']/2,-item['gap_m']/2];mujoco.mj_fwdPosition(m,d)
+@@ -196,6 +234,7 @@
+                     if dist<0 and first is None:first={'phase':seg['phase'],'robot_geom_id':g,'robot_geom':mujoco.mj_id2name(m,mujoco.mjtObj.mjOBJ_GEOM,g),'fixture':mujoco.mj_id2name(m,mujoco.mjtObj.mjOBJ_GEOM,f),'distance_m':dist}
+             for con in d.contact:
+                 if con.dist>=0 or con.exclude or np.any(con.flex>=0):continue
++                if closed_pad_roundoff_contact(m,con,item['gap_m'],pad_fingers):continue
+                 if all(int(g) in robots for g in con.geom) and self_first is None:self_first={'phase':seg['phase'],'geom_ids':con.geom.tolist(),'dist_m':float(con.dist)}
+     return {'pass':minfix>=0 and mintable>=0 and self_first is None and position_error<2e-5 and rotation_error<1e-5,'max_ik_position_error_m':position_error,'max_ik_rotation_error_rad':rotation_error,'min_robot_fixture_distance_m':minfix,'min_robot_table_distance_m':mintable,'first_fixture_collision':first,'first_self_collision':self_first,'scope':'<=1mm/1deg sampled collision geometry, robot geometry only; actual Flex contact and deformation require physics audit'}
+ 
+--- validation/collection_optimization_20261109T080341Z/source_before/push_observation.py
++++ minimal_scene/push_observation.py
+@@ -33,25 +33,28 @@
+     def __init__(self,m,d):
+         super().__init__(m,d);self.groups={g:contact_group(m,g) for g in range(m.ngeom)}
+ 
+-    def state(self,d):
+-        state=super().state(d);counts={g:0 for g in GROUPS};robot_table=0
+-        for c in self.s.contact:
++    def _contact_state(self,o):
++        counts={g:0 for g in GROUPS};robot_table=0;fingers=[0,0]
++        for c in o.contact:
+             if c.dist>0 or c.exclude:continue
+-            sides=np.flatnonzero(c.flex>=0)
+-            if len(sides):counts[self.groups.get(int(c.geom[1-int(sides[0])]),'other')]+=1
++            for side in [0,1]:
++                if c.flex[side]>=0:
++                    g=int(c.geom[1-side])
++                    if g in self.pad_side:fingers[self.pad_side[g]]+=1
++            if c.flex[0]>=0:counts[self.groups.get(int(c.geom[1]),'other')]+=1
++            elif c.flex[1]>=0:counts[self.groups.get(int(c.geom[0]),'other')]+=1
+             else:
+                 groups=[self.groups.get(int(g),'other') for g in c.geom]
+                 robot_table+=int('table' in groups and any(g in ['tool','other_robot'] for g in groups))
+-        state.update(tool_contacts=counts['tool'],other_robot_contacts=counts['other_robot'],
+-                     robot_contacts=counts['tool']+counts['other_robot'],table_contacts=counts['table'],robot_table_contacts=robot_table)
+-        return state
++        return dict(counts=fingers,tool_contacts=counts['tool'],other_robot_contacts=counts['other_robot'],
++                    robot_contacts=counts['tool']+counts['other_robot'],table_contacts=counts['table'],robot_table_contacts=robot_table)
+ 
+     def detailed(self,d,state,phase,before_velocity=None,applied_valid=True):
+         row,arrays,contacts=super().detailed(d,state,phase,before_velocity,applied_valid)
+         raw=(c for c in d.contact if np.any(c.flex>=0)) if applied_valid else ()
+         for record,c in zip(contacts,raw):
+             side=record['flex_side'];gid=int(c.geom[1-side]);fn=record['local_force_N'][0]
+-            record.update(geom_id=gid,body_name=mujoco.mj_id2name(self.m,mujoco.mjtObj.mjOBJ_BODY,int(self.m.geom_bodyid[gid])) if gid>=0 else None,
++            record.update(geom_id=gid,body_name=self.geom_body_names[gid] if gid>=0 else None,
+                 group=self.groups.get(gid,'other'),normal_force_N=fn,
+                 normal_force_world_N=force_on_side(c,np.array([fn,0.,0.]),side).tolist(),
+                 tangent_force_norm_N=float(np.linalg.norm(record['local_force_N'][1:3])),mu_sliding=record['mu'][0])
+--- validation/collection_optimization_20261109T080341Z/source_before/research_tasks.py
++++ minimal_scene/research_tasks.py
+@@ -48,7 +48,7 @@
+     if task=='insertion':return insertion_score(measurements['depth_m'],measurements['compression'],measurements['fully_out'])
+     raise ValueError(task)
+ 
+-def scene_settings(profile,calibration,properties,dt):
++def scene_settings(profile,calibration,properties,dt,task=None):
+     if calibration['status']!='virtual_calibrated':raise TaskInitializationError('A completed virtual stiffness calibration is required')
+     if calibration['profile']['dimensions_xyz_m']!=profile['dimensions_xyz_m']:raise ValueError('Calibration geometry mismatch')
+     if not mass_matches(calibration['profile']['mass_kg'],properties['mass_kg']):raise ValueError('Calibration loading mass mismatch; use --mass-kg in calibration')
+@@ -59,6 +59,7 @@
+                     young_pa=calibration['young_pa'],mu_table=properties['mu_table'],timestep_s=dt,
+                     geometry_profile=profile,virtual_keff_N_mm=calibration['keff_N_mm'])
+     dev=material['piper_scene_development_only'];top=dev['table_center_m'][2]+dev['table_halfsize_m'][2]
++    if task=='push':dev['initial_gripper_joint7_m']=0.
+     dev['block_center_m']=[.47,.0014,top+h/2+.0005]
+     return material
+ 
+@@ -73,7 +74,7 @@
+     profile=object_profile(c['object']);props={**c['properties']}
+     if props['mass_kg'] is None:props['mass_kg']=profile['mass_kg']
+     calibration=Path(calibration or c['calibration']).resolve();cal=json.loads(calibration.read_text())
+-    material=scene_settings(profile,cal,props,dt);x,W,H=profile['dimensions_xyz_m'];execution=c['execution']
++    material=scene_settings(profile,cal,props,dt,task=task);x,W,H=profile['dimensions_xyz_m'];execution=c['execution']
+     if 'contact_model' in c:material['contact_model']=c['contact_model']
+     if 'initial_pose' in c:material['initial_arm_qpos']=list(c['initial_pose']['arm_qpos_rad'])
+     if c['fixture'].get('width_ratio',INSERTION_SLOT_WIDTH_RATIO)!=INSERTION_SLOT_WIDTH_RATIO:
+@@ -96,7 +97,7 @@
+     summary=dict(task=task,status='started',J=None,raw_score=None,research_success=None,eligible_for_dataset=False,
+                  evaluation_complete=False,numerically_valid=None,score_valid=False)
+     viewer_threads_before=set()
+-    gaps=[];phase_end={};normals=[0.,0.];gap=.07;force_active=False;command=np.zeros(3)
++    gaps=[];phase_end={};normals=[0.,0.];gap=2*material['piper_scene_development_only']['initial_gripper_joint7_m'];force_active=False;command=np.zeros(3)
+     max_compression=0.;max_pen=0.;min_volume=1.;hold_elapsed=0.;hold_good=0.;reached=None;release=None;recontact=False
+     baseline=None;lift_deadline=None
+     log.write_json('action.json',dict(task=task,action=a,execution=execution,force_definition=definition,
+@@ -140,6 +141,8 @@
+             # Legacy pre-episode robot initialization only. No live teleport.
+             d.qpos[:6]=q;d.qpos[6:8]=0;d.ctrl[:6]=q;d.ctrl[grip]=0;gap=0.;mujoco.mj_forward(m,d)
+         obs=InsertionObserver(m,d,fixture) if task=='insertion' else PushObserver(m,d)
++        pad_force_sides={g:side for side in (0,1) for g in obs.pads[side*2:side*2+2]}
++        contact_force_buffer=np.zeros(6)
+         if task=='insertion':
+             log.write_json('insertion_endpoints.json',dict(score_version='fixed_initial_end_edges_min_depth_v1',
+                 definition='initial bottom z layer, min/max initial x edges; all y IDs frozen; max actual z per edge',
+@@ -191,10 +194,11 @@
+             if not np.isfinite(d.qpos).all() or not np.isfinite(d.qvel).all() or d.warning.number.sum():raise FloatingPointError('Nonfinite state or MuJoCo warning')
+             normals=[0.,0.]
+             for i,contact in enumerate(d.contact):
+-                if not np.any(contact.flex>=0):continue
+-                f=np.zeros(6);mujoco.mj_contactForce(m,d,i,f)
++                if contact.flex[0]<0 and contact.flex[1]<0:continue
++                mujoco.mj_contactForce(m,d,i,contact_force_buffer)
+                 for side in [0,1]:
+-                    if any(int(g) in obs.pads[side*2:side*2+2] for g in contact.geom):normals[side]+=max(0.,float(f[0]))
++                    if pad_force_sides.get(int(contact.geom[0]))==side or pad_force_sides.get(int(contact.geom[1]))==side:
++                        normals[side]+=max(0.,float(contact_force_buffer[0]))
+             max_pen=max(max_pen,max(0.,-float(d.contact.dist.min())) if d.ncon else 0.)
+             state=obs.state(d)
+             if not np.isfinite(obs.s.flexvert_xpos).all():raise FloatingPointError('Nonfinite flex coordinates')
+@@ -318,10 +322,7 @@
+                 if layout.get('push_working_clearance_m'):
+                     p=obs.s.xpos[wrist].copy();R=Rpush
+                     state=move(p+[0,0,layout['push_working_clearance_m']],R,'preapproach_raise',.02)
+-                # Close physically at the preserved home arm pose; align contact height by motion.
+-                transition('close')
+-                for _ in range(round(.07/.01/dt)):
+-                    gap=max(0.,gap-.01*dt);state=advance(q)
++                # Push is prepared closed before t=0, including scene placement.
+                 kinematics=mujoco.MjData(m);kinematics.qpos[:6]=q;mujoco.mj_fwdPosition(m,kinematics)
+                 p=kinematics.xpos[wrist].copy();R=Rpush;pad=obs.pads[0]
+                 target=p+[0,0,top+a['height_ratio']*H-kinematics.geom_xpos[pad,2]]
+--- validation/collection_optimization_20261109T080341Z/source_before/sim_observation.py
++++ minimal_scene/sim_observation.py
+@@ -42,20 +42,28 @@
+         self.j8=m.jnt_qposadr[mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_JOINT,'joint8')]
+         self.joint7=mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_JOINT,'joint7')
+         self.grip=mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_ACTUATOR,'gripper')
++        self.pad_side={g:i//2 for i,g in enumerate(self.pads)}
++        self.geom_names=tuple(mujoco.mj_id2name(m,mujoco.mjtObj.mjOBJ_GEOM,g) or 'unnamed' for g in range(m.ngeom))
++        self.geom_body_names=tuple(mujoco.mj_id2name(m,mujoco.mjtObj.mjOBJ_BODY,int(b)) for b in m.geom_bodyid)
++        self._contact_force=np.zeros(6)
+ 
+-    def state(self,d):
+-        m=self.m;o=current_observation(m,d,self.s);v=o.flexvert_xpos
+-        t=self.table;R=o.geom_xmat[t].reshape(3,3);local=(v-o.geom_xpos[t])@R
+-        node,envelope=table_clearances(v,o.geom_xpos[t],R,m.geom_size[t],m.flex_radius[0])
++    def _contact_state(self,o):
+         counts=[0,0]
+         for c in o.contact:
+             if c.dist>0 or c.exclude:continue
+             for side in [0,1]:
+                 if c.flex[side]>=0:
+                     g=int(c.geom[1-side])
+-                    if g in self.pads:counts[self.pads.index(g)//2]+=1
++                    if g in self.pad_side:counts[self.pad_side[g]]+=1
++        return {'counts':counts}
++
++    def state(self,d):
++        m=self.m;o=current_observation(m,d,self.s);v=o.flexvert_xpos
++        t=self.table;R=o.geom_xmat[t].reshape(3,3);local=(v-o.geom_xpos[t])@R
++        node=local[:,2]-m.geom_size[t,2];envelope=node-m.flex_radius[0]
++        contacts=self._contact_state(o)
+         return {'height_m':float(node.min()),'envelope_height_m':float(envelope.min()),
+-                'center':np.average(v,axis=0,weights=self.mass),'counts':counts,
++                'center':np.average(v,axis=0,weights=self.mass),**contacts,
+                 'outside_vertices':int(np.count_nonzero(np.any(np.abs(local[:,:2])>m.geom_size[t,:2],axis=1))),
+                 'warning_total':int(d.warning.number.sum())}
+ 
+@@ -68,14 +76,15 @@
+         contacts=[];forces=np.zeros(3);finger_force=np.zeros(3);normal_z=0.;capacity=0.;normal=[0.,0.];weighted_speed=0.;normal_sum=0.;saturated=0.
+         if applied_valid:
+             for ci,c in enumerate(d.contact):
+-                sides=np.flatnonzero(c.flex>=0)
+-                if not len(sides):continue
+-                side=int(sides[0]);g=int(c.geom[1-side]);name=(mujoco.mj_id2name(m,mujoco.mjtObj.mjOBJ_GEOM,g) or 'unnamed') if g>=0 else 'flex'
+-                f=np.zeros(6);mujoco.mj_contactForce(m,d,ci,f);world=force_on_side(c,f[:3],side);n=force_on_side(c,np.array([f[0],0.,0.]),side);forces+=world
++                if c.flex[0]>=0:side=0
++                elif c.flex[1]>=0:side=1
++                else:continue
++                g=int(c.geom[1-side]);name=self.geom_names[g] if g>=0 else 'flex'
++                f=self._contact_force;f.fill(0.);mujoco.mj_contactForce(m,d,ci,f);world=force_on_side(c,f[:3],side);n=force_on_side(c,np.array([f[0],0.,0.]),side);forces+=world
+                 vt=d.efc_vel[c.efc_address+1:c.efc_address+3] if c.efc_address>=0 and c.dim==3 else np.zeros(2)
+                 speed=float(np.linalg.norm(vt));util=float(np.linalg.norm(f[1:3])/(f[0]*c.friction[0])) if f[0]>1e-12 else 0.
+-                if g in self.pads:
+-                    normal[self.pads.index(g)//2]+=float(f[0]);finger_force+=world;normal_z+=n[2]
++                if g in self.pad_side:
++                    normal[self.pad_side[g]]+=float(f[0]);finger_force+=world;normal_z+=n[2]
+                     nz=float(n[2]/f[0]) if f[0]>1e-12 else 0.
+                     capacity+=f[0]*(nz+c.friction[0]*np.sqrt(max(0.,1-nz*nz)))
+                     weighted_speed+=f[0]*speed;normal_sum+=f[0];saturated+=f[0]*(util>=.99)
+--- /dev/null
++++ minimal_scene/test_compute_reuse.py
+@@ -0,0 +1,72 @@
++"""CPU reuse contracts against frozen source and stored states; no stepping."""
++import importlib.util
++import sys
++from pathlib import Path
++import unittest
++from unittest.mock import patch
++import mujoco
++import numpy as np
++import grasp_insertion_geometry as geometry
++from push_observation import PushObserver
++
++ROOT=Path(__file__).resolve().parents[1]
++FROZEN=ROOT/'validation/collection_optimization_20261109T080341Z/source_before'
++EPISODE=ROOT/'validation/action_depth_7cases_20261109T054038Z/P04'
++
++
++def frozen(name):
++    spec=importlib.util.spec_from_file_location('frozen_'+name,FROZEN/(name+'.py'))
++    module=importlib.util.module_from_spec(spec);sys.modules[spec.name]=module
++    if name=='push_observation':
++        frozen('sim_observation')
++        source=(FROZEN/(name+'.py')).read_text().replace('from sim_observation import','from frozen_sim_observation import')
++        exec(compile(source,str(FROZEN/(name+'.py')),'exec'),module.__dict__)
++    else:spec.loader.exec_module(module)
++    return module
++
++
++class ComputeReuseTests(unittest.TestCase):
++    @classmethod
++    def setUpClass(cls):
++        cls.model=mujoco.MjModel.from_xml_path(str(EPISODE/'scene.xml'))
++        with np.load(EPISODE/'trajectory.npz') as a:
++            cls.frames={k:a[k] for k in ['qpos','qvel','ctrl','time_s','wrist_pos','wrist_R','phase']}
++
++    def test_repeated_ik_reuses_scratch_and_returns_independent_answers(self):
++        m=self.model;frames=self.frames;i=np.flatnonzero(frames['phase']=='push')[0]
++        args=(m,frames['qpos'][i,:6],frames['wrist_pos'][i],frames['wrist_R'][i])
++        expected=frozen('grasp_insertion_geometry').solve_pose(*args)
++        # First solve for this model may allocate; subsequent solves must not.
++        answer=geometry.solve_pose(*args)
++        with patch.object(geometry.mujoco,'MjData',side_effect=AssertionError('duplicate IK allocation')):
++            other=geometry.solve_pose(*args)
++        np.testing.assert_array_equal(answer,expected)
++        np.testing.assert_array_equal(other,expected)
++        answer[:]=99
++        np.testing.assert_array_equal(other,expected)
++
++    def test_observation_matches_frozen_rows_and_arrays_without_name_lookups(self):
++        m=self.model;d=mujoco.MjData(m)
++        # Both modules consume a shared reference initial shape.
++        d.qpos[:]=self.frames['qpos'][0];mujoco.mj_forward(m,d)
++        observer=PushObserver(m,d);old=frozen('push_observation').PushObserver(m,d)
++        for i in [0,int(len(self.frames['time_s'])/2),len(self.frames['time_s'])-1]:
++            d.qpos[:]=self.frames['qpos'][i];d.qvel[:]=self.frames['qvel'][i];d.ctrl[:]=self.frames['ctrl'][i];d.time=float(self.frames['time_s'][i]);mujoco.mj_forward(m,d)
++            expected=old.state(d);row,arrays,contacts=old.detailed(d,expected,'stored')
++            with patch.object(mujoco,'mj_id2name',side_effect=AssertionError('repeated fixed name lookup')):
++                actual=observer.state(d);newrow,newarrays,newcontacts=observer.detailed(d,actual,'stored')
++            for key,value in expected.items():np.testing.assert_array_equal(actual[key],value,err_msg=key)
++            self.assertEqual(row,newrow)
++            self.assertEqual(contacts,newcontacts)
++            for key,value in arrays.items():np.testing.assert_array_equal(newarrays[key],value,err_msg=key)
++
++    def test_different_models_never_share_scratch(self):
++        other=mujoco.MjModel.from_xml_path(str(EPISODE/'scene.xml'))
++        d=mujoco.MjData(other);mujoco.mj_fwdPosition(other,d);bid=mujoco.mj_name2id(other,mujoco.mjtObj.mjOBJ_BODY,'link6')
++        q=geometry.solve_pose(other,d.qpos[:6],d.xpos[bid].copy(),d.xmat[bid].reshape(3,3).copy())
++        expected=frozen('grasp_insertion_geometry').solve_pose(other,d.qpos[:6],d.xpos[bid].copy(),d.xmat[bid].reshape(3,3).copy())
++        np.testing.assert_array_equal(q,expected)
++        # Return to the original model to exercise cache replacement safely.
++        self.test_repeated_ik_reuses_scratch_and_returns_independent_answers()
++
++if __name__=='__main__':unittest.main()
+--- /dev/null
++++ minimal_scene/test_episode_storage.py
+@@ -0,0 +1,52 @@
++"""Lossless contact storage contracts; no physics execution."""
++import gzip
++import json
++from pathlib import Path
++import tempfile
++import unittest
++import numpy as np
++import episode_log
++
++
++class EpisodeStorageTests(unittest.TestCase):
++    def test_compressed_contacts_preserve_all_fields_and_float_values(self):
++        contacts=[dict(time_force_s=.1,local_force_N=[1.2345678901234567,-1e-250,1e250],
++                       vertices=[1,2],note='압력',nested={'flag':True,'missing':None})]
++        with tempfile.TemporaryDirectory() as tmp:
++            out=Path(tmp)/'episode';log=episode_log.EpisodeLog(out)
++            qpos=np.array([1.,2.]);log.frame({'time_s':.1},{'qpos':qpos},contacts)
++            qpos[:]=999
++            log.close({'status':'completed','wall_seconds':1.})
++            self.assertTrue((out/'contacts.jsonl.gz').exists())
++            self.assertFalse((out/'contacts.jsonl').exists())
++            with gzip.open(out/'contacts.jsonl.gz','rt',encoding='utf-8') as stream:
++                self.assertEqual([json.loads(line) for line in stream],contacts)
++            with np.load(out/'trajectory.npz',allow_pickle=False) as data:
++                np.testing.assert_array_equal(data['qpos'],[[1.,2.]])
++            summary=json.loads((out/'summary.json').read_text())
++            self.assertEqual(summary['wall_seconds'],1.)
++            self.assertGreaterEqual(summary['storage']['record_write_wall_seconds'],0.)
++            self.assertGreaterEqual(summary['storage']['close_wall_seconds'],0.)
++
++    def test_contact_reader_accepts_old_plain_and_new_gzip(self):
++        record={'force':1.2345678901234567}
++        with tempfile.TemporaryDirectory() as tmp:
++            old=Path(tmp)/'old';old.mkdir();(old/'contacts.jsonl').write_text(json.dumps(record)+'\n')
++            with episode_log.open_contacts(old) as stream:self.assertEqual(json.loads(stream.readline()),record)
++            new=Path(tmp)/'new';log=episode_log.EpisodeLog(new)
++            log.frame({'time_s':0.},{'qpos':np.zeros(2)},[record]);log.close({'status':'completed'})
++            with episode_log.open_contacts(new) as stream:self.assertEqual(json.loads(stream.readline()),record)
++            with episode_log.open_contacts(new/'contacts.jsonl.gz') as stream:self.assertEqual(json.loads(stream.readline()),record)
++
++    def test_gzip_stream_is_deterministic_and_existing_episode_is_never_reused(self):
++        with tempfile.TemporaryDirectory() as tmp:
++            streams=[]
++            for name in ['one','two']:
++                out=Path(tmp)/name;log=episode_log.EpisodeLog(out)
++                log.frame({'time_s':0.},{'qpos':np.zeros(2)},[{'force':.12345678901234567}])
++                log.close({'status':'completed'});streams.append((out/'contacts.jsonl.gz').read_bytes())
++                with self.assertRaises(FileExistsError):episode_log.EpisodeLog(out)
++            self.assertEqual(streams[0],streams[1])
++
++
++if __name__=='__main__':unittest.main()
+--- /dev/null
++++ minimal_scene/test_parallel_collection.py
+@@ -0,0 +1,175 @@
++"""Coordinator/design tests; no native physics or calibration episodes."""
++import json
++import tempfile
++import time
++import unittest
++from pathlib import Path
++from unittest.mock import patch
++import numpy as np
++
++import collect_parallel as p
++
++
++def fake_worker(collection, row):
++    time.sleep(.02)
++    return dict(status='completed', J=0., numerically_valid=True,
++                evaluation_complete=True, score_valid=True, input_verified=True,
++                worker_pid=__import__('os').getpid())
++
++
++def raising_worker(collection, row):
++    raise RuntimeError('intentional worker fault')
++
++
++class ParallelTests(unittest.TestCase):
++    def make_collection(self, path, count=6):
++        path=Path(path)
++        (path/'rows').mkdir();(path/'worker_results').mkdir()
++        rows=[dict(task='lift',sample_id=f'lift_{i:04d}',row_index=i,
++                   columns=['mass_kg','keff_N_mm','mu_table','grip_force_N','height_ratio','acceleration_m_s2'],
++                   values=[.08,.5,.5,1.,.6,.1]) for i in range(count)]
++        (path/'collection_manifest.json').write_text(json.dumps(dict(source_fingerprints=p.fingerprints())))
++        return rows
++
++    def test_parallel_ledger_has_no_duplicate_ids_and_resume_is_idle(self):
++        with tempfile.TemporaryDirectory() as tmp:
++            rows=self.make_collection(tmp)
++            report=p.run_coordinator(tmp, rows, workers=2, worker_fn=fake_worker,
++                                     estimated_episode_bytes=1)
++            self.assertEqual(report['counts']['finished'],6)
++            self.assertEqual(report['counts']['valid'],6)
++            self.assertEqual(len(list((Path(tmp)/'rows').glob('*.json'))),6)
++            again=p.run_coordinator(tmp, rows, workers=2, worker_fn=fake_worker,
++                                    estimated_episode_bytes=1)
++            self.assertEqual(again['submitted_this_run'],0)
++
++    def test_partial_running_row_is_preserved_and_never_reexecuted(self):
++        with tempfile.TemporaryDirectory() as tmp:
++            rows=self.make_collection(tmp,1);path=Path(tmp)
++            record=dict(sample=rows[0],state='running',valid_score_row=False)
++            (path/'rows/lift_0000.json').write_text(json.dumps(record))
++            report=p.run_coordinator(tmp, rows, workers=1, worker_fn=fake_worker,
++                                     estimated_episode_bytes=1)
++            self.assertEqual(report['counts']['interrupted'],1)
++            self.assertEqual(report['submitted_this_run'],0)
++            self.assertFalse(report['sobol_ready'])
++
++    def test_failed_score_is_missing_not_zero(self):
++        result,valid=p.normalize_result(dict(status='physical_stop',J=None))
++        self.assertFalse(valid);self.assertIsNone(result['J'])
++        result,valid=p.normalize_result(dict(status='completed_physical_failure',J=0.,
++             numerically_valid=True,evaluation_complete=True,score_valid=True,input_verified=True))
++        self.assertTrue(valid);self.assertEqual(result['J'],0.)
++
++    def test_cache_lock_serializes_identical_property_calibration(self):
++        import concurrent.futures
++        with tempfile.TemporaryDirectory() as tmp:
++            count=[]
++            def write_cal(object_name, stiffness, output, mass_kg):
++                count.append(1);Path(output).mkdir();time.sleep(.03)
++                (Path(output)/'calibration.json').write_text(json.dumps(dict(status='virtual_calibrated')))
++            with patch('collect_parallel.calibration_call',side_effect=write_cal):
++                with concurrent.futures.ThreadPoolExecutor(2) as pool:
++                    futures=[pool.submit(p.ensure_calibration,Path(tmp),'key',dict(object='squishy',mass_kg=.08,keff_N_mm=.5)) for _ in range(2)]
++                    for f in futures:f.result()
++            self.assertEqual(len(count),1)
++
++    def test_interrupted_cache_is_not_overwritten(self):
++        with tempfile.TemporaryDirectory() as tmp:
++            path=Path(tmp);(path/'calibrations/key').mkdir(parents=True)
++            with patch('collect_parallel.calibration_call') as called:
++                result=p.ensure_calibration(path,'key',dict(object='squishy',mass_kg=.08,keff_N_mm=.5))
++            self.assertEqual(result['status'],'interrupted_calibration');called.assert_not_called()
++
++    def test_unexpected_calibration_error_propagates_despite_saved_report(self):
++        with tempfile.TemporaryDirectory() as tmp:
++            def fail_cal(object_name, stiffness, output, mass_kg):
++                Path(output).mkdir()
++                (Path(output)/'calibration.json').write_text(json.dumps(dict(status='calibration_failed',error_kind='unexpected_error')))
++                raise RuntimeError('programming failure')
++            with patch('collect_parallel.calibration_call',side_effect=fail_cal):
++                with self.assertRaisesRegex(RuntimeError,'programming failure'):
++                    p.ensure_calibration(Path(tmp),'key',dict(object='squishy',mass_kg=.08,keff_N_mm=.5))
++
++    def test_corrupt_finished_validity_is_rejected_on_resume(self):
++        with tempfile.TemporaryDirectory() as tmp:
++            rows=self.make_collection(tmp,1);path=Path(tmp)
++            record=dict(sample=rows[0],state='finished',valid_score_row=True,
++                        result=dict(status='completed',J=2.,numerically_valid=True,
++                                    evaluation_complete=True,score_valid=True,input_verified=True))
++            (path/'rows/lift_0000.json').write_text(json.dumps(record))
++            with self.assertRaisesRegex(RuntimeError,'Corrupt finished'):
++                p.run_coordinator(path,rows,workers=1,worker_fn=fake_worker,estimated_episode_bytes=1)
++
++    def test_limit_leaves_pending_and_marks_started(self):
++        with tempfile.TemporaryDirectory() as tmp:
++            rows=self.make_collection(tmp,3);path=Path(tmp)
++            result=p.run_coordinator(path,rows,workers=1,limit=1,worker_fn=fake_worker,estimated_episode_bytes=1)
++            self.assertEqual(result['phase'],'limited')
++            self.assertEqual(result['counts']['pending'],2)
++            self.assertTrue(json.loads((path/'collection_manifest.json').read_text())['collection_started'])
++
++    def test_coordinator_lock_blocks_another_coordinator(self):
++        import fcntl
++        with tempfile.TemporaryDirectory() as tmp:
++            rows=self.make_collection(tmp,1);path=Path(tmp)
++            with (path/'collector.lock').open('a') as lock:
++                fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
++                with self.assertRaises(BlockingIOError):
++                    p.run_coordinator(path,rows,workers=1,worker_fn=fake_worker,estimated_episode_bytes=1)
++
++    def test_orphan_worker_lease_blocks_resume(self):
++        import fcntl
++        with tempfile.TemporaryDirectory() as tmp:
++            rows=self.make_collection(tmp,1);path=Path(tmp)
++            with (path/'workers.lock').open('a') as lease:
++                fcntl.flock(lease,fcntl.LOCK_SH)
++                with self.assertRaisesRegex(RuntimeError,'Previous workers still active'):
++                    p.run_coordinator(path,rows,workers=1,worker_fn=fake_worker,estimated_episode_bytes=1)
++
++    def test_durable_receipt_recovers_without_duplicate_execution(self):
++        with tempfile.TemporaryDirectory() as tmp:
++            rows=self.make_collection(tmp,1);path=Path(tmp)
++            record=dict(sample=rows[0],state='running',valid_score_row=False)
++            (path/'rows/lift_0000.json').write_text(json.dumps(record))
++            raw=dict(status='completed',J=0.,numerically_valid=True,evaluation_complete=True,score_valid=True,input_verified=True)
++            (path/'worker_results/lift_0000.json').write_text(json.dumps(dict(sample=rows[0],result=raw,source_fingerprints=p.fingerprints())))
++            result=p.run_coordinator(path,rows,workers=1,worker_fn=fake_worker,estimated_episode_bytes=1)
++            self.assertEqual(result['submitted_this_run'],0)
++            self.assertEqual(result['counts']['valid'],1)
++            self.assertTrue(json.loads((path/'rows/lift_0000.json').read_text())['recovered_from_receipt'])
++
++    def test_worker_exception_stays_interrupted_and_pending_rows_resume(self):
++        with tempfile.TemporaryDirectory() as tmp:
++            rows=self.make_collection(tmp,2);path=Path(tmp)
++            first=p.run_coordinator(path,rows,workers=1,worker_fn=raising_worker,estimated_episode_bytes=1)
++            self.assertEqual(first['phase'],'halted_system_error')
++            self.assertEqual(first['counts']['interrupted'],1)
++            self.assertEqual(first['counts']['pending'],1)
++            file=path/'rows/lift_0000.json'
++            failed=json.loads(file.read_text())
++            self.assertEqual(failed['state'],'interrupted')
++            self.assertIn('intentional worker fault',failed['result']['error'])
++            original_traceback=failed['result']['traceback']
++            resumed=p.run_coordinator(path,rows,workers=1,worker_fn=fake_worker,estimated_episode_bytes=1)
++            self.assertEqual(resumed['submitted_this_run'],1)
++            self.assertEqual(resumed['counts']['interrupted'],1)
++            self.assertEqual(resumed['counts']['valid'],1)
++            preserved=json.loads(file.read_text())
++            self.assertIn('intentional worker fault',preserved['result']['error'])
++            self.assertEqual(preserved['result']['traceback'],original_traceback)
++
++    def test_remap_preserves_ids_and_normalized_saltelli_structure(self):
++        source=Path(__file__).resolve().parents[1]/'data_collection/saltelli_20261103T205659/design'
++        with tempfile.TemporaryDirectory() as tmp:
++            rows=p.remap_design(source,Path(tmp)/'design')
++            original=[json.loads(line) for line in (source/'samples.jsonl').read_text().splitlines()]
++            self.assertEqual(len(rows),3072)
++            for old,new in zip(original,rows):
++                self.assertEqual(old['sample_id'],new['sample_id'])
++                self.assertEqual(old['normalized'],new['normalized'])
++                np.testing.assert_array_equal(old['values'][:3],new['values'][:3])
++            from collect_preliminary import validate_design
++            self.assertEqual(len(validate_design(Path(tmp)/'design')),3072)
++
++if __name__=='__main__':unittest.main()
+--- /dev/null
++++ minimal_scene/test_push_closed_initial.py
+@@ -0,0 +1,44 @@
++"""Push-only closed initialization with compiled geometry; no physics steps."""
++import copy,json,tempfile,unittest
++from pathlib import Path
++import numpy as np
++import mujoco
++from research_tasks import scene_settings
++from research_spec import object_profile
++from build_piper_scene import ROOT,DEFAULT_ROBOT,build_scene
++from initial_layout import apply_home_contact_layout
++
++class ClosedPushTests(unittest.TestCase):
++    def test_only_push_starts_closed_and_placement_uses_closed_fingers(self):
++        profile=object_profile('squishy');props=dict(mass_kg=.01,keff_N_mm=1.,mu_table=.1)
++        cal=dict(status='virtual_calibrated',profile={**profile,'mass_kg':.01},target_keff_N_mm=1.,keff_N_mm=1.,young_pa=25000.)
++        base=json.loads((ROOT/'config/research_b3_b5.json').read_text())
++        for task,opening in [('push',0.),('lift',.035),('insertion',.035)]:
++            with self.subTest(task=task),tempfile.TemporaryDirectory() as tmp:
++                settings=scene_settings(profile,cal,props,.0005,task=task)
++                settings['initial_arm_qpos']=[0.]*6;fixture=copy.deepcopy(base['fixture'])
++                layout=apply_home_contact_layout(settings,fixture,[.045]*3,.005,DEFAULT_ROBOT,task,.55,.04,.08 if task=='insertion' else .04)
++                self.assertEqual(settings['piper_scene_development_only']['initial_gripper_joint7_m'],opening)
++                np.testing.assert_array_equal(layout['initial_finger_qpos'],[opening,-opening])
++                cfg=Path(tmp)/'scene.json';cfg.write_text(json.dumps(settings));scene=build_scene(DEFAULT_ROBOT,cfg,Path(tmp)/'scene.xml')
++                m=mujoco.MjModel.from_xml_path(str(scene));d=mujoco.MjData(m)
++                mujoco.mj_resetDataKeyframe(m,d,mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_KEY,'research_initial'));mujoco.mj_forward(m,d)
++                np.testing.assert_array_equal(d.qpos[:8],[0,0,0,0,0,0,opening,-opening])
++                np.testing.assert_array_equal(d.ctrl,[0,0,0,0,0,0,opening])
++                np.testing.assert_array_equal(d.qvel,np.zeros(m.nv))
++                self.assertTrue(all(c.dist>=-1e-9 for c in d.contact),[(c.geom.tolist(),c.dist) for c in d.contact if c.dist<0])
++
++if __name__=='__main__':unittest.main()
++
++class ClosedPadRoundoffTests(unittest.TestCase):
++    def test_closed_pad_touch_roundoff_is_not_a_physical_overlap(self):
++        from grasp_insertion_geometry import closed_pad_roundoff_contact
++        from types import SimpleNamespace
++        m=SimpleNamespace(geom_size=np.ones((2,3))*.01)
++        c=SimpleNamespace(geom=np.array([0,1]),dist=-6e-19,pos=np.array([.17,0,.21]))
++        self.assertTrue(closed_pad_roundoff_contact(m,c,0.,{0:7,1:8}))
++        c.dist=-1e-8
++        self.assertFalse(closed_pad_roundoff_contact(m,c,0.,{0:7,1:8}))
++        c.dist=-6e-19
++        self.assertFalse(closed_pad_roundoff_contact(m,c,.01,{0:7,1:8}))
++        self.assertFalse(closed_pad_roundoff_contact(m,c,0.,{0:7,1:7}))
+--- validation/collection_optimization_20261109T080341Z/source_before/test_research_spec.py
++++ minimal_scene/test_research_spec.py
+@@ -99,7 +99,7 @@
+     def test_three_research_actions_and_new_ranges(self):
+         r.validate_action('push',{'speed_m_s':.05,'height_ratio':.8,'lateral_offset_ratio':-.15})
+         with self.assertRaises(ValueError):
+-            r.validate_action('push',{'speed_m_s':.02,'height_ratio':.9,'lateral_offset_ratio':0})
++            r.validate_action('push',{'speed_m_s':.02,'height_ratio':.901,'lateral_offset_ratio':0})
+         with self.assertRaises(ValueError):
+             r.validate_action('insertion',{'grip_force_N':1.,'height_ratio':.95,'tilt_deg':0})
+ 
+--- validation/collection_optimization_20261109T080341Z/source_before/test_saltelli_collection.py
++++ minimal_scene/test_saltelli_collection.py
+@@ -7,6 +7,8 @@
+ class SamplingTests(unittest.TestCase):
+     def test_latest_approved_bounds(self):
+         np.testing.assert_array_equal(spec.PROPERTY_BOUNDS,[[.01,.2],[.4,1.],[.1,1.]])
++        for task in ['lift','push','insertion']:
++            self.assertEqual(spec.ACTION_BOUNDS[task]['height_ratio'],(.5,.9))
+         for height in [.5,.9]:spec.validate_action('insertion',dict(grip_force_N=1.,height_ratio=height,tilt_deg=0.))
+         for height in [.499,.901]:
+             with self.assertRaises(ValueError):spec.validate_action('insertion',dict(grip_force_N=1.,height_ratio=height,tilt_deg=0.))
+@@ -16,8 +18,8 @@
+         a=np.array([[.1,.2,.3,.4,.5,.6]]);b=np.array([[.7,.8,.9,.1,.2,.3]])
+         rows=assemble_rows('lift',a,b,17)
+         self.assertEqual([r['matrix'] for r in rows],['A']+['AB']*6+['B'])
+-        np.testing.assert_allclose(rows[0]['values'],[.029,.52,.37,.98,.5,.14])
+-        np.testing.assert_allclose(rows[-1]['values'],[.143,.88,.91,.47,.38,.095])
++        np.testing.assert_allclose(rows[0]['values'],[.029,.52,.37,.98,.7,.14])
++        np.testing.assert_allclose(rows[-1]['values'],[.143,.88,.91,.47,.58,.095])
+         for j in range(6):
+             x=rows[j+1];expected=np.array(rows[0]['values']);expected[j]=rows[-1]['values'][j]
+             np.testing.assert_array_equal(x['values'],expected)

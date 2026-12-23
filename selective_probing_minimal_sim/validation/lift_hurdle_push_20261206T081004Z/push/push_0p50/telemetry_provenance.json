@@ -1,0 +1,20 @@
+{
+  "attempt": "../push_0p50.attempt.json",
+  "step_telemetry": "../push_0p50_steps.csv.gz",
+  "step_telemetry_sha256": "511a7beeabfda7504c79667cbcd2c58e1343f947627196e8f63323c81328e497",
+  "format": {
+    "EE_reference": "world Cartesian position of the link6 body-frame origin, identical for target and actual",
+    "link6_velocity": "mj_jacBody at post-step qpos times post-step qvel in world frame",
+    "pad_mid_reference": "midpoint of collision geometry centers link7_collision_0 and link8_collision_0; actual only",
+    "pad_mid_velocity": "mean of world geom Jacobian velocity at each measured distal pad center",
+    "object_center": "mass-weighted flex vertex position and world velocity, using three slide DOFs per vertex",
+    "joint_actuator_torque": "MuJoCo qfrc_actuator on arm hinge DOFs, N\u00b7m. Applied at t\u2212dt and sampled immediately after mj_step at t",
+    "control": "MuJoCo ctrl references, rad for six arm hinges and m for gripper. command_speed_m_s is the case setting. push_command_active marks the phase where that setting is used",
+    "stop": "terminal status and reason on last integrated row. Native events and summary record stop type and phase",
+    "velocity_summary_window": "full 0.5 ms samples assigned to forward push command phase, including final integration step",
+    "release_summary_window": "samples assigned to release or post_release; separately report first 25 ms after the push command ends",
+    "baseline": "mass-weighted object center after 0.5 s common settle, used by the unchanged score"
+  },
+  "control_policy_sha256": "c88eca389c423cacccb0d9cb11f46e637abd0520879c0a6d8e8e87bfde85c487",
+  "action_domain_sha256": "cd77260bf1c8b9df5bf65bce9b4b54823545b938fcc77443b4477762d3da1b6e"
+}

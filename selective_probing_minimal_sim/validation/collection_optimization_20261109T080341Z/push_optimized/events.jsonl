@@ -1,0 +1,3 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "settle", "time_s": 0.0}
+{"type": "physical_stop", "reason": "geometry_blocked_preapproach_raise", "phase": "settle", "time_s": 0.5000000000000003}

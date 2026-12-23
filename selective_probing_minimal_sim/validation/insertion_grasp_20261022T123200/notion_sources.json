@@ -1,0 +1,16 @@
+[
+  {
+    "id": "3de54761e06f8029ad8fe2264409b8b3",
+    "title": "Task-aware Selective Probing for Deformable Object Manipulation",
+    "url": "https://app.notion.com/p/3de54761e06f8029ad8fe2264409b8b3?pvs=204",
+    "page_last_edited_at": "2026-09-17T15:17:00.609Z",
+    "excerpt": "Historical September17 Grasp/Push/Drag, four-property version. Latest user instruction/local research decisions take precedence."
+  },
+  {
+    "id": "3f254761e06f8007b40ded4a74dceafe",
+    "title": "Task-aware Selective Probing_changes",
+    "url": "https://app.notion.com/p/3f254761e06f8007b40ded4a74dceafe?pvs=204",
+    "page_last_edited_at": "2026-10-08T08:45:55.619Z",
+    "excerpt": "d>\n현재 행동변수 후보\n</td>\n<td>\n예상 주요 물성\n</td>\n</tr>\n<tr>\n<td>\n<b>Lift</b>\n</td>\n<td>\ngripper compression · grasp height · lift acceleration\n</td>\n<td>\nm · k\\_eff\n</td>\n</tr>\n<tr>\n<td>\n<b>Push</b>\n</td>\n<td>\npush velocity · contact height · lateral contact offset\n</td>\n<td>\nμ\\_table,eff · m ·  k\\_eff\n</td>\n</tr>\n<tr>\n<td>\n<b><span discussion-urls=\"discussion://3f254761-e06f-8007-b40d-ed4a74dceafe/a66e1298-450d-4802-93f7-03f9c9dba19d/3f354761-e06f-8016-a111-001c69989189\">Insertion</span></b>\n</td>\n<td>\npre-compression · grasp height · insertion tilt angle\n</td>\n<td>\nk\\_eff  · m \n</td>\n</tr>\n</table>\n\n- grasp 자체는 생각보다 문제없이 수행하는 모습을 사전실험에서 보임 → grasp 까지 포함한 lift로 수정\n- push의 행동변수인 거리 항목 제거\n- drag, push 모두 μ\\_table,eff에 큰 영향 받을 것으로 예측 가능, drag → <b>Insertion </b>\n</toggle>\n\n---\n\n<toggle heading=\"h1\">\n3\\. Sensor\n\nconclusion: PiPER 내부 effort 값으로 질량 추정이 가능한가? → 이전 일부 실험에서 절대적 value가 아닌, 상대적인 비교만 수행하는 것에 그침 (200g 이하 물체에 대한 manipulation이기에 estimation error 고려하여 비교만 수행한 것으로 해석)\n\n사전 실험 통해서 상대적으로 무거운 물체 (ex: 400\\~600g의 물체)에 대해서는 10% 이하의 오차율을 보일 것으로 기대\n\n<p />\n\n[https://arxiv.org/pdf/2608.21031](https://arxiv.org/pdf/2608.21031): 이와 관련한 실험 진행 중 찾은 5.Oct.2026 논문 \\[PhysCaP : Grounding Code-as-Policy Agent"
+  }
+]

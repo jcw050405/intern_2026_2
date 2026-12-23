@@ -1,0 +1,10 @@
+{
+  "action": "started",
+  "pid": 592362,
+  "start_ticks": 123123879,
+  "stable_pid": true,
+  "collection": "/home/rllab/selective_probing_minimal_sim/data_collection/saltelli_main_20261109T151700Z",
+  "state": "starting",
+  "log": "/home/rllab/selective_probing_minimal_sim/data_collection/saltelli_main_20261109T151700Z/collector.log",
+  "launched_at_unix": 1794237441.9533622
+}

@@ -1,0 +1,15 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "settle", "time_s": 0.0}
+{"type": "phase_enter", "phase": "close", "time_s": 0.5000000000000003}
+{"type": "phase_enter", "phase": "contact_height_align", "time_s": 7.499999999998563}
+{"type": "phase_enter", "phase": "lateral_align", "time_s": 7.9084999999983365}
+{"type": "phase_enter", "phase": "approach", "time_s": 8.133499999998449}
+{"type": "first_contact", "time_s": 8.481499999998874}
+{"type": "phase_enter", "phase": "push", "time_s": 8.481499999998874}
+{"type": "phase_enter", "phase": "release", "time_s": 8.513999999998914}
+{"type": "phase_enter", "phase": "post_release", "time_s": 8.520499999998922}
+{"type": "recontact_before_evaluation", "time_s": 8.520999999998923}
+{"type": "phase_enter", "phase": "release", "time_s": 8.520999999998923}
+{"type": "phase_enter", "phase": "post_release", "time_s": 8.604499999999025}
+{"type": "actual_release", "time_s": 8.604499999999025, "confirmed_at_s": 8.904499999999391}
+{"type": "phase_enter", "phase": "done", "time_s": 8.904499999999391}

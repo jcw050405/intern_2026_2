@@ -1,0 +1,16 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "settle", "time_s": 0.0}
+{"type": "phase_enter", "phase": "preapproach_raise", "time_s": 0.49999999999997263}
+{"type": "motion_settle", "phase": "preapproach_raise", "time_s": 5.185000000000591, "velocity_max_rad_s": 0.017982284763152355, "settled": true}
+{"type": "phase_enter", "phase": "approach", "time_s": 5.185000000000591}
+{"type": "phase_enter", "phase": "close", "time_s": 10.261999999998759}
+{"type": "phase_enter", "phase": "grasp_settle", "time_s": 12.686749999993108}
+{"type": "phase_enter", "phase": "lift", "time_s": 14.83974999998809}
+{"type": "motion_settle", "phase": "lift", "time_s": 18.659999999998085, "velocity_max_rad_s": 0.01797710214290335, "settled": true}
+{"type": "phase_enter", "phase": "transport", "time_s": 18.659999999998085}
+{"type": "motion_settle", "phase": "transport", "time_s": 21.633750000012284, "velocity_max_rad_s": 0.01775281463680152, "settled": true}
+{"type": "phase_enter", "phase": "tilt", "time_s": 21.633750000012284}
+{"type": "motion_settle", "phase": "tilt", "time_s": 23.605250000021698, "velocity_max_rad_s": 0.017744388258707156, "settled": true}
+{"type": "phase_enter", "phase": "align", "time_s": 23.605250000021698}
+{"type": "motion_settle", "phase": "align", "time_s": 24.99400000002833, "velocity_max_rad_s": 0.017750113444438345, "settled": true}
+{"type": "execution_error", "phase": "align", "error": "IKError('IK target not reached: [0.1502610231857388, 0.00042404994780773867, 0.32341852912834623] residuals(position_m,rotation_rad)=[[0.00010362452122880673, 4.3169131963583e-05], [0.00010774483164374016, 2.5968692715751157e-05], [0.00043258614322951976, 0.008105349239680476], [0.0009345665774109597, 0.010257215370490323], [0.0001077448472633894, 2.596862802585062e-05], [8.538495698969578e-05, 0.00012161833185481996]]')", "time_s": 24.99400000002833}

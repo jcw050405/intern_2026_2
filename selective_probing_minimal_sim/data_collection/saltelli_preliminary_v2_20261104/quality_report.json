@@ -1,0 +1,787 @@
+{
+  "stage": "incomplete",
+  "tasks": {
+    "lift": {
+      "planned": 1024,
+      "finished": 8,
+      "valid": 2,
+      "valid_fraction": 0.001953125,
+      "zero_J": 1,
+      "ik_errors": 6,
+      "numerical_invalid": 0,
+      "other_errors": 0,
+      "other_execution_errors": 0,
+      "calibration_failures": 0,
+      "direct_sobol_ready": false,
+      "score_mean": 0.5,
+      "score_std_population": 0.5,
+      "score_min": 0.0,
+      "score_max": 1.0,
+      "zero_fraction_among_valid": 0.5,
+      "histogram_0_to_1_10_bins": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "input_bin_error_distribution": {
+        "mass_kg": [
+          {
+            "lower": 0.01,
+            "upper": 0.0575,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.0575,
+            "upper": 0.105,
+            "finished": 6,
+            "valid": 1,
+            "ik_errors": 5,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.105,
+            "upper": 0.15250000000000002,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.15250000000000002,
+            "upper": 0.2,
+            "finished": 2,
+            "valid": 1,
+            "ik_errors": 1,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          }
+        ],
+        "keff_N_mm": [
+          {
+            "lower": 0.4,
+            "upper": 0.55,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.55,
+            "upper": 0.7,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.7,
+            "upper": 0.85,
+            "finished": 8,
+            "valid": 2,
+            "ik_errors": 6,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.85,
+            "upper": 1.0,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          }
+        ],
+        "mu_table": [
+          {
+            "lower": 0.1,
+            "upper": 0.325,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.325,
+            "upper": 0.55,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.55,
+            "upper": 0.775,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.775,
+            "upper": 1.0,
+            "finished": 8,
+            "valid": 2,
+            "ik_errors": 6,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          }
+        ],
+        "grip_force_N": [
+          {
+            "lower": 0.3,
+            "upper": 0.725,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.725,
+            "upper": 1.15,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 1.15,
+            "upper": 1.575,
+            "finished": 2,
+            "valid": 1,
+            "ik_errors": 1,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 1.575,
+            "upper": 2.0,
+            "finished": 6,
+            "valid": 1,
+            "ik_errors": 5,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          }
+        ],
+        "height_ratio": [
+          {
+            "lower": 0.3,
+            "upper": 0.39999999999999997,
+            "finished": 6,
+            "valid": 0,
+            "ik_errors": 6,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.39999999999999997,
+            "upper": 0.5,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.6,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.7,
+            "finished": 2,
+            "valid": 2,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          }
+        ],
+        "acceleration_m_s2": [
+          {
+            "lower": 0.05,
+            "upper": 0.08750000000000001,
+            "finished": 6,
+            "valid": 1,
+            "ik_errors": 5,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.08750000000000001,
+            "upper": 0.125,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.125,
+            "upper": 0.16250000000000003,
+            "finished": 2,
+            "valid": 1,
+            "ik_errors": 1,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.16250000000000003,
+            "upper": 0.2,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          }
+        ]
+      }
+    },
+    "push": {
+      "planned": 1024,
+      "finished": 0,
+      "valid": 0,
+      "valid_fraction": 0.0,
+      "zero_J": 0,
+      "ik_errors": 0,
+      "numerical_invalid": 0,
+      "other_errors": 0,
+      "other_execution_errors": 0,
+      "calibration_failures": 0,
+      "direct_sobol_ready": false,
+      "score_mean": null,
+      "score_std_population": null,
+      "score_min": null,
+      "score_max": null,
+      "zero_fraction_among_valid": null,
+      "histogram_0_to_1_10_bins": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "input_bin_error_distribution": {
+        "mass_kg": [
+          {
+            "lower": 0.01,
+            "upper": 0.0575,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.0575,
+            "upper": 0.105,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.105,
+            "upper": 0.15250000000000002,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.15250000000000002,
+            "upper": 0.2,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          }
+        ],
+        "keff_N_mm": [
+          {
+            "lower": 0.4,
+            "upper": 0.55,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.55,
+            "upper": 0.7,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.7,
+            "upper": 0.85,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.85,
+            "upper": 1.0,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          }
+        ],
+        "mu_table": [
+          {
+            "lower": 0.1,
+            "upper": 0.325,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.325,
+            "upper": 0.55,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.55,
+            "upper": 0.775,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.775,
+            "upper": 1.0,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          }
+        ],
+        "speed_m_s": [
+          {
+            "lower": 0.01,
+            "upper": 0.02,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.02,
+            "upper": 0.03,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.03,
+            "upper": 0.04,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.04,
+            "upper": 0.05,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          }
+        ],
+        "height_ratio": [
+          {
+            "lower": 0.2,
+            "upper": 0.35000000000000003,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.35000000000000003,
+            "upper": 0.5,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.6500000000000001,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.6500000000000001,
+            "upper": 0.8,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          }
+        ],
+        "lateral_offset_ratio": [
+          {
+            "lower": -0.15,
+            "upper": -0.075,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": -0.075,
+            "upper": 0.0,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.0,
+            "upper": 0.07499999999999998,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.07499999999999998,
+            "upper": 0.15,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          }
+        ]
+      }
+    },
+    "insertion": {
+      "planned": 1024,
+      "finished": 0,
+      "valid": 0,
+      "valid_fraction": 0.0,
+      "zero_J": 0,
+      "ik_errors": 0,
+      "numerical_invalid": 0,
+      "other_errors": 0,
+      "other_execution_errors": 0,
+      "calibration_failures": 0,
+      "direct_sobol_ready": false,
+      "score_mean": null,
+      "score_std_population": null,
+      "score_min": null,
+      "score_max": null,
+      "zero_fraction_among_valid": null,
+      "histogram_0_to_1_10_bins": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "input_bin_error_distribution": {
+        "mass_kg": [
+          {
+            "lower": 0.01,
+            "upper": 0.0575,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.0575,
+            "upper": 0.105,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.105,
+            "upper": 0.15250000000000002,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.15250000000000002,
+            "upper": 0.2,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          }
+        ],
+        "keff_N_mm": [
+          {
+            "lower": 0.4,
+            "upper": 0.55,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.55,
+            "upper": 0.7,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.7,
+            "upper": 0.85,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.85,
+            "upper": 1.0,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          }
+        ],
+        "mu_table": [
+          {
+            "lower": 0.1,
+            "upper": 0.325,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.325,
+            "upper": 0.55,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.55,
+            "upper": 0.775,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.775,
+            "upper": 1.0,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          }
+        ],
+        "grip_force_N": [
+          {
+            "lower": 0.3,
+            "upper": 0.9750000000000001,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.9750000000000001,
+            "upper": 1.6500000000000001,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 1.6500000000000001,
+            "upper": 2.325,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 2.325,
+            "upper": 3.0,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          }
+        ],
+        "height_ratio": [
+          {
+            "lower": 0.5,
+            "upper": 0.6,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.6,
+            "upper": 0.7,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.7,
+            "upper": 0.8,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          }
+        ],
+        "tilt_deg": [
+          {
+            "lower": -10.0,
+            "upper": -5.0,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": -5.0,
+            "upper": 0.0,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 0.0,
+            "upper": 5.0,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          },
+          {
+            "lower": 5.0,
+            "upper": 10.0,
+            "finished": 0,
+            "valid": 0,
+            "ik_errors": 0,
+            "numerical_invalid": 0,
+            "other_errors": 0
+          }
+        ]
+      }
+    }
+  },
+  "recommendation_category": 2,
+  "interpretation": "Missing J cannot be deleted, replaced, or imputed for standard direct Sobol. Histograms use valid J only; error-bin associations are descriptive, not causal. Category 1 still requires physical-quality review."
+}

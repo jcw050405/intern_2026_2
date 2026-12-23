@@ -1,0 +1,8 @@
+{
+  "docs/SIMULATION_TECHNICAL_STATUS.md": {
+    "before": "45fa0d44d23b91a1828e125d0b8c2981130b3a8dff12ec6cab6b016795153199",
+    "after": "b44173de9a7e15d22370d0c93ba363f53de05457a02129794ecec4cabb2faccc",
+    "backup": "documentation_before/SIMULATION_TECHNICAL_STATUS.md",
+    "reason": "User authorized project status update; appended verified facts only"
+  }
+}

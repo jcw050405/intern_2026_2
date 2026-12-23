@@ -1,0 +1,36 @@
+{
+  "collections": {
+    "lift": {
+      "path": "/home/rllab/selective_probing_minimal_sim/analysis/lift_push_final_20261122T112342Z/lift_main",
+      "seed": 2026112203,
+      "samples_sha256": "2942f6acb6a578ffa1f75f6720a4da0fd1ee9380e704ff52b27c4ea485db281d",
+      "rows": 1024,
+      "valid": 1010,
+      "null_to_zero": 14,
+      "complete_blocks": 128,
+      "score_version": "Lift F .3–6 N, compression margin 0"
+    },
+    "push": {
+      "path": "/home/rllab/selective_probing_minimal_sim/analysis/lift_push_final_20261122T112342Z/push_main",
+      "seed": 2026112204,
+      "samples_sha256": "77ebb419002cf5d165069804e264c38e27c8a3977181f8723bbb675e34696f55",
+      "rows": 1024,
+      "valid": 815,
+      "null_to_zero": 209,
+      "complete_blocks": 128,
+      "score_version": "unchanged Push task; approved null penalty 0"
+    }
+  },
+  "files": {
+    "analysis/lift_push_final_20261122T112342Z/lift_main/design/manifest.json": "61d453637a1e0dec15f1e05dd0cbd9d57d4b5b57b46dac37dfd1c9007e9a6ae9",
+    "analysis/lift_push_final_20261122T112342Z/lift_main/design/samples.jsonl": "2942f6acb6a578ffa1f75f6720a4da0fd1ee9380e704ff52b27c4ea485db281d",
+    "analysis/lift_push_final_20261122T112342Z/lift_main/design/lift.npz": "bf75b5b31ada243d25d7a9055936af230139c6750cee9fa97d10af1d91354fdc",
+    "analysis/lift_push_final_20261122T112342Z/lift_main/results.csv": "e0504642fe079fc7f792fa7149a215ab09d39611255c57faaa1ad3c4ba51bfc1",
+    "analysis/lift_push_resume_20261123T061755Z/lift_derived_scores.csv": "473667f86613a10d96f483f2f3bac16ebb91fe45d40f26b10afecb0cc778cc89",
+    "analysis/lift_push_final_20261122T112342Z/push_main/design/manifest.json": "e8e3f6494c868b64ad52d21f4f553990b142c7ed04c9a7433aef8ccc94f6336b",
+    "analysis/lift_push_final_20261122T112342Z/push_main/design/samples.jsonl": "77ebb419002cf5d165069804e264c38e27c8a3977181f8723bbb675e34696f55",
+    "analysis/lift_push_final_20261122T112342Z/push_main/design/push.npz": "95fbcf282f4dd9cb75bf434542512791c9a987f1b9268cb17990718fd94e5e5b",
+    "analysis/lift_push_final_20261122T112342Z/push_main/results.csv": "ada96d497e9ec0c1e34735e866ac8c1621610d1a69aebc643a0474a99ade9576",
+    "analysis/lift_push_resume_20261123T061755Z/push_derived_scores.csv": "ac0d19bed15c65c554e4e21773c5959e2b553e3ddf81d80940f3791d17f74485"
+  }
+}

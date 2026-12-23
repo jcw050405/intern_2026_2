@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_adaptive_path_search_20261112T135351Z/episodes/insertion/I20_H090_S060",
+  "category": "D",
+  "status": "numerical_invalid",
+  "J": null,
+  "score_valid": false,
+  "evaluation_complete": false,
+  "numerically_valid": false,
+  "null_resolved": false,
+  "path_resolved": false,
+  "task_success": false,
+  "real_grasp": true,
+  "real_carry": true,
+  "transport_entered": true,
+  "insert_entered": true,
+  "inputs": {
+    "height_ratio": 0.9,
+    "grip_force_N": 6.0,
+    "tilt_deg": 15.0,
+    "requested_descent_scale": 0.6
+  },
+  "grip": {
+    "bilateral_at_settle": true,
+    "positive_normals_at_settle": true,
+    "force_settled": true,
+    "normal_sum_N": 5.764105766730978,
+    "carry_contact_samples": 1271,
+    "carry_samples": 1271,
+    "carry_contact_fraction": 1.0,
+    "established_then_loss": false,
+    "first_loss_phase": null,
+    "center_lift_m": 0.07988309499568158,
+    "max_relative_slip_m": 0.018423817306398613,
+    "loss_is_diagnostic_only": true
+  },
+  "descent": {
+    "baseline_signed_descent_m": -0.07572048238482665,
+    "requested_scale": 0.6,
+    "commanded_signed_descent_m": -0.045432289430895986,
+    "actual_insert_signed_descent_m": -0.02698242291804981,
+    "origin": [
+      0.14604042505607617,
+      0.0014163230484112554,
+      0.35515197962311956
+    ],
+    "target": [
+      0.14604042505607617,
+      0.0014163230484112554,
+      0.30971969019222356
+    ],
+    "unavailable_reason": null,
+    "actual_reference": "last pre-insert metric to last insert metric"
+  },
+  "final_depth": {
+    "evaluated_m": null,
+    "left_m": -0.015012125387123043,
+    "right_m": -0.013250713791188584,
+    "effective_m": -0.015012125387123043
+  },
+  "actual_cal": {
+    "properties": {
+      "mass_kg": 0.01,
+      "keff_N_mm": 1.0,
+      "mu_table": 0.1
+    },
+    "calibration_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_adaptive_path_search_20261112T135351Z/calibrations/573a8c8547447b660c084c90b260f65c3c898e3fba54c83f9eb2656cccd8d71a/calibration.json",
+    "mass_verification": {
+      "requested_kg": 0.01,
+      "xml_kg": 0.01,
+      "compiled_flex_kg": 0.01,
+      "xml_error_kg": 0.0,
+      "compiled_error_kg": 0.0,
+      "tolerance_kg": 1.01e-10,
+      "passed": true
+    },
+    "reporting_only": true
+  },
+  "pose": {
+    "final_matrix": [
+      [
+        0.9982427613434276,
+        0.05062519357589401,
+        0.030797389513582817
+      ],
+      [
+        -0.03636507740108979,
+        0.9337198796352267,
+        -0.3561527306080749
+      ],
+      [
+        -0.04678643575931865,
+        0.35440693580879395,
+        0.9339201000511557
+      ]
+    ],
+    "final_zyx_deg": [
+      -2.0863106505244606,
+      2.68164425498659,
+      20.78090954743014
+    ],
+    "max_sampled_rotation_deg": 21.94785042793125,
+    "matrix_reference": "object_fit_R: rotation from initial reference configuration"
+  },
+  "error_kind": "numerical",
+  "reason": "FloatingPointError('Observed tetrahedron inversion')",
+  "error_phase": "insert",
+  "observed_error_phase": "insert",
+  "gate_cause": null,
+  "gate_evidence": null,
+  "return_status": "not_reached",
+  "replay_possible": true
+}

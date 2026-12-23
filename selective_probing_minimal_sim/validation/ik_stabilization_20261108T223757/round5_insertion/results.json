@@ -1,0 +1,24 @@
+{
+  "REP_I60": {
+    "task": "insertion",
+    "status": "completed",
+    "J": 1.0,
+    "score_valid": true,
+    "error": null,
+    "error_kind": null,
+    "failure_reason": null,
+    "termination_phase": "done",
+    "simulated_seconds": 30.865500000056365,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_applied_penetration_m": 0.0007787812871660185,
+    "wall_seconds": 426.0199908700306
+  }
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "label": "lift_regression",
+    "status": "executed",
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/lift_task.py",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/insertion_grasp_20261022T123200/lift_regression"
+    ],
+    "start_unix": 1792673230.280995,
+    "returncode": 0,
+    "end_unix": 1792673307.5040255
+  },
+  {
+    "label": "push_regression",
+    "status": "executed",
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/push_task.py",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/insertion_grasp_20261022T123200/push_regression"
+    ],
+    "start_unix": 1792673230.2810135,
+    "returncode": 0,
+    "end_unix": 1792673263.611489
+  }
+]

@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_adaptive_path_search_20261112T135351Z/episodes/insertion/I08_H090_S060",
+  "category": "B",
+  "status": "completed",
+  "J": 0.0,
+  "score_valid": true,
+  "evaluation_complete": true,
+  "numerically_valid": true,
+  "null_resolved": true,
+  "path_resolved": false,
+  "task_success": false,
+  "real_grasp": true,
+  "real_carry": false,
+  "transport_entered": true,
+  "insert_entered": true,
+  "inputs": {
+    "height_ratio": 0.9,
+    "grip_force_N": 3.0,
+    "tilt_deg": 15.0,
+    "requested_descent_scale": 0.6
+  },
+  "grip": {
+    "bilateral_at_settle": true,
+    "positive_normals_at_settle": true,
+    "force_settled": true,
+    "normal_sum_N": 2.8811689837634864,
+    "carry_contact_samples": 118,
+    "carry_samples": 1712,
+    "carry_contact_fraction": 0.0689252336448598,
+    "established_then_loss": true,
+    "first_loss_phase": "lift",
+    "center_lift_m": 0.0005450471100760801,
+    "max_relative_slip_m": 0.08802449167238087,
+    "loss_is_diagnostic_only": true
+  },
+  "descent": {
+    "baseline_signed_descent_m": -0.07572048238482665,
+    "requested_scale": 0.6,
+    "commanded_signed_descent_m": -0.045432289430895986,
+    "actual_insert_signed_descent_m": -0.04617257974602623,
+    "origin": [
+      0.14604042505607617,
+      0.0014163230484112554,
+      0.35515197962311956
+    ],
+    "target": [
+      0.14604042505607617,
+      0.0014163230484112554,
+      0.30971969019222356
+    ],
+    "unavailable_reason": null,
+    "actual_reference": "last pre-insert metric to last insert metric"
+  },
+  "final_depth": {
+    "evaluated_m": 0.024727051143178663,
+    "left_m": 0.024736550608159436,
+    "right_m": 0.024727051143178663,
+    "effective_m": 0.024727051143178663
+  },
+  "actual_cal": {
+    "properties": {
+      "mass_kg": 0.2,
+      "keff_N_mm": 1.0,
+      "mu_table": 1.0
+    },
+    "calibration_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_adaptive_path_search_20261112T135351Z/calibrations/3bd4636e6fff200162466751277b1acd183870a9d21e4d70bfdb221f8c013808/calibration.json",
+    "mass_verification": {
+      "requested_kg": 0.2,
+      "xml_kg": 0.2,
+      "compiled_flex_kg": 0.19999999999999998,
+      "xml_error_kg": 0.0,
+      "compiled_error_kg": -2.7755575615628914e-17,
+      "tolerance_kg": 2.001e-09,
+      "passed": true
+    },
+    "reporting_only": true
+  },
+  "pose": {
+    "final_matrix": [
+      [
+        0.9999995829521817,
+        0.0008716298755118985,
+        0.00027268447303637264
+      ],
+      [
+        -0.000871413872369912,
+        0.9999993072769982,
+        -0.0007912543119620028
+      ],
+      [
+        -0.0002733739650390014,
+        0.0007910163609383725,
+        0.9999996497798337
+      ]
+    ],
+    "final_zyx_deg": [
+      -0.049928345280554176,
+      0.01566317462058522,
+      0.04532190542746652
+    ],
+    "max_sampled_rotation_deg": 1.909953010815389,
+    "matrix_reference": "object_fit_R: rotation from initial reference configuration"
+  },
+  "error_kind": "physical_failure",
+  "reason": "established_grasp_lost_during_carry_or_insert",
+  "error_phase": null,
+  "observed_error_phase": null,
+  "gate_cause": null,
+  "gate_evidence": null,
+  "return_status": "completed",
+  "replay_possible": true
+}

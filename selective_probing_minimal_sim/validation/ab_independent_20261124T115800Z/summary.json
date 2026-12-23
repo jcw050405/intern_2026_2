@@ -1,0 +1,3178 @@
+{
+  "planned": 588,
+  "states": {
+    "finished": 588
+  },
+  "finished": 588,
+  "conditions": {
+    "lift": {
+      "all": {
+        "C0": {
+          "planned": 98,
+          "finished": 98,
+          "defined": 98,
+          "task_executed": 98,
+          "mean_J": 0.7965350117117698,
+          "std_J": 0.24594201230171836,
+          "J0": 6,
+          "J1": 0,
+          "partial": 92,
+          "original_valid_J0": 3,
+          "original_null": 3,
+          "null_rate": 0.030612244897959183,
+          "null_to_zero": 3,
+          "null_reasons": {
+            "numerical_invalid: FloatingPointError('Observed tetrahedron inversion')": 2,
+            "numerical_invalid: bilateral_contact_lost_rise": 1
+          },
+          "prediction_all_derived": {
+            "n": 98,
+            "MAE": 0.13150300574241927,
+            "RMSE": 0.18576265890283042,
+            "R2": 0.42362420459116845,
+            "bias": 0.13150300574241927
+          },
+          "prediction_original_valid": {
+            "n": 95,
+            "MAE": 0.12986454242074094,
+            "RMSE": 0.1853853926737709,
+            "R2": 0.16364620322982915,
+            "bias": 0.12986454242074094
+          },
+          "prediction_null_to_zero": {
+            "n": 3,
+            "MAE": 0.18338767759556598,
+            "RMSE": 0.1973367264203084,
+            "R2": null,
+            "bias": 0.18338767759556598
+          },
+          "prediction_continuous": {
+            "n": 92,
+            "MAE": 0.1129140859527204,
+            "RMSE": 0.13931598666779726,
+            "R2": 0.014669306011265038,
+            "bias": 0.1129140859527204
+          }
+        },
+        "C1": {
+          "planned": 98,
+          "finished": 98,
+          "defined": 98,
+          "task_executed": 98,
+          "mean_J": 0.8840812733800926,
+          "std_J": 0.208748256742463,
+          "J0": 2,
+          "J1": 14,
+          "partial": 82,
+          "original_valid_J0": 2,
+          "original_null": 0,
+          "null_rate": 0.0,
+          "null_to_zero": 0,
+          "null_reasons": {},
+          "prediction_all_derived": {
+            "n": 98,
+            "MAE": 0.06035944457702891,
+            "RMSE": 0.09867662902257765,
+            "R2": 0.7742450736087118,
+            "bias": 0.06033658944361046
+          },
+          "prediction_original_valid": {
+            "n": 98,
+            "MAE": 0.06035944457702891,
+            "RMSE": 0.09867662902257765,
+            "R2": 0.7742450736087118,
+            "bias": 0.06033658944361046
+          },
+          "prediction_null_to_zero": {
+            "n": 0,
+            "MAE": null,
+            "RMSE": null,
+            "R2": null,
+            "bias": null
+          },
+          "prediction_continuous": {
+            "n": 82,
+            "MAE": 0.0670746325656581,
+            "RMSE": 0.10286447482665263,
+            "R2": 0.649473768637514,
+            "bias": 0.0670746325656581
+          }
+        },
+        "C2": {
+          "planned": 98,
+          "finished": 98,
+          "defined": 98,
+          "task_executed": 98,
+          "mean_J": 0.8675227714557694,
+          "std_J": 0.2116797905424636,
+          "J0": 2,
+          "J1": 0,
+          "partial": 96,
+          "original_valid_J0": 2,
+          "original_null": 0,
+          "null_rate": 0.0,
+          "null_to_zero": 0,
+          "null_reasons": {},
+          "prediction_all_derived": {
+            "n": 98,
+            "MAE": 0.07018761653257684,
+            "RMSE": 0.09469566466993432,
+            "R2": 0.7978118304002737,
+            "bias": 0.07018761653257684
+          },
+          "prediction_original_valid": {
+            "n": 98,
+            "MAE": 0.07018761653257684,
+            "RMSE": 0.09469566466993432,
+            "R2": 0.7978118304002737,
+            "bias": 0.07018761653257684
+          },
+          "prediction_null_to_zero": {
+            "n": 0,
+            "MAE": null,
+            "RMSE": null,
+            "R2": null,
+            "bias": null
+          },
+          "prediction_continuous": {
+            "n": 96,
+            "MAE": 0.06804928746635767,
+            "RMSE": 0.0920731192082729,
+            "R2": 0.710364050715861,
+            "bias": 0.06804928746635767
+          }
+        }
+      },
+      "uniform": {
+        "C0": {
+          "planned": 84,
+          "finished": 84,
+          "defined": 84,
+          "task_executed": 84,
+          "mean_J": 0.8368935625472995,
+          "std_J": 0.1807561843576671,
+          "J0": 2,
+          "J1": 0,
+          "partial": 82,
+          "original_valid_J0": 1,
+          "original_null": 1,
+          "null_rate": 0.011904761904761904,
+          "null_to_zero": 1,
+          "null_reasons": {
+            "numerical_invalid: bilateral_contact_lost_rise": 1
+          },
+          "prediction_all_derived": {
+            "n": 84,
+            "MAE": 0.1099074291409691,
+            "RMSE": 0.13127828462374327,
+            "R2": 0.46617285958868315,
+            "bias": 0.1099074291409691
+          },
+          "prediction_original_valid": {
+            "n": 83,
+            "MAE": 0.10785509158609934,
+            "RMSE": 0.12843422769692378,
+            "R2": 0.31647266378726846,
+            "bias": 0.10785509158609934
+          },
+          "prediction_null_to_zero": {
+            "n": 1,
+            "MAE": 0.2802514461951581,
+            "RMSE": 0.2802514461951581,
+            "R2": null,
+            "bias": 0.2802514461951581
+          },
+          "prediction_continuous": {
+            "n": 82,
+            "MAE": 0.10584137594075606,
+            "RMSE": 0.12564934573084566,
+            "R2": -0.013862524169236279,
+            "bias": 0.10584137594075606
+          }
+        },
+        "C1": {
+          "planned": 84,
+          "finished": 84,
+          "defined": 84,
+          "task_executed": 84,
+          "mean_J": 0.9061689163263279,
+          "std_J": 0.16644624675773917,
+          "J0": 0,
+          "J1": 11,
+          "partial": 73,
+          "original_valid_J0": 0,
+          "original_null": 0,
+          "null_rate": 0.0,
+          "null_to_zero": 0,
+          "null_reasons": {},
+          "prediction_all_derived": {
+            "n": 84,
+            "MAE": 0.052608125646500886,
+            "RMSE": 0.0864516304708982,
+            "R2": 0.7269767969351143,
+            "bias": 0.05258301032300846
+          },
+          "prediction_original_valid": {
+            "n": 84,
+            "MAE": 0.052608125646500886,
+            "RMSE": 0.0864516304708982,
+            "R2": 0.7269767969351143,
+            "bias": 0.05258301032300846
+          },
+          "prediction_null_to_zero": {
+            "n": 0,
+            "MAE": null,
+            "RMSE": null,
+            "R2": null,
+            "bias": null
+          },
+          "prediction_continuous": {
+            "n": 73,
+            "MAE": 0.06052092754410126,
+            "RMSE": 0.0927366132774872,
+            "R2": 0.7130713917120954,
+            "bias": 0.06052092754410126
+          }
+        },
+        "C2": {
+          "planned": 84,
+          "finished": 84,
+          "defined": 84,
+          "task_executed": 84,
+          "mean_J": 0.8875092709274649,
+          "std_J": 0.17482542252785122,
+          "J0": 0,
+          "J1": 0,
+          "partial": 84,
+          "original_valid_J0": 0,
+          "original_null": 0,
+          "null_rate": 0.0,
+          "null_to_zero": 0,
+          "null_reasons": {},
+          "prediction_all_derived": {
+            "n": 84,
+            "MAE": 0.06475089732742366,
+            "RMSE": 0.08575302841782895,
+            "R2": 0.756504492264354,
+            "bias": 0.06475089732742366
+          },
+          "prediction_original_valid": {
+            "n": 84,
+            "MAE": 0.06475089732742366,
+            "RMSE": 0.08575302841782895,
+            "R2": 0.756504492264354,
+            "bias": 0.06475089732742366
+          },
+          "prediction_null_to_zero": {
+            "n": 0,
+            "MAE": null,
+            "RMSE": null,
+            "R2": null,
+            "bias": null
+          },
+          "prediction_continuous": {
+            "n": 84,
+            "MAE": 0.06475089732742366,
+            "RMSE": 0.08575302841782895,
+            "R2": 0.756504492264354,
+            "bias": 0.06475089732742366
+          }
+        }
+      },
+      "boundary": {
+        "C0": {
+          "planned": 14,
+          "finished": 14,
+          "defined": 14,
+          "task_executed": 14,
+          "mean_J": 0.5543837066985926,
+          "std_J": 0.4111616609075066,
+          "J0": 4,
+          "J1": 0,
+          "partial": 10,
+          "original_valid_J0": 2,
+          "original_null": 2,
+          "null_rate": 0.14285714285714285,
+          "null_to_zero": 2,
+          "null_reasons": {
+            "numerical_invalid: FloatingPointError('Observed tetrahedron inversion')": 2
+          },
+          "prediction_all_derived": {
+            "n": 14,
+            "MAE": 0.2610764653511204,
+            "RMSE": 0.3716859292682868,
+            "R2": 0.1199411777057765,
+            "bias": 0.2610764653511204
+          },
+          "prediction_original_valid": {
+            "n": 12,
+            "MAE": 0.28209657736034544,
+            "RMSE": 0.39747343124373796,
+            "R2": -0.28046634413092564,
+            "bias": 0.28209657736034544
+          },
+          "prediction_null_to_zero": {
+            "n": 2,
+            "MAE": 0.13495579329576995,
+            "RMSE": 0.13835547999333692,
+            "R2": null,
+            "bias": 0.13495579329576995
+          },
+          "prediction_continuous": {
+            "n": 10,
+            "MAE": 0.17091030805082802,
+            "RMSE": 0.22159122234873507,
+            "R2": -0.030292515450556,
+            "bias": 0.17091030805082802
+          }
+        },
+        "C1": {
+          "planned": 14,
+          "finished": 14,
+          "defined": 14,
+          "task_executed": 14,
+          "mean_J": 0.7515554157026813,
+          "std_J": 0.3552388845620131,
+          "J0": 2,
+          "J1": 3,
+          "partial": 9,
+          "original_valid_J0": 2,
+          "original_null": 0,
+          "null_rate": 0.0,
+          "null_to_zero": 0,
+          "null_reasons": {},
+          "prediction_all_derived": {
+            "n": 14,
+            "MAE": 0.10686735816019712,
+            "RMSE": 0.1526965400405507,
+            "R2": 0.801023365525898,
+            "bias": 0.10685806416722243
+          },
+          "prediction_original_valid": {
+            "n": 14,
+            "MAE": 0.10686735816019712,
+            "RMSE": 0.1526965400405507,
+            "R2": 0.801023365525898,
+            "bias": 0.10685806416722243
+          },
+          "prediction_null_to_zero": {
+            "n": 0,
+            "MAE": null,
+            "RMSE": null,
+            "R2": null,
+            "bias": null
+          },
+          "prediction_continuous": {
+            "n": 9,
+            "MAE": 0.12023246218495233,
+            "RMSE": 0.16324637671417627,
+            "R2": 0.08415265757233659,
+            "bias": 0.12023246218495233
+          }
+        },
+        "C2": {
+          "planned": 14,
+          "finished": 14,
+          "defined": 14,
+          "task_executed": 14,
+          "mean_J": 0.7476037746255965,
+          "std_J": 0.34804064113291044,
+          "J0": 2,
+          "J1": 0,
+          "partial": 12,
+          "original_valid_J0": 2,
+          "original_null": 0,
+          "null_rate": 0.0,
+          "null_to_zero": 0,
+          "null_reasons": {},
+          "prediction_all_derived": {
+            "n": 14,
+            "MAE": 0.10280793176349597,
+            "RMSE": 0.1365627733095321,
+            "R2": 0.8341981320746855,
+            "bias": 0.10280793176349597
+          },
+          "prediction_original_valid": {
+            "n": 14,
+            "MAE": 0.10280793176349597,
+            "RMSE": 0.1365627733095321,
+            "R2": 0.8341981320746855,
+            "bias": 0.10280793176349597
+          },
+          "prediction_null_to_zero": {
+            "n": 0,
+            "MAE": null,
+            "RMSE": null,
+            "R2": null,
+            "bias": null
+          },
+          "prediction_continuous": {
+            "n": 12,
+            "MAE": 0.0911380184388958,
+            "RMSE": 0.12784600528027376,
+            "R2": 0.27516559544692176,
+            "bias": 0.0911380184388958
+          }
+        }
+      }
+    },
+    "push": {
+      "all": {
+        "C0": {
+          "planned": 98,
+          "finished": 98,
+          "defined": 98,
+          "task_executed": 98,
+          "mean_J": 0.8762473731994804,
+          "std_J": 0.20312488571131385,
+          "J0": 4,
+          "J1": 0,
+          "partial": 94,
+          "original_valid_J0": 0,
+          "original_null": 4,
+          "null_rate": 0.04081632653061224,
+          "null_to_zero": 4,
+          "null_reasons": {
+            "numerical_invalid: FloatingPointError('Observed tetrahedron inversion')": 4
+          },
+          "prediction_all_derived": {
+            "n": 98,
+            "MAE": 0.06190280608155741,
+            "RMSE": 0.08182126116539104,
+            "R2": 0.8360692551963766,
+            "bias": 0.04341963229025457
+          },
+          "prediction_original_valid": {
+            "n": 94,
+            "MAE": 0.06000073279238962,
+            "RMSE": 0.07838445033472222,
+            "R2": 0.278303776906067,
+            "bias": 0.040731040967414305
+          },
+          "prediction_null_to_zero": {
+            "n": 4,
+            "MAE": 0.10660152837700095,
+            "RMSE": 0.14012045461863204,
+            "R2": null,
+            "bias": 0.10660152837700095
+          },
+          "prediction_continuous": {
+            "n": 94,
+            "MAE": 0.06000073279238962,
+            "RMSE": 0.07838445033472222,
+            "R2": 0.278303776906067,
+            "bias": 0.040731040967414305
+          }
+        },
+        "C1": {
+          "planned": 98,
+          "finished": 98,
+          "defined": 98,
+          "task_executed": 98,
+          "mean_J": 0.8835829869324536,
+          "std_J": 0.1858364075862296,
+          "J0": 3,
+          "J1": 0,
+          "partial": 95,
+          "original_valid_J0": 0,
+          "original_null": 3,
+          "null_rate": 0.030612244897959183,
+          "null_to_zero": 3,
+          "null_reasons": {
+            "numerical_invalid: FloatingPointError('Observed tetrahedron inversion')": 3
+          },
+          "prediction_all_derived": {
+            "n": 98,
+            "MAE": 0.06338953940786154,
+            "RMSE": 0.09197187368746544,
+            "R2": 0.7525412545665582,
+            "bias": 0.06145173529066709
+          },
+          "prediction_original_valid": {
+            "n": 95,
+            "MAE": 0.05946780007080668,
+            "RMSE": 0.08220533025633618,
+            "R2": 0.31249887504668517,
+            "bias": 0.05746880213938505
+          },
+          "prediction_null_to_zero": {
+            "n": 3,
+            "MAE": 0.18757795174793182,
+            "RMSE": 0.24965432983532787,
+            "R2": null,
+            "bias": 0.18757795174793182
+          },
+          "prediction_continuous": {
+            "n": 95,
+            "MAE": 0.05946780007080668,
+            "RMSE": 0.08220533025633618,
+            "R2": 0.31249887504668517,
+            "bias": 0.05746880213938505
+          }
+        },
+        "C2": {
+          "planned": 98,
+          "finished": 98,
+          "defined": 98,
+          "task_executed": 98,
+          "mean_J": 0.8765449104919274,
+          "std_J": 0.20145812532422455,
+          "J0": 4,
+          "J1": 0,
+          "partial": 94,
+          "original_valid_J0": 0,
+          "original_null": 4,
+          "null_rate": 0.04081632653061224,
+          "null_to_zero": 4,
+          "null_reasons": {
+            "numerical_invalid: FloatingPointError('Observed tetrahedron inversion')": 4
+          },
+          "prediction_all_derived": {
+            "n": 98,
+            "MAE": 0.061255224421790065,
+            "RMSE": 0.08770857576079051,
+            "R2": 0.8084999540302652,
+            "bias": 0.05847845199833311
+          },
+          "prediction_original_valid": {
+            "n": 94,
+            "MAE": 0.05697756002077733,
+            "RMSE": 0.07826282564870074,
+            "R2": 0.21417498829846138,
+            "bias": 0.05408262706866265
+          },
+          "prediction_null_to_zero": {
+            "n": 4,
+            "MAE": 0.16178033784558926,
+            "RMSE": 0.2110315551605261,
+            "R2": null,
+            "bias": 0.16178033784558926
+          },
+          "prediction_continuous": {
+            "n": 94,
+            "MAE": 0.05697756002077733,
+            "RMSE": 0.07826282564870074,
+            "R2": 0.21417498829846138,
+            "bias": 0.05408262706866265
+          }
+        }
+      },
+      "uniform": {
+        "C0": {
+          "planned": 84,
+          "finished": 84,
+          "defined": 84,
+          "task_executed": 84,
+          "mean_J": 0.8797010063247628,
+          "std_J": 0.19360617169180958,
+          "J0": 3,
+          "J1": 0,
+          "partial": 81,
+          "original_valid_J0": 0,
+          "original_null": 3,
+          "null_rate": 0.03571428571428571,
+          "null_to_zero": 3,
+          "null_reasons": {
+            "numerical_invalid: FloatingPointError('Observed tetrahedron inversion')": 3
+          },
+          "prediction_all_derived": {
+            "n": 84,
+            "MAE": 0.06109510377476842,
+            "RMSE": 0.07947949506270321,
+            "R2": 0.8294416454626425,
+            "bias": 0.045816930676247855
+          },
+          "prediction_original_valid": {
+            "n": 81,
+            "MAE": 0.05826486476377621,
+            "RMSE": 0.07472456593405263,
+            "R2": 0.3571032038425299,
+            "bias": 0.042420833402347466
+          },
+          "prediction_null_to_zero": {
+            "n": 3,
+            "MAE": 0.13751155707155824,
+            "RMSE": 0.1615988348749575,
+            "R2": null,
+            "bias": 0.13751155707155824
+          },
+          "prediction_continuous": {
+            "n": 81,
+            "MAE": 0.05826486476377621,
+            "RMSE": 0.07472456593405263,
+            "R2": 0.3571032038425299,
+            "bias": 0.042420833402347466
+          }
+        },
+        "C1": {
+          "planned": 84,
+          "finished": 84,
+          "defined": 84,
+          "task_executed": 84,
+          "mean_J": 0.888331896383947,
+          "std_J": 0.17224180688750998,
+          "J0": 2,
+          "J1": 0,
+          "partial": 82,
+          "original_valid_J0": 0,
+          "original_null": 2,
+          "null_rate": 0.023809523809523808,
+          "null_to_zero": 2,
+          "null_reasons": {
+            "numerical_invalid: FloatingPointError('Observed tetrahedron inversion')": 2
+          },
+          "prediction_all_derived": {
+            "n": 84,
+            "MAE": 0.06393315379719576,
+            "RMSE": 0.09251745182025653,
+            "R2": 0.708007717220305,
+            "bias": 0.06173639339571192
+          },
+          "prediction_original_valid": {
+            "n": 82,
+            "MAE": 0.059312931587185425,
+            "RMSE": 0.0807851273969753,
+            "R2": 0.36714866858826645,
+            "bias": 0.05706259166371418
+          },
+          "prediction_null_to_zero": {
+            "n": 2,
+            "MAE": 0.25336226440761966,
+            "RMSE": 0.3031870780307099,
+            "R2": null,
+            "bias": 0.25336226440761966
+          },
+          "prediction_continuous": {
+            "n": 82,
+            "MAE": 0.059312931587185425,
+            "RMSE": 0.0807851273969753,
+            "R2": 0.36714866858826645,
+            "bias": 0.05706259166371418
+          }
+        },
+        "C2": {
+          "planned": 84,
+          "finished": 84,
+          "defined": 84,
+          "task_executed": 84,
+          "mean_J": 0.8800249274937288,
+          "std_J": 0.19181039772882438,
+          "J0": 3,
+          "J1": 0,
+          "partial": 81,
+          "original_valid_J0": 0,
+          "original_null": 3,
+          "null_rate": 0.03571428571428571,
+          "null_to_zero": 3,
+          "null_reasons": {
+            "numerical_invalid: FloatingPointError('Observed tetrahedron inversion')": 3
+          },
+          "prediction_all_derived": {
+            "n": 84,
+            "MAE": 0.062378182492635395,
+            "RMSE": 0.08809999820158237,
+            "R2": 0.7864946799743848,
+            "bias": 0.06043788852901103
+          },
+          "prediction_original_valid": {
+            "n": 81,
+            "MAE": 0.056956564635972054,
+            "RMSE": 0.0765193490481783,
+            "R2": 0.2638853527118963,
+            "bias": 0.054944407932954194
+          },
+          "prediction_null_to_zero": {
+            "n": 3,
+            "MAE": 0.2087618646225453,
+            "RMSE": 0.24338114162952207,
+            "R2": null,
+            "bias": 0.2087618646225453
+          },
+          "prediction_continuous": {
+            "n": 81,
+            "MAE": 0.056956564635972054,
+            "RMSE": 0.0765193490481783,
+            "R2": 0.2638853527118963,
+            "bias": 0.054944407932954194
+          }
+        }
+      },
+      "boundary": {
+        "C0": {
+          "planned": 14,
+          "finished": 14,
+          "defined": 14,
+          "task_executed": 14,
+          "mean_J": 0.8555255744477869,
+          "std_J": 0.26077713994554486,
+          "J0": 1,
+          "J1": 0,
+          "partial": 13,
+          "original_valid_J0": 0,
+          "original_null": 1,
+          "null_rate": 0.07142857142857142,
+          "null_to_zero": 1,
+          "null_reasons": {
+            "numerical_invalid: FloatingPointError('Observed tetrahedron inversion')": 1
+          },
+          "prediction_all_derived": {
+            "n": 14,
+            "MAE": 0.06674901992229142,
+            "RMSE": 0.09466303733946164,
+            "R2": 0.8580921181862704,
+            "bias": 0.029035841974294933
+          },
+          "prediction_original_valid": {
+            "n": 13,
+            "MAE": 0.07081652589375005,
+            "RMSE": 0.09816111247306845,
+            "R2": -0.30706159726242355,
+            "bias": 0.030202334257446152
+          },
+          "prediction_null_to_zero": {
+            "n": 1,
+            "MAE": 0.013871442293329095,
+            "RMSE": 0.013871442293329095,
+            "R2": null,
+            "bias": 0.013871442293329095
+          },
+          "prediction_continuous": {
+            "n": 13,
+            "MAE": 0.07081652589375005,
+            "RMSE": 0.09816111247306845,
+            "R2": -0.30706159726242355,
+            "bias": 0.030202334257446152
+          }
+        },
+        "C1": {
+          "planned": 14,
+          "finished": 14,
+          "defined": 14,
+          "task_executed": 14,
+          "mean_J": 0.8550895302234928,
+          "std_J": 0.25932900770686396,
+          "J0": 1,
+          "J1": 0,
+          "partial": 13,
+          "original_valid_J0": 0,
+          "original_null": 1,
+          "null_rate": 0.07142857142857142,
+          "null_to_zero": 1,
+          "null_reasons": {
+            "numerical_invalid: FloatingPointError('Observed tetrahedron inversion')": 1
+          },
+          "prediction_all_derived": {
+            "n": 14,
+            "MAE": 0.0601278530718562,
+            "RMSE": 0.08862790474337505,
+            "R2": 0.8742165647972534,
+            "bias": 0.059743786660398035
+          },
+          "prediction_original_valid": {
+            "n": 13,
+            "MAE": 0.0604446628136485,
+            "RMSE": 0.09065218073741232,
+            "R2": -0.230107847240117,
+            "bias": 0.06003105283207817
+          },
+          "prediction_null_to_zero": {
+            "n": 1,
+            "MAE": 0.056009326428556216,
+            "RMSE": 0.056009326428556216,
+            "R2": null,
+            "bias": 0.056009326428556216
+          },
+          "prediction_continuous": {
+            "n": 13,
+            "MAE": 0.0604446628136485,
+            "RMSE": 0.09065218073741232,
+            "R2": -0.230107847240117,
+            "bias": 0.06003105283207817
+          }
+        },
+        "C2": {
+          "planned": 14,
+          "finished": 14,
+          "defined": 14,
+          "task_executed": 14,
+          "mean_J": 0.8556648084811193,
+          "std_J": 0.2595837692235677,
+          "J0": 1,
+          "J1": 0,
+          "partial": 13,
+          "original_valid_J0": 0,
+          "original_null": 1,
+          "null_rate": 0.07142857142857142,
+          "null_to_zero": 1,
+          "null_reasons": {
+            "numerical_invalid: FloatingPointError('Observed tetrahedron inversion')": 1
+          },
+          "prediction_all_derived": {
+            "n": 14,
+            "MAE": 0.05451747599671812,
+            "RMSE": 0.08532234018820264,
+            "R2": 0.8836530153659682,
+            "bias": 0.046721832814265694
+          },
+          "prediction_original_valid": {
+            "n": 13,
+            "MAE": 0.0571083774184102,
+            "RMSE": 0.08835439804536617,
+            "R2": -0.1597420411253352,
+            "bias": 0.04871306937576913
+          },
+          "prediction_null_to_zero": {
+            "n": 1,
+            "MAE": 0.02083575751472111,
+            "RMSE": 0.02083575751472111,
+            "R2": null,
+            "bias": 0.02083575751472111
+          },
+          "prediction_continuous": {
+            "n": 13,
+            "MAE": 0.0571083774184102,
+            "RMSE": 0.08835439804536617,
+            "R2": -0.1597420411253352,
+            "bias": 0.04871306937576913
+          }
+        }
+      }
+    }
+  },
+  "paired": {
+    "lift": {
+      "all": {
+        "C1-C0": {
+          "n": 98,
+          "mean": 0.08754626166832272,
+          "median": 0.05945596160455424,
+          "CI95": [
+            0.06407683040468158,
+            0.11613163179446495
+          ],
+          "positive": 91,
+          "negative": 5,
+          "zero": 2,
+          "scenario_ids": [
+            "S000",
+            "S001",
+            "S002",
+            "S003",
+            "S004",
+            "S005",
+            "S006",
+            "S007",
+            "S008",
+            "S009",
+            "S010",
+            "S011",
+            "S012",
+            "S013",
+            "S014",
+            "S015",
+            "S016",
+            "S017",
+            "S018",
+            "S019",
+            "S020",
+            "S021",
+            "S022",
+            "S023",
+            "S024",
+            "S025",
+            "S026",
+            "S027",
+            "S028",
+            "S029",
+            "S030",
+            "S031",
+            "S032",
+            "S033",
+            "S034",
+            "S035",
+            "S036",
+            "S037",
+            "S038",
+            "S039",
+            "S040",
+            "S041",
+            "S042",
+            "S043",
+            "S044",
+            "S045",
+            "S046",
+            "S047",
+            "S048",
+            "S049",
+            "S050",
+            "S051",
+            "S052",
+            "S053",
+            "S054",
+            "S055",
+            "S056",
+            "S057",
+            "S058",
+            "S059",
+            "S060",
+            "S061",
+            "S062",
+            "S063",
+            "S064",
+            "S065",
+            "S066",
+            "S067",
+            "S068",
+            "S069",
+            "S070",
+            "S071",
+            "S072",
+            "S073",
+            "S074",
+            "S075",
+            "S076",
+            "S077",
+            "S078",
+            "S079",
+            "S080",
+            "S081",
+            "S082",
+            "S083",
+            "S084",
+            "S085",
+            "S086",
+            "S087",
+            "S088",
+            "S089",
+            "S090",
+            "S091",
+            "S092",
+            "S093",
+            "S094",
+            "S095",
+            "S096",
+            "S097"
+          ],
+          "bootstrap_replicates": 20000,
+          "bootstrap_seed": 20261124,
+          "unit": "matched scenario; condition differences resampled together within comparison"
+        },
+        "C2-C0": {
+          "n": 98,
+          "mean": 0.07098775974399962,
+          "median": 0.0351916077270395,
+          "CI95": [
+            0.04818780186288814,
+            0.09882785723681481
+          ],
+          "positive": 95,
+          "negative": 1,
+          "zero": 2,
+          "scenario_ids": [
+            "S000",
+            "S001",
+            "S002",
+            "S003",
+            "S004",
+            "S005",
+            "S006",
+            "S007",
+            "S008",
+            "S009",
+            "S010",
+            "S011",
+            "S012",
+            "S013",
+            "S014",
+            "S015",
+            "S016",
+            "S017",
+            "S018",
+            "S019",
+            "S020",
+            "S021",
+            "S022",
+            "S023",
+            "S024",
+            "S025",
+            "S026",
+            "S027",
+            "S028",
+            "S029",
+            "S030",
+            "S031",
+            "S032",
+            "S033",
+            "S034",
+            "S035",
+            "S036",
+            "S037",
+            "S038",
+            "S039",
+            "S040",
+            "S041",
+            "S042",
+            "S043",
+            "S044",
+            "S045",
+            "S046",
+            "S047",
+            "S048",
+            "S049",
+            "S050",
+            "S051",
+            "S052",
+            "S053",
+            "S054",
+            "S055",
+            "S056",
+            "S057",
+            "S058",
+            "S059",
+            "S060",
+            "S061",
+            "S062",
+            "S063",
+            "S064",
+            "S065",
+            "S066",
+            "S067",
+            "S068",
+            "S069",
+            "S070",
+            "S071",
+            "S072",
+            "S073",
+            "S074",
+            "S075",
+            "S076",
+            "S077",
+            "S078",
+            "S079",
+            "S080",
+            "S081",
+            "S082",
+            "S083",
+            "S084",
+            "S085",
+            "S086",
+            "S087",
+            "S088",
+            "S089",
+            "S090",
+            "S091",
+            "S092",
+            "S093",
+            "S094",
+            "S095",
+            "S096",
+            "S097"
+          ],
+          "bootstrap_replicates": 20000,
+          "bootstrap_seed": 20261125,
+          "unit": "matched scenario; condition differences resampled together within comparison"
+        },
+        "C1-C2": {
+          "n": 98,
+          "mean": 0.0165585019243231,
+          "median": 0.009805827605104733,
+          "CI95": [
+            0.00986251085000562,
+            0.023470545713908355
+          ],
+          "positive": 76,
+          "negative": 20,
+          "zero": 2,
+          "scenario_ids": [
+            "S000",
+            "S001",
+            "S002",
+            "S003",
+            "S004",
+            "S005",
+            "S006",
+            "S007",
+            "S008",
+            "S009",
+            "S010",
+            "S011",
+            "S012",
+            "S013",
+            "S014",
+            "S015",
+            "S016",
+            "S017",
+            "S018",
+            "S019",
+            "S020",
+            "S021",
+            "S022",
+            "S023",
+            "S024",
+            "S025",
+            "S026",
+            "S027",
+            "S028",
+            "S029",
+            "S030",
+            "S031",
+            "S032",
+            "S033",
+            "S034",
+            "S035",
+            "S036",
+            "S037",
+            "S038",
+            "S039",
+            "S040",
+            "S041",
+            "S042",
+            "S043",
+            "S044",
+            "S045",
+            "S046",
+            "S047",
+            "S048",
+            "S049",
+            "S050",
+            "S051",
+            "S052",
+            "S053",
+            "S054",
+            "S055",
+            "S056",
+            "S057",
+            "S058",
+            "S059",
+            "S060",
+            "S061",
+            "S062",
+            "S063",
+            "S064",
+            "S065",
+            "S066",
+            "S067",
+            "S068",
+            "S069",
+            "S070",
+            "S071",
+            "S072",
+            "S073",
+            "S074",
+            "S075",
+            "S076",
+            "S077",
+            "S078",
+            "S079",
+            "S080",
+            "S081",
+            "S082",
+            "S083",
+            "S084",
+            "S085",
+            "S086",
+            "S087",
+            "S088",
+            "S089",
+            "S090",
+            "S091",
+            "S092",
+            "S093",
+            "S094",
+            "S095",
+            "S096",
+            "S097"
+          ],
+          "bootstrap_replicates": 20000,
+          "bootstrap_seed": 20261126,
+          "unit": "matched scenario; condition differences resampled together within comparison"
+        }
+      },
+      "uniform": {
+        "C1-C0": {
+          "n": 84,
+          "mean": 0.06927535377902838,
+          "median": 0.05945596160455424,
+          "CI95": [
+            0.05754767351636163,
+            0.08165042190095076
+          ],
+          "positive": 80,
+          "negative": 4,
+          "zero": 0,
+          "scenario_ids": [
+            "S000",
+            "S001",
+            "S002",
+            "S003",
+            "S004",
+            "S006",
+            "S007",
+            "S008",
+            "S009",
+            "S010",
+            "S011",
+            "S012",
+            "S013",
+            "S014",
+            "S015",
+            "S016",
+            "S017",
+            "S018",
+            "S019",
+            "S020",
+            "S021",
+            "S023",
+            "S024",
+            "S025",
+            "S026",
+            "S029",
+            "S030",
+            "S031",
+            "S032",
+            "S033",
+            "S034",
+            "S037",
+            "S038",
+            "S039",
+            "S040",
+            "S041",
+            "S042",
+            "S043",
+            "S044",
+            "S045",
+            "S047",
+            "S048",
+            "S049",
+            "S050",
+            "S051",
+            "S052",
+            "S053",
+            "S054",
+            "S055",
+            "S056",
+            "S057",
+            "S058",
+            "S059",
+            "S060",
+            "S061",
+            "S064",
+            "S065",
+            "S066",
+            "S067",
+            "S068",
+            "S069",
+            "S070",
+            "S072",
+            "S073",
+            "S074",
+            "S075",
+            "S076",
+            "S077",
+            "S078",
+            "S080",
+            "S082",
+            "S083",
+            "S084",
+            "S085",
+            "S086",
+            "S087",
+            "S088",
+            "S090",
+            "S091",
+            "S092",
+            "S093",
+            "S094",
+            "S095",
+            "S096"
+          ],
+          "bootstrap_replicates": 20000,
+          "bootstrap_seed": 20261134,
+          "unit": "matched scenario; condition differences resampled together within comparison"
+        },
+        "C2-C0": {
+          "n": 84,
+          "mean": 0.05061570838016557,
+          "median": 0.03437403637123626,
+          "CI95": [
+            0.04111323700731446,
+            0.06092183792597349
+          ],
+          "positive": 83,
+          "negative": 1,
+          "zero": 0,
+          "scenario_ids": [
+            "S000",
+            "S001",
+            "S002",
+            "S003",
+            "S004",
+            "S006",
+            "S007",
+            "S008",
+            "S009",
+            "S010",
+            "S011",
+            "S012",
+            "S013",
+            "S014",
+            "S015",
+            "S016",
+            "S017",
+            "S018",
+            "S019",
+            "S020",
+            "S021",
+            "S023",
+            "S024",
+            "S025",
+            "S026",
+            "S029",
+            "S030",
+            "S031",
+            "S032",
+            "S033",
+            "S034",
+            "S037",
+            "S038",
+            "S039",
+            "S040",
+            "S041",
+            "S042",
+            "S043",
+            "S044",
+            "S045",
+            "S047",
+            "S048",
+            "S049",
+            "S050",
+            "S051",
+            "S052",
+            "S053",
+            "S054",
+            "S055",
+            "S056",
+            "S057",
+            "S058",
+            "S059",
+            "S060",
+            "S061",
+            "S064",
+            "S065",
+            "S066",
+            "S067",
+            "S068",
+            "S069",
+            "S070",
+            "S072",
+            "S073",
+            "S074",
+            "S075",
+            "S076",
+            "S077",
+            "S078",
+            "S080",
+            "S082",
+            "S083",
+            "S084",
+            "S085",
+            "S086",
+            "S087",
+            "S088",
+            "S090",
+            "S091",
+            "S092",
+            "S093",
+            "S094",
+            "S095",
+            "S096"
+          ],
+          "bootstrap_replicates": 20000,
+          "bootstrap_seed": 20261135,
+          "unit": "matched scenario; condition differences resampled together within comparison"
+        },
+        "C1-C2": {
+          "n": 84,
+          "mean": 0.018659645398862838,
+          "median": 0.011715554691077046,
+          "CI95": [
+            0.011592972046584837,
+            0.026180282203250423
+          ],
+          "positive": 67,
+          "negative": 17,
+          "zero": 0,
+          "scenario_ids": [
+            "S000",
+            "S001",
+            "S002",
+            "S003",
+            "S004",
+            "S006",
+            "S007",
+            "S008",
+            "S009",
+            "S010",
+            "S011",
+            "S012",
+            "S013",
+            "S014",
+            "S015",
+            "S016",
+            "S017",
+            "S018",
+            "S019",
+            "S020",
+            "S021",
+            "S023",
+            "S024",
+            "S025",
+            "S026",
+            "S029",
+            "S030",
+            "S031",
+            "S032",
+            "S033",
+            "S034",
+            "S037",
+            "S038",
+            "S039",
+            "S040",
+            "S041",
+            "S042",
+            "S043",
+            "S044",
+            "S045",
+            "S047",
+            "S048",
+            "S049",
+            "S050",
+            "S051",
+            "S052",
+            "S053",
+            "S054",
+            "S055",
+            "S056",
+            "S057",
+            "S058",
+            "S059",
+            "S060",
+            "S061",
+            "S064",
+            "S065",
+            "S066",
+            "S067",
+            "S068",
+            "S069",
+            "S070",
+            "S072",
+            "S073",
+            "S074",
+            "S075",
+            "S076",
+            "S077",
+            "S078",
+            "S080",
+            "S082",
+            "S083",
+            "S084",
+            "S085",
+            "S086",
+            "S087",
+            "S088",
+            "S090",
+            "S091",
+            "S092",
+            "S093",
+            "S094",
+            "S095",
+            "S096"
+          ],
+          "bootstrap_replicates": 20000,
+          "bootstrap_seed": 20261136,
+          "unit": "matched scenario; condition differences resampled together within comparison"
+        }
+      },
+      "boundary": {
+        "C1-C0": {
+          "n": 14,
+          "mean": 0.19717170900408867,
+          "median": 0.05554414581771405,
+          "CI95": [
+            0.05201836149017052,
+            0.388537168862696
+          ],
+          "positive": 11,
+          "negative": 1,
+          "zero": 2,
+          "scenario_ids": [
+            "S005",
+            "S022",
+            "S027",
+            "S028",
+            "S035",
+            "S036",
+            "S046",
+            "S062",
+            "S063",
+            "S071",
+            "S079",
+            "S081",
+            "S089",
+            "S097"
+          ],
+          "bootstrap_replicates": 20000,
+          "bootstrap_seed": 20261144,
+          "unit": "matched scenario; condition differences resampled together within comparison"
+        },
+        "C2-C0": {
+          "n": 14,
+          "mean": 0.19322006792700394,
+          "median": 0.05014412498224019,
+          "CI95": [
+            0.04632775454080259,
+            0.3874481431740004
+          ],
+          "positive": 12,
+          "negative": 0,
+          "zero": 2,
+          "scenario_ids": [
+            "S005",
+            "S022",
+            "S027",
+            "S028",
+            "S035",
+            "S036",
+            "S046",
+            "S062",
+            "S063",
+            "S071",
+            "S079",
+            "S081",
+            "S089",
+            "S097"
+          ],
+          "bootstrap_replicates": 20000,
+          "bootstrap_seed": 20261145,
+          "unit": "matched scenario; condition differences resampled together within comparison"
+        },
+        "C1-C2": {
+          "n": 14,
+          "mean": 0.003951641077084701,
+          "median": 0.004739716567031038,
+          "CI95": [
+            -0.013764537414402006,
+            0.020643715728180814
+          ],
+          "positive": 9,
+          "negative": 3,
+          "zero": 2,
+          "scenario_ids": [
+            "S005",
+            "S022",
+            "S027",
+            "S028",
+            "S035",
+            "S036",
+            "S046",
+            "S062",
+            "S063",
+            "S071",
+            "S079",
+            "S081",
+            "S089",
+            "S097"
+          ],
+          "bootstrap_replicates": 20000,
+          "bootstrap_seed": 20261146,
+          "unit": "matched scenario; condition differences resampled together within comparison"
+        }
+      }
+    },
+    "push": {
+      "all": {
+        "C1-C0": {
+          "n": 98,
+          "mean": 0.007335613732973138,
+          "median": -0.0002876076175502007,
+          "CI95": [
+            0.0013954707038481425,
+            0.01696688723200489
+          ],
+          "positive": 43,
+          "negative": 52,
+          "zero": 3,
+          "scenario_ids": [
+            "S000",
+            "S001",
+            "S002",
+            "S003",
+            "S004",
+            "S005",
+            "S006",
+            "S007",
+            "S008",
+            "S009",
+            "S010",
+            "S011",
+            "S012",
+            "S013",
+            "S014",
+            "S015",
+            "S016",
+            "S017",
+            "S018",
+            "S019",
+            "S020",
+            "S021",
+            "S022",
+            "S023",
+            "S024",
+            "S025",
+            "S026",
+            "S027",
+            "S028",
+            "S029",
+            "S030",
+            "S031",
+            "S032",
+            "S033",
+            "S034",
+            "S035",
+            "S036",
+            "S037",
+            "S038",
+            "S039",
+            "S040",
+            "S041",
+            "S042",
+            "S043",
+            "S044",
+            "S045",
+            "S046",
+            "S047",
+            "S048",
+            "S049",
+            "S050",
+            "S051",
+            "S052",
+            "S053",
+            "S054",
+            "S055",
+            "S056",
+            "S057",
+            "S058",
+            "S059",
+            "S060",
+            "S061",
+            "S062",
+            "S063",
+            "S064",
+            "S065",
+            "S066",
+            "S067",
+            "S068",
+            "S069",
+            "S070",
+            "S071",
+            "S072",
+            "S073",
+            "S074",
+            "S075",
+            "S076",
+            "S077",
+            "S078",
+            "S079",
+            "S080",
+            "S081",
+            "S082",
+            "S083",
+            "S084",
+            "S085",
+            "S086",
+            "S087",
+            "S088",
+            "S089",
+            "S090",
+            "S091",
+            "S092",
+            "S093",
+            "S094",
+            "S095",
+            "S096",
+            "S097"
+          ],
+          "bootstrap_replicates": 20000,
+          "bootstrap_seed": 20261224,
+          "unit": "matched scenario; condition differences resampled together within comparison"
+        },
+        "C2-C0": {
+          "n": 98,
+          "mean": 0.000297537292446996,
+          "median": -0.0010239681753945185,
+          "CI95": [
+            -0.0006282723459571645,
+            0.0014387863073779682
+          ],
+          "positive": 20,
+          "negative": 74,
+          "zero": 4,
+          "scenario_ids": [
+            "S000",
+            "S001",
+            "S002",
+            "S003",
+            "S004",
+            "S005",
+            "S006",
+            "S007",
+            "S008",
+            "S009",
+            "S010",
+            "S011",
+            "S012",
+            "S013",
+            "S014",
+            "S015",
+            "S016",
+            "S017",
+            "S018",
+            "S019",
+            "S020",
+            "S021",
+            "S022",
+            "S023",
+            "S024",
+            "S025",
+            "S026",
+            "S027",
+            "S028",
+            "S029",
+            "S030",
+            "S031",
+            "S032",
+            "S033",
+            "S034",
+            "S035",
+            "S036",
+            "S037",
+            "S038",
+            "S039",
+            "S040",
+            "S041",
+            "S042",
+            "S043",
+            "S044",
+            "S045",
+            "S046",
+            "S047",
+            "S048",
+            "S049",
+            "S050",
+            "S051",
+            "S052",
+            "S053",
+            "S054",
+            "S055",
+            "S056",
+            "S057",
+            "S058",
+            "S059",
+            "S060",
+            "S061",
+            "S062",
+            "S063",
+            "S064",
+            "S065",
+            "S066",
+            "S067",
+            "S068",
+            "S069",
+            "S070",
+            "S071",
+            "S072",
+            "S073",
+            "S074",
+            "S075",
+            "S076",
+            "S077",
+            "S078",
+            "S079",
+            "S080",
+            "S081",
+            "S082",
+            "S083",
+            "S084",
+            "S085",
+            "S086",
+            "S087",
+            "S088",
+            "S089",
+            "S090",
+            "S091",
+            "S092",
+            "S093",
+            "S094",
+            "S095",
+            "S096",
+            "S097"
+          ],
+          "bootstrap_replicates": 20000,
+          "bootstrap_seed": 20261225,
+          "unit": "matched scenario; condition differences resampled together within comparison"
+        },
+        "C1-C2": {
+          "n": 98,
+          "mean": 0.007038076440526143,
+          "median": 0.00035623759112624054,
+          "CI95": [
+            0.0013742974446313515,
+            0.016339661363490146
+          ],
+          "positive": 59,
+          "negative": 36,
+          "zero": 3,
+          "scenario_ids": [
+            "S000",
+            "S001",
+            "S002",
+            "S003",
+            "S004",
+            "S005",
+            "S006",
+            "S007",
+            "S008",
+            "S009",
+            "S010",
+            "S011",
+            "S012",
+            "S013",
+            "S014",
+            "S015",
+            "S016",
+            "S017",
+            "S018",
+            "S019",
+            "S020",
+            "S021",
+            "S022",
+            "S023",
+            "S024",
+            "S025",
+            "S026",
+            "S027",
+            "S028",
+            "S029",
+            "S030",
+            "S031",
+            "S032",
+            "S033",
+            "S034",
+            "S035",
+            "S036",
+            "S037",
+            "S038",
+            "S039",
+            "S040",
+            "S041",
+            "S042",
+            "S043",
+            "S044",
+            "S045",
+            "S046",
+            "S047",
+            "S048",
+            "S049",
+            "S050",
+            "S051",
+            "S052",
+            "S053",
+            "S054",
+            "S055",
+            "S056",
+            "S057",
+            "S058",
+            "S059",
+            "S060",
+            "S061",
+            "S062",
+            "S063",
+            "S064",
+            "S065",
+            "S066",
+            "S067",
+            "S068",
+            "S069",
+            "S070",
+            "S071",
+            "S072",
+            "S073",
+            "S074",
+            "S075",
+            "S076",
+            "S077",
+            "S078",
+            "S079",
+            "S080",
+            "S081",
+            "S082",
+            "S083",
+            "S084",
+            "S085",
+            "S086",
+            "S087",
+            "S088",
+            "S089",
+            "S090",
+            "S091",
+            "S092",
+            "S093",
+            "S094",
+            "S095",
+            "S096",
+            "S097"
+          ],
+          "bootstrap_replicates": 20000,
+          "bootstrap_seed": 20261226,
+          "unit": "matched scenario; condition differences resampled together within comparison"
+        }
+      },
+      "uniform": {
+        "C1-C0": {
+          "n": 84,
+          "mean": 0.00863089005918439,
+          "median": -0.00032344214099983004,
+          "CI95": [
+            0.002004098264180664,
+            0.019675158094188194
+          ],
+          "positive": 35,
+          "negative": 47,
+          "zero": 2,
+          "scenario_ids": [
+            "S000",
+            "S001",
+            "S002",
+            "S003",
+            "S004",
+            "S006",
+            "S007",
+            "S008",
+            "S009",
+            "S010",
+            "S011",
+            "S012",
+            "S013",
+            "S014",
+            "S015",
+            "S016",
+            "S017",
+            "S018",
+            "S019",
+            "S020",
+            "S021",
+            "S023",
+            "S024",
+            "S025",
+            "S026",
+            "S029",
+            "S030",
+            "S031",
+            "S032",
+            "S033",
+            "S034",
+            "S037",
+            "S038",
+            "S039",
+            "S040",
+            "S041",
+            "S042",
+            "S043",
+            "S044",
+            "S045",
+            "S047",
+            "S048",
+            "S049",
+            "S050",
+            "S051",
+            "S052",
+            "S053",
+            "S054",
+            "S055",
+            "S056",
+            "S057",
+            "S058",
+            "S059",
+            "S060",
+            "S061",
+            "S064",
+            "S065",
+            "S066",
+            "S067",
+            "S068",
+            "S069",
+            "S070",
+            "S072",
+            "S073",
+            "S074",
+            "S075",
+            "S076",
+            "S077",
+            "S078",
+            "S080",
+            "S082",
+            "S083",
+            "S084",
+            "S085",
+            "S086",
+            "S087",
+            "S088",
+            "S090",
+            "S091",
+            "S092",
+            "S093",
+            "S094",
+            "S095",
+            "S096"
+          ],
+          "bootstrap_replicates": 20000,
+          "bootstrap_seed": 20261234,
+          "unit": "matched scenario; condition differences resampled together within comparison"
+        },
+        "C2-C0": {
+          "n": 84,
+          "mean": 0.00032392116896612496,
+          "median": -0.0010200518798688663,
+          "CI95": [
+            -0.0006701479446344375,
+            0.0015953570950298218
+          ],
+          "positive": 16,
+          "negative": 65,
+          "zero": 3,
+          "scenario_ids": [
+            "S000",
+            "S001",
+            "S002",
+            "S003",
+            "S004",
+            "S006",
+            "S007",
+            "S008",
+            "S009",
+            "S010",
+            "S011",
+            "S012",
+            "S013",
+            "S014",
+            "S015",
+            "S016",
+            "S017",
+            "S018",
+            "S019",
+            "S020",
+            "S021",
+            "S023",
+            "S024",
+            "S025",
+            "S026",
+            "S029",
+            "S030",
+            "S031",
+            "S032",
+            "S033",
+            "S034",
+            "S037",
+            "S038",
+            "S039",
+            "S040",
+            "S041",
+            "S042",
+            "S043",
+            "S044",
+            "S045",
+            "S047",
+            "S048",
+            "S049",
+            "S050",
+            "S051",
+            "S052",
+            "S053",
+            "S054",
+            "S055",
+            "S056",
+            "S057",
+            "S058",
+            "S059",
+            "S060",
+            "S061",
+            "S064",
+            "S065",
+            "S066",
+            "S067",
+            "S068",
+            "S069",
+            "S070",
+            "S072",
+            "S073",
+            "S074",
+            "S075",
+            "S076",
+            "S077",
+            "S078",
+            "S080",
+            "S082",
+            "S083",
+            "S084",
+            "S085",
+            "S086",
+            "S087",
+            "S088",
+            "S090",
+            "S091",
+            "S092",
+            "S093",
+            "S094",
+            "S095",
+            "S096"
+          ],
+          "bootstrap_replicates": 20000,
+          "bootstrap_seed": 20261235,
+          "unit": "matched scenario; condition differences resampled together within comparison"
+        },
+        "C1-C2": {
+          "n": 84,
+          "mean": 0.008306968890218267,
+          "median": 0.00035623759112624054,
+          "CI95": [
+            0.00190309372530826,
+            0.019259253204768605
+          ],
+          "positive": 52,
+          "negative": 30,
+          "zero": 2,
+          "scenario_ids": [
+            "S000",
+            "S001",
+            "S002",
+            "S003",
+            "S004",
+            "S006",
+            "S007",
+            "S008",
+            "S009",
+            "S010",
+            "S011",
+            "S012",
+            "S013",
+            "S014",
+            "S015",
+            "S016",
+            "S017",
+            "S018",
+            "S019",
+            "S020",
+            "S021",
+            "S023",
+            "S024",
+            "S025",
+            "S026",
+            "S029",
+            "S030",
+            "S031",
+            "S032",
+            "S033",
+            "S034",
+            "S037",
+            "S038",
+            "S039",
+            "S040",
+            "S041",
+            "S042",
+            "S043",
+            "S044",
+            "S045",
+            "S047",
+            "S048",
+            "S049",
+            "S050",
+            "S051",
+            "S052",
+            "S053",
+            "S054",
+            "S055",
+            "S056",
+            "S057",
+            "S058",
+            "S059",
+            "S060",
+            "S061",
+            "S064",
+            "S065",
+            "S066",
+            "S067",
+            "S068",
+            "S069",
+            "S070",
+            "S072",
+            "S073",
+            "S074",
+            "S075",
+            "S076",
+            "S077",
+            "S078",
+            "S080",
+            "S082",
+            "S083",
+            "S084",
+            "S085",
+            "S086",
+            "S087",
+            "S088",
+            "S090",
+            "S091",
+            "S092",
+            "S093",
+            "S094",
+            "S095",
+            "S096"
+          ],
+          "bootstrap_replicates": 20000,
+          "bootstrap_seed": 20261236,
+          "unit": "matched scenario; condition differences resampled together within comparison"
+        }
+      },
+      "boundary": {
+        "C1-C0": {
+          "n": 14,
+          "mean": -0.0004360442242943693,
+          "median": 0.00018100712722385337,
+          "CI95": [
+            -0.009244139481152833,
+            0.006204081332130734
+          ],
+          "positive": 8,
+          "negative": 5,
+          "zero": 1,
+          "scenario_ids": [
+            "S005",
+            "S022",
+            "S027",
+            "S028",
+            "S035",
+            "S036",
+            "S046",
+            "S062",
+            "S063",
+            "S071",
+            "S079",
+            "S081",
+            "S089",
+            "S097"
+          ],
+          "bootstrap_replicates": 20000,
+          "bootstrap_seed": 20261244,
+          "unit": "matched scenario; condition differences resampled together within comparison"
+        },
+        "C2-C0": {
+          "n": 14,
+          "mean": 0.0001392340333322219,
+          "median": -0.0013928596436584284,
+          "CI95": [
+            -0.0017075640020822217,
+            0.002579851318666997
+          ],
+          "positive": 4,
+          "negative": 9,
+          "zero": 1,
+          "scenario_ids": [
+            "S005",
+            "S022",
+            "S027",
+            "S028",
+            "S035",
+            "S036",
+            "S046",
+            "S062",
+            "S063",
+            "S071",
+            "S079",
+            "S081",
+            "S089",
+            "S097"
+          ],
+          "bootstrap_replicates": 20000,
+          "bootstrap_seed": 20261245,
+          "unit": "matched scenario; condition differences resampled together within comparison"
+        },
+        "C1-C2": {
+          "n": 14,
+          "mean": -0.0005752782576265912,
+          "median": 0.0005872672466801787,
+          "CI95": [
+            -0.009207452752829333,
+            0.005875064253835341
+          ],
+          "positive": 7,
+          "negative": 6,
+          "zero": 1,
+          "scenario_ids": [
+            "S005",
+            "S022",
+            "S027",
+            "S028",
+            "S035",
+            "S036",
+            "S046",
+            "S062",
+            "S063",
+            "S071",
+            "S079",
+            "S081",
+            "S089",
+            "S097"
+          ],
+          "bootstrap_replicates": 20000,
+          "bootstrap_seed": 20261246,
+          "unit": "matched scenario; condition differences resampled together within comparison"
+        }
+      }
+    }
+  },
+  "initial_state": {
+    "verified_triples": [
+      {
+        "task": "lift",
+        "scenario_id": "S000"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S001"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S002"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S003"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S004"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S005"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S006"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S007"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S008"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S009"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S010"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S011"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S012"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S013"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S014"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S015"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S016"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S017"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S018"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S019"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S020"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S021"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S022"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S023"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S024"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S025"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S026"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S027"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S028"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S029"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S030"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S031"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S032"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S033"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S034"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S035"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S036"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S037"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S038"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S039"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S040"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S041"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S042"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S043"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S044"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S045"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S046"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S047"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S048"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S049"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S050"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S051"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S052"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S053"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S054"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S055"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S056"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S057"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S058"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S059"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S060"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S061"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S062"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S063"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S064"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S065"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S066"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S067"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S068"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S069"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S070"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S071"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S072"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S073"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S074"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S075"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S076"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S077"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S078"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S079"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S080"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S081"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S082"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S083"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S084"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S085"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S086"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S087"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S088"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S089"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S090"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S091"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S092"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S093"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S094"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S095"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S096"
+      },
+      {
+        "task": "lift",
+        "scenario_id": "S097"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S000"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S001"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S002"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S003"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S004"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S005"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S006"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S007"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S008"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S009"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S010"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S011"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S012"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S013"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S014"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S015"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S016"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S017"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S018"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S019"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S020"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S021"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S022"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S023"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S024"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S025"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S026"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S027"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S028"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S029"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S030"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S031"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S032"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S033"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S034"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S035"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S036"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S037"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S038"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S039"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S040"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S041"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S042"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S043"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S044"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S045"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S046"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S047"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S048"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S049"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S050"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S051"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S052"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S053"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S054"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S055"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S056"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S057"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S058"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S059"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S060"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S061"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S062"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S063"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S064"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S065"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S066"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S067"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S068"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S069"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S070"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S071"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S072"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S073"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S074"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S075"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S076"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S077"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S078"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S079"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S080"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S081"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S082"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S083"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S084"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S085"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S086"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S087"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S088"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S089"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S090"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S091"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S092"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S093"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S094"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S095"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S096"
+      },
+      {
+        "task": "push",
+        "scenario_id": "S097"
+      }
+    ],
+    "unverified_triples": []
+  },
+  "completion_seals_verified": 588,
+  "integrity_error": null,
+  "pilot": {
+    "passed": true,
+    "finished": 18,
+    "initial_state": {
+      "verified_triples": [
+        {
+          "task": "lift",
+          "scenario_id": "S011"
+        },
+        {
+          "task": "lift",
+          "scenario_id": "S029"
+        },
+        {
+          "task": "lift",
+          "scenario_id": "S041"
+        },
+        {
+          "task": "push",
+          "scenario_id": "S011"
+        },
+        {
+          "task": "push",
+          "scenario_id": "S029"
+        },
+        {
+          "task": "push",
+          "scenario_id": "S041"
+        }
+      ],
+      "unverified_triples": []
+    },
+    "no_duplicate_rows": true,
+    "protected_files_unchanged": true,
+    "phase": "limited",
+    "outcome_semantics": "physical failure and approved numerical invalidity are recorded outcomes, not automatically system defects"
+  },
+  "abnormal_stop": null,
+  "session_error": null,
+  "protected_files_unchanged": true,
+  "point_predictions_reloaded_verified": true,
+  "oracle_not_sensor": true,
+  "models_not_trained": true,
+  "virtual_calibrations": 93,
+  "inference_caveat": "84 random plus14 fixed stress scenarios; selected actions do not establish global6D accuracy; actual sensor/probing errors absent"
+}

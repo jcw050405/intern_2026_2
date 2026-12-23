@@ -1,0 +1,24 @@
+{
+  "I60_P01": {
+    "task": "lift",
+    "status": "physical_stop",
+    "J": null,
+    "score_valid": false,
+    "error": null,
+    "error_kind": null,
+    "failure_reason": "robot_environment_contact",
+    "termination_phase": "approach",
+    "simulated_seconds": 6.7139999999989985,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_applied_penetration_m": 0.00013681754427081832,
+    "wall_seconds": 35.06739267008379
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "checked_at_unix": 1794720478.1882482,
+  "coordinator_pid": 996533,
+  "session_id": 996533,
+  "source_config_design_fingerprints_verified": true,
+  "workers_verified": [
+    {
+      "pid": 996535,
+      "sample_id": "lift_0000",
+      "thread_environment": {
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1"
+      }
+    },
+    {
+      "pid": 996538,
+      "sample_id": "lift_0001",
+      "thread_environment": {
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1"
+      }
+    },
+    {
+      "pid": 996539,
+      "sample_id": "lift_0002",
+      "thread_environment": {
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1"
+      }
+    },
+    {
+      "pid": 996540,
+      "sample_id": "lift_0003",
+      "thread_environment": {
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1"
+      }
+    },
+    {
+      "pid": 996541,
+      "sample_id": "lift_0004",
+      "thread_environment": {
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1"
+      }
+    },
+    {
+      "pid": 996542,
+      "sample_id": "lift_0005",
+      "thread_environment": {
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1"
+      }
+    }
+  ],
+  "initial_status": {
+    "collection": "/home/rllab/selective_probing_minimal_sim/data_collection/saltelli_main_20261115T052708Z",
+    "counts": {
+      "planned": 3072,
+      "finished": 0,
+      "running": 6,
+      "pending": 3066,
+      "interrupted": 0,
+      "errors": 0,
+      "validJ": 0,
+      "zeroJ": 0,
+      "nullJ": 0
+    },
+    "tasks": {
+      "lift": {
+        "planned": 1024,
+        "finished": 0,
+        "running": 6,
+        "pending": 1018,
+        "interrupted": 0,
+        "errors": 0,
+        "validJ": 0,
+        "zeroJ": 0,
+        "nullJ": 0
+      },
+      "push": {
+        "planned": 1024,
+        "finished": 0,
+        "running": 0,
+        "pending": 1024,
+        "interrupted": 0,
+        "errors": 0,
+        "validJ": 0,
+        "zeroJ": 0,
+        "nullJ": 0
+      },
+      "insertion": {
+        "planned": 1024,
+        "finished": 0,
+        "running": 0,
+        "pending": 1024,
+        "interrupted": 0,
+        "errors": 0,
+        "validJ": 0,
+        "zeroJ": 0,
+        "nullJ": 0
+      }
+    },
+    "manifest_planned": 3072,
+    "runtime": {
+      "pid": 996533,
+      "start_ticks": 171423405,
+      "started_at_unix": 1794720437.1527622,
+      "workers": 6,
+      "state": "running",
+      "heartbeat_at_unix": 1794720477.304842
+    },
+    "coordinator_alive": true,
+    "currently_workers": [
+      {
+        "sample_id": "lift_0000",
+        "worker_pid": 996535,
+        "worker_start_ticks": 171423533,
+        "started_at_unix": 1794720437.2841,
+        "phase": "episode",
+        "process_alive": true
+      },
+      {
+        "sample_id": "lift_0001",
+        "worker_pid": 996538,
+        "worker_start_ticks": 171423534,
+        "started_at_unix": 1794720437.2997878,
+        "phase": "episode",
+        "process_alive": true
+      },
+      {
+        "sample_id": "lift_0002",
+        "worker_pid": 996539,
+        "worker_start_ticks": 171423536,
+        "started_at_unix": 1794720437.3151762,
+        "phase": "episode",
+        "process_alive": true
+      },
+      {
+        "sample_id": "lift_0003",
+        "worker_pid": 996540,
+        "worker_start_ticks": 171423537,
+        "started_at_unix": 1794720437.3305051,
+        "phase": "episode",
+        "process_alive": true
+      },
+      {
+        "sample_id": "lift_0004",
+        "worker_pid": 996541,
+        "worker_start_ticks": 171423539,
+        "started_at_unix": 1794720437.344261,
+        "phase": "episode",
+        "process_alive": true
+      },
+      {
+        "sample_id": "lift_0005",
+        "worker_pid": 996542,
+        "worker_start_ticks": 171423540,
+        "started_at_unix": 1794720437.3598027,
+        "phase": "episode",
+        "process_alive": true
+      }
+    ],
+    "elapsed_seconds": 41.011775970458984,
+    "run_elapsed_seconds": 41.026371002197266,
+    "recent_finished_per_hour": null,
+    "recent_window_seconds": 41.026371002197266,
+    "eta_seconds": null,
+    "disk": {
+      "total_bytes": 490577010688,
+      "used_bytes": 173401907200,
+      "free_bytes": 292179886080
+    },
+    "error_categories": {},
+    "eta_caveat": "Attempt throughput estimate from recent finished rows; early task mix may not represent remaining tasks.",
+    "warnings": [],
+    "note": "Valid J does not prove physical accuracy. Null means unknown, never zero."
+  }
+}

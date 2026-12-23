@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_adaptive_path_search_20261112T135351Z/episodes/insertion/I05_H070_S100",
+  "category": "D",
+  "status": "geometry_blocked",
+  "J": null,
+  "score_valid": false,
+  "evaluation_complete": false,
+  "numerically_valid": true,
+  "null_resolved": false,
+  "path_resolved": false,
+  "task_success": false,
+  "real_grasp": true,
+  "real_carry": true,
+  "transport_entered": true,
+  "insert_entered": false,
+  "inputs": {
+    "height_ratio": 0.7,
+    "grip_force_N": 6.0,
+    "tilt_deg": -15.0,
+    "requested_descent_scale": 1.0
+  },
+  "grip": {
+    "bilateral_at_settle": true,
+    "positive_normals_at_settle": true,
+    "force_settled": true,
+    "normal_sum_N": 5.756639479115939,
+    "carry_contact_samples": 1011,
+    "carry_samples": 1011,
+    "carry_contact_fraction": 1.0,
+    "established_then_loss": false,
+    "first_loss_phase": null,
+    "center_lift_m": 0.06721617514072625,
+    "max_relative_slip_m": 0.006088288960047339,
+    "loss_is_diagnostic_only": true
+  },
+  "descent": {
+    "baseline_signed_descent_m": -0.07541602291975552,
+    "requested_scale": 1.0,
+    "commanded_signed_descent_m": -0.07541602291975552,
+    "actual_insert_signed_descent_m": null,
+    "origin": [
+      0.14601383232889475,
+      0.0014162846268348935,
+      0.3461519890451888
+    ],
+    "target": [
+      0.14601383232889475,
+      0.0014162846268348935,
+      0.27073596612543327
+    ],
+    "unavailable_reason": null,
+    "actual_reference": "first to last insert metric; pre-insert origin unavailable"
+  },
+  "final_depth": {
+    "evaluated_m": null,
+    "left_m": -0.038825227256107264,
+    "right_m": -0.03487619121262325,
+    "effective_m": -0.038825227256107264
+  },
+  "actual_cal": {
+    "properties": {
+      "mass_kg": 0.2,
+      "keff_N_mm": 1.0,
+      "mu_table": 0.1
+    },
+    "calibration_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_adaptive_path_search_20261112T135351Z/calibrations/3bd4636e6fff200162466751277b1acd183870a9d21e4d70bfdb221f8c013808/calibration.json",
+    "mass_verification": {
+      "requested_kg": 0.2,
+      "xml_kg": 0.2,
+      "compiled_flex_kg": 0.19999999999999998,
+      "xml_error_kg": 0.0,
+      "compiled_error_kg": -2.7755575615628914e-17,
+      "tolerance_kg": 2.001e-09,
+      "passed": true
+    },
+    "reporting_only": true
+  },
+  "pose": {
+    "final_matrix": [
+      [
+        0.995198749245652,
+        0.009749249267842097,
+        0.09738789266948562
+      ],
+      [
+        -0.033921929416210625,
+        0.967710738019068,
+        0.24977035498087502
+      ],
+      [
+        -0.0918082360388837,
+        -0.25187473009673766,
+        0.9633952294536879
+      ]
+    ],
+    "final_zyx_deg": [
+      -1.9522042322781323,
+      5.267642140404729,
+      -14.651731337370896
+    ],
+    "max_sampled_rotation_deg": 15.602174851527604,
+    "matrix_reference": "object_fit_R: rotation from initial reference configuration"
+  },
+  "error_kind": "geometry",
+  "reason": "geometry_blocked_insert",
+  "error_phase": "insert",
+  "observed_error_phase": "align",
+  "gate_cause": "robot_table",
+  "gate_evidence": {
+    "pass": false,
+    "max_ik_position_error_m": 0.0,
+    "max_ik_rotation_error_rad": 6.989264130329237e-08,
+    "min_robot_fixture_distance_m": 1.8594303905821463e-05,
+    "min_robot_table_distance_m": -0.0016276959924440629,
+    "first_fixture_collision": null,
+    "first_self_collision": null,
+    "scope": "<=1mm/1deg sampled collision geometry, robot geometry only; actual Flex contact and deformation require physics audit"
+  },
+  "return_status": "not_reached",
+  "replay_possible": true
+}

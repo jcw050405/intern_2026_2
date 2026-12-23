@@ -1,0 +1,136 @@
+--- before/minimal_scene/grasp_insertion_geometry.py
++++ after/minimal_scene/grasp_insertion_geometry.py
+@@ -42,14 +42,14 @@
+     return np.array([R[2,1]-R[1,2],R[0,2]-R[2,0],R[1,0]-R[0,1]])*angle/(2*math.sin(angle))
+ 
+ 
+-def solve_pose(m,seed,target,R):
++def solve_pose(m,seed,target,R,position_tolerance=2e-5,rotation_tolerance=1e-5):
+     d=mujoco.MjData(m);bid=mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_BODY,'link6');q=np.asarray(seed).copy()
+     for _ in range(400):
+         d.qpos[:6]=q;mujoco.mj_fwdPosition(m,d)
+         err=np.r_[target-d.xpos[bid],rotation_vector(R@d.xmat[bid].reshape(3,3).T)]
+         # A near-zero wrist joint makes the exact manufactured lateral offset
+         # ill-conditioned. Separate, explicit numerical pose tolerances.
+-        if np.linalg.norm(err[:3])<2e-5 and np.linalg.norm(err[3:])<1e-5:return q
++        if np.linalg.norm(err[:3])<position_tolerance and np.linalg.norm(err[3:])<rotation_tolerance:return q
+         jp=np.zeros((3,m.nv));jr=jp.copy();mujoco.mj_jacBody(m,d,jp,jr,bid);J=np.vstack([jp[:,:6],jr[:,:6]])
+         dq=J.T@np.linalg.solve(J@J.T+1e-6*np.eye(6),err)
+         q=np.clip(q+np.clip(dq,-.08,.08),m.jnt_range[:6,0]+1e-6,m.jnt_range[:6,1]-1e-6)
+--- before/minimal_scene/push_development.py
++++ after/minimal_scene/push_development.py
+@@ -26,29 +26,12 @@
+ 
+ 
+ def solve_offset(model, start_q, wrist_origin, wrist_orientation, dx, dz):
+-    """Preserve the wrist orientation and world y using damped least-squares IK."""
+-    data = mujoco.MjData(model)
+-    wrist = mujoco.mj_name2id(model, mujoco.mjtObj.mjOBJ_BODY, "link6")
+-    target = wrist_origin + np.array([dx, 0., dz])
+-    q = np.array(start_q, dtype=float).copy()
+-    for _ in range(80):
+-        data.qpos[:6] = q
+-        mujoco.mj_forward(model, data)
+-        current = data.xmat[wrist].reshape(3, 3)
+-        rotation_error = .5 * sum(
+-            (np.cross(current[:, i], wrist_orientation[:, i]) for i in range(3)),
+-            np.zeros(3))
+-        error = np.r_[target-data.xpos[wrist], rotation_error]
+-        if np.linalg.norm(error) < 1e-5:
+-            return q
+-        jacp = np.zeros((3, model.nv))
+-        jacr = np.zeros((3, model.nv))
+-        mujoco.mj_jacBody(model, data, jacp, jacr, wrist)
+-        jac = np.vstack([jacp[:, :6], jacr[:, :6]])
+-        dq = jac.T @ np.linalg.solve(jac @ jac.T + 1e-5*np.eye(6), error)
+-        q = np.clip(q + np.clip(dq, -.1, .1),
+-                    model.jnt_range[:6, 0]+1e-5, model.jnt_range[:6, 1]-1e-5)
+-    raise IKError(f"Push IK failed for dx={dx:.4f}, dz={dz:.4f}")
++    # Reuse the existing position-only-FK DLS implementation. Separate 5um /
++    # 5urad criteria are stricter than the previous combined norm<1e-5.
++    from grasp_insertion_geometry import solve_pose
++    goal=np.asarray(wrist_origin)+[dx,0,dz]
++    try:return solve_pose(model,start_q,goal,wrist_orientation,5e-6,5e-6)
++    except IKError as exc:raise IKError(f'Push IK failed for dx={dx:.4f}, dz={dz:.4f}: {exc}') from exc
+ 
+ 
+ def run_push(robot: Path, action_file: Path, output: Path, view=False) -> dict:
+--- before/minimal_scene/test_recovery_ik.py
++++ after/minimal_scene/test_recovery_ik.py
+@@ -40,5 +40,19 @@
+         self.assertLess(np.linalg.norm(np.asarray(segment['items'][-1]['p'])-origin-[.02,0,0]),2e-5)
+         self.assertGreater(abs(segment['items'][-1]['q'][4]),.05)
+ 
++    def test_recorded_push_failure_converges_without_looser_pose_error(self):
++        from push_development import solve_offset
++        p=Path(__file__).resolve().parents[1]/'validation/task_recovery_20261108/refined/push'
++        m=mujoco.MjModel.from_xml_path(str(p/'scene.xml'));d=mujoco.MjData(m)
++        body=mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_BODY,'link6')
++        with np.load(p/'trajectory.npz') as a:
++            i=np.flatnonzero(a['phase']=='approach')[-1];d.qpos[:6]=a['ctrl'][i,:6];mujoco.mj_fwdPosition(m,d);origin=d.xpos[body].copy()
++            R=a['wrist_R'][np.flatnonzero(a['phase']=='push_preapproach')[-1]]
++        with np.load(p/'final_state.npz') as a:seed=a['ctrl'][:6].copy()
++        q=solve_offset(m,seed,origin,R,.0099,0.)
++        d.qpos[:6]=q;mujoco.mj_fwdPosition(m,d)
++        error=np.r_[origin+[.0099,0,0]-d.xpos[body],rotation_vector(R@d.xmat[body].reshape(3,3).T)]
++        self.assertLess(np.linalg.norm(error),1e-5)
++
+ 
+ if __name__=='__main__':unittest.main()
+--- before/minimal_scene/research_tasks.py
++++ after/minimal_scene/research_tasks.py
+@@ -117,7 +117,8 @@
+             traceback=traceback.format_exc(),J=None,raw_score=None,evaluation_complete=False,numerically_valid=False if numerical else None,
+             pre_model_failure=m is None,
+             error_kind='numerical' if numerical else 'ik' if isinstance(exc,IKError)
+-            else 'task_initialization' if isinstance(exc,ExpectedTaskError) else 'unexpected_programming_error')
++            else 'task_initialization' if isinstance(exc,TaskInitializationError)
++            else 'expected_execution' if isinstance(exc,ExpectedTaskError) else 'unexpected_programming_error')
+         log.event(dict(type=summary['status'],phase=phase,error=repr(exc),time_s=float(d.time) if d is not None else None))
+         if numerical:
+             log.write_json('numerical_diagnostics.json',dict(error=repr(exc),phase=phase,
+@@ -283,11 +284,11 @@
+                 q=np.array(items[j]['q'])*(1-w)+np.array(items[j+1]['q'])*w
+                 state=advance(q,np.array(items[j]['p'])*(1-w)+np.array(items[j+1]['p'])*w)
+                 if grasp_required and not all(state['counts']):record(state);raise PhysicalStop('bilateral_contact_lost_'+name)
+-            if grasp_required and name in ['lift','transport','tilt','align']:
++            if (grasp_required and name in ['lift','transport','tilt','align']) or (task=='push' and name in ['preapproach_raise','contact_height_align','push_preapproach','lateral_align']):
+                 stable=0.
+                 for _ in range(round(2./dt)):
+                     state=advance(q,np.asarray(items[-1]['p']))
+-                    if not all(state['counts']):record(state);raise PhysicalStop('bilateral_contact_lost_'+name+'_settle')
++                    if grasp_required and not all(state['counts']):record(state);raise PhysicalStop('bilateral_contact_lost_'+name+'_settle')
+                     stable=stable+dt if float(np.max(np.abs(d.qvel[:6])))<.02 else 0.
+                     if stable>=.1:break
+                 log.event(dict(type='motion_settle',phase=name,time_s=float(d.time),
+@@ -297,23 +298,25 @@
+         transition('initial');record(obs.state(d),False)
+         state=hold(q,.5,'settle');baseline=state['center'].copy()
+         if task=='push':
++            Rpush=np.asarray(layout['wrist_R_world']) if layout else obs.s.xmat[wrist].reshape(3,3).copy()
+             if layout:
+                 if layout.get('push_working_clearance_m'):
+-                    p=obs.s.xpos[wrist].copy();R=obs.s.xmat[wrist].reshape(3,3).copy()
++                    p=obs.s.xpos[wrist].copy();R=Rpush
+                     state=move(p+[0,0,layout['push_working_clearance_m']],R,'preapproach_raise',.02)
+                 # Close physically at the preserved home arm pose; align contact height by motion.
+                 transition('close')
+                 for _ in range(round(.07/.01/dt)):
+                     gap=max(0.,gap-.01*dt);state=advance(q)
+-                p=obs.s.xpos[wrist].copy();R=obs.s.xmat[wrist].reshape(3,3).copy();pad=obs.pads[0]
++                p=obs.s.xpos[wrist].copy();R=Rpush;pad=obs.pads[0]
+                 target=p+[0,0,top+a['height_ratio']*H-obs.s.geom_xpos[pad,2]]
+                 state=move(target,R,'contact_height_align',.02)
+                 if layout.get('push_preapproach_m'):
+-                    p=obs.s.xpos[wrist].copy();R=obs.s.xmat[wrist].reshape(3,3).copy()
++                    p=obs.s.xpos[wrist].copy();R=Rpush
+                     state=move(p+[layout['push_preapproach_m'],0,0],R,'push_preapproach',.02)
+-            p=obs.s.xpos[wrist].copy();R=obs.s.xmat[wrist].reshape(3,3).copy();p[1]+=a['lateral_offset_ratio']*W
++            p=obs.s.xpos[wrist].copy();R=Rpush;p[1]+=a['lateral_offset_ratio']*W
+             if a['lateral_offset_ratio']:state=move(p,R,'lateral_align',.02)
+-            transition('approach');p=obs.s.xpos[wrist].copy();startp=p.copy();first=None
++            transition('approach');kinematics=mujoco.MjData(m);kinematics.qpos[:6]=q;mujoco.mj_fwdPosition(m,kinematics)
++            p=kinematics.xpos[wrist].copy();startp=p.copy();first=None
+             for i in range(round(execution['push_approach_limit_m']/.02/dt)):
+                 target=startp+[.02*dt*(i+1),0,0];q=solve_offset(m,q,p,R,target[0]-p[0],0.)
+                 state=advance(q,target)

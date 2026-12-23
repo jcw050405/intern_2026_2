@@ -1,0 +1,36 @@
+{
+  "lift": {
+    "selected_C2_property": "mass_kg",
+    "selection_rule": "highest point-estimate ST among three properties only",
+    "score_definition": "original valid J including zeros",
+    "property_top1_bootstrap_fraction": {
+      "mass_kg": 1.0,
+      "keff_N_mm": 0.0,
+      "mu_table": 0.0
+    },
+    "ST_mass_minus_mu": 0.8776292823729269,
+    "ST_mass_minus_mu_CI95": [
+      0.6965331905417115,
+      1.073136608916035
+    ],
+    "statistically_clear_mass_over_mu": true,
+    "uncertainty": "Retain Lift C2=mass; finite-design result, not real-world validation."
+  },
+  "push": {
+    "selected_C2_property": "mass_kg",
+    "selection_rule": "highest point-estimate ST among three properties only",
+    "score_definition": "user-approved derived J: original non-null J, null -> 0",
+    "property_top1_bootstrap_fraction": {
+      "mass_kg": 0.5254,
+      "keff_N_mm": 0.0,
+      "mu_table": 0.4746
+    },
+    "ST_mass_minus_mu": 0.006807706090105947,
+    "ST_mass_minus_mu_CI95": [
+      -0.19510956560867623,
+      0.20992961434250787
+    ],
+    "statistically_clear_mass_over_mu": false,
+    "uncertainty": "Mass is the point-estimate winner; bootstrap does not establish a clear winner over table friction."
+  }
+}

@@ -1,0 +1,23 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "settle", "time_s": 0.0}
+{"type": "phase_enter", "phase": "approach_clearance", "time_s": 0.49999999999997263}
+{"type": "motion_settle", "phase": "approach_clearance", "time_s": 5.185000000000591, "velocity_max_rad_s": 0.017982188453377238, "settled": true}
+{"type": "phase_enter", "phase": "approach", "time_s": 5.185000000000591}
+{"type": "motion_settle", "phase": "approach", "time_s": 11.127249999996742, "velocity_max_rad_s": 0.01798444438822064, "settled": true}
+{"type": "phase_enter", "phase": "close", "time_s": 11.127249999996742}
+{"type": "phase_enter", "phase": "grasp_settle", "time_s": 13.523749999991157}
+{"type": "phase_enter", "phase": "lift", "time_s": 16.523749999987885}
+{"type": "motion_settle", "phase": "lift", "time_s": 21.22250000001032, "velocity_max_rad_s": 0.017982475268945617, "settled": true}
+{"type": "phase_enter", "phase": "transport", "time_s": 21.22250000001032}
+{"type": "motion_settle", "phase": "transport", "time_s": 24.02650000002371, "velocity_max_rad_s": 0.017984004346911095, "settled": true}
+{"type": "phase_enter", "phase": "tilt", "time_s": 24.02650000002371}
+{"type": "motion_settle", "phase": "tilt", "time_s": 26.105000000033634, "velocity_max_rad_s": 0.017747426272377197, "settled": true}
+{"type": "phase_enter", "phase": "align", "time_s": 26.105000000033634}
+{"type": "motion_settle", "phase": "align", "time_s": 26.207750000034125, "velocity_max_rad_s": 0.01569642855088002, "settled": true}
+{"type": "phase_enter", "phase": "insert", "time_s": 26.207750000034125}
+{"type": "phase_enter", "phase": "tilt_return", "time_s": 30.62775000005523}
+{"type": "motion_settle", "phase": "tilt_return", "time_s": 32.706250000065154, "velocity_max_rad_s": 0.01774835238722948, "settled": true}
+{"type": "phase_enter", "phase": "release", "time_s": 32.706250000065154}
+{"type": "phase_enter", "phase": "post_release", "time_s": 32.706500000065155}
+{"type": "actual_release", "time_s": 32.706500000065155, "confirmed_at_s": 33.00650000006659}
+{"type": "phase_enter", "phase": "done", "time_s": 33.00650000006659}

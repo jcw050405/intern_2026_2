@@ -1,0 +1,110 @@
+{
+  "sample": {
+    "task": "lift",
+    "sample_id": "lift_0002",
+    "row_index": 2,
+    "base_index": 0,
+    "matrix": "AB",
+    "swap_index": 1,
+    "swap_variable": "keff_N_mm",
+    "seed": 2026112203,
+    "columns": [
+      "mass_kg",
+      "keff_N_mm",
+      "mu_table",
+      "grip_force_N",
+      "height_ratio",
+      "acceleration_m_s2"
+    ],
+    "values": [
+      0.09604698442853987,
+      0.44539117747917767,
+      0.7227144323289394,
+      5.570611427910626,
+      0.8548210495617241,
+      0.17595706563442948
+    ],
+    "normalized": [
+      0.45287886541336775,
+      0.20770168211311102,
+      0.6919049248099327,
+      0.9246686715632677,
+      0.6773801101371646,
+      0.8397137708961964
+    ]
+  },
+  "state": "finished",
+  "valid_score_row": false,
+  "submitted_at_unix": 1795347210.35311,
+  "coordinator_pid": 1449222,
+  "result": {
+    "stage": "episode",
+    "config_path": "/home/rllab/selective_probing_minimal_sim/analysis/lift_push_final_20261122T112342Z/lift_main/inputs/lift_0002.json",
+    "calibration_path": "/home/rllab/selective_probing_minimal_sim/analysis/lift_push_final_20261122T112342Z/lift_main/calibrations/fe44b50211824ce82872174ee96e9df1752a2133e1c28c46f7664c19c2ca52de/calibration.json",
+    "calibration_key": "fe44b50211824ce82872174ee96e9df1752a2133e1c28c46f7664c19c2ca52de",
+    "task_executed": true,
+    "calibrated_keff_N_mm": 0.4561464412216394,
+    "young_pa": 11254.609098196373,
+    "episode_path": "/home/rllab/selective_probing_minimal_sim/analysis/lift_push_final_20261122T112342Z/lift_main/episodes/lift/lift_0002",
+    "returncode": 1,
+    "status": "numerical_invalid",
+    "J": null,
+    "numerically_valid": false,
+    "score_valid": false,
+    "evaluation_complete": false,
+    "error": "FloatingPointError('Observed tetrahedron inversion')",
+    "error_kind": "numerical",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py\", line 501, in _run\n    state=advance(q)\n          ^^^^^^^^^^\n  File \"/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py\", line 225, in advance\n    if steps%stride==0:record(state)\n                       ^^^^^^^^^^^^^\n  File \"/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py\", line 202, in record\n    if row['inverted_tetrahedra']:raise FloatingPointError('Observed tetrahedron inversion')\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFloatingPointError: Observed tetrahedron inversion\n",
+    "failure_reason": null,
+    "simulated_seconds": 15.970000000008026,
+    "termination_phase": "hold",
+    "input_verified": true,
+    "mass_verification": {
+      "requested_kg": 0.09604698442853987,
+      "xml_kg": 0.0960469844,
+      "compiled_flex_kg": 0.09604698440000001,
+      "xml_error_kg": -2.8539878793587548e-11,
+      "compiled_error_kg": -2.853986491579974e-11,
+      "tolerance_kg": 9.61469844285399e-10,
+      "passed": true
+    },
+    "actual_mass_kg": 0.09604698440000001,
+    "actual_mu_table": 0.7227144323289394,
+    "actual_mu_grip": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "actual_young_xml_pa": 11254.6091,
+    "dt": 0.0005,
+    "calibration_spec": {
+      "object": "squishy",
+      "dimensions": [
+        0.045,
+        0.045,
+        0.045
+      ],
+      "mass_kg": 0.09604698442853987,
+      "keff_N_mm": 0.44539117747917767,
+      "calibration_source": "59f77f50e0db61db1572e97fe176021944c1c1b31095f3e062457ae7b34b360e",
+      "mujoco": "3.13.0"
+    },
+    "ended_at_unix": 1795347315.4359295,
+    "wall_seconds": 104.98019004613161,
+    "worker_pid": 1449235,
+    "cache_hit": false,
+    "calibration_wall_seconds": 9.349698349833488,
+    "worker_peak_rss_kib": 469408,
+    "children_peak_rss_kib": 648272,
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    },
+    "episode_complete": "episodes/lift/lift_0002/episode_complete.json",
+    "episode_J": null
+  },
+  "ended_at_unix": 1795347315.4359295
+}

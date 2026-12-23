@@ -1,0 +1,126 @@
+{
+  "collection": "/home/rllab/selective_probing_minimal_sim/data_collection/saltelli_main_20261109T151700Z",
+  "counts": {
+    "planned": 3072,
+    "finished": 1,
+    "running": 6,
+    "pending": 3065,
+    "interrupted": 0,
+    "errors": 0,
+    "validJ": 1,
+    "zeroJ": 0,
+    "nullJ": 0
+  },
+  "tasks": {
+    "lift": {
+      "planned": 1024,
+      "finished": 1,
+      "running": 6,
+      "pending": 1017,
+      "interrupted": 0,
+      "errors": 0,
+      "validJ": 1,
+      "zeroJ": 0,
+      "nullJ": 0
+    },
+    "push": {
+      "planned": 1024,
+      "finished": 0,
+      "running": 0,
+      "pending": 1024,
+      "interrupted": 0,
+      "errors": 0,
+      "validJ": 0,
+      "zeroJ": 0,
+      "nullJ": 0
+    },
+    "insertion": {
+      "planned": 1024,
+      "finished": 0,
+      "running": 0,
+      "pending": 1024,
+      "interrupted": 0,
+      "errors": 0,
+      "validJ": 0,
+      "zeroJ": 0,
+      "nullJ": 0
+    }
+  },
+  "manifest_planned": 3072,
+  "runtime": {
+    "pid": 592362,
+    "start_ticks": 123123879,
+    "started_at_unix": 1794237441.8652825,
+    "workers": 6,
+    "state": "running",
+    "heartbeat_at_unix": 1794237572.8603222
+  },
+  "coordinator_alive": true,
+  "currently_workers": [
+    {
+      "sample_id": "lift_0000",
+      "worker_pid": 592364,
+      "worker_start_ticks": 123124004,
+      "started_at_unix": 1794237441.9899056,
+      "phase": "episode",
+      "process_alive": true
+    },
+    {
+      "sample_id": "lift_0001",
+      "worker_pid": 592367,
+      "worker_start_ticks": 123124006,
+      "started_at_unix": 1794237442.0068123,
+      "phase": "episode",
+      "process_alive": true
+    },
+    {
+      "sample_id": "lift_0002",
+      "worker_pid": 592368,
+      "worker_start_ticks": 123124007,
+      "started_at_unix": 1794237442.0191257,
+      "phase": "episode",
+      "process_alive": true
+    },
+    {
+      "sample_id": "lift_0003",
+      "worker_pid": 592369,
+      "worker_start_ticks": 123124008,
+      "started_at_unix": 1794237442.0338337,
+      "phase": "episode",
+      "process_alive": true
+    },
+    {
+      "sample_id": "lift_0004",
+      "worker_pid": 592370,
+      "worker_start_ticks": 123124010,
+      "started_at_unix": 1794237442.0480802,
+      "phase": "episode",
+      "process_alive": true
+    },
+    {
+      "sample_id": "lift_0006",
+      "worker_pid": 592371,
+      "worker_start_ticks": 123124011,
+      "started_at_unix": 1794237549.8521965,
+      "phase": "episode",
+      "process_alive": true
+    }
+  ],
+  "elapsed_seconds": 135.33859062194824,
+  "run_elapsed_seconds": 135.3528790473938,
+  "recent_finished_per_hour": 26.597143890374586,
+  "recent_window_seconds": 135.3528790473938,
+  "eta_seconds": 415668.69155454636,
+  "disk": {
+    "total_bytes": 490577010688,
+    "used_bytes": 148314550272,
+    "free_bytes": 317267243008
+  },
+  "error_categories": {},
+  "eta_caveat": "Attempt throughput estimate from recent finished rows; early task mix may not represent remaining tasks.",
+  "warnings": [],
+  "note": "Valid J does not prove physical accuracy. Null means unknown, never zero.",
+  "verified_replay_sample": "lift_0005",
+  "verified_replay_episode": "/home/rllab/selective_probing_minimal_sim/data_collection/saltelli_main_20261109T151700Z/episodes/lift/lift_0005",
+  "running_replay_check": "lift_0000: replay requires a finished ledger row"
+}

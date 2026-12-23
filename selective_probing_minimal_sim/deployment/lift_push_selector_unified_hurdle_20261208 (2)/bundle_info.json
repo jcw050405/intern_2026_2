@@ -1,0 +1,178 @@
+{
+  "package_version": "lift_push_selector_unified_hurdle_20261208",
+  "built_at_utc": "2026-12-08T12:33:27.000767+00:00",
+  "models": {
+    "lift": {
+      "checkpoint": "models/lift/lift_hurdle_final.npz",
+      "normalization": "models/lift/normalization.json",
+      "training": "models/lift/final_training.json",
+      "name": "B",
+      "model_version": "lift_hurdle_final_20261206T081004Z",
+      "checkpoint_sha256": "de9cbb48ffaf806fd763a15c8c8bb24ccdf2f3b85c28589a476e8120dc43e56f",
+      "architecture": [
+        6,
+        32,
+        16,
+        1
+      ],
+      "score_version": "Lift F .3–6 N, compression margin 0",
+      "score_normalization": "(physical_input-low)/(high-low)",
+      "training_rows": 1024,
+      "sha256": {
+        "models/lift/lift_hurdle_final.npz": "de9cbb48ffaf806fd763a15c8c8bb24ccdf2f3b85c28589a476e8120dc43e56f",
+        "models/lift/normalization.json": "07ed26136a31ee0683ccb733e3aa0ada5b5b70a37bf6f2b85c6deafe6017f31e",
+        "models/lift/final_training.json": "7a557da79baf258c266c16ef6d6899665f834da51c806177c0cc12165018623d"
+      },
+      "provenance": {
+        "checkpoint": {
+          "path": "validation/lift_hurdle_push_20261206T081004Z/lift/lift_hurdle_final.npz",
+          "sha256": "de9cbb48ffaf806fd763a15c8c8bb24ccdf2f3b85c28589a476e8120dc43e56f",
+          "bytes": 15301
+        },
+        "normalization": {
+          "path": "validation/lift_hurdle_push_20261206T081004Z/lift/normalization.json",
+          "sha256": "07ed26136a31ee0683ccb733e3aa0ada5b5b70a37bf6f2b85c6deafe6017f31e",
+          "bytes": 726
+        },
+        "training": {
+          "path": "validation/lift_hurdle_push_20261206T081004Z/lift/final_training.json",
+          "sha256": "7a557da79baf258c266c16ef6d6899665f834da51c806177c0cc12165018623d",
+          "bytes": 15965
+        }
+      }
+    },
+    "push": {
+      "checkpoint": "models/push/push_hurdle_final.npz",
+      "normalization": "models/push/normalization.json",
+      "training": "models/push/final_training.json",
+      "name": "B",
+      "model_version": "push_hurdle_compensation8_20261208",
+      "checkpoint_sha256": "d86403c65fccf6553cddcf74caaa4c7589139a9ae389e95a9d888f995e017434",
+      "architecture": [
+        6,
+        32,
+        16,
+        1
+      ],
+      "score_version": "Push horizontal orientation, fixed 8 mm terminal rise, unchanged J",
+      "score_normalization": "(physical_input-low)/(high-low)",
+      "training_rows": 1024,
+      "sha256": {
+        "models/push/push_hurdle_final.npz": "d86403c65fccf6553cddcf74caaa4c7589139a9ae389e95a9d888f995e017434",
+        "models/push/normalization.json": "e9ece4baa0083932d0f19e37470c88ea921f9b413b8747b5f6fdaf48ceb5dd40",
+        "models/push/final_training.json": "d8bb3116c3b08c886bd692d72361b8831b03336d41c4c0d16a890be38dc1b9b1"
+      },
+      "provenance": {
+        "checkpoint": {
+          "path": "analysis/unified_hurdle_20261208/artifacts/push_hurdle_final.npz",
+          "sha256": "d86403c65fccf6553cddcf74caaa4c7589139a9ae389e95a9d888f995e017434",
+          "bytes": 15295
+        },
+        "normalization": {
+          "path": "analysis/push_compensation8_20261208/artifacts/normalization.json",
+          "sha256": "e9ece4baa0083932d0f19e37470c88ea921f9b413b8747b5f6fdaf48ceb5dd40",
+          "bytes": 766
+        },
+        "training": {
+          "path": "analysis/unified_hurdle_20261208/artifacts/final_training.json",
+          "sha256": "d8bb3116c3b08c886bd692d72361b8831b03336d41c4c0d16a890be38dc1b9b1",
+          "bytes": 23881
+        },
+        "derived_training_data": {
+          "path": "analysis/push_compensation8_20261208/artifacts/push_data.npz",
+          "sha256": "b517dad82a941bc0d87a126fbdb2f9d24be663428aa6e4b57d7a88d182da9d51",
+          "bytes": 42968
+        },
+        "collection_manifest": {
+          "path": "data_collection/push_saltelli_compensation8_20261208/collection_manifest.json",
+          "sha256": "48069ee3097d58a55fd37ba2e9ab80c1da10b6982a169fc736bdf09e4b41ac3f",
+          "bytes": 23730
+        }
+      }
+    }
+  },
+  "c2": {
+    "lift": "mass_kg",
+    "push": "mu_table"
+  },
+  "c2_provenance": {
+    "lift": {
+      "path": "analysis/final_lift_push_20261206T111110Z/analysis/sobol_summary.json",
+      "sha256": "286b208f4037b82105e564ecebbf36a260db8406d0c8e482539b8b5912937184",
+      "bytes": 12440
+    },
+    "push": {
+      "path": "analysis/push_compensation8_20261208/artifacts/sobol_summary.json",
+      "sha256": "b545d7f1ec36900a31526fd21c7e88d8d13e71685bcdc7452487970935a328b2",
+      "bytes": 2990
+    }
+  },
+  "c2_selection_sha256": "e1210bc9686df720373e4551161b23291faa1aa6db2156f21d3d2594dd030cd7",
+  "core_sha256": {
+    "_lift_push_core/selector.py": "45059e200e58d00e89c3766028922193352b39af01b76ef890da71651038b0fc",
+    "_lift_push_core/mlp.py": "23dad68cb10d37b9945b077d45cc877cd75c6371fdc6710d6b907e51b2179b5e"
+  },
+  "push_trajectory": {
+    "reference_frame": "simulation world",
+    "controlled_reference": "link6 origin and fixed horizontal orientation",
+    "forward_travel_m": 0.07,
+    "terminal_rise_m": 0.008,
+    "rule": "s=min(v_cmd*t, 0.070); delta_z=0.008*s/0.070",
+    "timing": "t starts when Push begins after first robot-object contact; hold the last commanded Z on retreat"
+  },
+  "hardware_handoff": "LIFT_PUSH_HARDWARE_IMPLEMENTATION_HANDOFF_20261208.md",
+  "push_results_report": {
+    "path": "analysis/push_compensation8_20261208/artifacts/PUSH_COMPENSATION8_REPORT.md",
+    "sha256": "98c4f539923beab5d28e5fda4a35154f5366cb7f4e32192b51e83416d476d27d",
+    "bytes": 1757
+  },
+  "builder_environment": {
+    "python": "3.12.3",
+    "numpy": "2.5.3"
+  },
+  "requirements": {
+    "python": ">=3.12",
+    "numpy": "numpy==2.5.3"
+  },
+  "optimizer": {
+    "starts": 8,
+    "updates": 50,
+    "learning_rate": 0.03,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "epsilon": 1e-08,
+    "seed": 20261124,
+    "property_grid_points": 10,
+    "endpoints_included": true,
+    "weighting": "equal",
+    "combinations": {
+      "C0": 1000,
+      "C1": 1,
+      "C2": 100
+    }
+  },
+  "previous_bundle": "lift_push_selector_hardware_20261208",
+  "shared_architecture": {
+    "name": "B",
+    "layers": [
+      6,
+      32,
+      16,
+      1
+    ],
+    "networks": [
+      "gate",
+      "quality"
+    ],
+    "hidden": "tanh",
+    "output": "sigmoid",
+    "parameters_per_network": 769,
+    "parameters_per_task": 1538,
+    "shared_weights": false,
+    "output_rule": "gate * quality"
+  },
+  "planned_task": {
+    "name": "insertion",
+    "state": "architecture specified; training and C2 pending"
+  }
+}

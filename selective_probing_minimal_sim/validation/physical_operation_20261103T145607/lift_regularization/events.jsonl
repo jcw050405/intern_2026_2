@@ -1,0 +1,9 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "settle", "time_s": 0.0}
+{"type": "phase_enter", "phase": "approach", "time_s": 0.5000000000000003}
+{"type": "phase_enter", "phase": "close", "time_s": 0.9079999999999554}
+{"type": "phase_enter", "phase": "grasp_settle", "time_s": 3.3430000000002837}
+{"type": "phase_enter", "phase": "rise", "time_s": 5.271499999999798}
+{"type": "phase_enter", "phase": "rise_settle", "time_s": 7.9739999999983}
+{"type": "phase_enter", "phase": "hold", "time_s": 8.283999999998633}
+{"type": "phase_enter", "phase": "done", "time_s": 12.284000000003521}

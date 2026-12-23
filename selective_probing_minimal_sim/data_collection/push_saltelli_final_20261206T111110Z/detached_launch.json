@@ -1,0 +1,12 @@
+{
+  "pid": 26322,
+  "session": 26322,
+  "argv": [
+    "/home/rllab/selective_probing_sim/.venv/bin/python",
+    "-B",
+    "-u",
+    "/home/rllab/selective_probing_minimal_sim/data_collection/push_saltelli_final_20261206T111110Z/source_frozen/minimal_scene/run_final_push.py",
+    "--run"
+  ],
+  "cwd": "/home/rllab/selective_probing_minimal_sim/data_collection/push_saltelli_final_20261206T111110Z"
+}

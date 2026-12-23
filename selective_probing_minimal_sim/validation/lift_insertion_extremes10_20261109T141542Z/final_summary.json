@@ -1,0 +1,27 @@
+{
+  "seed": 2026110910,
+  "planned": 10,
+  "finished": 10,
+  "valid_scores": 5,
+  "statuses": {
+    "physical_stop": 5,
+    "completed_physical_failure": 3,
+    "completed": 2
+  },
+  "workers": 6,
+  "total_wall_seconds": 445.37423477484845,
+  "all_replay_available": true,
+  "production_preserved": {
+    "all_production_files_hash_equal": true,
+    "production_file_count": 170,
+    "production_started": false
+  },
+  "previous20_preserved": {
+    "all_previous20_files_hash_equal": true,
+    "previous_file_count": 858
+  },
+  "previous15_preserved": {
+    "all_previous15_files_hash_equal": true,
+    "previous_file_count": 698
+  }
+}

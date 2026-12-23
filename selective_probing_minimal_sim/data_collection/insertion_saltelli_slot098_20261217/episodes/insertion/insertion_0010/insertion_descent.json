@@ -1,0 +1,16 @@
+{
+  "baseline_signed_descent_m": -0.07120859450480427,
+  "requested_scale": 0.6,
+  "commanded_signed_descent_m": -0.04272515670288256,
+  "origin_world_m": [
+    0.14595799250974295,
+    0.0014162932831926981,
+    0.3480532062854711
+  ],
+  "target_world_m": [
+    0.14595799250974295,
+    0.0014162932831926981,
+    0.3053280495825885
+  ],
+  "evaluation_target_depth_m": 0.015
+}

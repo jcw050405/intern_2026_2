@@ -1,0 +1,7 @@
+sample_id,mass_g,k_eff_N_mm,command_F_N,measured_F_N,force_settled,original_J,original_null,J_derived,status,failure_reason,error,epsilon_max,Q_new,Q_old_formula_at_same_epsilon,J_old_formula_at_same_observations
+lift_pilot_00,20.0,0.3,3.0,2.8778926420721342,True,0.936110887497809,False,0.936110887497809,completed,,,0.021542375122735817,0.936110887497809,1.0,1.0
+lift_pilot_01,20.0,1.0,6.0,5.777701880318583,True,0.9721112577194715,False,0.9721112577194715,completed,,,0.010972112649776378,0.9721112577194715,1.0,1.0
+lift_pilot_02,105.0,0.3,6.0,5.39680350018077,False,0.0,False,0.0,completed_physical_failure,grip_force_target_not_settled,,0.04500536398604883,0.8154913928214113,1.0,0.0
+lift_pilot_03,105.0,1.0,3.0,2.8792683263217604,True,0.985535295697855,False,0.985535295697855,completed,,,0.0061104341360231846,0.985535295697855,1.0,1.0
+lift_pilot_04,190.0,0.3,3.0,2.8665922041771754,True,,True,0.0,numerical_invalid,bilateral_contact_lost_rise,FloatingPointError('Observed tetrahedron inversion'),0.011267681441312011,,1.0,
+lift_pilot_05,190.0,1.0,6.0,5.759006924552322,True,0.7848432820288294,False,0.7848432820288294,completed_physical_failure,height_tracking_travel_limit,,0.013892496882710666,0.9631456137797426,1.0,0.814875000000064

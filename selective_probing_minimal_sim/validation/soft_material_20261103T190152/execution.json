@@ -1,0 +1,62 @@
+{
+  "lift": {
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py",
+      "--task",
+      "lift",
+      "--config",
+      "/home/rllab/selective_probing_minimal_sim/validation/soft_material_20261103T190152/lift_config.json",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/soft_material_20261103T190152/lift"
+    ],
+    "returncode": 1,
+    "status": "numerical_invalid",
+    "engineering_result": null,
+    "J": null,
+    "error": "FloatingPointError('Observed tetrahedron inversion')",
+    "simulated_seconds": 0.07000000000000005,
+    "termination_phase": "settle"
+  },
+  "push": {
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py",
+      "--task",
+      "push",
+      "--config",
+      "/home/rllab/selective_probing_minimal_sim/validation/soft_material_20261103T190152/push_config.json",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/soft_material_20261103T190152/push"
+    ],
+    "returncode": 1,
+    "status": "numerical_invalid",
+    "engineering_result": null,
+    "J": null,
+    "error": "FloatingPointError('Observed tetrahedron inversion')",
+    "simulated_seconds": 0.07000000000000005,
+    "termination_phase": "settle"
+  },
+  "insertion": {
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py",
+      "--task",
+      "insertion",
+      "--config",
+      "/home/rllab/selective_probing_minimal_sim/validation/soft_material_20261103T190152/insertion_config.json",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/soft_material_20261103T190152/insertion"
+    ],
+    "returncode": 1,
+    "status": "numerical_invalid",
+    "engineering_result": null,
+    "J": null,
+    "error": "FloatingPointError('Observed tetrahedron inversion')",
+    "simulated_seconds": 0.07000000000000005,
+    "termination_phase": "settle"
+  }
+}

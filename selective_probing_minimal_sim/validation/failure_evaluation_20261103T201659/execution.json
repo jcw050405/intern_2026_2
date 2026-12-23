@@ -1,0 +1,62 @@
+{
+  "lift": {
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py",
+      "--task",
+      "lift",
+      "--config",
+      "/home/rllab/selective_probing_minimal_sim/validation/failure_evaluation_20261103T201659/lift_config.json",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/failure_evaluation_20261103T201659/lift"
+    ],
+    "returncode": 0,
+    "status": "completed",
+    "engineering_result": "evaluated",
+    "J": 0.9745000000001173,
+    "error": null,
+    "simulated_seconds": 12.161000000003371,
+    "termination_phase": "done"
+  },
+  "push": {
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py",
+      "--task",
+      "push",
+      "--config",
+      "/home/rllab/selective_probing_minimal_sim/validation/failure_evaluation_20261103T201659/push_config.json",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/failure_evaluation_20261103T201659/push"
+    ],
+    "returncode": 1,
+    "status": "numerical_invalid",
+    "engineering_result": null,
+    "J": null,
+    "error": "FloatingPointError('Observed tetrahedron inversion')",
+    "simulated_seconds": 3.7700000000004263,
+    "termination_phase": "push"
+  },
+  "insertion": {
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py",
+      "--task",
+      "insertion",
+      "--config",
+      "/home/rllab/selective_probing_minimal_sim/validation/failure_evaluation_20261103T201659/insertion_config.json",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/failure_evaluation_20261103T201659/insertion"
+    ],
+    "returncode": 0,
+    "status": "completed",
+    "engineering_result": "evaluated",
+    "J": 0.020160021788825,
+    "error": null,
+    "simulated_seconds": 15.210749999987225,
+    "termination_phase": "done"
+  }
+}

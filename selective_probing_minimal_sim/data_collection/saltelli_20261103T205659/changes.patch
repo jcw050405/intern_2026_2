@@ -1,0 +1,389 @@
+--- before/research_spec.py
++++ after/research_spec.py
+@@ -7,11 +7,11 @@
+  'silicone_doll':dict(dimensions_xyz_m=[.050,.060,.050],mass_kg=.035,box_approximation=True,role='core'),
+  'wood':dict(dimensions_xyz_m=[.050,.050,.050],mass_kg=.07782,box_approximation=False,role='robustness_only'),
+ }
+-PROPERTY_BOUNDS=np.array([[.010,.200],[.01,1.],[.1,1.]])  # uniform kg, N/mm, dimensionless
++PROPERTY_BOUNDS=np.array([[.010,.200],[.4,1.],[.1,1.]])  # uniform kg, N/mm, dimensionless
+ ACTION_BOUNDS={
+  'lift':{'grip_force_N':(.3,2.),'height_ratio':(.3,.7),'acceleration_m_s2':(.05,.20)},
+  'push':{'speed_m_s':(.01,.05),'height_ratio':(.2,.8),'lateral_offset_ratio':(-.15,.15)},
+- 'insertion':{'grip_force_N':(.3,3.),'height_ratio':(.70,.85),'tilt_deg':(-10.,10.)},
++ 'insertion':{'grip_force_N':(.3,3.),'height_ratio':(.50,.90),'tilt_deg':(-10.,10.)},
+ }
+ 
+ def object_profile(name):
+--- before/material_calibration.py
++++ after/material_calibration.py
+@@ -79,7 +79,7 @@
+ 
+ def calibrate(profile_name,target,output,max_trials=3,mass_kg=None):
+     if mujoco.__version__!='3.13.0':raise RuntimeError('Requires original MuJoCo 3.13.0')
+-    if not .01<=target<=1.:raise ValueError('Approved k_eff range is .01–1 N/mm')
++    if not .4<=target<=1.:raise ValueError('Approved collection k_eff range is .4–1 N/mm')
+     profile=object_profile(profile_name)
+     if mass_kg is not None:
+         if not .01<=mass_kg<=.2:raise ValueError('Approved mass .01–.2 kg')
+--- before/test_research_spec.py
++++ after/test_research_spec.py
+@@ -15,24 +15,24 @@
+     def test_uniform_material_sampling_respects_approved_bounds(self):
+         a=r.sample_properties(16,seed=42)
+         self.assertEqual(a.shape,(16,3))
+-        self.assertTrue(np.all(a >= [.01,.01,.1]))
++        self.assertTrue(np.all(a >= [.01,.4,.1]))
+         self.assertTrue(np.all(a <= [.2,1.,1.]))
+         np.testing.assert_array_equal(a,r.sample_properties(16,seed=42))
+ 
+-    def test_uniform_stiffness_domain_includes_new_soft_range(self):
++    def test_uniform_stiffness_domain_respects_latest_collection_range(self):
+         values=r.sample_properties(128,seed=42)
+-        self.assertTrue(np.any(values[:,1]<.1))
+-        self.assertTrue(np.all(values[:,1]>=.01))
++        self.assertTrue(np.any(values[:,1]<.5))
++        self.assertTrue(np.all(values[:,1]>=.4))
+ 
+-    def test_calibration_accepts_point_zero_one_without_task_physics(self):
++    def test_calibration_accepts_latest_lower_bound_without_task_physics(self):
+         from material_calibration import calibrate
+         from unittest.mock import patch
+         from pathlib import Path
+         import tempfile
+         # Synthetic fit checks the range gate only, not material validity.
+         with tempfile.TemporaryDirectory() as tmp,patch('material_calibration.compression_trial',return_value={
+-                'young_pa':500.,'keff_N_mm':.01}) as trial:
+-            result=calibrate('squishy',.01,Path(tmp)/'range_check',mass_kg=.08)
++                'young_pa':10000.,'keff_N_mm':.4}) as trial:
++            result=calibrate('squishy',.4,Path(tmp)/'range_check',mass_kg=.08)
+             self.assertEqual(result['status'],'virtual_calibrated')
+             self.assertEqual(trial.call_count,1)
+ 
+--- /dev/null
++++ after/saltelli_design.py
+@@ -0,0 +1,61 @@
++"""Frozen AB-only Saltelli design. SciPy is needed only during generation.
++
++Construction matches SALib.sample.sobol's A,AB_i,B ordering (no BA_i).
++https://salib.readthedocs.io/en/latest/_modules/SALib/sample/sobol.html
++"""
++import argparse,csv,hashlib,json,math,sys
++from pathlib import Path
++import numpy as np
++from research_spec import PROPERTY_BOUNDS,ACTION_BOUNDS
++
++TASKS=('lift','push','insertion')
++PROPERTY_NAMES=('mass_kg','keff_N_mm','mu_table')
++
++def generate_base(n,seed):
++    from scipy.stats import qmc
++    if n<1 or n&(n-1):raise ValueError('Base N must be a power of two')
++    base=qmc.Sobol(d=12,scramble=True,bits=30,seed=seed).random_base2(int(math.log2(n)))
++    return base[:,:6],base[:,6:]
++
++def assemble_rows(task,a,b,seed):
++    a=np.asarray(a);b=np.asarray(b)
++    if a.shape!=b.shape or a.ndim!=2 or a.shape[1]!=6:raise ValueError('Expected matching N by6 A/B matrices')
++    names=[*PROPERTY_NAMES,*ACTION_BOUNDS[task]]
++    bounds=np.vstack([PROPERTY_BOUNDS,np.array(list(ACTION_BOUNDS[task].values()))])
++    sa=bounds[:,0]+a*(bounds[:,1]-bounds[:,0]);sb=bounds[:,0]+b*(bounds[:,1]-bounds[:,0]);rows=[]
++    for i in range(len(a)):
++        for kind,j in [('A',None),*[('AB',j) for j in range(6)],('B',None)]:
++            x=(sb[i] if kind=='B' else sa[i]).copy();u=(b[i] if kind=='B' else a[i]).copy()
++            if j is not None:x[j]=sb[i,j];u[j]=b[i,j]
++            index=len(rows)
++            rows.append(dict(task=task,sample_id=f'{task}_{index:04d}',row_index=index,base_index=i,matrix=kind,
++                             swap_index=j,swap_variable=names[j] if j is not None else None,seed=seed,
++                             columns=names,values=x.tolist(),normalized=u.tolist()))
++    return rows
++
++def write_design(output,n=128,seed=20261103):
++    import scipy
++    output=Path(output);output.mkdir(parents=True,exist_ok=False);all_rows=[];manifest={}
++    for t,task in enumerate(TASKS):
++        task_seed=seed+t;a,b=generate_base(n,task_seed);rows=assemble_rows(task,a,b,task_seed)
++        ab=np.stack([a.copy() for _ in range(6)],axis=1)
++        for j in range(6):ab[:,j,j]=b[:,j]
++        p=output/(task+'.npz')
++        np.savez_compressed(p,A_unit=a,B_unit=b,AB_unit=ab,X=np.array([r['values'] for r in rows]),columns=np.array(rows[0]['columns']))
++        manifest[task]=dict(seed=task_seed,rows=len(rows),columns=rows[0]['columns'],bounds=[*PROPERTY_BOUNDS.tolist(),*map(list,ACTION_BOUNDS[task].values())],npz_sha256=hashlib.sha256(p.read_bytes()).hexdigest())
++        with (output/(task+'.csv')).open('x',newline='') as stream:
++            fields=['sample_id','row_index','base_index','matrix','swap_index','swap_variable','seed',*rows[0]['columns']]
++            writer=csv.DictWriter(stream,fields);writer.writeheader()
++            for row in rows:writer.writerow({**{k:row[k] for k in fields if k in row},**dict(zip(row['columns'],row['values']))})
++        all_rows.extend(rows)
++    with (output/'samples.jsonl').open('x') as stream:
++        for row in all_rows:stream.write(json.dumps(row,allow_nan=False)+'\n')
++    manifest.update(N=n,D=6,calc_second_order=False,order='per base row: A,AB_0..AB_5,B; AB_i=A with column i from B',
++                    distribution='independent uniform input coordinates',scipy=scipy.__version__,generator='scipy.stats.qmc.Sobol(d=12,scramble=True,bits=30,seed=task_seed)',
++                    samples_sha256=hashlib.sha256((output/'samples.jsonl').read_bytes()).hexdigest())
++    (output/'manifest.json').write_text(json.dumps(manifest,indent=2));return all_rows
++
++def main():
++    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--output',type=Path,required=True);p.add_argument('--seed',type=int,default=20261103);p.add_argument('--packages',type=Path,required=True)
++    a=p.parse_args();sys.path.insert(0,str(a.packages.resolve()));rows=write_design(a.output,128,a.seed);print(f'Frozen {len(rows)} structured rows')
++if __name__=='__main__':main()
+--- /dev/null
++++ after/collect_saltelli.py
+@@ -0,0 +1,175 @@
++"""Sequential, resumable Saltelli collection. No training or Sobol analysis.
++
++First A row/task is a retained pilot. Any invalid/unscored pilot blocks main.
++Main stops at the first invalid/unscored row; no deletion/replacement/imputation.
++"""
++import argparse,csv,fcntl,hashlib,json,math,os,shutil,subprocess,sys,traceback
++import xml.etree.ElementTree as ET
++from pathlib import Path
++import numpy as np
++from saltelli_design import TASKS
++
++ROOT=Path(__file__).resolve().parent
++TIMESTEPS={'lift':.0005,'push':.0005,'insertion':.00025}
++
++def digest(path):return hashlib.sha256(Path(path).read_bytes()).hexdigest()
++def atomic_json(path,value):
++    path=Path(path);path.parent.mkdir(parents=True,exist_ok=True);tmp=path.with_suffix(path.suffix+'.tmp')
++    with tmp.open('w') as stream:json.dump(value,stream,indent=2,allow_nan=False);stream.flush();os.fsync(stream.fileno())
++    os.replace(tmp,path)
++
++def fingerprints():
++    files=[*ROOT.glob('*.py'),ROOT/'config/research_b3_b5.json',ROOT.parent/'robot_models/mujoco_menagerie/agilex_piper/piper.xml']
++    return {str(p.relative_to(ROOT.parent)):digest(p) for p in sorted(files)}
++
++class Collection:
++    def __init__(self,path,rows):
++        self.path=Path(path);self.path.mkdir(parents=True,exist_ok=True);self.rows=rows
++        self.results={p.stem:json.loads(p.read_text()) for p in (self.path/'rows').glob('*.json')}
++        progress=self.path/'progress.json';self.main_started=json.loads(progress.read_text()).get('main_started',False) if progress.exists() else False
++        ids={row['sample_id'] for row in rows}
++        if len(ids)!=len(rows) or not set(self.results)<=ids:raise ValueError('Duplicate/foreign sample IDs')
++    def checkpoint(self,phase):
++        counts={};blocking=[]
++        for task in TASKS:
++            planned=[row for row in self.rows if row['task']==task]
++            finished=[self.results[row['sample_id']] for row in planned if row['sample_id'] in self.results and self.results[row['sample_id']]['state']=='finished']
++            valid=[r['result']['J'] for r in finished if r['valid_score_row']]
++            counts[task]=dict(planned=len(planned),finished_rows=len(finished),task_runs=sum(bool(r['result'].get('task_executed')) for r in finished),
++                valid=len(valid),numerical_invalid=sum(r['result']['status']=='numerical_invalid' for r in finished),
++                calibration_failures=sum(not r['result'].get('task_executed') for r in finished),mean_J=float(np.mean(valid)) if valid else None)
++            blocking.extend(r['sample']['sample_id'] for r in finished if not r['valid_score_row'])
++        complete=len(self.results)==len(self.rows) and all(r.get('valid_score_row',False) for r in self.results.values())
++        progress=dict(phase=phase,main_started=self.main_started,counts=counts,blocking_rows=blocking,sobol_ready=complete,mlp_dataset_complete=complete,
++                      ordering='Task order,then frozen row_index; blank J is missing, NEVER zero')
++        atomic_json(self.path/'progress.json',progress)
++        fields=['task','sample_id','row_index','base_index','matrix','swap_index','swap_variable','seed',*[f'x{i}' for i in range(6)],'state','status','stage','J','valid_score_row','calibrated_keff_N_mm','young_pa','episode_path','error']
++        tmp=self.path/'results.csv.tmp'
++        with tmp.open('w',newline='') as stream:
++            writer=csv.DictWriter(stream,fields);writer.writeheader()
++            for row in self.rows:
++                stored=self.results.get(row['sample_id'],{});result=stored.get('result',{})
++                writer.writerow({**{k:row.get(k) for k in fields if k in row},**{f'x{i}':x for i,x in enumerate(row['values'])},
++                    'state':stored.get('state','pending'),**{k:result.get(k) for k in ['status','stage','J','calibrated_keff_N_mm','young_pa','episode_path','error']},'valid_score_row':stored.get('valid_score_row',False)})
++            stream.flush();os.fsync(stream.fileno())
++        os.replace(tmp,self.path/'results.csv');return progress
++    def evaluate(self,row,stage,executor):
++        sid=row['sample_id'];old=self.results.get(sid)
++        if old and old['state']=='finished':return old
++        running=dict(sample=row,state='running',phase=stage,valid_score_row=False)
++        atomic_json(self.path/'rows'/(sid+'.json'),running);self.results[sid]=running
++        try:result=executor(row)
++        except Exception as exc:result=dict(status='execution_error',J=None,error=repr(exc),traceback=traceback.format_exc(),task_executed=False)
++        valid=bool(result.get('numerically_valid') is True and result.get('evaluation_complete') is True and result.get('score_valid') is True
++                   and result.get('input_verified') is True and result.get('J') is not None and math.isfinite(result['J']) and 0<=result['J']<=1+1e-12)
++        result['episode_J']=result.get('J')
++        if not valid:result['J']=None  # Missing/invalid stays missing; never impute0.
++        finished=dict(sample=row,state='finished',phase=stage,result=result,valid_score_row=valid)
++        atomic_json(self.path/'rows'/(sid+'.json'),finished);self.results[sid]=finished;self.checkpoint(stage)
++        print(json.dumps(dict(sample_id=sid,phase=stage,status=result['status'],J=result.get('J')),allow_nan=False),flush=True)
++        return finished
++    def run(self,executor):
++        if any(r['state']=='finished' and not r.get('valid_score_row',False) for r in self.results.values()):return self.checkpoint('halted_existing_failure')
++        pilots=[next(r for r in self.rows if r['task']==task) for task in TASKS]
++        for row in pilots:self.evaluate(row,'pilot',executor)
++        if any(not self.results[r['sample_id']]['valid_score_row'] for r in pilots):return self.checkpoint('halted_pilot')
++        self.main_started=True;self.checkpoint('main')
++        for row in self.rows:
++            result=self.evaluate(row,'main',executor)
++            if not result['valid_score_row']:return self.checkpoint('halted_main')
++        return self.checkpoint('complete')
++
++class EpisodeExecutor:
++    def __init__(self,path):
++        self.path=Path(path);self.base=json.loads((self.path/'base_config.json').read_text())
++    def __call__(self,row):
++        from material_calibration import calibrate
++        from research_spec import object_profile
++        import mujoco
++        sid=row['sample_id'];task=row['task'];values=dict(zip(row['columns'],row['values']))
++        mass,stiffness=values['mass_kg'],values['keff_N_mm']
++        cache_spec=dict(object=self.base['object'],dimensions=object_profile(self.base['object'])['dimensions_xyz_m'],mass_kg=mass,keff_N_mm=stiffness,
++                        calibration_source=digest(ROOT/'material_calibration.py'),mujoco=mujoco.__version__)
++        key=hashlib.sha256(json.dumps(cache_spec,sort_keys=True).encode()).hexdigest();cache=self.path/'calibrations'/key;calfile=cache/'calibration.json'
++        config=json.loads(json.dumps(self.base));config['properties'].update(mass_kg=mass,keff_N_mm=stiffness,mu_table=values['mu_table'])
++        config['actions'][task]={k:values[k] for k in row['columns'][3:]};config['execution']['timestep_s']=TIMESTEPS[task];config['calibration']=str(calfile.resolve())
++        cfg=self.path/'inputs'/(sid+'.json');cfg.parent.mkdir(exist_ok=True)
++        if cfg.exists():
++            if json.loads(cfg.read_text())!=config:raise ValueError('Frozen input changed')
++        else:
++            with cfg.open('x') as stream:json.dump(config,stream,indent=2)
++        common=dict(stage='calibration',config_path=str(cfg.resolve()),calibration_path=str(calfile.resolve()),calibration_key=key,task_executed=False)
++        calibration_error=None
++        if not cache.exists():
++            cache.parent.mkdir(exist_ok=True)
++            try:calibrate(self.base['object'],stiffness,cache,mass_kg=mass)
++            except Exception as exc:calibration_error=exc
++        if not calfile.exists():return dict(common,status='interrupted_calibration',J=None,error=repr(calibration_error) if calibration_error else 'Incomplete calibration directory retained; not overwritten')
++        cal=json.loads(calfile.read_text())
++        if cal['status']!='virtual_calibrated':
++            numerical=isinstance(calibration_error,(FloatingPointError,mujoco.FatalError,np.linalg.LinAlgError)) or any(json.loads(p.read_text()).get('status')=='numerical_invalid' for p in cache.glob('*/failure.json'))
++            return dict(common,status='numerical_invalid' if numerical else 'calibration_failed',J=None,numerically_valid=False if numerical else None,
++                        error=cal.get('error',cal['status']),calibrated_keff_N_mm=cal.get('keff_N_mm'),young_pa=cal.get('young_pa'))
++        common.update(calibrated_keff_N_mm=cal['keff_N_mm'],young_pa=cal['young_pa'])
++        episode=self.path/'episodes'/task/sid;summaryfile=episode/'summary.json'
++        if not episode.exists():
++            episode.parent.mkdir(parents=True,exist_ok=True);logs=self.path/'logs';logs.mkdir(exist_ok=True)
++            command=[sys.executable,'-B',str(ROOT/'research_tasks.py'),'--task',task,'--config',str(cfg.resolve()),'--output',str(episode.resolve())]
++            with (logs/(sid+'.log')).open('x') as stream:code=subprocess.run(command,cwd=ROOT.parent,stdout=stream,stderr=subprocess.STDOUT).returncode
++        else:code=None
++        common.update(stage='episode',episode_path=str(episode.resolve()),task_executed=True,returncode=code)
++        if not summaryfile.exists():return dict(common,status='interrupted_episode',J=None,error='Incomplete episode retained; no automatic duplicate run')
++        summary=json.loads(summaryfile.read_text())
++        result={**common,**{k:summary.get(k) for k in ['status','J','numerically_valid','score_valid','evaluation_complete','error','failure_reason','simulated_seconds','termination_phase']}}
++        if result['status']=='started':result.update(status='interrupted_episode',J=None,error='Interrupted episode is not a completed Task')
++        model=mujoco.MjModel.from_xml_path(str(episode/'scene.xml'))
++        gid=lambda name:mujoco.mj_name2id(model,mujoco.mjtObj.mjOBJ_GEOM,name)
++        table=gid('research_table');pads=[gid(f'link{i}_collision_{j}') for i in [7,8] for j in [0,1]]
++        scene=json.loads((episode/'scene_config.json').read_text());action=json.loads((episode/'action.json').read_text());provenance=json.loads((episode/'provenance.json').read_text())
++        applied_young=float(ET.parse(episode/'scene.xml').getroot().find('.//flexcomp/elasticity').get('young'))
++        verified=(min(table,*pads)>=0 and abs(float(model.body_mass[model.flex_vertbodyid].sum())-mass)<1e-10 and np.isclose(model.geom_friction[table,0],values['mu_table'],rtol=1e-8,atol=1e-12)
++                  and all(model.geom_friction[p,0]==.5 for p in pads) and model.opt.timestep==TIMESTEPS[task]
++                  and scene['young_pa']==cal['young_pa'] and np.isclose(applied_young,cal['young_pa'],rtol=1e-8,atol=1e-12)
++                  and action['action']==config['actions'][task] and provenance['configuration_sha256']==digest(cfg))
++        result.update(input_verified=bool(verified),actual_mass_kg=float(model.body_mass[model.flex_vertbodyid].sum()),actual_mu_table=float(model.geom_friction[table,0]),
++                      actual_mu_grip=[float(model.geom_friction[p,0]) for p in pads],actual_young_xml_pa=applied_young,dt=model.opt.timestep,calibration_spec=cache_spec)
++        return result
++
++def prepare(path,seed=20261103):
++    path=Path(path).resolve();manifestfile=path/'collection_manifest.json'
++    if manifestfile.exists():
++        manifest=json.loads(manifestfile.read_text())
++        if manifest['source_fingerprints']!=fingerprints():raise RuntimeError('Source/config changed; refuse mixed-version resume')
++        if digest(path/'design/samples.jsonl')!=manifest['samples_sha256']:raise RuntimeError('Frozen samples changed')
++        if digest(path/'base_config.json')!=manifest['base_config_sha256']:raise RuntimeError('Frozen base configuration changed')
++        if any(digest(path/'design'/name)!=value for name,value in manifest['design_fingerprints'].items()):raise RuntimeError('Frozen design files changed')
++    else:
++        command=[sys.executable,'-B',str(ROOT/'saltelli_design.py'),'--output',str(path/'design'),'--seed',str(seed),'--packages',str(path/'sampler_packages')]
++        subprocess.run(command,check=True)
++        shutil.copy2(ROOT/'config/research_b3_b5.json',path/'base_config.json')
++        frozen=path/'source_frozen';frozen.mkdir()
++        for source in ROOT.glob('*.py'):shutil.copy2(source,frozen/source.name)
++        manifest=dict(N=128,D=6,calc_second_order=False,planned_per_task=1024,planned_total=3072,seed=seed,
++            source_fingerprints=fingerprints(),samples_sha256=digest(path/'design/samples.jsonl'),base_config_sha256=digest(path/'base_config.json'),
++            design_fingerprints={p.name:digest(p) for p in (path/'design').iterdir() if p.is_file()},
++            pilot_policy='First A row/task retained as its original design row; successful pilot never rerun in main',
++            task_timestep_s=TIMESTEPS,object='squishy45mm cube; variable mass,not fixed specimen mass',
++            simulation_seed='Existing deterministic controller has no simulation RNG; recorded seeds generate the input design only',
++            validity='Numerical/timing/input validity required for J; no physically failing score row removed; complete structured design required for Sobol',
++            information_barrier='No C0/C1/C2 grid,action selection,MLP or evaluation executed')
++        atomic_json(manifestfile,manifest)
++    rows=[json.loads(line) for line in (path/'design/samples.jsonl').read_text().splitlines()]
++    if len(rows)!=3072 or any(sum(r['task']==t for r in rows)!=1024 for t in TASKS):raise RuntimeError('Structured design count mismatch')
++    return rows
++
++def main():
++    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--output',type=Path,required=True);p.add_argument('--seed',type=int,default=20261103)
++    args=p.parse_args();out=args.output.resolve();out.mkdir(parents=True,exist_ok=True)
++    with (out/'collector.lock').open('a') as lock:
++        fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
++        rows=prepare(out,args.seed);collection=Collection(out,rows)
++        try:progress=collection.run(EpisodeExecutor(out))
++        except KeyboardInterrupt:collection.checkpoint('interrupted');raise
++        print(json.dumps(progress,allow_nan=False),flush=True)
++        return int(not progress['sobol_ready'])
++if __name__=='__main__':raise SystemExit(main())
+--- /dev/null
++++ after/test_saltelli_collection.py
+@@ -0,0 +1,83 @@
++"""Saltelli identities and durable collection orchestration; no task physics."""
++import json,tempfile,unittest
++from pathlib import Path
++import numpy as np
++import research_spec as spec
++
++class SamplingTests(unittest.TestCase):
++    def test_latest_approved_bounds(self):
++        np.testing.assert_array_equal(spec.PROPERTY_BOUNDS,[[.01,.2],[.4,1.],[.1,1.]])
++        for height in [.5,.9]:spec.validate_action('insertion',dict(grip_force_N=1.,height_ratio=height,tilt_deg=0.))
++        for height in [.499,.901]:
++            with self.assertRaises(ValueError):spec.validate_action('insertion',dict(grip_force_N=1.,height_ratio=height,tilt_deg=0.))
++
++    def test_ab_rows_change_only_named_column_and_preserve_block_order(self):
++        from saltelli_design import assemble_rows
++        a=np.array([[.1,.2,.3,.4,.5,.6]]);b=np.array([[.7,.8,.9,.1,.2,.3]])
++        rows=assemble_rows('lift',a,b,17)
++        self.assertEqual([r['matrix'] for r in rows],['A']+['AB']*6+['B'])
++        np.testing.assert_allclose(rows[0]['values'],[.029,.52,.37,.98,.5,.14])
++        np.testing.assert_allclose(rows[-1]['values'],[.143,.88,.91,.47,.38,.095])
++        for j in range(6):
++            x=rows[j+1];expected=np.array(rows[0]['values']);expected[j]=rows[-1]['values'][j]
++            np.testing.assert_array_equal(x['values'],expected)
++            self.assertEqual(x['swap_index'],j)
++            self.assertEqual(x['base_index'],0)
++            self.assertEqual(x['seed'],17)
++        self.assertEqual(len({r['sample_id'] for r in rows}),8)
++
++    def test_full_design_counts_repeatability_and_matrix_archive(self):
++        from saltelli_design import generate_base,assemble_rows
++        a,b=generate_base(128,123);a2,b2=generate_base(128,123)
++        np.testing.assert_array_equal(a,a2);np.testing.assert_array_equal(b,b2)
++        for task in ['lift','push','insertion']:
++            rows=assemble_rows(task,a,b,123)
++            self.assertEqual(len(rows),1024)
++            self.assertEqual(sum(r['matrix']=='AB' for r in rows),768)
++            self.assertEqual(sum(r['matrix']=='A' for r in rows),128)
++            self.assertEqual(sum(r['matrix']=='B' for r in rows),128)
++
++class CollectionTests(unittest.TestCase):
++    def make_collection(self,path):
++        from collect_saltelli import Collection
++        rows=[]
++        for task in ['lift','push','insertion']:
++            for i in range(2):rows.append(dict(task=task,sample_id=f'{task}_{i:04d}',row_index=i,base_index=0,matrix='A' if i==0 else 'AB',swap_index=None,swap_variable=None,seed=9,columns=['mass_kg','keff_N_mm','mu_table','a','b','c'],values=[.08,.5,.5,1.,.5,.1]))
++        return Collection(path,rows)
++
++    def valid(self,row):return dict(status='completed',J=.25,numerically_valid=True,score_valid=True,evaluation_complete=True,input_verified=True,task_executed=True)
++
++    def test_completed_rows_are_not_reexecuted_on_resume(self):
++        with tempfile.TemporaryDirectory() as tmp:
++            p=Path(tmp);calls=[]
++            def execute(row):calls.append(row['sample_id']);return self.valid(row)
++            first=self.make_collection(p);first.run(execute)
++            self.assertEqual(len(calls),6)
++            self.make_collection(p).run(lambda row:self.fail('completed row was run twice'))
++            self.assertEqual(len(calls),6)
++            self.assertTrue(json.loads((p/'progress.json').read_text())['sobol_ready'])
++
++    def test_pilot_numerical_invalid_blocks_main_without_imputing_score(self):
++        with tempfile.TemporaryDirectory() as tmp:
++            p=Path(tmp);calls=[]
++            def execute(row):
++                calls.append(row['sample_id'])
++                return dict(status='numerical_invalid',J=None,numerically_valid=False,task_executed=True,error='tet inversion') if row['task']=='push' else self.valid(row)
++            self.make_collection(p).run(execute)
++            self.assertEqual(calls,['lift_0000','push_0000','insertion_0000'])
++            progress=json.loads((p/'progress.json').read_text());self.assertFalse(progress['main_started']);self.assertFalse(progress['sobol_ready'])
++            row=json.loads((p/'rows/push_0000.json').read_text());self.assertIsNone(row['result']['J'])
++            self.make_collection(p).run(lambda row:self.fail('invalid row silently retried'))
++            self.assertEqual(len(calls),3)
++
++    def test_main_stops_at_first_invalid_row_without_running_following_rows(self):
++        with tempfile.TemporaryDirectory() as tmp:
++            p=Path(tmp);calls=[]
++            def execute(row):
++                calls.append(row['sample_id'])
++                return dict(status='numerical_invalid',J=None,numerically_valid=False,task_executed=True) if row['sample_id']=='lift_0001' else self.valid(row)
++            self.make_collection(p).run(execute)
++            self.assertEqual(calls,['lift_0000','push_0000','insertion_0000','lift_0001'])
++            progress=json.loads((p/'progress.json').read_text());self.assertTrue(progress['main_started']);self.assertFalse(progress['sobol_ready'])
++
++if __name__=='__main__':unittest.main()

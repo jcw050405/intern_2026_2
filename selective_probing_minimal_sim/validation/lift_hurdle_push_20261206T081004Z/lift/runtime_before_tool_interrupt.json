@@ -1,0 +1,8 @@
+{
+  "pid": 13217,
+  "start_ticks": 762157,
+  "started_at_unix": 1796544775.8434472,
+  "workers": 6,
+  "state": "running",
+  "heartbeat_at_unix": 1796545599.564596
+}

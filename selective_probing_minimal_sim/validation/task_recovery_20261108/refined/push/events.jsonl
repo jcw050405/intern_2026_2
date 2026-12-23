@@ -1,0 +1,11 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "settle", "time_s": 0.0}
+{"type": "phase_enter", "phase": "preapproach_raise", "time_s": 0.5000000000000003}
+{"type": "phase_enter", "phase": "close", "time_s": 2.500000000000002}
+{"type": "phase_enter", "phase": "contact_height_align", "time_s": 9.500000000000119}
+{"type": "phase_enter", "phase": "push_preapproach", "time_s": 9.50050000000012}
+{"type": "phase_enter", "phase": "lateral_align", "time_s": 10.501000000001342}
+{"type": "phase_enter", "phase": "approach", "time_s": 11.49750000000256}
+{"type": "first_contact", "time_s": 11.891000000003041}
+{"type": "phase_enter", "phase": "push", "time_s": 11.891000000003041}
+{"type": "execution_error", "phase": "push", "error": "IKError('Push IK failed for dx=0.0099, dz=0.0000')", "time_s": 12.385500000003645}

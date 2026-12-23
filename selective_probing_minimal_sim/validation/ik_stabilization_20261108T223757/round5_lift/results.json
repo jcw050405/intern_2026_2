@@ -1,0 +1,24 @@
+{
+  "REP_LIFT": {
+    "task": "lift",
+    "status": "completed",
+    "J": 1.0,
+    "score_valid": true,
+    "error": null,
+    "error_kind": null,
+    "failure_reason": null,
+    "termination_phase": "done",
+    "simulated_seconds": 24.41899999998844,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_applied_penetration_m": 0.0001646787610774681,
+    "wall_seconds": 161.34274707501754
+  }
+}

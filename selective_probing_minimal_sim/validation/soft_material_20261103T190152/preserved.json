@@ -1,0 +1,8 @@
+{
+  "minimal_scene/research_spec.py": "b4ee7d22eea0c00e8505c164e2ffc1a968be556ea19bdf8828c3a500c0781adb",
+  "minimal_scene/material_calibration.py": "b82e62eb7bc8fd5a952f88f2d5b780a9fdcc16715530c336ac612a573b6c036c",
+  "minimal_scene/test_research_spec.py": "075e36054bd9c5414a4ba8998584d7040351aec7c9b6f0d8472a9ac939f24f6c",
+  "minimal_scene/config/research_b3_b5.json": "08d6241ba8aeead5e3095f41dd5b1463ccf69f8ca72b48c3a7a32fc71d36cc8a",
+  "docs/RESEARCH_DECISIONS.md": "03141212161a498a8017874e774e767ec494e5b6cd7d86afdc9705a63a69c1f0",
+  "docs/SIMULATION_TECHNICAL_STATUS.md": "fa5a8fc8fad146abc045fcd797d58981bad6e8955c4f24334986716de8f1c93c"
+}

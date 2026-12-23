@@ -1,0 +1,178 @@
+{
+  "REP_I60": {
+    "task": "insertion",
+    "status": "execution_error",
+    "J": null,
+    "score_valid": false,
+    "error": "IKError('IK target not reached: [0.09701889338312576, -0.0011496681996522248, 0.26453397613053153] err=0.08888264107728702')",
+    "error_kind": "ik",
+    "failure_reason": null,
+    "termination_phase": "tilt",
+    "simulated_seconds": 16.056999999985656,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_applied_penetration_m": 0.00028986067080274193,
+    "wall_seconds": 226.40026164310984
+  },
+  "I60_P01": {
+    "task": "lift",
+    "status": "execution_error",
+    "J": null,
+    "score_valid": false,
+    "error": "IKError('IK target not reached: [0.054955516113595816, 0.001416474403102162, 0.2024734093514194] err=0.0017251959209948018')",
+    "error_kind": "ik",
+    "failure_reason": null,
+    "termination_phase": "settle",
+    "simulated_seconds": 0.5000000000000003,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_applied_penetration_m": 0.0001368175442713179,
+    "wall_seconds": 3.2800745831336826
+  },
+  "I60_P02": {
+    "task": "lift",
+    "status": "completed",
+    "J": 1.0,
+    "score_valid": true,
+    "error": null,
+    "error_kind": null,
+    "failure_reason": null,
+    "termination_phase": "done",
+    "simulated_seconds": 11.80850000000294,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_applied_penetration_m": 0.0005432445131314181,
+    "wall_seconds": 74.19600717606954
+  },
+  "I60_P03": {
+    "task": "push",
+    "status": "physical_stop",
+    "J": null,
+    "score_valid": false,
+    "error": null,
+    "error_kind": null,
+    "failure_reason": "robot_environment_contact",
+    "termination_phase": "push_preapproach",
+    "simulated_seconds": 13.440500000004935,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_applied_penetration_m": 0.00013759016963186234,
+    "wall_seconds": 62.01498908107169
+  },
+  "I60_P04": {
+    "task": "push",
+    "status": "completed",
+    "J": 0.3830838733993507,
+    "score_valid": true,
+    "error": null,
+    "error_kind": null,
+    "failure_reason": null,
+    "termination_phase": "done",
+    "simulated_seconds": 18.199500000002935,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_applied_penetration_m": 0.00018574996771364462,
+    "wall_seconds": 110.15915706381202
+  },
+  "I60_P05": {
+    "task": "insertion",
+    "status": "execution_error",
+    "J": null,
+    "score_valid": false,
+    "error": "IKError('IK target not reached: [0.05488975595809807, 0.0013324695224061186, 0.19981836802829453] err=0.0012314340462362499')",
+    "error_kind": "ik",
+    "failure_reason": null,
+    "termination_phase": "preapproach_raise",
+    "simulated_seconds": 1.5000000000000846,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_applied_penetration_m": 0.00011886166604162306,
+    "wall_seconds": 15.385733971139416
+  },
+  "I60_P06": {
+    "task": "insertion",
+    "status": "execution_error",
+    "J": null,
+    "score_valid": false,
+    "error": "IKError('IK target not reached: [0.09999239218888684, -0.0020482375249552386, 0.2876946135177191] err=0.12051574805373819')",
+    "error_kind": "ik",
+    "failure_reason": null,
+    "termination_phase": "transport",
+    "simulated_seconds": 13.634499999990899,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_applied_penetration_m": 0.0008799173006875322,
+    "wall_seconds": 185.08614585292526
+  },
+  "I60_P07": {
+    "task": "insertion",
+    "status": "execution_error",
+    "J": null,
+    "score_valid": false,
+    "error": "IKError('IK target not reached: [0.05486742262264274, 0.00139662877107964, 0.19981851167125184] err=0.0015834091451228233')",
+    "error_kind": "ik",
+    "failure_reason": null,
+    "termination_phase": "preapproach_raise",
+    "simulated_seconds": 1.5000000000000846,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_applied_penetration_m": 0.00012225203067043515,
+    "wall_seconds": 15.279016762040555
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "lift": {
+    "rows": 1024,
+    "cells_independently_verified": 9,
+    "nulls": 0,
+    "minimum_cell_n": 109,
+    "scatter_size": [
+      1530,
+      1188
+    ],
+    "heatmap_size": [
+      1620,
+      1350
+    ]
+  },
+  "push": {
+    "rows": 1024,
+    "cells_independently_verified": 9,
+    "nulls": 210,
+    "minimum_cell_n": 102,
+    "scatter_size": [
+      1530,
+      1188
+    ],
+    "heatmap_size": [
+      1620,
+      1350
+    ]
+  },
+  "source_files_verified_unchanged": 4099
+}

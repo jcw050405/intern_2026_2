@@ -1,0 +1,18 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "settle", "time_s": 0.0}
+{"type": "phase_enter", "phase": "approach_clearance", "time_s": 0.49999999999997263}
+{"type": "motion_settle", "phase": "approach_clearance", "time_s": 5.185000000000591, "velocity_max_rad_s": 0.017982188453377238, "settled": true}
+{"type": "phase_enter", "phase": "approach", "time_s": 5.185000000000591}
+{"type": "motion_settle", "phase": "approach", "time_s": 11.271749999996405, "velocity_max_rad_s": 0.01798791499319236, "settled": true}
+{"type": "phase_enter", "phase": "close", "time_s": 11.271749999996405}
+{"type": "phase_enter", "phase": "grasp_settle", "time_s": 13.691999999990765}
+{"type": "phase_enter", "phase": "lift", "time_s": 16.469249999987625}
+{"type": "motion_settle", "phase": "lift", "time_s": 21.173750000010088, "velocity_max_rad_s": 0.0179877041159667, "settled": true}
+{"type": "phase_enter", "phase": "transport", "time_s": 21.173750000010088}
+{"type": "motion_settle", "phase": "transport", "time_s": 23.98050000002349, "velocity_max_rad_s": 0.017979824153437015, "settled": true}
+{"type": "phase_enter", "phase": "tilt", "time_s": 23.98050000002349}
+{"type": "motion_settle", "phase": "tilt", "time_s": 25.56400000003105, "velocity_max_rad_s": 0.017752610816707676, "settled": true}
+{"type": "phase_enter", "phase": "align", "time_s": 25.56400000003105}
+{"type": "motion_settle", "phase": "align", "time_s": 25.664750000031532, "velocity_max_rad_s": 0.015746999560553226, "settled": true}
+{"type": "phase_enter", "phase": "insert", "time_s": 25.664750000031532}
+{"type": "numerical_invalid", "phase": "insert", "error": "FloatingPointError('Observed tetrahedron inversion')", "time_s": 26.1400000000338}

@@ -1,0 +1,65 @@
+{
+  "changed_source_files": [
+    "minimal_scene/grasp_insertion_geometry.py",
+    "minimal_scene/push_development.py",
+    "minimal_scene/initial_layout.py",
+    "minimal_scene/insertion_scene.py",
+    "minimal_scene/research_spec.py",
+    "minimal_scene/research_tasks.py",
+    "minimal_scene/config/research_b3_b5.json"
+  ],
+  "existing_research_spec_functions_identical": {
+    "mass_matches": true,
+    "mass_verification": true,
+    "object_profile": true,
+    "sample_properties": true,
+    "validate_action": true,
+    "shape_score": true,
+    "lift_score": true,
+    "push_score": true,
+    "insertion_score": true,
+    "force_measure": true,
+    "grip_target_reached": true,
+    "NormalForceServo": true,
+    "LiftHeightTracker": true,
+    "ContactReleaseTracker": true,
+    "vertical_profile": true
+  },
+  "calibration_builder_vertical_ik_unchanged": true,
+  "protected_files_unchanged": 4930,
+  "tests_passed": 47,
+  "task_attempts": 7,
+  "representatives": {
+    "lift": {
+      "path": "validation/task_recovery_20261108/lift",
+      "status": "completed",
+      "J": 1.0,
+      "EE_max_displacement_mm": 58.96956641237881,
+      "object_max_displacement_mm": 53.854374099026124,
+      "max_penetration_mm": 0.1646787610788281
+    },
+    "push": {
+      "path": "validation/task_recovery_20261108/push_workspace/push",
+      "status": "completed",
+      "J": 0.606440875135218,
+      "EE_max_displacement_mm": 130.31528165007552,
+      "object_max_displacement_mm": 68.02600590423974,
+      "max_penetration_mm": 0.5612804931910351
+    },
+    "insertion": {
+      "path": "validation/task_recovery_20261108/refined/insertion",
+      "status": "completed",
+      "J": 1.0,
+      "EE_max_displacement_mm": 71.80120952615928,
+      "object_max_displacement_mm": 40.71350800381661,
+      "max_penetration_mm": 0.8230254610716057
+    }
+  },
+  "collection_started": false,
+  "ready_for_3072": false,
+  "limitations": [
+    "Insertion rotation and contact penetration need review",
+    "full action/property range unverified",
+    "collector frozen base config needs explicit new version"
+  ]
+}

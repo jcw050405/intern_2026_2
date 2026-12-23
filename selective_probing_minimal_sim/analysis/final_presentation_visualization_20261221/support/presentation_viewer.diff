@@ -1,0 +1,63 @@
+--- original/replay_episode.py
++++ presentation_viewer.py
+@@ -1,11 +1,34 @@
+ """Display recorded qpos/vel/flex with no new physics. Close advances to next run."""
+ import argparse,json,time,subprocess,sys,threading
+ from pathlib import Path
++sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "minimal_scene"))
+ import numpy as np
+ import mujoco
+ from mujoco import viewer
+ from replay_score_overlay import display_text,recorded_inputs,score_terms
+ from viewer_lifecycle import finish_passive_viewer
++
++def presentation_score_terms(path,summary):
++    if summary.get('J') is None:
++        names={'lift':('R_hold','Q_shape'), 'push':('Q_pos','Fall multiplier'),
++               'insertion':('Q_depth','Q_shape','Fully-out multiplier')}
++        return tuple((name,None,4) for name in names[summary['task']])
++    return score_terms(path,summary)
++
++
++def presentation_text(summary,time_s,terms):
++    def fmt(value):
++        if value is None:return 'N/A (not evaluated)'
++        number=float(value)
++        return f'{number:.4e}' if 0<abs(number)<.0001 else f'{number:.6g}'
++    j=summary.get('J')
++    if j is None:
++        state='invalid' if summary.get('status')=='numerical_invalid' else 'physical abort' if summary.get('status')=='physical_stop' else 'not evaluated'
++        score=f'null ({state})'
++    else:score=fmt(j)
++    lines=[f'TASK: {summary["task"].upper()}',f'Time: {time_s:.3f} s',f'J: {score}']
++    lines.extend(f'{name}: {fmt(value)}' for name,value,_ in terms)
++    return '\n'.join(lines)
+ 
+ def replay(path,seconds=0,start_time=None):
+     path=Path(path).resolve();m=mujoco.MjModel.from_xml_path(str(path/'scene.xml'));d=mujoco.MjData(m)
+@@ -29,12 +52,14 @@
+         error=float(np.abs(d.flexvert_xpos-frames['vertices'][i]).max());max_error=max(max_error,error)
+         if error>1e-12:raise ValueError(f'Flex replay mismatch {error} m')
+     restore(0)
+-    terms=score_terms(path,summary)
+-    inputs=recorded_inputs(path,summary['task'])
++    terms=presentation_score_terms(path,summary)
++    inputs=((),())
+     threads_before=set(threading.enumerate())
+     displayed=-1
+     rendered=0
+     with viewer.launch_passive(m,d,key_callback=key,show_left_ui=False,show_right_ui=False) as v:
++        v.opt.flags[mujoco.mjtVisFlag.mjVIS_CONTACTPOINT]=False
++        v.opt.flags[mujoco.mjtVisFlag.mjVIS_CONTACTFORCE]=False
+         v.cam.lookat[:]=[.49,0,.39];v.cam.distance=.65;v.cam.azimuth=135;v.cam.elevation=-25
+         start=previous=time.monotonic();cursor=float(frames['time_s'][0])
+         if start_time is not None:cursor=float(np.clip(start_time,frames['time_s'][0],frames['time_s'][-1]))
+@@ -51,7 +76,7 @@
+             if i!=displayed:
+                 with v.lock():restore(i)
+                 displayed=i
+-                text=display_text(summary['task'],d.time,summary.get('J'),terms,inputs)
++                text=presentation_text(summary,d.time,terms)
+                 v.set_texts((None,None,text,''))
+             v.sync();rendered+=1;time.sleep(.005)
+         if seconds and rendered:

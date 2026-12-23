@@ -1,0 +1,11 @@
+{
+  "unit_tests_passed": 4,
+  "derived_rows_checked": 588,
+  "marginal_region_partitions_checked": 6,
+  "bootstrap_CIs_match_saved_replicates": true,
+  "original_source_files_unchanged": 75,
+  "original_episode_summaries_unchanged": 30,
+  "independent_review": "No important correctness findings",
+  "new_simulations": 0,
+  "new_training": 0
+}

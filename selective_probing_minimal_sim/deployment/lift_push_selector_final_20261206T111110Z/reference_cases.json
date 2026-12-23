@@ -1,0 +1,44 @@
+[
+  {
+    "task": "lift",
+    "condition": "C0",
+    "input_estimates": {}
+  },
+  {
+    "task": "lift",
+    "condition": "C1",
+    "input_estimates": {
+      "mass_kg": 0.105,
+      "keff_N_mm": 0.65,
+      "mu_table": 0.55
+    }
+  },
+  {
+    "task": "lift",
+    "condition": "C2",
+    "input_estimates": {
+      "mass_kg": 0.105
+    }
+  },
+  {
+    "task": "push",
+    "condition": "C0",
+    "input_estimates": {}
+  },
+  {
+    "task": "push",
+    "condition": "C1",
+    "input_estimates": {
+      "mass_kg": 0.105,
+      "keff_N_mm": 0.65,
+      "mu_table": 0.55
+    }
+  },
+  {
+    "task": "push",
+    "condition": "C2",
+    "input_estimates": {
+      "mass_kg": 0.105
+    }
+  }
+]

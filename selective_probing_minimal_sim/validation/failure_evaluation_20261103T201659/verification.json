@@ -1,0 +1,175 @@
+{
+  "lift": {
+    "reference": "/home/rllab/selective_probing_minimal_sim/validation/soft_material_20261103T190152/lift",
+    "configuration_changes": [
+      "calibration",
+      "properties.keff_N_mm"
+    ],
+    "identical_initial_state": {
+      "qpos": true,
+      "qvel": true,
+      "ctrl": true
+    },
+    "mass_kg": 0.08,
+    "target_keff_N_mm": 0.5,
+    "measured_keff_N_mm": 0.5005845080171684,
+    "young_pa": 13780.419867115577,
+    "geometry_gains_limits_preserved": true,
+    "mu_compiled": {
+      "research_table": 1.0,
+      "link7_collision_0": 0.5,
+      "link7_collision_1": 0.5,
+      "link8_collision_0": 0.5,
+      "link8_collision_1": 0.5
+    },
+    "mu_observed_contacts": {
+      "research_table": [
+        1.0
+      ],
+      "link7_collision_0": [
+        0.5
+      ],
+      "link7_collision_1": [
+        0.5
+      ],
+      "link8_collision_0": [
+        0.5
+      ],
+      "link8_collision_1": [
+        0.5
+      ]
+    },
+    "actual_timestep_s": 0.0005,
+    "replay_frames": 1222,
+    "replay_max_flex_error_m": 0.0,
+    "status": "completed",
+    "J": 0.9745000000001173,
+    "numerically_valid": true,
+    "score_valid": true,
+    "evaluation_complete": true,
+    "position_error_m": null,
+    "evaluated_depth_m": null,
+    "R_hold": 0.9745000000001173,
+    "termination_time_s": 12.161000000003371,
+    "error": null,
+    "max_penetration_m": 0.00016467876107938243,
+    "min_volume_ratio": 0.9586735874172065
+  },
+  "push": {
+    "reference": "/home/rllab/selective_probing_minimal_sim/validation/soft_material_20261103T190152/push",
+    "configuration_changes": [
+      "calibration",
+      "properties.keff_N_mm"
+    ],
+    "identical_initial_state": {
+      "qpos": true,
+      "qvel": true,
+      "ctrl": true
+    },
+    "mass_kg": 0.13275,
+    "target_keff_N_mm": 0.5,
+    "measured_keff_N_mm": 0.51366591918234,
+    "young_pa": 13702.724104443538,
+    "geometry_gains_limits_preserved": true,
+    "mu_compiled": {
+      "research_table": 1.0,
+      "link7_collision_0": 0.5,
+      "link7_collision_1": 0.5,
+      "link8_collision_0": 0.5,
+      "link8_collision_1": 0.5
+    },
+    "mu_observed_contacts": {
+      "research_table": [
+        1.0
+      ],
+      "link7_collision_0": [
+        0.5
+      ],
+      "link7_collision_1": [],
+      "link8_collision_0": [
+        0.5
+      ],
+      "link8_collision_1": []
+    },
+    "actual_timestep_s": 0.0005,
+    "replay_frames": 381,
+    "replay_max_flex_error_m": 0.0,
+    "status": "numerical_invalid",
+    "J": null,
+    "numerically_valid": false,
+    "score_valid": false,
+    "evaluation_complete": false,
+    "position_error_m": null,
+    "evaluated_depth_m": null,
+    "R_hold": null,
+    "termination_time_s": 3.7700000000004263,
+    "error": "FloatingPointError('Observed tetrahedron inversion')",
+    "max_penetration_m": 0.0005014493126560338,
+    "min_volume_ratio": -0.0007116374566325826
+  },
+  "insertion": {
+    "reference": "/home/rllab/selective_probing_minimal_sim/validation/soft_material_20261103T190152/insertion",
+    "configuration_changes": [
+      "calibration",
+      "properties.keff_N_mm"
+    ],
+    "identical_initial_state": {
+      "qpos": true,
+      "qvel": true,
+      "ctrl": true
+    },
+    "mass_kg": 0.08,
+    "target_keff_N_mm": 0.5,
+    "measured_keff_N_mm": 0.5005845080171684,
+    "young_pa": 13780.419867115577,
+    "geometry_gains_limits_preserved": true,
+    "mu_compiled": {
+      "research_table": 1.0,
+      "link7_collision_0": 0.5,
+      "link7_collision_1": 0.5,
+      "link8_collision_0": 0.5,
+      "link8_collision_1": 0.5
+    },
+    "mu_observed_contacts": {
+      "research_table": [
+        1.0
+      ],
+      "link7_collision_0": [
+        0.5
+      ],
+      "link7_collision_1": [
+        0.5
+      ],
+      "link8_collision_0": [
+        0.5
+      ],
+      "link8_collision_1": [
+        0.5
+      ]
+    },
+    "actual_timestep_s": 0.00025,
+    "replay_frames": 1533,
+    "replay_max_flex_error_m": 0.0,
+    "status": "completed",
+    "J": 0.020160021788825,
+    "numerically_valid": true,
+    "score_valid": true,
+    "evaluation_complete": true,
+    "position_error_m": null,
+    "evaluated_depth_m": 0.00030240032683237494,
+    "R_hold": null,
+    "termination_time_s": 15.210749999987225,
+    "error": null,
+    "max_penetration_m": 0.000489027187595777,
+    "min_volume_ratio": 0.8522613131460844
+  },
+  "preservation": {
+    "all_baseline_files_unchanged": true,
+    "baseline_files": 85
+  },
+  "tests": {
+    "failure_contracts": "8 passed with clock-only doubles; no extra physics episodes",
+    "existing_research_spec": "15 passed"
+  },
+  "task_attempts": 3
+}

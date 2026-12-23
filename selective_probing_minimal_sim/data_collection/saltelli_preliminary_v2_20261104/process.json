@@ -1,0 +1,17 @@
+{
+  "pid": 348755,
+  "command": [
+    "/home/rllab/selective_probing_sim/.venv/bin/python",
+    "-u",
+    "-B",
+    "/home/rllab/selective_probing_minimal_sim/minimal_scene/collect_preliminary.py",
+    "--output",
+    "/home/rllab/selective_probing_minimal_sim/data_collection/saltelli_preliminary_v2_20261104",
+    "--original",
+    "/home/rllab/selective_probing_minimal_sim/data_collection/saltelli_20261103T205659"
+  ],
+  "started_unix": 1793724102.4613733,
+  "log_path": "/home/rllab/selective_probing_minimal_sim/data_collection/saltelli_preliminary_v2_20261104/collector.log",
+  "resume": "Same command; collector.lock prevents concurrent launch and finished rows are never rerun",
+  "completion_report": "/home/rllab/selective_probing_minimal_sim/data_collection/saltelli_preliminary_v2_20261104/quality_report.json"
+}

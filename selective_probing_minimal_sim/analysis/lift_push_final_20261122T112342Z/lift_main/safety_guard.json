@@ -1,0 +1,4290 @@
+{
+  "finished": 712,
+  "consecutive_numerical": 0,
+  "numerical_total": 9,
+  "recent_numerical": [
+    true,
+    false,
+    true,
+    true,
+    false,
+    false,
+    true,
+    false
+  ],
+  "events": [
+    {
+      "sample_id": "lift_0002",
+      "status": "numerical_invalid",
+      "error": "FloatingPointError('Observed tetrahedron inversion')",
+      "time": 1795347315.4746673
+    },
+    {
+      "sample_id": "lift_0004",
+      "status": "completed",
+      "error": null,
+      "time": 1795347325.4868221
+    },
+    {
+      "sample_id": "lift_0005",
+      "status": "completed",
+      "error": null,
+      "time": 1795347327.507494
+    },
+    {
+      "sample_id": "lift_0000",
+      "status": "completed",
+      "error": null,
+      "time": 1795347327.9096835
+    },
+    {
+      "sample_id": "lift_0003",
+      "status": "completed",
+      "error": null,
+      "time": 1795347328.6617074
+    },
+    {
+      "sample_id": "lift_0001",
+      "status": "completed",
+      "error": null,
+      "time": 1795347330.7151744
+    },
+    {
+      "sample_id": "lift_0006",
+      "status": "completed",
+      "error": null,
+      "time": 1795347424.887553
+    },
+    {
+      "sample_id": "lift_0011",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795347439.9138684
+    },
+    {
+      "sample_id": "lift_0007",
+      "status": "completed",
+      "error": null,
+      "time": 1795347449.0794716
+    },
+    {
+      "sample_id": "lift_0009",
+      "status": "completed",
+      "error": null,
+      "time": 1795347456.046758
+    },
+    {
+      "sample_id": "lift_0008",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795347461.6271968
+    },
+    {
+      "sample_id": "lift_0010",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795347467.7272787
+    },
+    {
+      "sample_id": "lift_0012",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795347532.0882661
+    },
+    {
+      "sample_id": "lift_0015",
+      "status": "completed",
+      "error": null,
+      "time": 1795347566.7767916
+    },
+    {
+      "sample_id": "lift_0014",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795347568.1934257
+    },
+    {
+      "sample_id": "lift_0013",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795347569.8348117
+    },
+    {
+      "sample_id": "lift_0016",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795347598.2581909
+    },
+    {
+      "sample_id": "lift_0017",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795347602.158389
+    },
+    {
+      "sample_id": "lift_0018",
+      "status": "completed",
+      "error": null,
+      "time": 1795347659.6191928
+    },
+    {
+      "sample_id": "lift_0021",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795347691.948858
+    },
+    {
+      "sample_id": "lift_0019",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795347693.2756088
+    },
+    {
+      "sample_id": "lift_0020",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795347705.9286218
+    },
+    {
+      "sample_id": "lift_0022",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795347724.2417889
+    },
+    {
+      "sample_id": "lift_0023",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795347740.1344385
+    },
+    {
+      "sample_id": "lift_0024",
+      "status": "completed",
+      "error": null,
+      "time": 1795347765.5303078
+    },
+    {
+      "sample_id": "lift_0026",
+      "status": "completed",
+      "error": null,
+      "time": 1795347804.9187596
+    },
+    {
+      "sample_id": "lift_0027",
+      "status": "completed",
+      "error": null,
+      "time": 1795347805.7484748
+    },
+    {
+      "sample_id": "lift_0025",
+      "status": "completed",
+      "error": null,
+      "time": 1795347811.1128924
+    },
+    {
+      "sample_id": "lift_0028",
+      "status": "completed",
+      "error": null,
+      "time": 1795347821.1654456
+    },
+    {
+      "sample_id": "lift_0029",
+      "status": "completed",
+      "error": null,
+      "time": 1795347833.863122
+    },
+    {
+      "sample_id": "lift_0030",
+      "status": "completed",
+      "error": null,
+      "time": 1795347859.6935568
+    },
+    {
+      "sample_id": "lift_0031",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795347920.2816818
+    },
+    {
+      "sample_id": "lift_0032",
+      "status": "completed",
+      "error": null,
+      "time": 1795347920.9063516
+    },
+    {
+      "sample_id": "lift_0035",
+      "status": "completed",
+      "error": null,
+      "time": 1795347926.657167
+    },
+    {
+      "sample_id": "lift_0034",
+      "status": "completed",
+      "error": null,
+      "time": 1795347943.0356753
+    },
+    {
+      "sample_id": "lift_0033",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795347945.0220125
+    },
+    {
+      "sample_id": "lift_0036",
+      "status": "completed",
+      "error": null,
+      "time": 1795347963.771424
+    },
+    {
+      "sample_id": "lift_0038",
+      "status": "completed",
+      "error": null,
+      "time": 1795348024.0926533
+    },
+    {
+      "sample_id": "lift_0037",
+      "status": "completed",
+      "error": null,
+      "time": 1795348026.0869772
+    },
+    {
+      "sample_id": "lift_0039",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795348035.2691276
+    },
+    {
+      "sample_id": "lift_0041",
+      "status": "completed",
+      "error": null,
+      "time": 1795348051.248878
+    },
+    {
+      "sample_id": "lift_0040",
+      "status": "completed",
+      "error": null,
+      "time": 1795348067.255875
+    },
+    {
+      "sample_id": "lift_0042",
+      "status": "completed",
+      "error": null,
+      "time": 1795348089.1696024
+    },
+    {
+      "sample_id": "lift_0045",
+      "status": "completed",
+      "error": null,
+      "time": 1795348137.9412935
+    },
+    {
+      "sample_id": "lift_0044",
+      "status": "completed",
+      "error": null,
+      "time": 1795348141.3098288
+    },
+    {
+      "sample_id": "lift_0043",
+      "status": "completed",
+      "error": null,
+      "time": 1795348147.8779237
+    },
+    {
+      "sample_id": "lift_0046",
+      "status": "completed",
+      "error": null,
+      "time": 1795348163.1169264
+    },
+    {
+      "sample_id": "lift_0047",
+      "status": "completed",
+      "error": null,
+      "time": 1795348185.8647442
+    },
+    {
+      "sample_id": "lift_0048",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795348305.0208273
+    },
+    {
+      "sample_id": "lift_0052",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795348321.8422532
+    },
+    {
+      "sample_id": "lift_0050",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795348346.369099
+    },
+    {
+      "sample_id": "lift_0053",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795348346.5053582
+    },
+    {
+      "sample_id": "lift_0049",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795348347.1124058
+    },
+    {
+      "sample_id": "lift_0051",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795348355.3514931
+    },
+    {
+      "sample_id": "lift_0055",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795348439.7016387
+    },
+    {
+      "sample_id": "lift_0058",
+      "status": "completed",
+      "error": null,
+      "time": 1795348453.5048995
+    },
+    {
+      "sample_id": "lift_0056",
+      "status": "completed",
+      "error": null,
+      "time": 1795348462.8255801
+    },
+    {
+      "sample_id": "lift_0059",
+      "status": "completed",
+      "error": null,
+      "time": 1795348465.3165972
+    },
+    {
+      "sample_id": "lift_0057",
+      "status": "completed",
+      "error": null,
+      "time": 1795348467.3917272
+    },
+    {
+      "sample_id": "lift_0054",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795348504.0997195
+    },
+    {
+      "sample_id": "lift_0060",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795348535.8945122
+    },
+    {
+      "sample_id": "lift_0062",
+      "status": "completed",
+      "error": null,
+      "time": 1795348568.496688
+    },
+    {
+      "sample_id": "lift_0064",
+      "status": "completed",
+      "error": null,
+      "time": 1795348582.0840812
+    },
+    {
+      "sample_id": "lift_0061",
+      "status": "completed",
+      "error": null,
+      "time": 1795348589.602505
+    },
+    {
+      "sample_id": "lift_0063",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795348616.0391319
+    },
+    {
+      "sample_id": "lift_0065",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795348625.745707
+    },
+    {
+      "sample_id": "lift_0066",
+      "status": "completed",
+      "error": null,
+      "time": 1795348646.5873523
+    },
+    {
+      "sample_id": "lift_0067",
+      "status": "completed",
+      "error": null,
+      "time": 1795348666.5297697
+    },
+    {
+      "sample_id": "lift_0068",
+      "status": "completed",
+      "error": null,
+      "time": 1795348688.944346
+    },
+    {
+      "sample_id": "lift_0070",
+      "status": "completed",
+      "error": null,
+      "time": 1795348720.5759974
+    },
+    {
+      "sample_id": "lift_0069",
+      "status": "completed",
+      "error": null,
+      "time": 1795348735.0413892
+    },
+    {
+      "sample_id": "lift_0072",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795348756.3156345
+    },
+    {
+      "sample_id": "lift_0073",
+      "status": "completed",
+      "error": null,
+      "time": 1795348770.788747
+    },
+    {
+      "sample_id": "lift_0071",
+      "status": "completed",
+      "error": null,
+      "time": 1795348798.2043047
+    },
+    {
+      "sample_id": "lift_0074",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795348799.218922
+    },
+    {
+      "sample_id": "lift_0075",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795348842.735279
+    },
+    {
+      "sample_id": "lift_0077",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795348854.5089378
+    },
+    {
+      "sample_id": "lift_0078",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795348867.2599108
+    },
+    {
+      "sample_id": "lift_0076",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795348872.0557227
+    },
+    {
+      "sample_id": "lift_0080",
+      "status": "completed",
+      "error": null,
+      "time": 1795348927.8688784
+    },
+    {
+      "sample_id": "lift_0079",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795348936.5655293
+    },
+    {
+      "sample_id": "lift_0082",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795348970.9927523
+    },
+    {
+      "sample_id": "lift_0081",
+      "status": "completed",
+      "error": null,
+      "time": 1795348974.188352
+    },
+    {
+      "sample_id": "lift_0083",
+      "status": "completed",
+      "error": null,
+      "time": 1795348978.545761
+    },
+    {
+      "sample_id": "lift_0084",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795348979.590666
+    },
+    {
+      "sample_id": "lift_0085",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795349034.780894
+    },
+    {
+      "sample_id": "lift_0086",
+      "status": "completed",
+      "error": null,
+      "time": 1795349053.6806264
+    },
+    {
+      "sample_id": "lift_0087",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795349073.3849175
+    },
+    {
+      "sample_id": "lift_0088",
+      "status": "completed",
+      "error": null,
+      "time": 1795349082.977766
+    },
+    {
+      "sample_id": "lift_0090",
+      "status": "completed",
+      "error": null,
+      "time": 1795349089.100815
+    },
+    {
+      "sample_id": "lift_0089",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795349103.2039292
+    },
+    {
+      "sample_id": "lift_0091",
+      "status": "completed",
+      "error": null,
+      "time": 1795349131.1003394
+    },
+    {
+      "sample_id": "lift_0092",
+      "status": "completed",
+      "error": null,
+      "time": 1795349149.410895
+    },
+    {
+      "sample_id": "lift_0093",
+      "status": "completed",
+      "error": null,
+      "time": 1795349179.0256445
+    },
+    {
+      "sample_id": "lift_0094",
+      "status": "completed",
+      "error": null,
+      "time": 1795349179.4875364
+    },
+    {
+      "sample_id": "lift_0096",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795349212.000957
+    },
+    {
+      "sample_id": "lift_0095",
+      "status": "completed",
+      "error": null,
+      "time": 1795349213.6167727
+    },
+    {
+      "sample_id": "lift_0097",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795349241.1566765
+    },
+    {
+      "sample_id": "lift_0098",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795349259.0438244
+    },
+    {
+      "sample_id": "lift_0100",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795349277.463923
+    },
+    {
+      "sample_id": "lift_0099",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795349279.9447858
+    },
+    {
+      "sample_id": "lift_0101",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795349311.6809711
+    },
+    {
+      "sample_id": "lift_0102",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795349313.0002952
+    },
+    {
+      "sample_id": "lift_0103",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795349360.0304844
+    },
+    {
+      "sample_id": "lift_0104",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795349371.058692
+    },
+    {
+      "sample_id": "lift_0105",
+      "status": "completed",
+      "error": null,
+      "time": 1795349386.536013
+    },
+    {
+      "sample_id": "lift_0106",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795349390.2398157
+    },
+    {
+      "sample_id": "lift_0107",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795349410.6377547
+    },
+    {
+      "sample_id": "lift_0108",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795349416.6574464
+    },
+    {
+      "sample_id": "lift_0110",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795349470.7048352
+    },
+    {
+      "sample_id": "lift_0109",
+      "status": "completed",
+      "error": null,
+      "time": 1795349476.1076558
+    },
+    {
+      "sample_id": "lift_0111",
+      "status": "completed",
+      "error": null,
+      "time": 1795349494.1286366
+    },
+    {
+      "sample_id": "lift_0112",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795349503.7769287
+    },
+    {
+      "sample_id": "lift_0113",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795349526.4239218
+    },
+    {
+      "sample_id": "lift_0114",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795349526.8155825
+    },
+    {
+      "sample_id": "lift_0115",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795349572.910521
+    },
+    {
+      "sample_id": "lift_0116",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795349591.2563517
+    },
+    {
+      "sample_id": "lift_0117",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795349598.181656
+    },
+    {
+      "sample_id": "lift_0118",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795349605.9184628
+    },
+    {
+      "sample_id": "lift_0119",
+      "status": "completed",
+      "error": null,
+      "time": 1795349657.7406147
+    },
+    {
+      "sample_id": "lift_0120",
+      "status": "completed",
+      "error": null,
+      "time": 1795349682.1946921
+    },
+    {
+      "sample_id": "lift_0121",
+      "status": "completed",
+      "error": null,
+      "time": 1795349727.258346
+    },
+    {
+      "sample_id": "lift_0123",
+      "status": "completed",
+      "error": null,
+      "time": 1795349739.8577135
+    },
+    {
+      "sample_id": "lift_0122",
+      "status": "completed",
+      "error": null,
+      "time": 1795349746.2439857
+    },
+    {
+      "sample_id": "lift_0124",
+      "status": "completed",
+      "error": null,
+      "time": 1795349752.4108708
+    },
+    {
+      "sample_id": "lift_0125",
+      "status": "completed",
+      "error": null,
+      "time": 1795349770.6140525
+    },
+    {
+      "sample_id": "lift_0126",
+      "status": "completed",
+      "error": null,
+      "time": 1795349827.763915
+    },
+    {
+      "sample_id": "lift_0127",
+      "status": "completed",
+      "error": null,
+      "time": 1795349837.4789665
+    },
+    {
+      "sample_id": "lift_0128",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795349869.4908023
+    },
+    {
+      "sample_id": "lift_0129",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795349874.6248858
+    },
+    {
+      "sample_id": "lift_0130",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795349880.6658945
+    },
+    {
+      "sample_id": "lift_0131",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795349905.5229983
+    },
+    {
+      "sample_id": "lift_0132",
+      "status": "completed",
+      "error": null,
+      "time": 1795349933.5323975
+    },
+    {
+      "sample_id": "lift_0133",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795349965.965716
+    },
+    {
+      "sample_id": "lift_0134",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795349987.0816624
+    },
+    {
+      "sample_id": "lift_0135",
+      "status": "completed",
+      "error": null,
+      "time": 1795350001.2173753
+    },
+    {
+      "sample_id": "lift_0136",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795350008.6524274
+    },
+    {
+      "sample_id": "lift_0137",
+      "status": "completed",
+      "error": null,
+      "time": 1795350030.5240414
+    },
+    {
+      "sample_id": "lift_0138",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795350064.8238776
+    },
+    {
+      "sample_id": "lift_0139",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795350080.48502
+    },
+    {
+      "sample_id": "lift_0140",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795350089.7607431
+    },
+    {
+      "sample_id": "lift_0141",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795350121.155183
+    },
+    {
+      "sample_id": "lift_0142",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795350126.9382377
+    },
+    {
+      "sample_id": "lift_0143",
+      "status": "completed",
+      "error": null,
+      "time": 1795350158.9509525
+    },
+    {
+      "sample_id": "lift_0144",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795350178.3017728
+    },
+    {
+      "sample_id": "lift_0145",
+      "status": "completed",
+      "error": null,
+      "time": 1795350189.7200162
+    },
+    {
+      "sample_id": "lift_0146",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795350204.285582
+    },
+    {
+      "sample_id": "lift_0147",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795350224.6499565
+    },
+    {
+      "sample_id": "lift_0148",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795350229.907432
+    },
+    {
+      "sample_id": "lift_0149",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795350259.4062011
+    },
+    {
+      "sample_id": "lift_0150",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795350280.8669882
+    },
+    {
+      "sample_id": "lift_0151",
+      "status": "completed",
+      "error": null,
+      "time": 1795350298.1733434
+    },
+    {
+      "sample_id": "lift_0152",
+      "status": "completed",
+      "error": null,
+      "time": 1795350320.4917738
+    },
+    {
+      "sample_id": "lift_0154",
+      "status": "completed",
+      "error": null,
+      "time": 1795350343.7220986
+    },
+    {
+      "sample_id": "lift_0153",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795350353.7515411
+    },
+    {
+      "sample_id": "lift_0155",
+      "status": "completed",
+      "error": null,
+      "time": 1795350357.8107576
+    },
+    {
+      "sample_id": "lift_0156",
+      "status": "completed",
+      "error": null,
+      "time": 1795350387.204853
+    },
+    {
+      "sample_id": "lift_0157",
+      "status": "completed",
+      "error": null,
+      "time": 1795350401.4081705
+    },
+    {
+      "sample_id": "lift_0158",
+      "status": "completed",
+      "error": null,
+      "time": 1795350424.4413817
+    },
+    {
+      "sample_id": "lift_0160",
+      "status": "completed",
+      "error": null,
+      "time": 1795350463.3354976
+    },
+    {
+      "sample_id": "lift_0159",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795350467.581081
+    },
+    {
+      "sample_id": "lift_0161",
+      "status": "completed",
+      "error": null,
+      "time": 1795350470.2949607
+    },
+    {
+      "sample_id": "lift_0163",
+      "status": "completed",
+      "error": null,
+      "time": 1795350496.1368504
+    },
+    {
+      "sample_id": "lift_0162",
+      "status": "completed",
+      "error": null,
+      "time": 1795350500.5154426
+    },
+    {
+      "sample_id": "lift_0164",
+      "status": "completed",
+      "error": null,
+      "time": 1795350517.4836876
+    },
+    {
+      "sample_id": "lift_0165",
+      "status": "completed",
+      "error": null,
+      "time": 1795350561.863459
+    },
+    {
+      "sample_id": "lift_0166",
+      "status": "completed",
+      "error": null,
+      "time": 1795350565.7996325
+    },
+    {
+      "sample_id": "lift_0167",
+      "status": "completed",
+      "error": null,
+      "time": 1795350594.4901087
+    },
+    {
+      "sample_id": "lift_0169",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795350651.561116
+    },
+    {
+      "sample_id": "lift_0168",
+      "status": "completed",
+      "error": null,
+      "time": 1795350666.2870169
+    },
+    {
+      "sample_id": "lift_0170",
+      "status": "completed",
+      "error": null,
+      "time": 1795350688.5355895
+    },
+    {
+      "sample_id": "lift_0173",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795350689.314074
+    },
+    {
+      "sample_id": "lift_0172",
+      "status": "completed",
+      "error": null,
+      "time": 1795350722.84781
+    },
+    {
+      "sample_id": "lift_0171",
+      "status": "completed",
+      "error": null,
+      "time": 1795350723.2408895
+    },
+    {
+      "sample_id": "lift_0175",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795350771.8675897
+    },
+    {
+      "sample_id": "lift_0177",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795350800.8463135
+    },
+    {
+      "sample_id": "lift_0174",
+      "status": "completed",
+      "error": null,
+      "time": 1795350810.488481
+    },
+    {
+      "sample_id": "lift_0176",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795350811.0875108
+    },
+    {
+      "sample_id": "lift_0179",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795350831.019852
+    },
+    {
+      "sample_id": "lift_0178",
+      "status": "completed",
+      "error": null,
+      "time": 1795350857.1592188
+    },
+    {
+      "sample_id": "lift_0180",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795350882.3165877
+    },
+    {
+      "sample_id": "lift_0181",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795350910.0756433
+    },
+    {
+      "sample_id": "lift_0182",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795350921.4655125
+    },
+    {
+      "sample_id": "lift_0184",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795350937.9539022
+    },
+    {
+      "sample_id": "lift_0183",
+      "status": "completed",
+      "error": null,
+      "time": 1795350945.469798
+    },
+    {
+      "sample_id": "lift_0185",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795350963.354723
+    },
+    {
+      "sample_id": "lift_0186",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795350990.754068
+    },
+    {
+      "sample_id": "lift_0187",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795351006.5724952
+    },
+    {
+      "sample_id": "lift_0188",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795351019.8609715
+    },
+    {
+      "sample_id": "lift_0190",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795351042.7014852
+    },
+    {
+      "sample_id": "lift_0189",
+      "status": "completed",
+      "error": null,
+      "time": 1795351096.1870055
+    },
+    {
+      "sample_id": "lift_0192",
+      "status": "completed",
+      "error": null,
+      "time": 1795351110.1705005
+    },
+    {
+      "sample_id": "lift_0193",
+      "status": "completed",
+      "error": null,
+      "time": 1795351118.1436715
+    },
+    {
+      "sample_id": "lift_0195",
+      "status": "completed",
+      "error": null,
+      "time": 1795351145.1139302
+    },
+    {
+      "sample_id": "lift_0194",
+      "status": "completed",
+      "error": null,
+      "time": 1795351149.3066027
+    },
+    {
+      "sample_id": "lift_0191",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795351153.0760279
+    },
+    {
+      "sample_id": "lift_0196",
+      "status": "completed",
+      "error": null,
+      "time": 1795351201.8176303
+    },
+    {
+      "sample_id": "lift_0198",
+      "status": "completed",
+      "error": null,
+      "time": 1795351226.1311867
+    },
+    {
+      "sample_id": "lift_0197",
+      "status": "completed",
+      "error": null,
+      "time": 1795351257.4785607
+    },
+    {
+      "sample_id": "lift_0200",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795351263.287665
+    },
+    {
+      "sample_id": "lift_0201",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795351263.3586802
+    },
+    {
+      "sample_id": "lift_0199",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795351286.5616674
+    },
+    {
+      "sample_id": "lift_0202",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795351315.2904348
+    },
+    {
+      "sample_id": "lift_0203",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795351331.6000168
+    },
+    {
+      "sample_id": "lift_0206",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795351365.719011
+    },
+    {
+      "sample_id": "lift_0204",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795351371.8548644
+    },
+    {
+      "sample_id": "lift_0205",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795351373.2597349
+    },
+    {
+      "sample_id": "lift_0207",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795351419.2911952
+    },
+    {
+      "sample_id": "lift_0208",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795351427.821647
+    },
+    {
+      "sample_id": "lift_0209",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795351444.193923
+    },
+    {
+      "sample_id": "lift_0210",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795351474.7398894
+    },
+    {
+      "sample_id": "lift_0211",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795351478.89473
+    },
+    {
+      "sample_id": "lift_0212",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795351480.3760886
+    },
+    {
+      "sample_id": "lift_0213",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795351521.5480826
+    },
+    {
+      "sample_id": "lift_0214",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795351529.135486
+    },
+    {
+      "sample_id": "lift_0215",
+      "status": "completed",
+      "error": null,
+      "time": 1795351561.7113295
+    },
+    {
+      "sample_id": "lift_0217",
+      "status": "completed",
+      "error": null,
+      "time": 1795351592.6591182
+    },
+    {
+      "sample_id": "lift_0216",
+      "status": "completed",
+      "error": null,
+      "time": 1795351592.9220521
+    },
+    {
+      "sample_id": "lift_0218",
+      "status": "completed",
+      "error": null,
+      "time": 1795351603.8976982
+    },
+    {
+      "sample_id": "lift_0219",
+      "status": "completed",
+      "error": null,
+      "time": 1795351622.266495
+    },
+    {
+      "sample_id": "lift_0220",
+      "status": "completed",
+      "error": null,
+      "time": 1795351628.7894099
+    },
+    {
+      "sample_id": "lift_0221",
+      "status": "completed",
+      "error": null,
+      "time": 1795351666.515666
+    },
+    {
+      "sample_id": "lift_0222",
+      "status": "completed",
+      "error": null,
+      "time": 1795351693.7649777
+    },
+    {
+      "sample_id": "lift_0223",
+      "status": "completed",
+      "error": null,
+      "time": 1795351720.035217
+    },
+    {
+      "sample_id": "lift_0224",
+      "status": "completed",
+      "error": null,
+      "time": 1795351761.5164454
+    },
+    {
+      "sample_id": "lift_0226",
+      "status": "completed",
+      "error": null,
+      "time": 1795351778.0640478
+    },
+    {
+      "sample_id": "lift_0225",
+      "status": "completed",
+      "error": null,
+      "time": 1795351785.3175862
+    },
+    {
+      "sample_id": "lift_0229",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795351806.041795
+    },
+    {
+      "sample_id": "lift_0227",
+      "status": "completed",
+      "error": null,
+      "time": 1795351826.665942
+    },
+    {
+      "sample_id": "lift_0228",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795351860.8347461
+    },
+    {
+      "sample_id": "lift_0230",
+      "status": "completed",
+      "error": null,
+      "time": 1795351907.4177158
+    },
+    {
+      "sample_id": "lift_0231",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795351914.7442353
+    },
+    {
+      "sample_id": "lift_0232",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795351938.6650794
+    },
+    {
+      "sample_id": "lift_0233",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795351958.5160182
+    },
+    {
+      "sample_id": "lift_0234",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795351978.9757535
+    },
+    {
+      "sample_id": "lift_0235",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795351986.0005188
+    },
+    {
+      "sample_id": "lift_0236",
+      "status": "completed",
+      "error": null,
+      "time": 1795352032.100309
+    },
+    {
+      "sample_id": "lift_0237",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352049.645102
+    },
+    {
+      "sample_id": "lift_0238",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352081.4293146
+    },
+    {
+      "sample_id": "lift_0239",
+      "status": "completed",
+      "error": null,
+      "time": 1795352081.4821646
+    },
+    {
+      "sample_id": "lift_0240",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352087.5739849
+    },
+    {
+      "sample_id": "lift_0241",
+      "status": "completed",
+      "error": null,
+      "time": 1795352089.508512
+    },
+    {
+      "sample_id": "lift_0242",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352146.3289695
+    },
+    {
+      "sample_id": "lift_0243",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352148.034604
+    },
+    {
+      "sample_id": "lift_0244",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352181.998376
+    },
+    {
+      "sample_id": "lift_0245",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352182.3883405
+    },
+    {
+      "sample_id": "lift_0246",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352185.0292127
+    },
+    {
+      "sample_id": "lift_0247",
+      "status": "completed",
+      "error": null,
+      "time": 1795352201.4415264
+    },
+    {
+      "sample_id": "lift_0248",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352257.4536164
+    },
+    {
+      "sample_id": "lift_0249",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352262.3789165
+    },
+    {
+      "sample_id": "lift_0251",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352283.0572453
+    },
+    {
+      "sample_id": "lift_0252",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352286.4281998
+    },
+    {
+      "sample_id": "lift_0250",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352292.5026839
+    },
+    {
+      "sample_id": "lift_0253",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352301.0029554
+    },
+    {
+      "sample_id": "lift_0254",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352357.4816356
+    },
+    {
+      "sample_id": "lift_0255",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352373.0605907
+    },
+    {
+      "sample_id": "lift_0259",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352405.198974
+    },
+    {
+      "sample_id": "lift_0257",
+      "status": "completed",
+      "error": null,
+      "time": 1795352409.463516
+    },
+    {
+      "sample_id": "lift_0256",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352411.004352
+    },
+    {
+      "sample_id": "lift_0258",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352414.843283
+    },
+    {
+      "sample_id": "lift_0261",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352465.1595285
+    },
+    {
+      "sample_id": "lift_0260",
+      "status": "completed",
+      "error": null,
+      "time": 1795352485.7396724
+    },
+    {
+      "sample_id": "lift_0262",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352520.234686
+    },
+    {
+      "sample_id": "lift_0263",
+      "status": "completed",
+      "error": null,
+      "time": 1795352520.3057635
+    },
+    {
+      "sample_id": "lift_0265",
+      "status": "completed",
+      "error": null,
+      "time": 1795352573.226525
+    },
+    {
+      "sample_id": "lift_0264",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352580.73971
+    },
+    {
+      "sample_id": "lift_0266",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352612.2020106
+    },
+    {
+      "sample_id": "lift_0269",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352633.6125948
+    },
+    {
+      "sample_id": "lift_0267",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352656.2291982
+    },
+    {
+      "sample_id": "lift_0268",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352656.343029
+    },
+    {
+      "sample_id": "lift_0271",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352725.8069596
+    },
+    {
+      "sample_id": "lift_0272",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352726.033532
+    },
+    {
+      "sample_id": "lift_0270",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352731.5562537
+    },
+    {
+      "sample_id": "lift_0275",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352756.7741566
+    },
+    {
+      "sample_id": "lift_0273",
+      "status": "completed",
+      "error": null,
+      "time": 1795352758.1577785
+    },
+    {
+      "sample_id": "lift_0274",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352771.2441282
+    },
+    {
+      "sample_id": "lift_0278",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352842.2206812
+    },
+    {
+      "sample_id": "lift_0276",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352853.8944547
+    },
+    {
+      "sample_id": "lift_0280",
+      "status": "completed",
+      "error": null,
+      "time": 1795352862.3136601
+    },
+    {
+      "sample_id": "lift_0281",
+      "status": "completed",
+      "error": null,
+      "time": 1795352883.8251312
+    },
+    {
+      "sample_id": "lift_0277",
+      "status": "completed",
+      "error": null,
+      "time": 1795352890.0324779
+    },
+    {
+      "sample_id": "lift_0279",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795352929.9787812
+    },
+    {
+      "sample_id": "lift_0282",
+      "status": "completed",
+      "error": null,
+      "time": 1795352946.5279136
+    },
+    {
+      "sample_id": "lift_0283",
+      "status": "completed",
+      "error": null,
+      "time": 1795352947.3907642
+    },
+    {
+      "sample_id": "lift_0284",
+      "status": "completed",
+      "error": null,
+      "time": 1795352956.403579
+    },
+    {
+      "sample_id": "lift_0285",
+      "status": "completed",
+      "error": null,
+      "time": 1795352977.4971929
+    },
+    {
+      "sample_id": "lift_0286",
+      "status": "completed",
+      "error": null,
+      "time": 1795352981.8416736
+    },
+    {
+      "sample_id": "lift_0287",
+      "status": "completed",
+      "error": null,
+      "time": 1795353049.880643
+    },
+    {
+      "sample_id": "lift_0289",
+      "status": "completed",
+      "error": null,
+      "time": 1795353060.384141
+    },
+    {
+      "sample_id": "lift_0288",
+      "status": "completed",
+      "error": null,
+      "time": 1795353065.2240837
+    },
+    {
+      "sample_id": "lift_0290",
+      "status": "completed",
+      "error": null,
+      "time": 1795353076.7256308
+    },
+    {
+      "sample_id": "lift_0291",
+      "status": "completed",
+      "error": null,
+      "time": 1795353077.6940665
+    },
+    {
+      "sample_id": "lift_0292",
+      "status": "completed",
+      "error": null,
+      "time": 1795353077.9284708
+    },
+    {
+      "sample_id": "lift_0294",
+      "status": "completed",
+      "error": null,
+      "time": 1795353157.1730998
+    },
+    {
+      "sample_id": "lift_0293",
+      "status": "completed",
+      "error": null,
+      "time": 1795353187.080054
+    },
+    {
+      "sample_id": "lift_0296",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795353194.026967
+    },
+    {
+      "sample_id": "lift_0298",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795353194.5981696
+    },
+    {
+      "sample_id": "lift_0297",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795353197.6770585
+    },
+    {
+      "sample_id": "lift_0295",
+      "status": "completed",
+      "error": null,
+      "time": 1795353232.0249043
+    },
+    {
+      "sample_id": "lift_0299",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795353256.3216243
+    },
+    {
+      "sample_id": "lift_0301",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795353297.4803512
+    },
+    {
+      "sample_id": "lift_0302",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795353300.7670672
+    },
+    {
+      "sample_id": "lift_0300",
+      "status": "completed",
+      "error": null,
+      "time": 1795353305.2153292
+    },
+    {
+      "sample_id": "lift_0303",
+      "status": "completed",
+      "error": null,
+      "time": 1795353319.3580482
+    },
+    {
+      "sample_id": "lift_0304",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795353401.6111293
+    },
+    {
+      "sample_id": "lift_0305",
+      "status": "completed",
+      "error": null,
+      "time": 1795353402.3498228
+    },
+    {
+      "sample_id": "lift_0309",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795353409.1751335
+    },
+    {
+      "sample_id": "lift_0306",
+      "status": "completed",
+      "error": null,
+      "time": 1795353457.2470427
+    },
+    {
+      "sample_id": "lift_0308",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795353460.2274563
+    },
+    {
+      "sample_id": "lift_0307",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795353462.1458707
+    },
+    {
+      "sample_id": "lift_0311",
+      "status": "completed",
+      "error": null,
+      "time": 1795353509.6760576
+    },
+    {
+      "sample_id": "lift_0312",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795353542.53967
+    },
+    {
+      "sample_id": "lift_0310",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795353561.6547904
+    },
+    {
+      "sample_id": "lift_0315",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795353588.108702
+    },
+    {
+      "sample_id": "lift_0314",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795353596.4118388
+    },
+    {
+      "sample_id": "lift_0313",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795353605.1897223
+    },
+    {
+      "sample_id": "lift_0316",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795353607.0620537
+    },
+    {
+      "sample_id": "lift_0317",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795353665.9519873
+    },
+    {
+      "sample_id": "lift_0318",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795353685.7051203
+    },
+    {
+      "sample_id": "lift_0319",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795353706.5117395
+    },
+    {
+      "sample_id": "lift_0320",
+      "status": "completed",
+      "error": null,
+      "time": 1795353749.9910753
+    },
+    {
+      "sample_id": "lift_0322",
+      "status": "completed",
+      "error": null,
+      "time": 1795353761.8898768
+    },
+    {
+      "sample_id": "lift_0321",
+      "status": "completed",
+      "error": null,
+      "time": 1795353770.2179801
+    },
+    {
+      "sample_id": "lift_0323",
+      "status": "completed",
+      "error": null,
+      "time": 1795353811.7540078
+    },
+    {
+      "sample_id": "lift_0325",
+      "status": "completed",
+      "error": null,
+      "time": 1795353816.001819
+    },
+    {
+      "sample_id": "lift_0324",
+      "status": "completed",
+      "error": null,
+      "time": 1795353823.1347938
+    },
+    {
+      "sample_id": "lift_0327",
+      "status": "completed",
+      "error": null,
+      "time": 1795353875.8761022
+    },
+    {
+      "sample_id": "lift_0328",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795353880.7431574
+    },
+    {
+      "sample_id": "lift_0326",
+      "status": "completed",
+      "error": null,
+      "time": 1795353891.8007224
+    },
+    {
+      "sample_id": "lift_0331",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795353922.172156
+    },
+    {
+      "sample_id": "lift_0330",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795353928.8256292
+    },
+    {
+      "sample_id": "lift_0329",
+      "status": "completed",
+      "error": null,
+      "time": 1795353932.3819835
+    },
+    {
+      "sample_id": "lift_0333",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795353979.9412196
+    },
+    {
+      "sample_id": "lift_0334",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795353992.7035089
+    },
+    {
+      "sample_id": "lift_0332",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795354029.0291457
+    },
+    {
+      "sample_id": "lift_0337",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795354044.6131763
+    },
+    {
+      "sample_id": "lift_0336",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795354055.7649152
+    },
+    {
+      "sample_id": "lift_0335",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795354073.7680144
+    },
+    {
+      "sample_id": "lift_0338",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795354103.0499098
+    },
+    {
+      "sample_id": "lift_0339",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795354116.5982273
+    },
+    {
+      "sample_id": "lift_0340",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795354132.1630723
+    },
+    {
+      "sample_id": "lift_0341",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795354166.1584811
+    },
+    {
+      "sample_id": "lift_0342",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795354177.819461
+    },
+    {
+      "sample_id": "lift_0343",
+      "status": "completed",
+      "error": null,
+      "time": 1795354178.8239434
+    },
+    {
+      "sample_id": "lift_0344",
+      "status": "completed",
+      "error": null,
+      "time": 1795354218.1056342
+    },
+    {
+      "sample_id": "lift_0345",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795354245.6475408
+    },
+    {
+      "sample_id": "lift_0346",
+      "status": "completed",
+      "error": null,
+      "time": 1795354250.7237713
+    },
+    {
+      "sample_id": "lift_0347",
+      "status": "completed",
+      "error": null,
+      "time": 1795354269.9703
+    },
+    {
+      "sample_id": "lift_0348",
+      "status": "completed",
+      "error": null,
+      "time": 1795354277.3882852
+    },
+    {
+      "sample_id": "lift_0349",
+      "status": "completed",
+      "error": null,
+      "time": 1795354279.4075515
+    },
+    {
+      "sample_id": "lift_0350",
+      "status": "completed",
+      "error": null,
+      "time": 1795354319.2153668
+    },
+    {
+      "sample_id": "lift_0352",
+      "status": "completed",
+      "error": null,
+      "time": 1795354366.379601
+    },
+    {
+      "sample_id": "lift_0351",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795354372.9496524
+    },
+    {
+      "sample_id": "lift_0355",
+      "status": "completed",
+      "error": null,
+      "time": 1795354380.946122
+    },
+    {
+      "sample_id": "lift_0353",
+      "status": "completed",
+      "error": null,
+      "time": 1795354387.6557465
+    },
+    {
+      "sample_id": "lift_0354",
+      "status": "completed",
+      "error": null,
+      "time": 1795354388.6565397
+    },
+    {
+      "sample_id": "lift_0356",
+      "status": "completed",
+      "error": null,
+      "time": 1795354435.9471848
+    },
+    {
+      "sample_id": "lift_0358",
+      "status": "completed",
+      "error": null,
+      "time": 1795354477.0541692
+    },
+    {
+      "sample_id": "lift_0357",
+      "status": "completed",
+      "error": null,
+      "time": 1795354485.905613
+    },
+    {
+      "sample_id": "lift_0359",
+      "status": "completed",
+      "error": null,
+      "time": 1795354486.7157457
+    },
+    {
+      "sample_id": "lift_0360",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795354513.5308733
+    },
+    {
+      "sample_id": "lift_0361",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795354517.3418748
+    },
+    {
+      "sample_id": "lift_0362",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795354567.599967
+    },
+    {
+      "sample_id": "lift_0364",
+      "status": "completed",
+      "error": null,
+      "time": 1795354591.8882504
+    },
+    {
+      "sample_id": "lift_0363",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795354595.3664646
+    },
+    {
+      "sample_id": "lift_0366",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795354624.7771454
+    },
+    {
+      "sample_id": "lift_0365",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795354651.8226454
+    },
+    {
+      "sample_id": "lift_0368",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795354702.0900123
+    },
+    {
+      "sample_id": "lift_0367",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795354707.060578
+    },
+    {
+      "sample_id": "lift_0369",
+      "status": "completed",
+      "error": null,
+      "time": 1795354724.9190607
+    },
+    {
+      "sample_id": "lift_0370",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795354728.5740845
+    },
+    {
+      "sample_id": "lift_0371",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795354732.290172
+    },
+    {
+      "sample_id": "lift_0372",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795354776.0303128
+    },
+    {
+      "sample_id": "lift_0373",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795354824.299211
+    },
+    {
+      "sample_id": "lift_0374",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795354831.4357657
+    },
+    {
+      "sample_id": "lift_0377",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795354843.9373512
+    },
+    {
+      "sample_id": "lift_0376",
+      "status": "completed",
+      "error": null,
+      "time": 1795354846.1227536
+    },
+    {
+      "sample_id": "lift_0375",
+      "status": "completed",
+      "error": null,
+      "time": 1795354849.8161705
+    },
+    {
+      "sample_id": "lift_0378",
+      "status": "completed",
+      "error": null,
+      "time": 1795354893.45906
+    },
+    {
+      "sample_id": "lift_0379",
+      "status": "completed",
+      "error": null,
+      "time": 1795354931.072476
+    },
+    {
+      "sample_id": "lift_0380",
+      "status": "completed",
+      "error": null,
+      "time": 1795354934.2337418
+    },
+    {
+      "sample_id": "lift_0381",
+      "status": "completed",
+      "error": null,
+      "time": 1795354945.021824
+    },
+    {
+      "sample_id": "lift_0382",
+      "status": "completed",
+      "error": null,
+      "time": 1795354953.6540165
+    },
+    {
+      "sample_id": "lift_0383",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795354957.9429681
+    },
+    {
+      "sample_id": "lift_0384",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795354987.9106488
+    },
+    {
+      "sample_id": "lift_0387",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795355029.792409
+    },
+    {
+      "sample_id": "lift_0386",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795355030.859082
+    },
+    {
+      "sample_id": "lift_0385",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795355031.8191946
+    },
+    {
+      "sample_id": "lift_0389",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795355043.3745747
+    },
+    {
+      "sample_id": "lift_0388",
+      "status": "completed",
+      "error": null,
+      "time": 1795355052.3069923
+    },
+    {
+      "sample_id": "lift_0390",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795355073.431163
+    },
+    {
+      "sample_id": "lift_0391",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795355142.668337
+    },
+    {
+      "sample_id": "lift_0393",
+      "status": "completed",
+      "error": null,
+      "time": 1795355159.2305257
+    },
+    {
+      "sample_id": "lift_0396",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795355172.0734298
+    },
+    {
+      "sample_id": "lift_0392",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795355197.2497296
+    },
+    {
+      "sample_id": "lift_0395",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795355205.2761924
+    },
+    {
+      "sample_id": "lift_0394",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795355210.6927526
+    },
+    {
+      "sample_id": "lift_0399",
+      "status": "completed",
+      "error": null,
+      "time": 1795355292.9983933
+    },
+    {
+      "sample_id": "lift_0397",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795355300.6514215
+    },
+    {
+      "sample_id": "lift_0398",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795355313.3405328
+    },
+    {
+      "sample_id": "lift_0400",
+      "status": "completed",
+      "error": null,
+      "time": 1795355376.0501206
+    },
+    {
+      "sample_id": "lift_0401",
+      "status": "completed",
+      "error": null,
+      "time": 1795355379.1162767
+    },
+    {
+      "sample_id": "lift_0402",
+      "status": "completed",
+      "error": null,
+      "time": 1795355389.3476593
+    },
+    {
+      "sample_id": "lift_0404",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795355449.7343109
+    },
+    {
+      "sample_id": "lift_0403",
+      "status": "completed",
+      "error": null,
+      "time": 1795355461.7800987
+    },
+    {
+      "sample_id": "lift_0405",
+      "status": "completed",
+      "error": null,
+      "time": 1795355482.8517926
+    },
+    {
+      "sample_id": "lift_0408",
+      "status": "completed",
+      "error": null,
+      "time": 1795355508.6324303
+    },
+    {
+      "sample_id": "lift_0406",
+      "status": "completed",
+      "error": null,
+      "time": 1795355544.4773197
+    },
+    {
+      "sample_id": "lift_0407",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795355564.3725827
+    },
+    {
+      "sample_id": "lift_0409",
+      "status": "completed",
+      "error": null,
+      "time": 1795355564.8973444
+    },
+    {
+      "sample_id": "lift_0410",
+      "status": "completed",
+      "error": null,
+      "time": 1795355579.6897743
+    },
+    {
+      "sample_id": "lift_0411",
+      "status": "completed",
+      "error": null,
+      "time": 1795355590.115234
+    },
+    {
+      "sample_id": "lift_0412",
+      "status": "completed",
+      "error": null,
+      "time": 1795355605.0359492
+    },
+    {
+      "sample_id": "lift_0413",
+      "status": "completed",
+      "error": null,
+      "time": 1795355652.26601
+    },
+    {
+      "sample_id": "lift_0415",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795355660.7722495
+    },
+    {
+      "sample_id": "lift_0414",
+      "status": "completed",
+      "error": null,
+      "time": 1795355672.0637891
+    },
+    {
+      "sample_id": "lift_0416",
+      "status": "completed",
+      "error": null,
+      "time": 1795355691.6156728
+    },
+    {
+      "sample_id": "lift_0417",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795355704.9394279
+    },
+    {
+      "sample_id": "lift_0418",
+      "status": "completed",
+      "error": null,
+      "time": 1795355708.4331746
+    },
+    {
+      "sample_id": "lift_0419",
+      "status": "completed",
+      "error": null,
+      "time": 1795355764.0441754
+    },
+    {
+      "sample_id": "lift_0420",
+      "status": "completed",
+      "error": null,
+      "time": 1795355764.580111
+    },
+    {
+      "sample_id": "lift_0421",
+      "status": "completed",
+      "error": null,
+      "time": 1795355769.9712267
+    },
+    {
+      "sample_id": "lift_0422",
+      "status": "completed",
+      "error": null,
+      "time": 1795355793.08517
+    },
+    {
+      "sample_id": "lift_0424",
+      "status": "completed",
+      "error": null,
+      "time": 1795355827.498305
+    },
+    {
+      "sample_id": "lift_0423",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795355829.2450545
+    },
+    {
+      "sample_id": "lift_0427",
+      "status": "completed",
+      "error": null,
+      "time": 1795355875.1873128
+    },
+    {
+      "sample_id": "lift_0425",
+      "status": "completed",
+      "error": null,
+      "time": 1795355877.5289853
+    },
+    {
+      "sample_id": "lift_0426",
+      "status": "completed",
+      "error": null,
+      "time": 1795355891.3982627
+    },
+    {
+      "sample_id": "lift_0428",
+      "status": "completed",
+      "error": null,
+      "time": 1795355909.0831938
+    },
+    {
+      "sample_id": "lift_0430",
+      "status": "completed",
+      "error": null,
+      "time": 1795355936.7739987
+    },
+    {
+      "sample_id": "lift_0429",
+      "status": "completed",
+      "error": null,
+      "time": 1795355937.5680382
+    },
+    {
+      "sample_id": "lift_0432",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795355990.5735073
+    },
+    {
+      "sample_id": "lift_0431",
+      "status": "completed",
+      "error": null,
+      "time": 1795355999.4061146
+    },
+    {
+      "sample_id": "lift_0433",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795356005.1110828
+    },
+    {
+      "sample_id": "lift_0434",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795356021.610104
+    },
+    {
+      "sample_id": "lift_0435",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795356039.6653912
+    },
+    {
+      "sample_id": "lift_0436",
+      "status": "completed",
+      "error": null,
+      "time": 1795356059.2690766
+    },
+    {
+      "sample_id": "lift_0437",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795356091.6639018
+    },
+    {
+      "sample_id": "lift_0438",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795356102.2779508
+    },
+    {
+      "sample_id": "lift_0439",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795356122.1971872
+    },
+    {
+      "sample_id": "lift_0440",
+      "status": "completed",
+      "error": null,
+      "time": 1795356143.8222554
+    },
+    {
+      "sample_id": "lift_0441",
+      "status": "completed",
+      "error": null,
+      "time": 1795356161.2006454
+    },
+    {
+      "sample_id": "lift_0442",
+      "status": "completed",
+      "error": null,
+      "time": 1795356183.3983173
+    },
+    {
+      "sample_id": "lift_0443",
+      "status": "completed",
+      "error": null,
+      "time": 1795356193.098008
+    },
+    {
+      "sample_id": "lift_0444",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795356223.8752713
+    },
+    {
+      "sample_id": "lift_0445",
+      "status": "completed",
+      "error": null,
+      "time": 1795356230.1533768
+    },
+    {
+      "sample_id": "lift_0446",
+      "status": "completed",
+      "error": null,
+      "time": 1795356256.6588295
+    },
+    {
+      "sample_id": "lift_0447",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795356273.5268607
+    },
+    {
+      "sample_id": "lift_0448",
+      "status": "completed",
+      "error": null,
+      "time": 1795356307.2441108
+    },
+    {
+      "sample_id": "lift_0449",
+      "status": "completed",
+      "error": null,
+      "time": 1795356320.2787192
+    },
+    {
+      "sample_id": "lift_0450",
+      "status": "completed",
+      "error": null,
+      "time": 1795356331.0998714
+    },
+    {
+      "sample_id": "lift_0451",
+      "status": "completed",
+      "error": null,
+      "time": 1795356363.7115755
+    },
+    {
+      "sample_id": "lift_0452",
+      "status": "completed",
+      "error": null,
+      "time": 1795356372.2650175
+    },
+    {
+      "sample_id": "lift_0453",
+      "status": "completed",
+      "error": null,
+      "time": 1795356378.5983047
+    },
+    {
+      "sample_id": "lift_0454",
+      "status": "completed",
+      "error": null,
+      "time": 1795356421.3772013
+    },
+    {
+      "sample_id": "lift_0456",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795356448.4639041
+    },
+    {
+      "sample_id": "lift_0455",
+      "status": "completed",
+      "error": null,
+      "time": 1795356453.9218082
+    },
+    {
+      "sample_id": "lift_0459",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795356473.6801794
+    },
+    {
+      "sample_id": "lift_0457",
+      "status": "completed",
+      "error": null,
+      "time": 1795356486.287249
+    },
+    {
+      "sample_id": "lift_0458",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795356494.8522089
+    },
+    {
+      "sample_id": "lift_0460",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795356542.6177802
+    },
+    {
+      "sample_id": "lift_0461",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795356557.0572903
+    },
+    {
+      "sample_id": "lift_0462",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795356563.2060347
+    },
+    {
+      "sample_id": "lift_0463",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795356585.8517992
+    },
+    {
+      "sample_id": "lift_0464",
+      "status": "completed",
+      "error": null,
+      "time": 1795356611.5152497
+    },
+    {
+      "sample_id": "lift_0465",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795356622.120272
+    },
+    {
+      "sample_id": "lift_0466",
+      "status": "completed",
+      "error": null,
+      "time": 1795356665.2961993
+    },
+    {
+      "sample_id": "lift_0467",
+      "status": "completed",
+      "error": null,
+      "time": 1795356672.8262725
+    },
+    {
+      "sample_id": "lift_0468",
+      "status": "completed",
+      "error": null,
+      "time": 1795356675.1397228
+    },
+    {
+      "sample_id": "lift_0469",
+      "status": "completed",
+      "error": null,
+      "time": 1795356698.7571666
+    },
+    {
+      "sample_id": "lift_0470",
+      "status": "completed",
+      "error": null,
+      "time": 1795356725.4474416
+    },
+    {
+      "sample_id": "lift_0471",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795356733.267864
+    },
+    {
+      "sample_id": "lift_0472",
+      "status": "completed",
+      "error": null,
+      "time": 1795356815.2861855
+    },
+    {
+      "sample_id": "lift_0474",
+      "status": "completed",
+      "error": null,
+      "time": 1795356827.2066584
+    },
+    {
+      "sample_id": "lift_0477",
+      "status": "completed",
+      "error": null,
+      "time": 1795356830.5431468
+    },
+    {
+      "sample_id": "lift_0475",
+      "status": "completed",
+      "error": null,
+      "time": 1795356835.8869245
+    },
+    {
+      "sample_id": "lift_0473",
+      "status": "completed",
+      "error": null,
+      "time": 1795356844.9041939
+    },
+    {
+      "sample_id": "lift_0476",
+      "status": "completed",
+      "error": null,
+      "time": 1795356866.4462185
+    },
+    {
+      "sample_id": "lift_0479",
+      "status": "completed",
+      "error": null,
+      "time": 1795356940.2532303
+    },
+    {
+      "sample_id": "lift_0478",
+      "status": "completed",
+      "error": null,
+      "time": 1795356951.7117782
+    },
+    {
+      "sample_id": "lift_0480",
+      "status": "completed",
+      "error": null,
+      "time": 1795356964.9301982
+    },
+    {
+      "sample_id": "lift_0482",
+      "status": "completed",
+      "error": null,
+      "time": 1795356978.1278205
+    },
+    {
+      "sample_id": "lift_0481",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795356978.4421318
+    },
+    {
+      "sample_id": "lift_0483",
+      "status": "completed",
+      "error": null,
+      "time": 1795356983.4226224
+    },
+    {
+      "sample_id": "lift_0484",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795357054.0052288
+    },
+    {
+      "sample_id": "lift_0485",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795357058.4508772
+    },
+    {
+      "sample_id": "lift_0486",
+      "status": "completed",
+      "error": null,
+      "time": 1795357087.7421832
+    },
+    {
+      "sample_id": "lift_0489",
+      "status": "completed",
+      "error": null,
+      "time": 1795357091.562678
+    },
+    {
+      "sample_id": "lift_0488",
+      "status": "completed",
+      "error": null,
+      "time": 1795357099.480772
+    },
+    {
+      "sample_id": "lift_0487",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795357127.540901
+    },
+    {
+      "sample_id": "lift_0491",
+      "status": "completed",
+      "error": null,
+      "time": 1795357169.1873598
+    },
+    {
+      "sample_id": "lift_0490",
+      "status": "completed",
+      "error": null,
+      "time": 1795357174.1204216
+    },
+    {
+      "sample_id": "lift_0492",
+      "status": "completed",
+      "error": null,
+      "time": 1795357199.8348145
+    },
+    {
+      "sample_id": "lift_0494",
+      "status": "completed",
+      "error": null,
+      "time": 1795357208.4004645
+    },
+    {
+      "sample_id": "lift_0493",
+      "status": "completed",
+      "error": null,
+      "time": 1795357238.4606893
+    },
+    {
+      "sample_id": "lift_0496",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795357270.37087
+    },
+    {
+      "sample_id": "lift_0497",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795357274.3370085
+    },
+    {
+      "sample_id": "lift_0495",
+      "status": "completed",
+      "error": null,
+      "time": 1795357276.5379856
+    },
+    {
+      "sample_id": "lift_0499",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795357297.682582
+    },
+    {
+      "sample_id": "lift_0498",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795357309.9803774
+    },
+    {
+      "sample_id": "lift_0500",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795357332.415665
+    },
+    {
+      "sample_id": "lift_0502",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795357363.398924
+    },
+    {
+      "sample_id": "lift_0501",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795357384.6072638
+    },
+    {
+      "sample_id": "lift_0503",
+      "status": "completed",
+      "error": null,
+      "time": 1795357405.9656155
+    },
+    {
+      "sample_id": "lift_0504",
+      "status": "completed",
+      "error": null,
+      "time": 1795357410.6198525
+    },
+    {
+      "sample_id": "lift_0505",
+      "status": "completed",
+      "error": null,
+      "time": 1795357417.093042
+    },
+    {
+      "sample_id": "lift_0506",
+      "status": "completed",
+      "error": null,
+      "time": 1795357457.915223
+    },
+    {
+      "sample_id": "lift_0507",
+      "status": "completed",
+      "error": null,
+      "time": 1795357466.581171
+    },
+    {
+      "sample_id": "lift_0508",
+      "status": "completed",
+      "error": null,
+      "time": 1795357499.5121925
+    },
+    {
+      "sample_id": "lift_0509",
+      "status": "completed",
+      "error": null,
+      "time": 1795357503.2099657
+    },
+    {
+      "sample_id": "lift_0511",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795357510.8737564
+    },
+    {
+      "sample_id": "lift_0510",
+      "status": "completed",
+      "error": null,
+      "time": 1795357514.2282538
+    },
+    {
+      "sample_id": "lift_0517",
+      "status": "completed",
+      "error": null,
+      "time": 1795357627.5762627
+    },
+    {
+      "sample_id": "lift_0512",
+      "status": "completed",
+      "error": null,
+      "time": 1795357630.7920985
+    },
+    {
+      "sample_id": "lift_0513",
+      "status": "completed",
+      "error": null,
+      "time": 1795357642.7530663
+    },
+    {
+      "sample_id": "lift_0516",
+      "status": "completed",
+      "error": null,
+      "time": 1795357657.2032967
+    },
+    {
+      "sample_id": "lift_0515",
+      "status": "completed",
+      "error": null,
+      "time": 1795357663.3721883
+    },
+    {
+      "sample_id": "lift_0514",
+      "status": "completed",
+      "error": null,
+      "time": 1795357673.0769486
+    },
+    {
+      "sample_id": "lift_0519",
+      "status": "completed",
+      "error": null,
+      "time": 1795357758.1236908
+    },
+    {
+      "sample_id": "lift_0520",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795357763.2780492
+    },
+    {
+      "sample_id": "lift_0521",
+      "status": "completed",
+      "error": null,
+      "time": 1795357776.601723
+    },
+    {
+      "sample_id": "lift_0522",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795357783.0397778
+    },
+    {
+      "sample_id": "lift_0523",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795357786.5522542
+    },
+    {
+      "sample_id": "lift_0518",
+      "status": "completed",
+      "error": null,
+      "time": 1795357791.9309099
+    },
+    {
+      "sample_id": "lift_0524",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795357855.1189408
+    },
+    {
+      "sample_id": "lift_0525",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795357862.3586962
+    },
+    {
+      "sample_id": "lift_0526",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795357883.791701
+    },
+    {
+      "sample_id": "lift_0527",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795357889.330059
+    },
+    {
+      "sample_id": "lift_0529",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795357907.6477373
+    },
+    {
+      "sample_id": "lift_0528",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795357915.2173202
+    },
+    {
+      "sample_id": "lift_0531",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795357977.7228358
+    },
+    {
+      "sample_id": "lift_0530",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795357982.0101035
+    },
+    {
+      "sample_id": "lift_0532",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795358013.9003966
+    },
+    {
+      "sample_id": "lift_0533",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795358015.2296107
+    },
+    {
+      "sample_id": "lift_0534",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795358026.1597798
+    },
+    {
+      "sample_id": "lift_0535",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795358074.3648353
+    },
+    {
+      "sample_id": "lift_0536",
+      "status": "completed",
+      "error": null,
+      "time": 1795358087.8461096
+    },
+    {
+      "sample_id": "lift_0537",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795358107.3659124
+    },
+    {
+      "sample_id": "lift_0539",
+      "status": "completed",
+      "error": null,
+      "time": 1795358112.603059
+    },
+    {
+      "sample_id": "lift_0540",
+      "status": "completed",
+      "error": null,
+      "time": 1795358122.3085573
+    },
+    {
+      "sample_id": "lift_0538",
+      "status": "completed",
+      "error": null,
+      "time": 1795358124.4220989
+    },
+    {
+      "sample_id": "lift_0542",
+      "status": "completed",
+      "error": null,
+      "time": 1795358188.699268
+    },
+    {
+      "sample_id": "lift_0541",
+      "status": "completed",
+      "error": null,
+      "time": 1795358212.1954062
+    },
+    {
+      "sample_id": "lift_0544",
+      "status": "completed",
+      "error": null,
+      "time": 1795358224.5163097
+    },
+    {
+      "sample_id": "lift_0545",
+      "status": "completed",
+      "error": null,
+      "time": 1795358236.0608037
+    },
+    {
+      "sample_id": "lift_0546",
+      "status": "completed",
+      "error": null,
+      "time": 1795358243.2943177
+    },
+    {
+      "sample_id": "lift_0543",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795358283.4679587
+    },
+    {
+      "sample_id": "lift_0547",
+      "status": "completed",
+      "error": null,
+      "time": 1795358292.0463858
+    },
+    {
+      "sample_id": "lift_0548",
+      "status": "completed",
+      "error": null,
+      "time": 1795358307.151168
+    },
+    {
+      "sample_id": "lift_0549",
+      "status": "completed",
+      "error": null,
+      "time": 1795358319.488895
+    },
+    {
+      "sample_id": "lift_0550",
+      "status": "completed",
+      "error": null,
+      "time": 1795358335.5289333
+    },
+    {
+      "sample_id": "lift_0551",
+      "status": "completed",
+      "error": null,
+      "time": 1795358362.8765686
+    },
+    {
+      "sample_id": "lift_0552",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795358410.8761172
+    },
+    {
+      "sample_id": "lift_0553",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795358416.496874
+    },
+    {
+      "sample_id": "lift_0555",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795358427.9442766
+    },
+    {
+      "sample_id": "lift_0554",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795358435.674839
+    },
+    {
+      "sample_id": "lift_0556",
+      "status": "completed",
+      "error": null,
+      "time": 1795358440.6996038
+    },
+    {
+      "sample_id": "lift_0557",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795358486.78164
+    },
+    {
+      "sample_id": "lift_0558",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795358526.1573741
+    },
+    {
+      "sample_id": "lift_0561",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795358534.5845637
+    },
+    {
+      "sample_id": "lift_0560",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795358534.779948
+    },
+    {
+      "sample_id": "lift_0559",
+      "status": "completed",
+      "error": null,
+      "time": 1795358541.947349
+    },
+    {
+      "sample_id": "lift_0562",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795358569.231216
+    },
+    {
+      "sample_id": "lift_0563",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795358581.7023058
+    },
+    {
+      "sample_id": "lift_0564",
+      "status": "numerical_invalid",
+      "error": "FloatingPointError('Observed tetrahedron inversion')",
+      "time": 1795358594.1971056
+    },
+    {
+      "sample_id": "lift_0566",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795358630.2800562
+    },
+    {
+      "sample_id": "lift_0565",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795358646.9343588
+    },
+    {
+      "sample_id": "lift_0567",
+      "status": "completed",
+      "error": null,
+      "time": 1795358655.5661385
+    },
+    {
+      "sample_id": "lift_0568",
+      "status": "completed",
+      "error": null,
+      "time": 1795358725.3522964
+    },
+    {
+      "sample_id": "lift_0570",
+      "status": "completed",
+      "error": null,
+      "time": 1795358750.7048953
+    },
+    {
+      "sample_id": "lift_0569",
+      "status": "completed",
+      "error": null,
+      "time": 1795358750.8261647
+    },
+    {
+      "sample_id": "lift_0571",
+      "status": "completed",
+      "error": null,
+      "time": 1795358766.2428737
+    },
+    {
+      "sample_id": "lift_0573",
+      "status": "completed",
+      "error": null,
+      "time": 1795358772.4250555
+    },
+    {
+      "sample_id": "lift_0572",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795358794.6554773
+    },
+    {
+      "sample_id": "lift_0575",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795358859.3561409
+    },
+    {
+      "sample_id": "lift_0574",
+      "status": "completed",
+      "error": null,
+      "time": 1795358870.998326
+    },
+    {
+      "sample_id": "lift_0577",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795358881.08889
+    },
+    {
+      "sample_id": "lift_0576",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795358886.5209398
+    },
+    {
+      "sample_id": "lift_0578",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795358904.38701
+    },
+    {
+      "sample_id": "lift_0579",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795358925.3738627
+    },
+    {
+      "sample_id": "lift_0580",
+      "status": "completed",
+      "error": null,
+      "time": 1795358967.4854999
+    },
+    {
+      "sample_id": "lift_0581",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795358988.31134
+    },
+    {
+      "sample_id": "lift_0583",
+      "status": "completed",
+      "error": null,
+      "time": 1795359002.7601988
+    },
+    {
+      "sample_id": "lift_0582",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795359008.9065197
+    },
+    {
+      "sample_id": "lift_0584",
+      "status": "completed",
+      "error": null,
+      "time": 1795359081.3452024
+    },
+    {
+      "sample_id": "lift_0585",
+      "status": "completed",
+      "error": null,
+      "time": 1795359106.6064951
+    },
+    {
+      "sample_id": "lift_0589",
+      "status": "completed",
+      "error": null,
+      "time": 1795359136.759442
+    },
+    {
+      "sample_id": "lift_0587",
+      "status": "completed",
+      "error": null,
+      "time": 1795359142.042815
+    },
+    {
+      "sample_id": "lift_0586",
+      "status": "completed",
+      "error": null,
+      "time": 1795359151.1321597
+    },
+    {
+      "sample_id": "lift_0588",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795359207.1050556
+    },
+    {
+      "sample_id": "lift_0590",
+      "status": "completed",
+      "error": null,
+      "time": 1795359245.3559844
+    },
+    {
+      "sample_id": "lift_0592",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795359248.7119615
+    },
+    {
+      "sample_id": "lift_0591",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795359258.6139064
+    },
+    {
+      "sample_id": "lift_0593",
+      "status": "completed",
+      "error": null,
+      "time": 1795359259.3787668
+    },
+    {
+      "sample_id": "lift_0594",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795359264.8802054
+    },
+    {
+      "sample_id": "lift_0595",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795359309.8594763
+    },
+    {
+      "sample_id": "lift_0596",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795359348.5853877
+    },
+    {
+      "sample_id": "lift_0598",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795359359.5855634
+    },
+    {
+      "sample_id": "lift_0600",
+      "status": "completed",
+      "error": null,
+      "time": 1795359370.2578084
+    },
+    {
+      "sample_id": "lift_0597",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795359388.4147844
+    },
+    {
+      "sample_id": "lift_0601",
+      "status": "completed",
+      "error": null,
+      "time": 1795359420.850987
+    },
+    {
+      "sample_id": "lift_0599",
+      "status": "completed",
+      "error": null,
+      "time": 1795359429.4093273
+    },
+    {
+      "sample_id": "lift_0603",
+      "status": "completed",
+      "error": null,
+      "time": 1795359452.76386
+    },
+    {
+      "sample_id": "lift_0602",
+      "status": "completed",
+      "error": null,
+      "time": 1795359453.2253225
+    },
+    {
+      "sample_id": "lift_0604",
+      "status": "completed",
+      "error": null,
+      "time": 1795359462.198391
+    },
+    {
+      "sample_id": "lift_0605",
+      "status": "completed",
+      "error": null,
+      "time": 1795359483.135434
+    },
+    {
+      "sample_id": "lift_0606",
+      "status": "completed",
+      "error": null,
+      "time": 1795359512.9385087
+    },
+    {
+      "sample_id": "lift_0607",
+      "status": "completed",
+      "error": null,
+      "time": 1795359546.827366
+    },
+    {
+      "sample_id": "lift_0608",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795359556.2420824
+    },
+    {
+      "sample_id": "lift_0609",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795359563.4192736
+    },
+    {
+      "sample_id": "lift_0610",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795359565.6582623
+    },
+    {
+      "sample_id": "lift_0611",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795359571.2114944
+    },
+    {
+      "sample_id": "lift_0612",
+      "status": "completed",
+      "error": null,
+      "time": 1795359624.4031096
+    },
+    {
+      "sample_id": "lift_0614",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795359648.5819612
+    },
+    {
+      "sample_id": "lift_0616",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795359686.6408622
+    },
+    {
+      "sample_id": "lift_0613",
+      "status": "completed",
+      "error": null,
+      "time": 1795359692.3718958
+    },
+    {
+      "sample_id": "lift_0617",
+      "status": "completed",
+      "error": null,
+      "time": 1795359696.3460672
+    },
+    {
+      "sample_id": "lift_0615",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795359720.7166631
+    },
+    {
+      "sample_id": "lift_0618",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795359746.4530878
+    },
+    {
+      "sample_id": "lift_0619",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795359763.4613194
+    },
+    {
+      "sample_id": "lift_0621",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795359789.398558
+    },
+    {
+      "sample_id": "lift_0620",
+      "status": "completed",
+      "error": null,
+      "time": 1795359796.0223577
+    },
+    {
+      "sample_id": "lift_0622",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795359805.8482556
+    },
+    {
+      "sample_id": "lift_0623",
+      "status": "completed",
+      "error": null,
+      "time": 1795359845.4825063
+    },
+    {
+      "sample_id": "lift_0625",
+      "status": "completed",
+      "error": null,
+      "time": 1795359876.2262318
+    },
+    {
+      "sample_id": "lift_0624",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795359877.7173662
+    },
+    {
+      "sample_id": "lift_0626",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795359919.5283914
+    },
+    {
+      "sample_id": "lift_0627",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795359923.2930765
+    },
+    {
+      "sample_id": "lift_0628",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795359927.004347
+    },
+    {
+      "sample_id": "lift_0629",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795359946.395435
+    },
+    {
+      "sample_id": "lift_0631",
+      "status": "completed",
+      "error": null,
+      "time": 1795359987.8009946
+    },
+    {
+      "sample_id": "lift_0630",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795359994.8165317
+    },
+    {
+      "sample_id": "lift_0632",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795360028.0743446
+    },
+    {
+      "sample_id": "lift_0633",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795360031.3635175
+    },
+    {
+      "sample_id": "lift_0634",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795360034.693498
+    },
+    {
+      "sample_id": "lift_0635",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795360041.8954446
+    },
+    {
+      "sample_id": "lift_0637",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795360091.9998164
+    },
+    {
+      "sample_id": "lift_0636",
+      "status": "completed",
+      "error": null,
+      "time": 1795360095.247821
+    },
+    {
+      "sample_id": "lift_0638",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795360125.7408755
+    },
+    {
+      "sample_id": "lift_0639",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795360142.8251445
+    },
+    {
+      "sample_id": "lift_0641",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795360174.4614904
+    },
+    {
+      "sample_id": "lift_0640",
+      "status": "completed",
+      "error": null,
+      "time": 1795360174.7021084
+    },
+    {
+      "sample_id": "lift_0643",
+      "status": "completed",
+      "error": null,
+      "time": 1795360208.925432
+    },
+    {
+      "sample_id": "lift_0642",
+      "status": "completed",
+      "error": null,
+      "time": 1795360228.8308651
+    },
+    {
+      "sample_id": "lift_0644",
+      "status": "completed",
+      "error": null,
+      "time": 1795360255.6132238
+    },
+    {
+      "sample_id": "lift_0645",
+      "status": "completed",
+      "error": null,
+      "time": 1795360272.0724328
+    },
+    {
+      "sample_id": "lift_0647",
+      "status": "completed",
+      "error": null,
+      "time": 1795360300.4478238
+    },
+    {
+      "sample_id": "lift_0646",
+      "status": "completed",
+      "error": null,
+      "time": 1795360304.6765063
+    },
+    {
+      "sample_id": "lift_0648",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795360314.8938668
+    },
+    {
+      "sample_id": "lift_0649",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795360335.3533673
+    },
+    {
+      "sample_id": "lift_0650",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795360365.788244
+    },
+    {
+      "sample_id": "lift_0651",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795360371.2854548
+    },
+    {
+      "sample_id": "lift_0652",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795360396.2512822
+    },
+    {
+      "sample_id": "lift_0653",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795360400.4002368
+    },
+    {
+      "sample_id": "lift_0654",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795360412.0894718
+    },
+    {
+      "sample_id": "lift_0655",
+      "status": "completed",
+      "error": null,
+      "time": 1795360453.0493908
+    },
+    {
+      "sample_id": "lift_0656",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795360476.3692834
+    },
+    {
+      "sample_id": "lift_0657",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795360480.270171
+    },
+    {
+      "sample_id": "lift_0659",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795360498.148106
+    },
+    {
+      "sample_id": "lift_0658",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795360506.34496
+    },
+    {
+      "sample_id": "lift_0660",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795360539.0628247
+    },
+    {
+      "sample_id": "lift_0661",
+      "status": "numerical_invalid",
+      "error": "FloatingPointError('Observed tetrahedron inversion')",
+      "time": 1795360551.758404
+    },
+    {
+      "sample_id": "lift_0662",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795360574.9824016
+    },
+    {
+      "sample_id": "lift_0663",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795360617.4782443
+    },
+    {
+      "sample_id": "lift_0664",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795360667.6863365
+    },
+    {
+      "sample_id": "lift_0665",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795360675.829472
+    },
+    {
+      "sample_id": "lift_0666",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795360706.9595964
+    },
+    {
+      "sample_id": "lift_0667",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795360709.428181
+    },
+    {
+      "sample_id": "lift_0668",
+      "status": "completed",
+      "error": null,
+      "time": 1795360709.6438456
+    },
+    {
+      "sample_id": "lift_0669",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795360772.4235485
+    },
+    {
+      "sample_id": "lift_0672",
+      "status": "completed",
+      "error": null,
+      "time": 1795360815.259435
+    },
+    {
+      "sample_id": "lift_0674",
+      "status": "completed",
+      "error": null,
+      "time": 1795360818.5121553
+    },
+    {
+      "sample_id": "lift_0671",
+      "status": "completed",
+      "error": null,
+      "time": 1795360822.5130856
+    },
+    {
+      "sample_id": "lift_0670",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795360823.7231572
+    },
+    {
+      "sample_id": "lift_0673",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795360847.993522
+    },
+    {
+      "sample_id": "lift_0675",
+      "status": "completed",
+      "error": null,
+      "time": 1795360872.080425
+    },
+    {
+      "sample_id": "lift_0676",
+      "status": "completed",
+      "error": null,
+      "time": 1795360910.856277
+    },
+    {
+      "sample_id": "lift_0677",
+      "status": "completed",
+      "error": null,
+      "time": 1795360913.756481
+    },
+    {
+      "sample_id": "lift_0678",
+      "status": "completed",
+      "error": null,
+      "time": 1795360918.4108992
+    },
+    {
+      "sample_id": "lift_0679",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795360937.526439
+    },
+    {
+      "sample_id": "lift_0680",
+      "status": "completed",
+      "error": null,
+      "time": 1795360974.6550782
+    },
+    {
+      "sample_id": "lift_0681",
+      "status": "completed",
+      "error": null,
+      "time": 1795360997.9432669
+    },
+    {
+      "sample_id": "lift_0683",
+      "status": "completed",
+      "error": null,
+      "time": 1795361022.3297222
+    },
+    {
+      "sample_id": "lift_0684",
+      "status": "completed",
+      "error": null,
+      "time": 1795361030.7884028
+    },
+    {
+      "sample_id": "lift_0682",
+      "status": "completed",
+      "error": null,
+      "time": 1795361037.5683787
+    },
+    {
+      "sample_id": "lift_0685",
+      "status": "completed",
+      "error": null,
+      "time": 1795361044.092931
+    },
+    {
+      "sample_id": "lift_0686",
+      "status": "completed",
+      "error": null,
+      "time": 1795361090.5814047
+    },
+    {
+      "sample_id": "lift_0687",
+      "status": "completed",
+      "error": null,
+      "time": 1795361119.617937
+    },
+    {
+      "sample_id": "lift_0688",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795361131.5368922
+    },
+    {
+      "sample_id": "lift_0689",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795361140.5559332
+    },
+    {
+      "sample_id": "lift_0691",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795361143.8415475
+    },
+    {
+      "sample_id": "lift_0690",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795361148.1208186
+    },
+    {
+      "sample_id": "lift_0692",
+      "status": "numerical_invalid",
+      "error": "FloatingPointError('Observed tetrahedron inversion')",
+      "time": 1795361180.5678077
+    },
+    {
+      "sample_id": "lift_0693",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795361220.7797205
+    },
+    {
+      "sample_id": "lift_0694",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795361231.8687804
+    },
+    {
+      "sample_id": "lift_0696",
+      "status": "completed",
+      "error": null,
+      "time": 1795361255.365232
+    },
+    {
+      "sample_id": "lift_0695",
+      "status": "completed",
+      "error": null,
+      "time": 1795361260.0216098
+    },
+    {
+      "sample_id": "lift_0697",
+      "status": "completed",
+      "error": null,
+      "time": 1795361261.1612537
+    },
+    {
+      "sample_id": "lift_0698",
+      "status": "completed",
+      "error": null,
+      "time": 1795361292.6785765
+    },
+    {
+      "sample_id": "lift_0699",
+      "status": "completed",
+      "error": null,
+      "time": 1795361328.5751777
+    },
+    {
+      "sample_id": "lift_0700",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795361353.6009426
+    },
+    {
+      "sample_id": "lift_0701",
+      "status": "completed",
+      "error": null,
+      "time": 1795361355.7277718
+    },
+    {
+      "sample_id": "lift_0702",
+      "status": "completed",
+      "error": null,
+      "time": 1795361359.906992
+    },
+    {
+      "sample_id": "lift_0704",
+      "status": "numerical_invalid",
+      "error": "FloatingPointError('Observed tetrahedron inversion')",
+      "time": 1795361361.052385
+    },
+    {
+      "sample_id": "lift_0705",
+      "status": "numerical_invalid",
+      "error": "FloatingPointError('Observed tetrahedron inversion')",
+      "time": 1795361398.5043316
+    },
+    {
+      "sample_id": "lift_0703",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795361405.559447
+    },
+    {
+      "sample_id": "lift_0708",
+      "status": "numerical_invalid",
+      "error": "FloatingPointError('Observed tetrahedron inversion')",
+      "time": 1795361416.5951018
+    },
+    {
+      "sample_id": "lift_0707",
+      "status": "numerical_invalid",
+      "error": "FloatingPointError('Observed tetrahedron inversion')",
+      "time": 1795361417.0285368
+    },
+    {
+      "sample_id": "lift_0706",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795361446.087323
+    },
+    {
+      "sample_id": "lift_0709",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795361447.7776973
+    },
+    {
+      "sample_id": "lift_0710",
+      "status": "numerical_invalid",
+      "error": "FloatingPointError('Observed tetrahedron inversion')",
+      "time": 1795361451.1946752
+    },
+    {
+      "sample_id": "lift_0711",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795361496.3902147
+    }
+  ],
+  "stop_reason": "three_numerical_failures_in_last_eight_completions"
+}

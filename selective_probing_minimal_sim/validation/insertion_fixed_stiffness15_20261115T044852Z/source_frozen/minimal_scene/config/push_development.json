@@ -1,0 +1,15 @@
+{
+  "status": "개발용 임시값 — 승인된 Push 범위 안의 단일 명령, 평가 계수 미정",
+  "scene_config": "push_scene_development.json",
+  "contact_height_ratio_H0": 0.55,
+  "push_command_distance_m": 0.07,
+  "push_speed_m_s": 0.02,
+  "approach_start_wrist_x_offset_m": -0.075,
+  "approach_speed_m_s": 0.02,
+  "approach_limit_m": 0.07,
+  "release_retract_m": 0.03,
+  "release_speed_m_s": 0.02,
+  "post_release_observation_s": 0.3,
+  "settle_s": 0.5,
+  "record_every_steps": 10
+}

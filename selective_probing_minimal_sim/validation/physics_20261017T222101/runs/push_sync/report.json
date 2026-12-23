@@ -1,0 +1,17 @@
+{
+  "args": {
+    "label": "push_sync",
+    "task": "push",
+    "dt": 0.001,
+    "iterations": 100,
+    "tolerance": 1e-08,
+    "source": "working"
+  },
+  "status": "failed",
+  "version": "3.13.0",
+  "start_unix": 1792243587.0707796,
+  "scope": "engineering validation, not current final task evaluation",
+  "config_changes": "dt/solver accuracy only",
+  "error": "NameError(\"name 'observation_scratch' is not defined\")",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/rllab/selective_probing_minimal_sim/validation/physics_20261017T222101/run_diagnostic.py\", line 141, in main\n    elif args.task=='push':summary=push.run_push(robot,source/'config/push_development.json',out/'legacy.csv')\n                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/rllab/selective_probing_minimal_sim/validation/physics_20261017T222101/working/minimal_scene/push_development.py\", line 224, in run_push\n    initial_x = execute()\n                ^^^^^^^^^\n  File \"/home/rllab/selective_probing_minimal_sim/validation/physics_20261017T222101/working/minimal_scene/push_development.py\", line 174, in execute\n    capture(\"initial\", start_x, force=True)\n  File \"/home/rllab/selective_probing_minimal_sim/validation/physics_20261017T222101/working/minimal_scene/push_development.py\", line 124, in capture\n    observed = current_observation(model, data, observation_scratch)\n                                                ^^^^^^^^^^^^^^^^^^^\nNameError: name 'observation_scratch' is not defined\n"
+}

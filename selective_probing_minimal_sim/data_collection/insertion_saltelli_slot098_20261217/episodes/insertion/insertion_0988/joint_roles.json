@@ -1,0 +1,39 @@
+{
+  "fixed_joint_targets_rad": {
+    "joint1": 0.0,
+    "joint4": 0.0
+  },
+  "position_joints": [
+    "joint2",
+    "joint3",
+    "joint5"
+  ],
+  "tilt_joint": "joint6",
+  "tilt_target_rad": -0.24204268108920388,
+  "grasp_loss_checks": false,
+  "tilt_return_target_rad": 0.0,
+  "tilt_return_position_joints": "hold inserted Joint 2/3/5 commands",
+  "target_reference": "frozen initial nominal object geometry; no object-state replanning",
+  "home_wrist_R_world": [
+    [
+      0.0871357731056494,
+      2.796411804408069e-06,
+      0.9961964450034243
+    ],
+    [
+      -3.9893174776625244e-06,
+      0.9999999999890212,
+      -2.4581492476505953e-06
+    ],
+    [
+      -0.9961964449993616,
+      -3.7599511541343297e-06,
+      0.08713577311584858
+    ]
+  ],
+  "home_joint6_axis_world": [
+    0.9961964450034243,
+    -2.4581492476505953e-06,
+    0.08713577311584858
+  ]
+}

@@ -1,0 +1,4 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "settle", "time_s": 0.0}
+{"type": "phase_enter", "phase": "preapproach_raise", "time_s": 0.49999999999997263}
+{"type": "execution_error", "phase": "preapproach_raise", "error": "IKError('IK target not reached: [0.05488975595809807, 0.0013324695224061186, 0.19981836802829453] err=0.0012314340462362499')", "time_s": 1.5000000000000846}

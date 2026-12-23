@@ -1,0 +1,15 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "settle", "time_s": 0.0}
+{"type": "phase_enter", "phase": "preapproach_raise", "time_s": 0.5000000000000003}
+{"type": "phase_enter", "phase": "approach", "time_s": 1.4999999999998903}
+{"type": "phase_enter", "phase": "close", "time_s": 2.8385000000001153}
+{"type": "phase_enter", "phase": "grasp_settle", "time_s": 5.269999999999799}
+{"type": "phase_enter", "phase": "lift", "time_s": 7.383999999998627}
+{"type": "phase_enter", "phase": "transport", "time_s": 9.383999999999977}
+{"type": "phase_enter", "phase": "tilt", "time_s": 11.315000000002337}
+{"type": "phase_enter", "phase": "align", "time_s": 11.784500000002911}
+{"type": "phase_enter", "phase": "insert", "time_s": 12.033000000003215}
+{"type": "phase_enter", "phase": "release", "time_s": 13.91100000000551}
+{"type": "actual_release", "time_s": 14.790000000006584}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.790000000006584}
+{"type": "phase_enter", "phase": "done", "time_s": 15.09000000000695}

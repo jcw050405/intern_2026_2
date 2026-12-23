@@ -1,0 +1,40 @@
+{
+  "mujoco": "3.13.0",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "executable": "/home/rllab/selective_probing_sim/.venv/bin/python",
+  "host": "rllab-pc",
+  "configuration_source": "/home/rllab/selective_probing_minimal_sim/validation/task_recovery_20261108/refined/inputs/push.json",
+  "configuration_sha256": "4deeb8379386d905b952580f5952ac7a359e0304e700ae047bee8e915815f9c0",
+  "calibration_source": "/home/rllab/selective_probing_minimal_sim/validation/failure_evaluation_20261103T201659/calibration_132g75/calibration.json",
+  "calibration_sha256": "d1fad39ea5c9f94508ad82c9531728e55211c1443cbc5a350cb755d9c4a8c579",
+  "sources": {
+    "research_tasks.py": "a0cd1b31d9bfc205987045ca54f8f826f4c0f210295dde6a5b626265e5934dab",
+    "research_spec.py": "b63e764fda369f1f445258bfc8e1ce940384b0aed8849746c7b6475a108b52e0",
+    "build_piper_scene.py": "220a43a4239dc9e1a5c8804699fccb6a53ec3c2e37841df0cfc2821f4828a9f8",
+    "episode_log.py": "15b5373bb136c30c0ba0c524ac975087639ffef4d77fd8f5811edaf13e801f01",
+    "sim_observation.py": "f7971b2727a1bda2d94304d37106c1f2af6c26bbdce31a0495c4617b923341db",
+    "push_observation.py": "cf980ea0a3a3c9d865e92fa213475fe6932920bc42dbecc217fee2fa175dea6b",
+    "insertion_observation.py": "a5042b75002d55463349c66c0c8a086ced0ce6bd4f2cb09a4f0fa673c4157cf8",
+    "grasp_insertion_geometry.py": "e862a1339482e08f7947854d1be10b0d4d1e7c22babf95cf1e4bb5c6bcfbf53b"
+  },
+  "robot_sha256": "a7b5b5d3b2a68d5c553b2ee9665d54a422bd8bf1fa6f3251bc11834993d37098",
+  "coordinates": {
+    "state": "t after step",
+    "force": "t-dt applied normals",
+    "W": "initial world y closing width",
+    "H": "initial world z height",
+    "EE": "link6 wrist; pad transform from actual robot model",
+    "shape": "max positive whole-object closing-axis width reduction / W",
+    "depth": "mouth minus minimum node z inside finite aperture, not volume fraction"
+  },
+  "real_sensor_data": "not collected; simulator truth initial alignment; D435i integration outside B3\u2013B5",
+  "command": [
+    "minimal_scene/research_tasks.py",
+    "--task",
+    "push",
+    "--config",
+    "/home/rllab/selective_probing_minimal_sim/validation/task_recovery_20261108/refined/inputs/push.json",
+    "--output",
+    "/home/rllab/selective_probing_minimal_sim/validation/task_recovery_20261108/refined/push"
+  ]
+}

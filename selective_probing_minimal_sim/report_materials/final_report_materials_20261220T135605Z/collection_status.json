@@ -1,0 +1,113 @@
+{
+  "created_utc": "20261220T135605Z",
+  "output": "/home/rllab/selective_probing_minimal_sim/report_materials/final_report_materials_20261220T135605Z",
+  "copied_files": 11975,
+  "copied_bytes": 280561741,
+  "data_summary": {
+    "lift": {
+      "version": "Lift F0.3-6N_margin0_seed2026112203 (2026-11-22/23 data, Hurdle refit 12-06)",
+      "collection": "/home/rllab/selective_probing_minimal_sim/analysis/lift_push_final_20261122T112342Z/lift_main",
+      "rows": 1024,
+      "valid": 1010,
+      "raw_null": 14,
+      "zero": 415,
+      "one": 44,
+      "partial": 551,
+      "null_causes": {
+        "tetrahedron_inversion": 14
+      },
+      "full_Saltelli_blocks": 128,
+      "input_score_ledger_matches": true,
+      "original_derived_table_matches": true
+    },
+    "push": {
+      "version": "Push horizontal_EE_fixed8mm_speed0.05-2m_s_20261208_seed2026112204",
+      "collection": "/home/rllab/selective_probing_minimal_sim/data_collection/push_saltelli_compensation8_20261208",
+      "rows": 1024,
+      "valid": 772,
+      "raw_null": 252,
+      "zero": 0,
+      "one": 0,
+      "partial": 772,
+      "null_causes": {
+        "tetrahedron_inversion": 175,
+        "robot_environment_contact": 77
+      },
+      "full_Saltelli_blocks": 128,
+      "input_score_ledger_matches": true,
+      "original_derived_table_matches": true
+    },
+    "insertion": {
+      "version": "Insertion slot0.98W_20261217-18_seed20261105",
+      "collection": "/home/rllab/selective_probing_minimal_sim/data_collection/insertion_saltelli_slot098_20261217",
+      "rows": 1024,
+      "valid": 896,
+      "raw_null": 128,
+      "zero": 868,
+      "one": 22,
+      "partial": 6,
+      "null_causes": {
+        "tetrahedron_inversion": 111,
+        "release_not_observed": 16,
+        "early_fixture_contact_transport": 1
+      },
+      "full_Saltelli_blocks": 128,
+      "input_score_ledger_matches": true,
+      "original_derived_table_matches": true
+    }
+  },
+  "metrics": [
+    {
+      "task": "lift",
+      "data_version": "Lift F0.3-6N_margin0_seed2026112203 (2026-11-22/23 data, Hurdle refit 12-06)",
+      "model": "Hurdle B: 2 x (6-32-16-1)",
+      "evaluation": "Saltelli complete-block holdout, development model; NOT full-data refit training fit",
+      "heldout_rows": 208,
+      "R2": 0.9064761449017188,
+      "MAE": 0.06301471861827353,
+      "RMSE": 0.1427772246783967,
+      "ranking_accuracy": 0.7454545454545455,
+      "mean_top1_regret": 0.0029397276595018217,
+      "ranking_groups": 26,
+      "non_tied_pairs": 110,
+      "tied_pairs": 46,
+      "metric_source": "analysis/lift_mlp_comparison_20261206T075350Z/evaluation.json",
+      "prediction_source": "analysis/lift_mlp_comparison_20261206T075350Z/predictions.npz"
+    },
+    {
+      "task": "push",
+      "data_version": "Push horizontal_EE_fixed8mm_speed0.05-2m_s_20261208_seed2026112204",
+      "model": "Hurdle B: 2 x (6-32-16-1)",
+      "evaluation": "Saltelli complete-block holdout, development model; NOT full-data refit training fit",
+      "heldout_rows": 208,
+      "R2": 0.40474921273108766,
+      "MAE": 0.10171370965161387,
+      "RMSE": 0.18593941551375376,
+      "ranking_accuracy": 0.7768595041322314,
+      "mean_top1_regret": 0.036802632425539904,
+      "ranking_groups": 26,
+      "non_tied_pairs": 121,
+      "tied_pairs": 35,
+      "metric_source": "analysis/unified_hurdle_20261208/artifacts/comparison.json",
+      "prediction_source": "analysis/unified_hurdle_20261208/artifacts/predictions.npz"
+    },
+    {
+      "task": "insertion",
+      "data_version": "Insertion slot0.98W_20261217-18_seed20261105",
+      "model": "Hurdle B: 2 x (6-32-16-1)",
+      "evaluation": "Saltelli complete-block holdout, development model; NOT full-data refit training fit",
+      "heldout_rows": 208,
+      "R2": 0.8556410842886153,
+      "MAE": 0.011198948646813034,
+      "RMSE": 0.05819577978939894,
+      "ranking_accuracy": 1.0,
+      "mean_top1_regret": 0.0,
+      "ranking_groups": 26,
+      "non_tied_pairs": 6,
+      "tied_pairs": 150,
+      "metric_source": "analysis/insertion_slot098_20261218/final_training.json",
+      "prediction_source": "analysis/insertion_slot098_20261218/heldout_predictions.npz"
+    }
+  ],
+  "ready_for_documentation": true
+}

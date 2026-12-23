@@ -1,0 +1,133 @@
+[
+  {
+    "label": "transport_a",
+    "status": "executed",
+    "purpose": "first physical grasp and transport gate",
+    "physics_run_number": 1,
+    "returncode": 0,
+    "simulated_result": "physical_stop in lift",
+    "observed_status": "physical_stop",
+    "observed_reason": "tool_contact_absent_raw"
+  },
+  {
+    "label": "transport_b",
+    "status": "executed",
+    "physics_run_number": 2,
+    "rationale": "upper-pad support declined in trial1; command25% compression and nearby lower simple fixture reduce required carry distance/time without changing physical parameters",
+    "returncode": 0,
+    "simulated_result": "robot_table_interference_raw during approach",
+    "observed_status": "physical_stop",
+    "observed_reason": "robot_table_interference_raw"
+  },
+  {
+    "label": "transport_c",
+    "status": "executed",
+    "physics_run_number": 3,
+    "rationale": "same candidateB action/scene with verified preapproach raise path fix",
+    "returncode": 0,
+    "simulated_result": "clean approach; loss of one finger during transport",
+    "observed_status": "physical_stop",
+    "observed_reason": "bilateral_contact_absent_raw"
+  },
+  {
+    "label": "diagnostic_full_a",
+    "status": "executed",
+    "physics_run_number": 4,
+    "scope": "separate non-adopted pad solref .005/1 comparison; original conditions kept intact",
+    "returncode": 0,
+    "simulated_result": "raw15mm reached but 4.110mm penetration; not accepted physically",
+    "observed_status": "completed",
+    "observed_reason": "depth_target_crossed_raw"
+  },
+  {
+    "label": "diagnostic_full_b",
+    "status": "executed",
+    "physics_run_number": 5,
+    "scope": "persist tilt target; isolated slot solref .005/1 additionally; non-adopted diagnostic",
+    "returncode": 1,
+    "simulated_result": "inversion at slot mouth12.213mm depth",
+    "observed_status": "numerical_invalid",
+    "observed_reason": "error"
+  },
+  {
+    "label": "diagnostic_upright",
+    "status": "executed",
+    "physics_run_number": 8,
+    "scope": "last native slot: tilt0 only vs5; corner-loading diagnostic; total10 including2 regressions",
+    "returncode": 1,
+    "observed_status": "numerical_invalid",
+    "observed_reason": "error"
+  },
+  {
+    "label": "diagnostic_repeat",
+    "status": "executed",
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/grasp_insertion_task.py",
+      "--config",
+      "/home/rllab/selective_probing_minimal_sim/validation/insertion_grasp_20261022T123200/diagnostic_contacts_b.json",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/insertion_grasp_20261022T123200/diagnostic_repeat",
+      "--dt",
+      "0.0005"
+    ],
+    "start_unix": 1792673936.3555002,
+    "returncode": 1,
+    "end_unix": 1792674044.7405703,
+    "observed_status": "numerical_invalid",
+    "observed_reason": "error"
+  },
+  {
+    "label": "diagnostic_dt025",
+    "status": "executed",
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/grasp_insertion_task.py",
+      "--config",
+      "/home/rllab/selective_probing_minimal_sim/validation/insertion_grasp_20261022T123200/diagnostic_contacts_b.json",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/insertion_grasp_20261022T123200/diagnostic_dt025",
+      "--dt",
+      "0.00025"
+    ],
+    "start_unix": 1792673936.3555207,
+    "returncode": 1,
+    "end_unix": 1792674137.7765825,
+    "observed_status": "numerical_invalid",
+    "observed_reason": "error"
+  },
+  {
+    "label": "lift_regression",
+    "status": "executed",
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/lift_task.py",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/insertion_grasp_20261022T123200/lift_regression"
+    ],
+    "start_unix": 1792673230.280995,
+    "returncode": 0,
+    "end_unix": 1792673307.5040255,
+    "observed_status": "completed",
+    "observed_reason": "target_not_reached"
+  },
+  {
+    "label": "push_regression",
+    "status": "executed",
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/push_task.py",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/insertion_grasp_20261022T123200/push_regression"
+    ],
+    "start_unix": 1792673230.2810135,
+    "returncode": 0,
+    "end_unix": 1792673263.611489,
+    "observed_status": "completed",
+    "observed_reason": "observation_completed"
+  }
+]

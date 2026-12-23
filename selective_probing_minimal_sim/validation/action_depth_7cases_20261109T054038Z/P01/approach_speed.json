@@ -1,0 +1,4 @@
+{
+  "speed_m_s": 0.005,
+  "reason": "planned table clearance below 10mm; preserve existing servo"
+}

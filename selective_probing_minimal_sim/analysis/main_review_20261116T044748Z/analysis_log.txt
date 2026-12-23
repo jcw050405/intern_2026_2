@@ -1,0 +1,464 @@
+{
+  "sobol": {
+    "collection": "/home/rllab/selective_probing_minimal_sim/data_collection/saltelli_main_20261115T052708Z",
+    "D": 6,
+    "N": 128,
+    "calc_second_order": false,
+    "valid_scores": 1024,
+    "bootstrap_seed": 20261116,
+    "bootstrap_resamples": 20000,
+    "design_seed": 20261103,
+    "estimator_S1": "Saltelli: mean(Y_B*(Y_AB_i-Y_A))/var(concat(Y_A,Y_B),ddof=0)",
+    "estimator_ST": "Jansen: mean((Y_A-Y_AB_i)^2)/(2*var(concat(Y_A,Y_B),ddof=0))",
+    "centering": "All 1024 scores centered by their observed mean once before both estimation and resampling; shared scaling cancels.",
+    "CI_method": "Pointwise percentile 95% bootstrap of 128 complete A/AB_0..AB_5/B blocks, 20000 draws; no index clipping.",
+    "uncertainty_note": "Finite-design bootstrap approximation, not simultaneous coverage or real-world validity; negative S1 estimates allowed.",
+    "estimates": [
+      {
+        "variable": "mass_kg",
+        "S1": 0.635302503970401,
+        "S1_CI95": [
+          0.4223853861351851,
+          0.8529803107712995
+        ],
+        "ST": 0.8776292848988781,
+        "ST_CI95": [
+          0.6965331906081419,
+          1.073136608916035
+        ]
+      },
+      {
+        "variable": "keff_N_mm",
+        "S1": -0.046471977447509506,
+        "S1_CI95": [
+          -0.11066794134186805,
+          0.00028757020259922804
+        ],
+        "ST": 0.0538940034920033,
+        "ST_CI95": [
+          6.978220166911729e-06,
+          0.1241736019304561
+        ]
+      },
+      {
+        "variable": "mu_table",
+        "S1": -9.080791221219097e-06,
+        "S1_CI95": [
+          -2.8425513038015933e-05,
+          0.0
+        ],
+        "ST": 2.525951185041385e-09,
+        "ST_CI95": [
+          0.0,
+          7.90696059347858e-09
+        ]
+      },
+      {
+        "variable": "grip_force_N",
+        "S1": 0.2157264233506074,
+        "S1_CI95": [
+          0.041599148350197984,
+          0.40250022980943023
+        ],
+        "ST": 0.46567932007839674,
+        "ST_CI95": [
+          0.3179598131061794,
+          0.6305613694038423
+        ]
+      },
+      {
+        "variable": "height_ratio",
+        "S1": -0.010517532974061102,
+        "S1_CI95": [
+          -0.08078297169747627,
+          0.06274334992798337
+        ],
+        "ST": 0.10777826158367354,
+        "ST_CI95": [
+          0.03435457751164346,
+          0.20456083924979518
+        ]
+      },
+      {
+        "variable": "acceleration_m_s2",
+        "S1": 0.0009678421722445979,
+        "S1_CI95": [
+          9.013971476088125e-05,
+          0.0022155882120859353
+        ],
+        "ST": 2.0770335271832398e-05,
+        "ST_CI95": [
+          2.507364322833331e-07,
+          5.2901565982772924e-05
+        ]
+      }
+    ],
+    "property_ST_rank": [
+      "mass_kg",
+      "keff_N_mm",
+      "mu_table"
+    ],
+    "C2_property": "mass_kg",
+    "property_top1_bootstrap_fraction": {
+      "mass_kg": 1.0,
+      "keff_N_mm": 0.0,
+      "mu_table": 0.0
+    },
+    "score_counts": {
+      "one": 321,
+      "zero": 690,
+      "partial": 13
+    },
+    "software": {
+      "python": "3.12.3",
+      "numpy": "2.5.3"
+    }
+  },
+  "push_errors": {
+    "IK": {
+      "count": 0,
+      "phases": {},
+      "reasons": {},
+      "sample_ids": []
+    },
+    "numerical_invalid": {
+      "count": 88,
+      "phases": {
+        "push": 87,
+        "release": 1
+      },
+      "reasons": {
+        "FloatingPointError('Observed tetrahedron inversion')": 88
+      },
+      "sample_ids": [
+        "push_0040",
+        "push_0041",
+        "push_0042",
+        "push_0043",
+        "push_0044",
+        "push_0045",
+        "push_0046",
+        "push_0047",
+        "push_0057",
+        "push_0089",
+        "push_0114",
+        "push_0123",
+        "push_0127",
+        "push_0146",
+        "push_0167",
+        "push_0184",
+        "push_0188",
+        "push_0206",
+        "push_0231",
+        "push_0264",
+        "push_0265",
+        "push_0266",
+        "push_0267",
+        "push_0268",
+        "push_0269",
+        "push_0270",
+        "push_0271",
+        "push_0315",
+        "push_0327",
+        "push_0360",
+        "push_0362",
+        "push_0363",
+        "push_0364",
+        "push_0365",
+        "push_0366",
+        "push_0409",
+        "push_0466",
+        "push_0468",
+        "push_0488",
+        "push_0492",
+        "push_0493",
+        "push_0494",
+        "push_0519",
+        "push_0523",
+        "push_0531",
+        "push_0561",
+        "push_0562",
+        "push_0583",
+        "push_0594",
+        "push_0599",
+        "push_0616",
+        "push_0619",
+        "push_0621",
+        "push_0622",
+        "push_0655",
+        "push_0665",
+        "push_0674",
+        "push_0735",
+        "push_0751",
+        "push_0761",
+        "push_0765",
+        "push_0786",
+        "push_0813",
+        "push_0814",
+        "push_0824",
+        "push_0825",
+        "push_0826",
+        "push_0828",
+        "push_0841",
+        "push_0845",
+        "push_0846",
+        "push_0851",
+        "push_0936",
+        "push_0938",
+        "push_0939",
+        "push_0940",
+        "push_0941",
+        "push_0942",
+        "push_0970",
+        "push_0971",
+        "push_1000",
+        "push_1003",
+        "push_1004",
+        "push_1005",
+        "push_1006",
+        "push_1008",
+        "push_1009",
+        "push_1012"
+      ]
+    },
+    "robot_environment_contact": {
+      "count": 89,
+      "phases": {
+        "push": 89
+      },
+      "reasons": {
+        "robot_environment_contact": 89
+      },
+      "sample_ids": [
+        "push_0053",
+        "push_0055",
+        "push_0077",
+        "push_0079",
+        "push_0086",
+        "push_0104",
+        "push_0105",
+        "push_0106",
+        "push_0107",
+        "push_0108",
+        "push_0181",
+        "push_0243",
+        "push_0280",
+        "push_0281",
+        "push_0282",
+        "push_0283",
+        "push_0284",
+        "push_0285",
+        "push_0286",
+        "push_0287",
+        "push_0303",
+        "push_0336",
+        "push_0337",
+        "push_0338",
+        "push_0339",
+        "push_0340",
+        "push_0357",
+        "push_0359",
+        "push_0384",
+        "push_0385",
+        "push_0386",
+        "push_0387",
+        "push_0388",
+        "push_0390",
+        "push_0415",
+        "push_0456",
+        "push_0458",
+        "push_0459",
+        "push_0460",
+        "push_0462",
+        "push_0485",
+        "push_0533",
+        "push_0600",
+        "push_0601",
+        "push_0602",
+        "push_0603",
+        "push_0604",
+        "push_0606",
+        "push_0607",
+        "push_0609",
+        "push_0623",
+        "push_0661",
+        "push_0704",
+        "push_0705",
+        "push_0706",
+        "push_0707",
+        "push_0708",
+        "push_0710",
+        "push_0762",
+        "push_0763",
+        "push_0766",
+        "push_0810",
+        "push_0811",
+        "push_0829",
+        "push_0831",
+        "push_0837",
+        "push_0839",
+        "push_0864",
+        "push_0865",
+        "push_0866",
+        "push_0867",
+        "push_0868",
+        "push_0870",
+        "push_0887",
+        "push_0944",
+        "push_0945",
+        "push_0946",
+        "push_0948",
+        "push_0950",
+        "push_0959",
+        "push_0964",
+        "push_0965",
+        "push_0967",
+        "push_1015",
+        "push_1016",
+        "push_1017",
+        "push_1018",
+        "push_1020",
+        "push_1022"
+      ]
+    },
+    "release_not_observed": {
+      "count": 33,
+      "phases": {
+        "post_release": 32,
+        "release": 1
+      },
+      "reasons": {
+        "release_not_observed": 33
+      },
+      "sample_ids": [
+        "push_0011",
+        "push_0148",
+        "push_0168",
+        "push_0171",
+        "push_0172",
+        "push_0189",
+        "push_0225",
+        "push_0279",
+        "push_0295",
+        "push_0367",
+        "push_0395",
+        "push_0464",
+        "push_0618",
+        "push_0620",
+        "push_0720",
+        "push_0722",
+        "push_0725",
+        "push_0726",
+        "push_0744",
+        "push_0745",
+        "push_0746",
+        "push_0747",
+        "push_0748",
+        "push_0750",
+        "push_0830",
+        "push_0840",
+        "push_0843",
+        "push_0844",
+        "push_0895",
+        "push_0951",
+        "push_0973",
+        "push_0975",
+        "push_1014"
+      ]
+    },
+    "other": {
+      "count": 0,
+      "phases": {},
+      "reasons": {},
+      "sample_ids": []
+    }
+  },
+  "viewer_groups": {
+    "lift": {
+      "one": {
+        "available": 321,
+        "selected": [
+          "lift_0669",
+          "lift_0358",
+          "lift_0564"
+        ]
+      },
+      "zero": {
+        "available": 690,
+        "selected": [
+          "lift_0795",
+          "lift_0662",
+          "lift_0623"
+        ]
+      },
+      "partial": {
+        "available": 13,
+        "selected": [
+          "lift_0359",
+          "lift_0627",
+          "lift_0177"
+        ]
+      },
+      "null": {
+        "available": 0,
+        "selected": []
+      }
+    },
+    "push": {
+      "one": {
+        "available": 0,
+        "selected": []
+      },
+      "zero": {
+        "available": 0,
+        "selected": []
+      },
+      "partial": {
+        "available": 814,
+        "selected": [
+          "push_0413",
+          "push_0405",
+          "push_0457"
+        ]
+      },
+      "null": {
+        "available": 210,
+        "selected": [
+          "push_1017",
+          "push_0225",
+          "push_0409"
+        ]
+      }
+    },
+    "insertion": {
+      "one": {
+        "available": 0,
+        "selected": []
+      },
+      "zero": {
+        "available": 587,
+        "selected": [
+          "insertion_0262",
+          "insertion_0265",
+          "insertion_0405"
+        ]
+      },
+      "partial": {
+        "available": 3,
+        "selected": [
+          "insertion_0211",
+          "insertion_0210",
+          "insertion_0208"
+        ]
+      },
+      "null": {
+        "available": 84,
+        "selected": [
+          "insertion_0471",
+          "insertion_0261",
+          "insertion_0298"
+        ]
+      }
+    }
+  }
+}

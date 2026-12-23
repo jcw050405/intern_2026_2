@@ -1,0 +1,90 @@
+{
+  "REP_I60": {
+    "task": "insertion",
+    "status": "execution_error",
+    "J": null,
+    "score_valid": false,
+    "error": "IKError('IK target not reached: [0.1502610231857388, 0.00042404994780773867, 0.32341852912834623] residuals(position_m,rotation_rad)=[[0.00010362452122880673, 4.3169131963583e-05], [0.00010774483164374016, 2.5968692715751157e-05], [0.00043258614322951976, 0.008105349239680476], [0.0009345665774109597, 0.010257215370490323], [0.0001077448472633894, 2.596862802585062e-05], [8.538495698969578e-05, 0.00012161833185481996]]')",
+    "error_kind": "ik",
+    "failure_reason": null,
+    "termination_phase": "align",
+    "simulated_seconds": 24.99400000002833,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_applied_penetration_m": 0.0002868658343072958,
+    "wall_seconds": 338.64379790006205
+  },
+  "I60_P05": {
+    "task": "insertion",
+    "status": "completed_physical_failure",
+    "J": 0.0,
+    "score_valid": true,
+    "error": null,
+    "error_kind": null,
+    "failure_reason": "bilateral_contact_lost_lift",
+    "termination_phase": "done",
+    "simulated_seconds": 16.04949999998562,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_applied_penetration_m": 0.00011886166604162306,
+    "wall_seconds": 186.63618993782438
+  },
+  "I60_P06": {
+    "task": "insertion",
+    "status": "completed",
+    "J": 1.0,
+    "score_valid": true,
+    "error": null,
+    "error_kind": null,
+    "failure_reason": null,
+    "termination_phase": "done",
+    "simulated_seconds": 33.05325000006681,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_applied_penetration_m": 0.002007641013717687,
+    "wall_seconds": 432.20564188202843
+  },
+  "I60_P07": {
+    "task": "insertion",
+    "status": "completed_physical_failure",
+    "J": 0.0,
+    "score_valid": true,
+    "error": null,
+    "error_kind": null,
+    "failure_reason": "bilateral_contact_lost_lift",
+    "termination_phase": "done",
+    "simulated_seconds": 16.909499999989727,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_applied_penetration_m": 0.0002617530706207042,
+    "wall_seconds": 212.2784299000632
+  }
+}

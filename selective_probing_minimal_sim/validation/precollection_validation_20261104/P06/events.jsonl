@@ -1,0 +1,8 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "settle", "time_s": 0.0}
+{"type": "phase_enter", "phase": "preapproach_raise", "time_s": 0.49999999999997263}
+{"type": "phase_enter", "phase": "approach", "time_s": 1.5000000000000846}
+{"type": "phase_enter", "phase": "close", "time_s": 2.837999999999787}
+{"type": "phase_enter", "phase": "grasp_settle", "time_s": 5.278500000000705}
+{"type": "phase_enter", "phase": "lift", "time_s": 7.9697500000039945}
+{"type": "execution_error", "phase": "lift", "error": "RuntimeError('IK target not reached: [0.3843881722779713, 0.0007296295794103147, 0.4270623652577837] err=0.00011307484871234907')", "time_s": 9.96974999999944}

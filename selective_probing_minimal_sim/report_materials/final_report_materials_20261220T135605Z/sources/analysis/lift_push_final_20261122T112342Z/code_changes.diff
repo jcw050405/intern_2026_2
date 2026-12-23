@@ -1,0 +1,11 @@
+--- research_spec.py previous
++++ research_spec.py final
+@@ -27,7 +27,7 @@
+ }
+ PROPERTY_BOUNDS=np.array([[.010,.200],[.3,1.],[.1,1.]])  # uniform kg, N/mm, dimensionless
+ ACTION_BOUNDS={
+- 'lift':{'grip_force_N':(3.,6.),'height_ratio':(.55,1.),'acceleration_m_s2':(.05,.20)},
++ 'lift':{'grip_force_N':(.3,6.),'height_ratio':(.55,1.),'acceleration_m_s2':(.05,.20)},
+  'push':{'speed_m_s':(.01,.05),'height_ratio':(.55,.9),'lateral_offset_ratio':(-.15,.15)},
+  'insertion':{'grip_force_N':(3.,6.),'height_ratio':(.50,.90),'tilt_deg':(-15.,15.)},
+ }

@@ -1,0 +1,10 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "initial_settle", "time_s": 0.0}
+{"type": "contact_state", "time_s": 0.00025, "phase": "initial_settle", "tool_contact_present": false, "robot_fixture_present": false}
+{"type": "phase_enter", "phase": "approach", "time_s": 0.49999999999997263}
+{"type": "phase_enter", "phase": "close", "time_s": 0.8707499999999319}
+{"type": "contact_state", "time_s": 4.779250000000095, "phase": "close", "tool_contact_present": true, "robot_fixture_present": false}
+{"type": "phase_enter", "phase": "grasp_settle", "time_s": 5.170750000000574}
+{"type": "phase_enter", "phase": "transfer_up", "time_s": 5.370750000000818}
+{"type": "contact_state", "time_s": 6.160250000001783, "phase": "transfer_up", "tool_contact_present": false, "robot_fixture_present": false}
+{"type": "physical_stop", "phase": "transfer_up", "time_s": 6.160250000001783, "reason": "tool_contact_absent_raw"}

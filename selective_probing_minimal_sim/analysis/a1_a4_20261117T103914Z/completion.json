@@ -1,0 +1,42 @@
+{
+  "A1": "complete",
+  "A2": "complete",
+  "A3": "complete: development heldout only",
+  "A4": "complete",
+  "consumed_input_files_unchanged": 14354,
+  "wall_seconds": 39.443899631500244,
+  "source_collection": "/home/rllab/selective_probing_minimal_sim/data_collection/saltelli_main_20261115T052708Z",
+  "rows_per_task": 1024,
+  "push_null_converted": 210,
+  "C2": {
+    "lift": "mass_kg",
+    "push": "mass_kg"
+  },
+  "heldout_metrics": {
+    "lift": {
+      "n": 208,
+      "MAE": 0.0329365472356783,
+      "RMSE": 0.12181708590837027,
+      "R2": 0.9330422189824837,
+      "zero_J": {
+        "n": 139,
+        "MAE": 0.0025289537813929686,
+        "RMSE": 0.02493929564939972
+      }
+    },
+    "push": {
+      "n": 208,
+      "MAE": 0.12102120546207319,
+      "RMSE": 0.18242083704838405,
+      "R2": 0.7907004916366331,
+      "zero_J": {
+        "n": 55,
+        "MAE": 0.1268029743776483,
+        "RMSE": 0.17543430950515906
+      }
+    }
+  },
+  "new_mujoco_episodes": 0,
+  "independent_evaluation": false,
+  "action_selection_evaluation": false
+}

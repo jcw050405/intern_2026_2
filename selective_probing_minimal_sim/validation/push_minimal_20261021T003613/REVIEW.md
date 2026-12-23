@@ -1,0 +1,7 @@
+# Review and bounded execution record
+
+An independent static reviewer inspected only the new Push runner, adapter, config and tests. No physics episodes or modifications were delegated. Important finding: arbitrary positive target distance/observation duration was accepted despite this development protocol requiring 70mm/.3s. Fixed with explicit guards and RED→GREEN tests. No additional major static findings were reported. A separate local warning-before-serialization classification test also reproduced and fixed a new-code issue. Full native defaults remained bitwise reproducible across the fixes.
+
+Execution-plan skill requires review; the one delegated static review was limited accordingly. Git commit/worktree operations were inapplicable to the non-Git root; the user's explicit preservation requirement was implemented by original-file hashes, isolated results and a before-copy of the authorized technical status documentation update. No files were removed or original data overwritten. No experiment was expanded beyond six approved episodes. Research decisions were not changed.
+
+Tests: initial RED missing modules; 19 initial GREEN tests; fix RED had 3 failing assertions (two config subtests and one warning-order test); final 21 GREEN tests. `source_v1` retains first-run code, provenance hashes identify each run. First run used v1; subsequent default runs use fixed guards and have exactly equal trajectories.

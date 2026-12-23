@@ -1,0 +1,27 @@
+{
+  "finished": 20,
+  "input_action_summary_correspondence_verified": true,
+  "score_counts": {
+    "J_gt_0": 0,
+    "J_equal_1": 0,
+    "J_equal_0": 1,
+    "J_null": 19
+  },
+  "return_completed": [
+    "I07",
+    "I08",
+    "I19"
+  ],
+  "trajectory_crc_and_finite_all20": true,
+  "source_config_design_match": true,
+  "old_records_checked": 114988,
+  "old_records_changed": 0,
+  "viewer_queue_lengths": [
+    20,
+    10,
+    10,
+    1
+  ],
+  "controller_source_modified_this_task": false,
+  "Saltelli_collection_started": false
+}

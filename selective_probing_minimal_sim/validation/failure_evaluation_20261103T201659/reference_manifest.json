@@ -1,0 +1,89 @@
+{
+  "lift": {
+    "reference": "/home/rllab/selective_probing_minimal_sim/validation/soft_material_20261103T190152/lift",
+    "new_config": "/home/rllab/selective_probing_minimal_sim/validation/failure_evaluation_20261103T201659/lift_config.json",
+    "changed_properties": {
+      "keff_N_mm": [
+        0.01,
+        0.5
+      ]
+    },
+    "unchanged": {
+      "mass_kg": 0.08,
+      "mu_table": 1.0,
+      "actions": {
+        "grip_force_N": 2.0,
+        "height_ratio": 0.55,
+        "acceleration_m_s2": 0.1
+      },
+      "execution": {
+        "timestep_s": 0.0005,
+        "force_definition": "sum",
+        "detail_period_s": 0.01,
+        "lift_speed_limit_m_s": 0.02,
+        "push_start_offset_m": -0.075,
+        "push_approach_limit_m": 0.09,
+        "push_command_distance_m": 0.07,
+        "insertion_lift_m": 0.04
+      }
+    }
+  },
+  "push": {
+    "reference": "/home/rllab/selective_probing_minimal_sim/validation/soft_material_20261103T190152/push",
+    "new_config": "/home/rllab/selective_probing_minimal_sim/validation/failure_evaluation_20261103T201659/push_config.json",
+    "changed_properties": {
+      "keff_N_mm": [
+        0.01,
+        0.5
+      ]
+    },
+    "unchanged": {
+      "mass_kg": null,
+      "mu_table": 1.0,
+      "actions": {
+        "speed_m_s": 0.02,
+        "height_ratio": 0.55,
+        "lateral_offset_ratio": 0.1
+      },
+      "execution": {
+        "timestep_s": 0.0005,
+        "force_definition": "sum",
+        "detail_period_s": 0.01,
+        "lift_speed_limit_m_s": 0.02,
+        "push_start_offset_m": -0.075,
+        "push_approach_limit_m": 0.09,
+        "push_command_distance_m": 0.07,
+        "insertion_lift_m": 0.04
+      }
+    }
+  },
+  "insertion": {
+    "reference": "/home/rllab/selective_probing_minimal_sim/validation/soft_material_20261103T190152/insertion",
+    "new_config": "/home/rllab/selective_probing_minimal_sim/validation/failure_evaluation_20261103T201659/insertion_config.json",
+    "changed_properties": {
+      "keff_N_mm": [
+        0.01,
+        0.5
+      ]
+    },
+    "unchanged": {
+      "mass_kg": 0.08,
+      "mu_table": 1.0,
+      "actions": {
+        "grip_force_N": 3.0,
+        "height_ratio": 0.8,
+        "tilt_deg": 5.0
+      },
+      "execution": {
+        "timestep_s": 0.00025,
+        "force_definition": "sum",
+        "detail_period_s": 0.01,
+        "lift_speed_limit_m_s": 0.02,
+        "push_start_offset_m": -0.075,
+        "push_approach_limit_m": 0.09,
+        "push_command_distance_m": 0.07,
+        "insertion_lift_m": 0.04
+      }
+    }
+  }
+}

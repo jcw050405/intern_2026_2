@@ -1,0 +1,219 @@
+--- before/minimal_scene/grasp_insertion_geometry.py
++++ after/minimal_scene/grasp_insertion_geometry.py
+@@ -94,6 +94,16 @@
+     return dict(phase=phase,distance_m=distance,angle_rad=angle,items=items,trajectory_kind='joint_interpolation_to_same_tilt_pose')
+ 
+ 
++def task_pose_segment(m,seed,p0,R0,target,Rtarget,gap,phase):
++    # Reuse the proven bounded joint route when Cartesian intermediate poses
++    # cross the wrist singularity. End pose and collision checks are unchanged.
++    if phase in ['tilt','transport']:
++        segment=joint_tilt_segment(m,seed,target,Rtarget,gap,phase)
++        segment['max_orientation_deviation_rad']=max(float(np.linalg.norm(rotation_vector(np.asarray(i['R'])@Rtarget.T))) for i in segment['items'])
++        return segment
++    return pose_segment(m,seed,p0,R0,target,Rtarget,gap,phase)
++
++
+ def collision_gate(m,initial,segments):
+     d=mujoco.MjData(m);mujoco.mj_copyData(d,m,initial)
+     fixtures=[mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_GEOM,n) for n in FIXTURE_NAMES]
+--- before/minimal_scene/initial_layout.py
++++ after/minimal_scene/initial_layout.py
+@@ -52,7 +52,7 @@
+                 jacobian_singular_values=sv.tolist(),jacobian_condition=float(sv[0]/sv[-1]))
+ 
+ 
+-def apply_home_contact_layout(material,fixture,dimensions,clearance,robot,task,height_ratio):
++def apply_home_contact_layout(material,fixture,dimensions,clearance,robot,task,height_ratio,push_working_clearance_m=0.):
+     """Translate the environment to the home grasp/contact frame, not past the fingertips."""
+     layout=apply_home_gripper_layout(copy.deepcopy(material),copy.deepcopy(fixture),dimensions,clearance,robot)
+     wrist=np.asarray(layout['wrist_world_m']);Rhome=np.asarray(layout['wrist_R_world'])
+@@ -72,11 +72,21 @@
+     if task=='insertion':top-=layout['flex_collision_radius_m']  # grasp_target uses the actual material-node bottom.
+     center=pad_target.copy();center[2]=top+dimensions[2]/2+.0005
+     if task=='push':center[:2]=layout['object_center_world_m'][:2]
++    if task=='push' and push_working_clearance_m:
++        if push_working_clearance_m<0:raise ValueError('Positive working clearance required')
++        # Raise the work surface for a nonsingular contact pose. Translate it
++        # forward enough that its front edge stays beyond the HOME fingertips.
++        forward=np.asarray(layout['forward_horizontal_world']);dev=material['piper_scene_development_only']
++        shifted_table=np.asarray(dev['table_center_m'])+center-old_center
++        edge=float(shifted_table@forward-np.abs(forward)@np.asarray(dev['table_halfsize_m']))
++        forward_shift=max(0.,layout['pad_front_projection_m']+clearance-edge)
++        center+=forward*forward_shift;center[2]+=push_working_clearance_m
+     delta=center-old_center;dev=material['piper_scene_development_only']
+     dev['block_center_m']=center.tolist();dev['table_center_m']=(np.asarray(dev['table_center_m'])+delta).tolist()
+     fixture['mouth_world_m']=(np.asarray(fixture['mouth_world_m'])+delta).tolist()
+     forward=np.asarray(layout['forward_horizontal_world'])
+     layout.update(mode='home_contact_frames',task=task,placement_height_ratio=height_ratio,
++                  push_working_clearance_m=push_working_clearance_m if task=='push' else 0.,
+                   contact_reference_world_m=pad_target.tolist(),required_grasp_R_world=Rtarget.tolist(),
+                   home_alignment_translation_m=float(np.linalg.norm(pad_target-Rtarget@local-wrist)),
+                   object_center_world_m=center.tolist(),translation_from_legacy_m=delta.tolist(),
+--- before/minimal_scene/insertion_scene.py
++++ after/minimal_scene/insertion_scene.py
+@@ -1,7 +1,8 @@
+ """Additive fixed-fixture scene; original robot, flex and table settings preserved."""
+ from pathlib import Path
+ import xml.etree.ElementTree as ET
+-from build_piper_scene import build_scene,vec
++from build_piper_scene import build_scene,vec,load_config
++import math
+ 
+ FIXTURE_NAMES=('insertion_wall_left','insertion_wall_right','insertion_floor')
+ 
+@@ -10,6 +11,9 @@
+     output=build_scene(robot,scene_config,output)
+     tree=ET.parse(output);root=tree.getroot();world=root.find('worldbody')
+     x,y,z=fixture['mouth_world_m'];gap=fixture['gap_m'];length=fixture['length_m'];th=fixture['wall_thickness_m'];depth=fixture['cavity_depth_m']
++    if 'width_ratio' in fixture:
++        expected=fixture['width_ratio']*load_config(scene_config)['block_depth_m']
++        if not math.isclose(gap,expected,rel_tol=1e-12,abs_tol=1e-12):raise ValueError('Slot width/config mismatch')
+     common={'type':'box','friction':vec(fixture['friction']),'solref':vec(fixture['solref']),'solimp':vec(fixture['solimp']),'priority':'1','rgba':'.7 .5 .3 1'}
+     for sign,name in [(-1,FIXTURE_NAMES[0]),(1,FIXTURE_NAMES[1])]:
+         ET.SubElement(world,'geom',name=name,pos=vec([x,y+sign*(gap+th)/2,z-depth/2]),size=vec([length/2,th/2,depth/2]),**common)
+--- before/minimal_scene/research_spec.py
++++ after/minimal_scene/research_spec.py
+@@ -1,6 +1,12 @@
+ """Approved B3–B5 units, domains and scores. No engine side effects."""
+ import math
+ import numpy as np
++
++INSERTION_SLOT_WIDTH_RATIO=.95
++
++def insertion_slot_width(object_width):
++    if not math.isfinite(object_width) or object_width<=0:raise ValueError('Positive object width required')
++    return INSERTION_SLOT_WIDTH_RATIO*object_width
+ 
+ def mass_matches(actual_mass, requested_mass):
+     """Allow nine-significant-digit XML serialization, not unit/application errors."""
+--- before/minimal_scene/research_tasks.py
++++ after/minimal_scene/research_tasks.py
+@@ -21,6 +21,8 @@
+ from execution_failures import ExpectedTaskError, IKError, TaskInitializationError
+ from research_spec import mass_matches, mass_verification
+ from initial_layout import apply_home_gripper_layout,apply_home_contact_layout
++from research_spec import insertion_slot_width,INSERTION_SLOT_WIDTH_RATIO
++from grasp_insertion_geometry import task_pose_segment
+ 
+ DEFAULT_CONFIG=ROOT/'config/research_b3_b5.json'
+ 
+@@ -74,7 +76,9 @@
+     material=scene_settings(profile,cal,props,dt);x,W,H=profile['dimensions_xyz_m'];execution=c['execution']
+     if 'contact_model' in c:material['contact_model']=c['contact_model']
+     if 'initial_pose' in c:material['initial_arm_qpos']=list(c['initial_pose']['arm_qpos_rad'])
+-    fixture={**c['fixture'],'gap_m':.9*W}
++    if c['fixture'].get('width_ratio',INSERTION_SLOT_WIDTH_RATIO)!=INSERTION_SLOT_WIDTH_RATIO:
++        raise ValueError('Current approved insertion width ratio is .95')
++    fixture={**c['fixture'],'gap_m':insertion_slot_width(W),'width_ratio':INSERTION_SLOT_WIDTH_RATIO}
+     # Apply one explicit compliance setting to every research contact surface,
+     # including slot walls; action.json must describe the actual applied value.
+     if 'solref' in c.get('contact_model',{}):fixture['solref']=list(c['contact_model']['solref'])
+@@ -85,7 +89,8 @@
+     elif c.get('initial_layout',{}).get('mode')=='home_contact_frames':
+         layout=apply_home_contact_layout(material,fixture,profile['dimensions_xyz_m'],
+                                         c['initial_layout']['front_clearance_m'],DEFAULT_ROBOT,task,
+-                                        c['initial_layout']['reference_height_ratio'][task])
++                                        c['initial_layout']['reference_height_ratio'][task],
++                                        c['initial_layout'].get('push_working_clearance_m',0.))
+     log=EpisodeLog(output);start=time.monotonic();phase='setup';steps=0;obs=None;m=d=None;viewer=None
+     summary=dict(task=task,status='started',J=None,raw_score=None,research_success=None,eligible_for_dataset=False,
+                  evaluation_complete=False,numerically_valid=None,score_valid=False)
+@@ -267,12 +272,12 @@
+         def move(target,Rtarget,name,speed,grasp_required=False):
+             nonlocal q
+             p=obs.s.xpos[wrist].copy();R=obs.s.xmat[wrist].reshape(3,3).copy()
+-            seg=(joint_tilt_segment(m,d.qpos[:6],target,Rtarget,gap,name) if name=='tilt'
+-                 else pose_segment(m,d.qpos[:6],p,R,np.asarray(target),Rtarget,gap,name))
++            seg=task_pose_segment(m,d.qpos[:6],p,R,np.asarray(target),Rtarget,gap,name)
+             if task=='insertion':
+                 gate=collision_gate(m,d,[seg]);log.write_json('path_'+name+'.json',dict(segment=seg,gate=gate))
+                 if not gate['pass']:raise PhysicalStop('geometry_blocked_'+name)
+-            transition(name);n=max(1,round(max(seg['distance_m']/speed,seg['angle_rad']/math.radians(10))/dt));items=seg['items']
++            joint_travel=sum(float(np.max(np.abs(np.asarray(b['q'])-a['q']))) for a,b in zip(seg['items'],seg['items'][1:]))
++            transition(name);n=max(1,round(max(seg['distance_m']/speed,seg['angle_rad']/math.radians(10),joint_travel*.7)/dt));items=seg['items']
+             for i in range(n):
+                 alpha=(i+1)/n*(len(items)-1);j=min(int(alpha),len(items)-2);w=alpha-j
+                 q=np.array(items[j]['q'])*(1-w)+np.array(items[j+1]['q'])*w
+@@ -283,6 +288,9 @@
+         state=hold(q,.5,'settle');baseline=state['center'].copy()
+         if task=='push':
+             if layout:
++                if layout.get('push_working_clearance_m'):
++                    p=obs.s.xpos[wrist].copy();R=obs.s.xmat[wrist].reshape(3,3).copy()
++                    state=move(p+[0,0,layout['push_working_clearance_m']],R,'preapproach_raise',.02)
+                 # Close physically at the preserved home arm pose; align contact height by motion.
+                 transition('close')
+                 for _ in range(round(.07/.01/dt)):
+@@ -298,15 +306,21 @@
+                 state=advance(q,target)
+                 if state['tool_contacts']:first=float(d.time);log.event(dict(type='first_contact',time_s=first));break
+             if first is None:raise PhysicalStop('contact_not_found')
+-            record(state);transition('push');p=obs.s.xpos[wrist].copy();release_center=None
++            record(state);transition('push')
++            kinematics=mujoco.MjData(m);kinematics.qpos[:6]=q;mujoco.mj_fwdPosition(m,kinematics)
++            p=kinematics.xpos[wrist].copy();release_center=None;release_tracker=ContactReleaseTracker(.3);ready=False
+             for i in range(round(execution['push_command_distance_m']/a['speed_m_s']/dt)):
+                 target=p+[a['speed_m_s']*dt*(i+1),0,0];q=solve_offset(m,q,p,R,target[0]-p[0],0.)
+                 state=advance(q,target)
+-                if not state['robot_contacts']:release=float(d.time);release_center=state['center'].copy();break
++                previous=release_tracker.time
++                ready=release_tracker.observe(float(d.time),bool(state['robot_contacts']),state['center'])
++                if previous is not None and release_tracker.time is None:
++                    log.event(dict(type='recontact_during_push',time_s=float(d.time)))
++                if ready:break  # A full measured .3s absence, never a one-step contact gap.
+             # Withdraw during observation rather than freeze at a transient gap.
+             # Every actual recontact invalidates that candidate release interval.
+-            transition('release');p=obs.s.xpos[wrist].copy();release_tracker=ContactReleaseTracker(.3)
+-            for i in range(round(.04/.02/dt)):
++            transition('release');p=obs.s.xpos[wrist].copy()
++            for i in range(0 if ready else round(.04/.02/dt)):
+                 target=p+[-.02*dt*(i+1),0,0];q=solve_offset(m,q,p,R,target[0]-p[0],0.)
+                 state=advance(q,target);previous=release_tracker.time
+                 ready=release_tracker.observe(float(d.time),bool(state['robot_contacts']),state['center'])
+@@ -333,7 +347,9 @@
+                 dz=top+a['height_ratio']*H-obs.s.geom_xpos[pad,2];target=p+[0,0,dz]
+                 if layout:
+                     pad_center=obs.s.geom_xpos[[obs.pads[0],obs.pads[2]]].mean(axis=0)
+-                    target[:2]+=state['center'][:2]-pad_center[:2]
++                    # The calibrated initial placement defines the grasp target;
++                    # do not chase micrometre table-settling drift at a singular home.
++                    target[:2]+=np.asarray(material['piper_scene_development_only']['block_center_m'])[:2]-pad_center[:2]
+                 move(target,Rgrasp,'approach',.02)
+             transition('close');force_active=False
+             for _ in range(round(.07/.01/dt)):
+@@ -355,10 +371,14 @@
+                 # Reserve the commanded braking distance; do not change scoring.
+                 clearance=execution['lift_speed_limit_m_s']**2/(2*a['acceleration_m_s2'])
+                 control_height=.05+clearance
+-                p=obs.s.xpos[wrist].copy();distance=max(0.,control_height-state['envelope_height_m'])
++                kinematics=mujoco.MjData(m);kinematics.qpos[:6]=q;mujoco.mj_fwdPosition(m,kinematics)
++                p=kinematics.xpos[wrist].copy();distance=max(0.,control_height-state['envelope_height_m'])
+                 ts,zs,vs,accs=vertical_profile(distance,a['acceleration_m_s2'],execution['lift_speed_limit_m_s'],dt)
+                 lift_deadline=float(d.time)+float(ts[-1])+2.+4.
+-                poses=np.array([solve_vertical_pose(m,q,p,Rgrasp,float(z)) for z in np.linspace(0,distance,101)])
++                poses=[];path_seed=q.copy()
++                for z in np.linspace(0,distance,101):
++                    path_seed=solve_vertical_pose(m,path_seed,p,Rgrasp,float(z));poses.append(path_seed)
++                poses=np.asarray(poses)
+                 transition('rise')
+                 for z,v,acc in zip(zs[1:],vs[1:],accs[1:]):
+                     alpha=z/distance*100;j=min(int(alpha),99);blend=alpha-j;q=poses[j]*(1-blend)+poses[j+1]*blend
+--- before/minimal_scene/config/research_b3_b5.json
++++ after/minimal_scene/config/research_b3_b5.json
+@@ -3,6 +3,7 @@
+   "object": "squishy",
+   "initial_pose": {"arm_qpos_rad": [0, 0, 0, 0, 0, 0], "approval": "user-confirmed default Viewer zero-arm pose"},
+   "initial_layout": {"mode": "home_contact_frames", "front_clearance_m": 0.005,
++    "push_working_clearance_m": 0.04,
+     "reference_height_ratio": {"lift": 0.55, "push": 0.55, "insertion": 0.8}},
+   "contact_model": {"solref": [0.004, 1.0]},
+   "calibration": null,
+@@ -23,6 +24,7 @@
+     "insertion_lift_m": 0.04
+   },
+   "fixture": {
++    "width_ratio": 0.95,
+     "mouth_world_m": [0.51, 0.0014, 0.375],
+     "length_m": 0.028,
+     "wall_thickness_m": 0.005,

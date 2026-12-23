@@ -1,0 +1,1969 @@
+{
+  "lift": {
+    "prediction_metrics": {
+      "n": 288,
+      "MAE": 0.016405392606598325,
+      "RMSE": 0.0775089929704451,
+      "R2": 0.9702594297672538
+    },
+    "conditions": {
+      "C0": {
+        "planned": 98,
+        "finished": 98,
+        "task_executed": 98,
+        "defined_scores": 96,
+        "mean_J": 0.7102096354166699,
+        "raw_null": 2,
+        "pending": 0,
+        "state_counts": {
+          "pending": 0,
+          "running": 0,
+          "interrupted": 0,
+          "finished": 98
+        },
+        "prediction_metrics": {
+          "n": 96,
+          "MAE": 0.01606858375972003,
+          "RMSE": 0.07742882906646674,
+          "R2": 0.9703477645999924
+        }
+      },
+      "C1": {
+        "planned": 98,
+        "finished": 98,
+        "task_executed": 98,
+        "defined_scores": 96,
+        "mean_J": 0.7101796875000058,
+        "raw_null": 2,
+        "pending": 0,
+        "state_counts": {
+          "pending": 0,
+          "running": 0,
+          "interrupted": 0,
+          "finished": 98
+        },
+        "prediction_metrics": {
+          "n": 96,
+          "MAE": 0.016098544001898415,
+          "RMSE": 0.0773383429556821,
+          "R2": 0.9704124398179957
+        }
+      },
+      "C2": {
+        "planned": 98,
+        "finished": 98,
+        "task_executed": 98,
+        "defined_scores": 96,
+        "mean_J": 0.7092291666666721,
+        "raw_null": 2,
+        "pending": 0,
+        "state_counts": {
+          "pending": 0,
+          "running": 0,
+          "interrupted": 0,
+          "finished": 98
+        },
+        "prediction_metrics": {
+          "n": 96,
+          "MAE": 0.017049050058176533,
+          "RMSE": 0.07775917381340092,
+          "R2": 0.9700173971008283
+        }
+      }
+    },
+    "paired_differences": {
+      "C1-C0": {
+        "n": 96,
+        "mean_difference": -2.994791666405608e-05,
+        "values": [
+          {
+            "scenario_id": "S000",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S001",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S002",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S003",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S004",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S005",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S007",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S008",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S009",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S010",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S011",
+            "difference": -0.021624999999881434
+          },
+          {
+            "scenario_id": "S012",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S013",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S014",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S015",
+            "difference": -0.027249999999883312
+          },
+          {
+            "scenario_id": "S016",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S017",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S018",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S019",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S020",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S021",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S022",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S023",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S024",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S025",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S026",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S027",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S028",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S029",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S030",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S031",
+            "difference": -0.02637499999988302
+          },
+          {
+            "scenario_id": "S032",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S033",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S034",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S035",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S036",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S037",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S038",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S039",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S040",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S041",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S042",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S043",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S044",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S045",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S046",
+            "difference": 0.036874999999886526
+          },
+          {
+            "scenario_id": "S047",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S048",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S049",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S050",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S051",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S052",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S053",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S054",
+            "difference": -0.00037500000000012523
+          },
+          {
+            "scenario_id": "S055",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S056",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S057",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S058",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S059",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S060",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S061",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S062",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S063",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S064",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S065",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S066",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S067",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S068",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S069",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S070",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S071",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S072",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S073",
+            "difference": 0.0448749999998892
+          },
+          {
+            "scenario_id": "S074",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S075",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S076",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S077",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S078",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S080",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S081",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S082",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S083",
+            "difference": -0.008999999999877217
+          },
+          {
+            "scenario_id": "S084",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S085",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S086",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S087",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S088",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S089",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S090",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S091",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S092",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S093",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S094",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S095",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S096",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S097",
+            "difference": 0.0
+          }
+        ]
+      },
+      "C2-C0": {
+        "n": 96,
+        "mean_difference": -0.000980468749997707,
+        "values": [
+          {
+            "scenario_id": "S000",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S001",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S002",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S003",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S004",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S005",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S007",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S008",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S009",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S010",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S011",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S012",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S013",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S014",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S015",
+            "difference": -0.025374999999882686
+          },
+          {
+            "scenario_id": "S016",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S017",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S018",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S019",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S020",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S021",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S022",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S023",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S024",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S025",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S026",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S027",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S028",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S029",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S030",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S031",
+            "difference": -0.04737499999989003
+          },
+          {
+            "scenario_id": "S032",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S033",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S034",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S035",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S036",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S037",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S038",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S039",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S040",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S041",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S042",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S043",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S044",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S045",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S046",
+            "difference": -0.02137500000000714
+          },
+          {
+            "scenario_id": "S047",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S048",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S049",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S050",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S051",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S052",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S053",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S054",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S055",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S056",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S057",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S058",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S059",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S060",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S061",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S062",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S063",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S064",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S065",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S066",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S067",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S068",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S069",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S070",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S071",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S072",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S073",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S074",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S075",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S076",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S077",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S078",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S080",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S081",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S082",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S083",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S084",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S085",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S086",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S087",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S088",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S089",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S090",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S091",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S092",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S093",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S094",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S095",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S096",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S097",
+            "difference": 0.0
+          }
+        ]
+      }
+    },
+    "original_valid_score_metrics": {
+      "n": 288,
+      "MAE": 0.016405392606598325,
+      "RMSE": 0.0775089929704451,
+      "R2": 0.9702594297672538
+    },
+    "zero_score_metrics": {
+      "n": 81,
+      "MAE": 0.030927567076991024,
+      "RMSE": 0.11054819841833773,
+      "R2": null
+    },
+    "continuous_positive_score_metrics": {
+      "n": 16,
+      "MAE": 0.1232498167091775,
+      "RMSE": 0.2143340942291445,
+      "R2": 0.27225113678720037
+    },
+    "null_reason_counts": {
+      "bilateral_contact_lost_rise": 6
+    },
+    "representative_overpredictions": [
+      {
+        "sample_id": "lift_S049_C0",
+        "task": "lift",
+        "scenario_id": "S049",
+        "condition": "C0",
+        "stratum": "uniform",
+        "state": "finished",
+        "task_executed": true,
+        "original_J": 0.0,
+        "J": 0.0,
+        "push_null_to_zero": false,
+        "status": "completed_physical_failure",
+        "failure_reason": "bilateral_contact_lost_rise",
+        "error_kind": null,
+        "error": null,
+        "point_prediction": 0.5400418500262264,
+        "selection_expected_prediction": 0.6953782214718801,
+        "properties": {
+          "mass_kg": 0.14210215953699978,
+          "keff_N_mm": 0.3870181082721041,
+          "mu_table": 0.3648104319704686
+        },
+        "action": {
+          "grip_force_N": 3.0,
+          "height_ratio": 0.55,
+          "acceleration_m_s2": 0.05
+        }
+      },
+      {
+        "sample_id": "lift_S049_C1",
+        "task": "lift",
+        "scenario_id": "S049",
+        "condition": "C1",
+        "stratum": "uniform",
+        "state": "finished",
+        "task_executed": true,
+        "original_J": 0.0,
+        "J": 0.0,
+        "push_null_to_zero": false,
+        "status": "completed_physical_failure",
+        "failure_reason": "bilateral_contact_lost_rise",
+        "error_kind": null,
+        "error": null,
+        "point_prediction": 0.5400418500262264,
+        "selection_expected_prediction": 0.5400418500262264,
+        "properties": {
+          "mass_kg": 0.14210215953699978,
+          "keff_N_mm": 0.3870181082721041,
+          "mu_table": 0.3648104319704686
+        },
+        "action": {
+          "grip_force_N": 3.0,
+          "height_ratio": 0.55,
+          "acceleration_m_s2": 0.05
+        }
+      },
+      {
+        "sample_id": "lift_S049_C2",
+        "task": "lift",
+        "scenario_id": "S049",
+        "condition": "C2",
+        "stratum": "uniform",
+        "state": "finished",
+        "task_executed": true,
+        "original_J": 0.0,
+        "J": 0.0,
+        "push_null_to_zero": false,
+        "status": "completed_physical_failure",
+        "failure_reason": "bilateral_contact_lost_rise",
+        "error_kind": null,
+        "error": null,
+        "point_prediction": 0.5400418500262264,
+        "selection_expected_prediction": 0.7118186372262908,
+        "properties": {
+          "mass_kg": 0.14210215953699978,
+          "keff_N_mm": 0.3870181082721041,
+          "mu_table": 0.3648104319704686
+        },
+        "action": {
+          "grip_force_N": 3.0,
+          "height_ratio": 0.55,
+          "acceleration_m_s2": 0.05
+        }
+      }
+    ]
+  },
+  "push": {
+    "prediction_metrics": {
+      "n": 294,
+      "MAE": 0.041395003282466265,
+      "RMSE": 0.06364764368970884,
+      "R2": 0.926979959508271
+    },
+    "conditions": {
+      "C0": {
+        "planned": 98,
+        "finished": 98,
+        "task_executed": 98,
+        "defined_scores": 98,
+        "mean_J": 0.864520959177489,
+        "raw_null": 6,
+        "pending": 0,
+        "state_counts": {
+          "pending": 0,
+          "running": 0,
+          "interrupted": 0,
+          "finished": 98
+        },
+        "prediction_metrics": {
+          "n": 98,
+          "MAE": 0.03593965484386611,
+          "RMSE": 0.055636044924652614,
+          "R2": 0.9442612640140218
+        }
+      },
+      "C1": {
+        "planned": 98,
+        "finished": 98,
+        "task_executed": 98,
+        "defined_scores": 98,
+        "mean_J": 0.8452061628719514,
+        "raw_null": 6,
+        "pending": 0,
+        "state_counts": {
+          "pending": 0,
+          "running": 0,
+          "interrupted": 0,
+          "finished": 98
+        },
+        "prediction_metrics": {
+          "n": 98,
+          "MAE": 0.05629685529761304,
+          "RMSE": 0.08114237969021444,
+          "R2": 0.8797648249175205
+        }
+      },
+      "C2": {
+        "planned": 98,
+        "finished": 98,
+        "task_executed": 98,
+        "defined_scores": 98,
+        "mean_J": 0.8650812453711603,
+        "raw_null": 6,
+        "pending": 0,
+        "state_counts": {
+          "pending": 0,
+          "running": 0,
+          "interrupted": 0,
+          "finished": 98
+        },
+        "prediction_metrics": {
+          "n": 98,
+          "MAE": 0.03194849970591965,
+          "RMSE": 0.04973542364459671,
+          "R2": 0.9557374148635117
+        }
+      }
+    },
+    "paired_differences": {
+      "C1-C0": {
+        "n": 98,
+        "mean_difference": -0.019314796305537524,
+        "values": [
+          {
+            "scenario_id": "S000",
+            "difference": -0.02799545535892911
+          },
+          {
+            "scenario_id": "S001",
+            "difference": -0.004445122448785144
+          },
+          {
+            "scenario_id": "S002",
+            "difference": 0.013675180570770662
+          },
+          {
+            "scenario_id": "S003",
+            "difference": -0.00990802174010641
+          },
+          {
+            "scenario_id": "S004",
+            "difference": -0.05049998097617037
+          },
+          {
+            "scenario_id": "S005",
+            "difference": -0.019611344314126478
+          },
+          {
+            "scenario_id": "S006",
+            "difference": -0.0006657415720008331
+          },
+          {
+            "scenario_id": "S007",
+            "difference": -0.0036367789079977397
+          },
+          {
+            "scenario_id": "S008",
+            "difference": -0.008999039936929298
+          },
+          {
+            "scenario_id": "S009",
+            "difference": -0.027275589279429968
+          },
+          {
+            "scenario_id": "S010",
+            "difference": -0.001237323512237598
+          },
+          {
+            "scenario_id": "S011",
+            "difference": -0.030983980730266536
+          },
+          {
+            "scenario_id": "S012",
+            "difference": -0.011740597544554254
+          },
+          {
+            "scenario_id": "S013",
+            "difference": -0.02397894603863515
+          },
+          {
+            "scenario_id": "S014",
+            "difference": -0.015233876815944791
+          },
+          {
+            "scenario_id": "S015",
+            "difference": 0.02405225797315136
+          },
+          {
+            "scenario_id": "S016",
+            "difference": -0.006906487972358821
+          },
+          {
+            "scenario_id": "S017",
+            "difference": 0.0027809010671431267
+          },
+          {
+            "scenario_id": "S018",
+            "difference": -0.0015712894672085254
+          },
+          {
+            "scenario_id": "S019",
+            "difference": 0.014577668007715427
+          },
+          {
+            "scenario_id": "S020",
+            "difference": -0.04427367527714243
+          },
+          {
+            "scenario_id": "S021",
+            "difference": -0.03531293545345782
+          },
+          {
+            "scenario_id": "S022",
+            "difference": -0.0012916028541070101
+          },
+          {
+            "scenario_id": "S023",
+            "difference": -0.022513030944553147
+          },
+          {
+            "scenario_id": "S024",
+            "difference": -0.061607113390983126
+          },
+          {
+            "scenario_id": "S025",
+            "difference": -0.027248912542078285
+          },
+          {
+            "scenario_id": "S026",
+            "difference": -0.0347932846399478
+          },
+          {
+            "scenario_id": "S027",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S028",
+            "difference": -0.0513114972299471
+          },
+          {
+            "scenario_id": "S029",
+            "difference": -0.02772970422891885
+          },
+          {
+            "scenario_id": "S030",
+            "difference": -0.041825968949969816
+          },
+          {
+            "scenario_id": "S031",
+            "difference": -0.00744902432876271
+          },
+          {
+            "scenario_id": "S032",
+            "difference": -0.0686223672998243
+          },
+          {
+            "scenario_id": "S033",
+            "difference": -0.015489976178439502
+          },
+          {
+            "scenario_id": "S034",
+            "difference": 0.010796341856233682
+          },
+          {
+            "scenario_id": "S035",
+            "difference": 0.0050828514013218085
+          },
+          {
+            "scenario_id": "S036",
+            "difference": 0.0030176682270918187
+          },
+          {
+            "scenario_id": "S037",
+            "difference": -0.07398622399538135
+          },
+          {
+            "scenario_id": "S038",
+            "difference": -0.007290136894207988
+          },
+          {
+            "scenario_id": "S039",
+            "difference": -0.030804414025477733
+          },
+          {
+            "scenario_id": "S040",
+            "difference": -0.01198923274928898
+          },
+          {
+            "scenario_id": "S041",
+            "difference": -0.01625521136003405
+          },
+          {
+            "scenario_id": "S042",
+            "difference": -0.09580654101493802
+          },
+          {
+            "scenario_id": "S043",
+            "difference": -0.010859934631535673
+          },
+          {
+            "scenario_id": "S044",
+            "difference": -0.029089476496824918
+          },
+          {
+            "scenario_id": "S045",
+            "difference": -0.030844010810941347
+          },
+          {
+            "scenario_id": "S046",
+            "difference": -0.005231740842637556
+          },
+          {
+            "scenario_id": "S047",
+            "difference": -0.006842839897906905
+          },
+          {
+            "scenario_id": "S048",
+            "difference": 0.006122374321662072
+          },
+          {
+            "scenario_id": "S049",
+            "difference": -0.06271568855501208
+          },
+          {
+            "scenario_id": "S050",
+            "difference": 0.022237911653199993
+          },
+          {
+            "scenario_id": "S051",
+            "difference": -0.04110955619144896
+          },
+          {
+            "scenario_id": "S052",
+            "difference": 0.0005636000331378233
+          },
+          {
+            "scenario_id": "S053",
+            "difference": -0.05033708009052862
+          },
+          {
+            "scenario_id": "S054",
+            "difference": -0.030627364002666857
+          },
+          {
+            "scenario_id": "S055",
+            "difference": -0.006818482212573973
+          },
+          {
+            "scenario_id": "S056",
+            "difference": -0.011025839318450692
+          },
+          {
+            "scenario_id": "S057",
+            "difference": -0.03061920879085922
+          },
+          {
+            "scenario_id": "S058",
+            "difference": -0.0019751783460251193
+          },
+          {
+            "scenario_id": "S059",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S060",
+            "difference": -0.025041068103461406
+          },
+          {
+            "scenario_id": "S061",
+            "difference": 0.00035465405924028914
+          },
+          {
+            "scenario_id": "S062",
+            "difference": -0.04384231834375052
+          },
+          {
+            "scenario_id": "S063",
+            "difference": -0.04221020384568519
+          },
+          {
+            "scenario_id": "S064",
+            "difference": -0.05686366145809674
+          },
+          {
+            "scenario_id": "S065",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S066",
+            "difference": 0.021708842562787378
+          },
+          {
+            "scenario_id": "S067",
+            "difference": 0.0008660011725418748
+          },
+          {
+            "scenario_id": "S068",
+            "difference": -0.04823466694125289
+          },
+          {
+            "scenario_id": "S069",
+            "difference": -0.030442457340746465
+          },
+          {
+            "scenario_id": "S070",
+            "difference": 0.008270574744512316
+          },
+          {
+            "scenario_id": "S071",
+            "difference": -0.04120459392268194
+          },
+          {
+            "scenario_id": "S072",
+            "difference": 0.003347390884917978
+          },
+          {
+            "scenario_id": "S073",
+            "difference": -0.03158324721535666
+          },
+          {
+            "scenario_id": "S074",
+            "difference": 0.010581109574133385
+          },
+          {
+            "scenario_id": "S075",
+            "difference": -0.06156815619896483
+          },
+          {
+            "scenario_id": "S076",
+            "difference": -0.06278417962775185
+          },
+          {
+            "scenario_id": "S077",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S078",
+            "difference": -0.026101528345066294
+          },
+          {
+            "scenario_id": "S079",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S080",
+            "difference": -0.0529910808644356
+          },
+          {
+            "scenario_id": "S081",
+            "difference": -0.025367781015261492
+          },
+          {
+            "scenario_id": "S082",
+            "difference": -0.011107310364599887
+          },
+          {
+            "scenario_id": "S083",
+            "difference": -0.008908748180461057
+          },
+          {
+            "scenario_id": "S084",
+            "difference": -0.018041872562228223
+          },
+          {
+            "scenario_id": "S085",
+            "difference": -0.03305839504596986
+          },
+          {
+            "scenario_id": "S086",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S087",
+            "difference": -0.037484906254524386
+          },
+          {
+            "scenario_id": "S088",
+            "difference": -0.009671884627249772
+          },
+          {
+            "scenario_id": "S089",
+            "difference": -0.02132228907991507
+          },
+          {
+            "scenario_id": "S090",
+            "difference": -0.019310303305039023
+          },
+          {
+            "scenario_id": "S091",
+            "difference": 0.0028881633303767806
+          },
+          {
+            "scenario_id": "S092",
+            "difference": -0.02100778018306304
+          },
+          {
+            "scenario_id": "S093",
+            "difference": -0.056672393428408796
+          },
+          {
+            "scenario_id": "S094",
+            "difference": 0.013052116042678641
+          },
+          {
+            "scenario_id": "S095",
+            "difference": 0.012085661853831642
+          },
+          {
+            "scenario_id": "S096",
+            "difference": -0.02421831785916473
+          },
+          {
+            "scenario_id": "S097",
+            "difference": -0.02148533300543698
+          }
+        ]
+      },
+      "C2-C0": {
+        "n": 98,
+        "mean_difference": 0.0005602861936715793,
+        "values": [
+          {
+            "scenario_id": "S000",
+            "difference": -0.005544695714246206
+          },
+          {
+            "scenario_id": "S001",
+            "difference": 0.00045470874039010845
+          },
+          {
+            "scenario_id": "S002",
+            "difference": 0.0020501346516805796
+          },
+          {
+            "scenario_id": "S003",
+            "difference": -0.004618323132405622
+          },
+          {
+            "scenario_id": "S004",
+            "difference": -0.0058835677745990855
+          },
+          {
+            "scenario_id": "S005",
+            "difference": -0.004757291587672463
+          },
+          {
+            "scenario_id": "S006",
+            "difference": -0.001495282396713482
+          },
+          {
+            "scenario_id": "S007",
+            "difference": -0.0073431628454380116
+          },
+          {
+            "scenario_id": "S008",
+            "difference": -0.0012060914868833317
+          },
+          {
+            "scenario_id": "S009",
+            "difference": 0.0023166119877376934
+          },
+          {
+            "scenario_id": "S010",
+            "difference": -0.0066933126199076876
+          },
+          {
+            "scenario_id": "S011",
+            "difference": 0.004218643046708936
+          },
+          {
+            "scenario_id": "S012",
+            "difference": -0.007184178666207686
+          },
+          {
+            "scenario_id": "S013",
+            "difference": 0.004532442435441264
+          },
+          {
+            "scenario_id": "S014",
+            "difference": 0.0024468946579078166
+          },
+          {
+            "scenario_id": "S015",
+            "difference": 0.0030045890788650276
+          },
+          {
+            "scenario_id": "S016",
+            "difference": -0.003618654432159696
+          },
+          {
+            "scenario_id": "S017",
+            "difference": 0.003385016979690847
+          },
+          {
+            "scenario_id": "S018",
+            "difference": 0.0017224676894519453
+          },
+          {
+            "scenario_id": "S019",
+            "difference": -0.004572959742893956
+          },
+          {
+            "scenario_id": "S020",
+            "difference": 0.00462922194639015
+          },
+          {
+            "scenario_id": "S021",
+            "difference": 0.006970512225441983
+          },
+          {
+            "scenario_id": "S022",
+            "difference": 0.0015501961641287698
+          },
+          {
+            "scenario_id": "S023",
+            "difference": -0.0007693977943800112
+          },
+          {
+            "scenario_id": "S024",
+            "difference": -0.010875229508473638
+          },
+          {
+            "scenario_id": "S025",
+            "difference": -0.005559363816784679
+          },
+          {
+            "scenario_id": "S026",
+            "difference": -0.0010506368006553135
+          },
+          {
+            "scenario_id": "S027",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S028",
+            "difference": 0.0009739262622815437
+          },
+          {
+            "scenario_id": "S029",
+            "difference": 0.0069659842913558645
+          },
+          {
+            "scenario_id": "S030",
+            "difference": 0.001558833516339564
+          },
+          {
+            "scenario_id": "S031",
+            "difference": 0.0095001470029622
+          },
+          {
+            "scenario_id": "S032",
+            "difference": -0.008588950264075246
+          },
+          {
+            "scenario_id": "S033",
+            "difference": 0.0011443946288798301
+          },
+          {
+            "scenario_id": "S034",
+            "difference": 0.0020665915120439138
+          },
+          {
+            "scenario_id": "S035",
+            "difference": 0.003448624567045755
+          },
+          {
+            "scenario_id": "S036",
+            "difference": 0.004928156444754195
+          },
+          {
+            "scenario_id": "S037",
+            "difference": -0.004079446410795273
+          },
+          {
+            "scenario_id": "S038",
+            "difference": 0.0009545283607386157
+          },
+          {
+            "scenario_id": "S039",
+            "difference": -0.0008003973658895491
+          },
+          {
+            "scenario_id": "S040",
+            "difference": 0.0010837843968390937
+          },
+          {
+            "scenario_id": "S041",
+            "difference": 0.0031921370869545385
+          },
+          {
+            "scenario_id": "S042",
+            "difference": -0.0003551098109029205
+          },
+          {
+            "scenario_id": "S043",
+            "difference": -0.0033833837743751927
+          },
+          {
+            "scenario_id": "S044",
+            "difference": 0.007257210516381729
+          },
+          {
+            "scenario_id": "S045",
+            "difference": 0.006365756696777081
+          },
+          {
+            "scenario_id": "S046",
+            "difference": 0.005561743702155564
+          },
+          {
+            "scenario_id": "S047",
+            "difference": -0.0011076065269230995
+          },
+          {
+            "scenario_id": "S048",
+            "difference": 0.0031876555382817084
+          },
+          {
+            "scenario_id": "S049",
+            "difference": -0.002606621841796053
+          },
+          {
+            "scenario_id": "S050",
+            "difference": 0.002856998280586498
+          },
+          {
+            "scenario_id": "S051",
+            "difference": -0.0013738343544007492
+          },
+          {
+            "scenario_id": "S052",
+            "difference": 0.003852486588736048
+          },
+          {
+            "scenario_id": "S053",
+            "difference": 0.001326118583012681
+          },
+          {
+            "scenario_id": "S054",
+            "difference": 0.0030706873251360456
+          },
+          {
+            "scenario_id": "S055",
+            "difference": 0.00016615837815159296
+          },
+          {
+            "scenario_id": "S056",
+            "difference": -0.006433411552628443
+          },
+          {
+            "scenario_id": "S057",
+            "difference": -0.002153837459565544
+          },
+          {
+            "scenario_id": "S058",
+            "difference": -0.0010575058901217682
+          },
+          {
+            "scenario_id": "S059",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S060",
+            "difference": 0.008739042865983482
+          },
+          {
+            "scenario_id": "S061",
+            "difference": -0.0039727071790308655
+          },
+          {
+            "scenario_id": "S062",
+            "difference": -0.00044547056232147053
+          },
+          {
+            "scenario_id": "S063",
+            "difference": 0.0007553178927687254
+          },
+          {
+            "scenario_id": "S064",
+            "difference": 0.006149605608604336
+          },
+          {
+            "scenario_id": "S065",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S066",
+            "difference": 0.018263748643783773
+          },
+          {
+            "scenario_id": "S067",
+            "difference": -0.0009810663740150716
+          },
+          {
+            "scenario_id": "S068",
+            "difference": 0.0009611342950026636
+          },
+          {
+            "scenario_id": "S069",
+            "difference": -0.003399891058742499
+          },
+          {
+            "scenario_id": "S070",
+            "difference": 0.006207323252505614
+          },
+          {
+            "scenario_id": "S071",
+            "difference": 0.004964744422844558
+          },
+          {
+            "scenario_id": "S072",
+            "difference": -0.0020469090324528594
+          },
+          {
+            "scenario_id": "S073",
+            "difference": 0.002290825587653811
+          },
+          {
+            "scenario_id": "S074",
+            "difference": 0.0033051242767165867
+          },
+          {
+            "scenario_id": "S075",
+            "difference": 0.0018384461621506754
+          },
+          {
+            "scenario_id": "S076",
+            "difference": 0.0010589633306898882
+          },
+          {
+            "scenario_id": "S077",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S078",
+            "difference": 0.0064023849747962824
+          },
+          {
+            "scenario_id": "S079",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S080",
+            "difference": -0.002678642715339463
+          },
+          {
+            "scenario_id": "S081",
+            "difference": -0.008223360609466268
+          },
+          {
+            "scenario_id": "S082",
+            "difference": -0.0009881204079215111
+          },
+          {
+            "scenario_id": "S083",
+            "difference": 0.0028166449273457905
+          },
+          {
+            "scenario_id": "S084",
+            "difference": 0.0013991988597217286
+          },
+          {
+            "scenario_id": "S085",
+            "difference": -0.0011812906176630333
+          },
+          {
+            "scenario_id": "S086",
+            "difference": 0.0
+          },
+          {
+            "scenario_id": "S087",
+            "difference": 0.007291169717117074
+          },
+          {
+            "scenario_id": "S088",
+            "difference": 0.0010562095514838887
+          },
+          {
+            "scenario_id": "S089",
+            "difference": -0.0059917096758359545
+          },
+          {
+            "scenario_id": "S090",
+            "difference": -0.009639766414268114
+          },
+          {
+            "scenario_id": "S091",
+            "difference": 0.014649104643275734
+          },
+          {
+            "scenario_id": "S092",
+            "difference": -0.0050584406052943676
+          },
+          {
+            "scenario_id": "S093",
+            "difference": 0.016271089843828968
+          },
+          {
+            "scenario_id": "S094",
+            "difference": 0.005104413833312504
+          },
+          {
+            "scenario_id": "S095",
+            "difference": -0.014705529611924062
+          },
+          {
+            "scenario_id": "S096",
+            "difference": 0.0021937175874527926
+          },
+          {
+            "scenario_id": "S097",
+            "difference": -0.001128368145303038
+          }
+        ]
+      }
+    },
+    "original_valid_score_metrics": {
+      "n": 276,
+      "MAE": 0.03998885915677186,
+      "RMSE": 0.061074108038864476,
+      "R2": 0.5291783338968736
+    },
+    "zero_score_metrics": {
+      "n": 18,
+      "MAE": 0.06295587987644702,
+      "RMSE": 0.09472408681565911,
+      "R2": null
+    },
+    "continuous_positive_score_metrics": {
+      "n": 276,
+      "MAE": 0.03998885915677186,
+      "RMSE": 0.061074108038864476,
+      "R2": 0.5291783338968736
+    },
+    "null_reason_counts": {
+      "numerical": 18
+    },
+    "representative_overpredictions": [
+      {
+        "sample_id": "push_S051_C1",
+        "task": "push",
+        "scenario_id": "S051",
+        "condition": "C1",
+        "stratum": "uniform",
+        "state": "finished",
+        "task_executed": true,
+        "original_J": 0.5666509723675917,
+        "J": 0.5666509723675917,
+        "push_null_to_zero": false,
+        "status": "completed",
+        "failure_reason": null,
+        "error_kind": null,
+        "error": null,
+        "point_prediction": 0.8475296606776169,
+        "selection_expected_prediction": 0.847529660677617,
+        "properties": {
+          "mass_kg": 0.14563201756749125,
+          "keff_N_mm": 0.30529872937667,
+          "mu_table": 0.5964859180696647
+        },
+        "action": {
+          "speed_m_s": 0.05,
+          "height_ratio": 0.6250329685569851,
+          "lateral_offset_ratio": -0.0020737050789400024
+        }
+      },
+      {
+        "sample_id": "push_S065_C1",
+        "task": "push",
+        "scenario_id": "S065",
+        "condition": "C1",
+        "stratum": "uniform",
+        "state": "finished",
+        "task_executed": true,
+        "original_J": null,
+        "J": 0.0,
+        "push_null_to_zero": true,
+        "status": "numerical_invalid",
+        "failure_reason": null,
+        "error_kind": "numerical",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "point_prediction": 0.2803270943604146,
+        "selection_expected_prediction": 0.28032709436041464,
+        "properties": {
+          "mass_kg": 0.192819874112835,
+          "keff_N_mm": 0.38545088347031076,
+          "mu_table": 0.7326650861882629
+        },
+        "action": {
+          "speed_m_s": 0.03505415910861691,
+          "height_ratio": 0.5881328874783381,
+          "lateral_offset_ratio": -0.007699979854021655
+        }
+      },
+      {
+        "sample_id": "push_S020_C1",
+        "task": "push",
+        "scenario_id": "S020",
+        "condition": "C1",
+        "stratum": "uniform",
+        "state": "finished",
+        "task_executed": true,
+        "original_J": 0.6104386835722371,
+        "J": 0.6104386835722371,
+        "push_null_to_zero": false,
+        "status": "completed",
+        "failure_reason": null,
+        "error_kind": null,
+        "error": null,
+        "point_prediction": 0.8478281014167273,
+        "selection_expected_prediction": 0.8478281014167275,
+        "properties": {
+          "mass_kg": 0.11867614062351875,
+          "keff_N_mm": 0.32139923041651114,
+          "mu_table": 0.7518419432680753
+        },
+        "action": {
+          "speed_m_s": 0.04476966126586034,
+          "height_ratio": 0.6150141737192446,
+          "lateral_offset_ratio": -0.006297249970158347
+        }
+      }
+    ]
+  },
+  "evaluation_status": {
+    "planned": 588,
+    "finished": 588,
+    "task_executed": 588,
+    "pending": 0,
+    "state_counts": {
+      "pending": 0,
+      "running": 0,
+      "interrupted": 0,
+      "finished": 588
+    },
+    "runtime": {
+      "pid": 1179411,
+      "start_ticks": 191491067,
+      "started_at_unix": 1794921112.6233826,
+      "workers": 6,
+      "state": "attempts_finished",
+      "heartbeat_at_unix": 1794932171.5350792,
+      "ended_at_unix": 1794932171.5350778
+    },
+    "abnormal_stop": null,
+    "identical_initial_state_triples_verified": 196,
+    "A_B_unchanged": true,
+    "initial_state_unverified_triples": [],
+    "interpretation": "Independent selected-action evaluation; not global 6D accuracy. 84 uniform + 14 boundary scenarios. C1/C2 use noise-free virtual estimates. If stopped early, summaries are partial and may be biased.",
+    "virtual_calibration_count": 93
+  }
+}

@@ -1,0 +1,82 @@
+--- baseline/grasp_development.py
++++ working/grasp_development.py
+@@ -12,6 +12,7 @@
+ from pathlib import Path
+ 
+ import mujoco
++from physics_measurements import current_observation
+ import numpy as np
+ 
+ from build_piper_scene import DEFAULT_ROBOT, ROOT, build_scene, load_config
+@@ -77,6 +78,7 @@
+     scene = build_scene(robot, scene_config_path, ROOT / "model/generated_grasp_development.xml")
+     model = mujoco.MjModel.from_xml_path(str(scene))
+     data = mujoco.MjData(model)
++    observation_scratch = mujoco.MjData(model)
+     mujoco.mj_resetDataKeyframe(model, data,
+         mujoco.mj_name2id(model, mujoco.mjtObj.mjOBJ_KEY, "development_open"))
+     mujoco.mj_forward(model, data)
+@@ -111,7 +113,7 @@
+                "object_bottom_above_table_m", "object_center_x_m", "object_center_y_m",
+                "object_center_z_m", "block_width_y_m", "gripper_actuator_force_N",
+                "finger_flex_contacts", "table_flex_contacts", "robot_table_contacts",
+-               "min_contact_dist_m", "max_abs_arm_joint_error_rad"]
++               "min_contact_dist_m", "max_abs_arm_joint_error_rad", "actuator_output_time_s"]
+     rows = []
+     extrema = {"max_finger_flex_contacts": 0, "max_robot_table_contacts": 0,
+                "max_penetration_m": 0, "max_epsilon": 0.0}
+@@ -124,7 +126,8 @@
+ 
+     def capture(phase, command_wrist_z, force_record=False):
+         nonlocal step_number, initial_width
+-        verts = np.asarray(data.flexvert_xpos)
++        observed = current_observation(model, data, observation_scratch)
++        verts = np.asarray(observed.flexvert_xpos)
+         width = float(np.ptp(verts[:, 1]))
+         if phase == "settle":
+             initial_width = width
+@@ -132,8 +135,8 @@
+             extrema["max_epsilon"] = max(extrema["max_epsilon"], max(0, (initial_width-width)/initial_width))
+         finger_count = table_count = robot_count = 0
+         min_dist = math.inf
+-        for i in range(data.ncon):
+-            c = data.contact[i]
++        for i in range(observed.ncon):
++            c = observed.contact[i]
+             pair = {c.geom1, c.geom2}
+             finger_count += -1 in pair and bool(pair & fingers)
+             table_count += table in pair and -1 in pair
+@@ -141,17 +144,18 @@
+             min_dist = min(min_dist, c.dist)
+         extrema["max_finger_flex_contacts"] = max(extrema["max_finger_flex_contacts"], finger_count)
+         extrema["max_robot_table_contacts"] = max(extrema["max_robot_table_contacts"], robot_count)
+-        if data.ncon:
++        if observed.ncon:
+             extrema["max_penetration_m"] = max(extrema["max_penetration_m"], -min_dist)
+         if force_record or step_number % stride == 0:
+-            values = [phase, data.time, 2 * data.ctrl[grip], data.qpos[j7]-data.qpos[j8],
++            values = [phase, observed.time, 2 * observed.ctrl[grip], observed.qpos[j7]-observed.qpos[j8],
+                       command_wrist_z,
+-                      data.xpos[wrist, 2], data.geom_xpos[pad, 2]-table_top,
++                      observed.xpos[wrist, 2], observed.geom_xpos[pad, 2]-table_top,
+                       float(np.min(verts[:, 2]))-table_top, *np.mean(verts, axis=0), width,
+-                      data.actuator_force[grip], finger_count, table_count, robot_count,
+-                      min_dist if data.ncon else float("nan"),
+-                      np.max(np.abs(data.qpos[:6]-data.ctrl[:6]))]
++                      observed.actuator_force[grip], finger_count, table_count, robot_count,
++                      min_dist if observed.ncon else float("nan"),
++                      np.max(np.abs(observed.qpos[:6]-observed.ctrl[:6]))]
+             rows.append(dict(zip(columns, values)))
++            rows[-1]["actuator_output_time_s"] = max(0.0, data.time - dt)
+ 
+     def advance(phase, arm_q, gap, wrist_z, viewer=None, last=False):
+         nonlocal step_number
+@@ -227,7 +231,7 @@
+                "command_lift_speed_m_s": effective_lift_speed,
+                "command_grasp_height_above_table_m": height_ratio*float(material["block_height_m"]),
+                "command_lift_height_m": lift_distance, "command_hold_s": float(action["hold_s"]),
+-               "actual_gripper_lift_m": float(data.xpos[wrist,2]-wrist_origin[2]-prepose_offset),
++               "actual_gripper_lift_m": float(current_observation(model, data, observation_scratch).xpos[wrist,2]-wrist_origin[2]-prepose_offset),
+                "actual_object_bottom_after_lift_m": float(after_lift["object_bottom_above_table_m"]),
+                "actual_object_bottom_after_hold_m": float(after_hold["object_bottom_above_table_m"]),
+                "hold_object_height_drop_m": (float(after_lift["object_bottom_above_table_m"]) -

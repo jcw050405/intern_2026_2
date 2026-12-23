@@ -1,0 +1,25 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "settle", "time_s": 0.0}
+{"type": "phase_enter", "phase": "preapproach_raise", "time_s": 0.49999999999997263}
+{"type": "motion_settle", "phase": "preapproach_raise", "time_s": 5.185000000000591, "velocity_max_rad_s": 0.017982284763152355, "settled": true}
+{"type": "phase_enter", "phase": "approach", "time_s": 5.185000000000591}
+{"type": "phase_enter", "phase": "close", "time_s": 10.464999999998286}
+{"type": "phase_enter", "phase": "grasp_settle", "time_s": 12.845499999992738}
+{"type": "phase_enter", "phase": "lift", "time_s": 15.552999999986428}
+{"type": "physical_failure", "reason": "bilateral_contact_lost_lift", "phase": "lift", "time_s": 15.668249999986159}
+{"type": "phase_enter", "phase": "release", "time_s": 15.668249999986159}
+{"type": "phase_enter", "phase": "post_release", "time_s": 15.741499999985988}
+{"type": "recontact_before_evaluation", "time_s": 15.741749999985988}
+{"type": "phase_enter", "phase": "release", "time_s": 15.741749999985988}
+{"type": "phase_enter", "phase": "post_release", "time_s": 15.742499999985986}
+{"type": "recontact_before_evaluation", "time_s": 15.743749999985983}
+{"type": "phase_enter", "phase": "release", "time_s": 15.743749999985983}
+{"type": "phase_enter", "phase": "post_release", "time_s": 15.744249999985982}
+{"type": "recontact_before_evaluation", "time_s": 15.745749999985978}
+{"type": "phase_enter", "phase": "release", "time_s": 15.745749999985978}
+{"type": "phase_enter", "phase": "post_release", "time_s": 15.746249999985977}
+{"type": "recontact_before_evaluation", "time_s": 15.74924999998597}
+{"type": "phase_enter", "phase": "release", "time_s": 15.74924999998597}
+{"type": "phase_enter", "phase": "post_release", "time_s": 15.74949999998597}
+{"type": "actual_release", "time_s": 15.74949999998597, "confirmed_at_s": 16.04949999998562}
+{"type": "phase_enter", "phase": "done", "time_s": 16.04949999998562}

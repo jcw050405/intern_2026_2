@@ -1,0 +1,39 @@
+--- before/minimal_scene/config/research_b3_b5.json
++++ after/minimal_scene/config/research_b3_b5.json
+@@ -13,7 +13,7 @@
+   "actions": {
+     "lift": {"grip_force_N": 1.2, "height_ratio": 0.55, "acceleration_m_s2": 0.1},
+     "push": {"speed_m_s": 0.02, "height_ratio": 0.55, "lateral_offset_ratio": 0.1},
+-    "insertion": {"grip_force_N": 1.5, "height_ratio": 0.8, "tilt_deg": 5.0}
++    "insertion": {"grip_force_N": 3.0, "height_ratio": 0.8, "tilt_deg": 5.0}
+   },
+   "execution": {
+     "timestep_s": 0.0005,
+--- before/minimal_scene/research_spec.py
++++ after/minimal_scene/research_spec.py
+@@ -29,7 +29,7 @@
+ ACTION_BOUNDS={
+  'lift':{'grip_force_N':(.3,3.),'height_ratio':(.55,1.),'acceleration_m_s2':(.05,.20)},
+  'push':{'speed_m_s':(.01,.05),'height_ratio':(.5,.9),'lateral_offset_ratio':(-.15,.15)},
+- 'insertion':{'grip_force_N':(1.,5.),'height_ratio':(.50,.90),'tilt_deg':(-10.,10.)},
++ 'insertion':{'grip_force_N':(3.,7.),'height_ratio':(.50,.90),'tilt_deg':(-15.,15.)},
+ }
+ 
+ def object_profile(name):
+--- before/minimal_scene/research_tasks.py
++++ after/minimal_scene/research_tasks.py
+@@ -469,8 +469,13 @@
+                 if float(obs.s.flexvert_xpos[:,2].min())-m.flex_radius[0]<=fixture['mouth_world_m'][2]:raise PhysicalStop('object_below_mouth_before_transport')
+                 p=obs.s.xpos[wrist].copy();shift=np.asarray(fixture['mouth_world_m'])[:2]-state['center'][:2]
+                 move(p+[shift[0],shift[1],0],Rgrasp,'transport',.02,True)
+-                axis=obs.s.xaxis[obs.joint7].copy();axis*=1 if axis[1]>=0 else -1
++                # Slot length is world x and its narrow left/right gap is y.
++                # Rotate about +world x so positive tilt leans the top to -y.
++                axis=np.array([1.,0.,0.])
+                 state=obs.state(d);p=obs.s.xpos[wrist].copy();R=obs.s.xmat[wrist].reshape(3,3).copy()
++                log.write_json('tilt_target.json',dict(axis_world=axis.tolist(),angle_deg=a['tilt_deg'],
++                    convention='world +x right-hand rotation; object top leans toward -y for positive angle',
++                    reference_wrist_R_world=Rgrasp.tolist()))
+                 target,Rtilt=tilt_target(Rgrasp,R,axis,a['tilt_deg'],p,state['center']);move(target,Rtilt,'tilt',.02,True)
+                 state=obs.state(d)
+                 vertices=obs.s.flexvert_xpos.copy()

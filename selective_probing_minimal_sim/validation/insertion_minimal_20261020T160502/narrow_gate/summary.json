@@ -1,0 +1,29 @@
+{
+  "task": "Insertion",
+  "status": "geometry_blocked",
+  "control_mode": "unchanged position servo engineering baseline",
+  "engineering_result": "planned_robot_fixture_interference",
+  "inside_leading_target_crossing_s": null,
+  "contact_absent_first_s": null,
+  "research_success": null,
+  "J_Insertion": null,
+  "pending_criteria": [
+    "depth/pose/deformation tolerance",
+    "grasp-loss classification",
+    "effort control and real calibration"
+  ],
+  "steps": 0,
+  "phase_end": {},
+  "simulated_seconds": 0.0,
+  "max_applied_penetration_m": 0.0,
+  "wall_seconds_excluding_archive": 0.8817347540170886,
+  "warning_counters": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}

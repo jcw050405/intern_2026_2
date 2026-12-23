@@ -1,0 +1,95 @@
+{
+  "planned": 20,
+  "finished": 20,
+  "status_counts": {
+    "completed_physical_failure": 6,
+    "numerical_invalid": 6,
+    "geometry_blocked": 3,
+    "physical_stop": 1,
+    "execution_error": 4
+  },
+  "groups_can_overlap": true,
+  "groups": {
+    "ik_execution_error": [
+      "I06_m15",
+      "I07_m15",
+      "I07_p15",
+      "I08_m15"
+    ],
+    "numerical_invalid": [
+      "I02_m15",
+      "I02_p15",
+      "I05_m15",
+      "I05_p15",
+      "I09_m15",
+      "I09_p15"
+    ],
+    "safety_geometry_or_environment_stop": [
+      "I03_m15",
+      "I03_p15",
+      "I06_p15",
+      "I08_p15"
+    ],
+    "grip_loss_before_intentional_release": [
+      "I01_m15",
+      "I01_p15",
+      "I04_m15",
+      "I04_p15",
+      "I10_m15",
+      "I10_p15"
+    ],
+    "grip_not_established_or_settled": [],
+    "robot_slot_actual_contact": [
+      "I03_p15"
+    ],
+    "gripper_slot_actual_contact": [
+      "I03_p15"
+    ],
+    "arm_slot_actual_contact": [],
+    "planned_path_gate_rejection": [
+      "I03_m15",
+      "I06_p15",
+      "I08_p15"
+    ],
+    "valid_score": [
+      "I01_m15",
+      "I01_p15",
+      "I04_m15",
+      "I04_p15",
+      "I10_m15",
+      "I10_p15"
+    ],
+    "J_equal_1": []
+  },
+  "group_counts": {
+    "ik_execution_error": 4,
+    "numerical_invalid": 6,
+    "safety_geometry_or_environment_stop": 4,
+    "grip_loss_before_intentional_release": 6,
+    "grip_not_established_or_settled": 0,
+    "robot_slot_actual_contact": 1,
+    "gripper_slot_actual_contact": 1,
+    "arm_slot_actual_contact": 0,
+    "planned_path_gate_rejection": 3,
+    "valid_score": 6,
+    "J_equal_1": 0
+  },
+  "all_20_trajectory_crc_ok": true,
+  "viewer_commands": [
+    "/home/rllab/selective_probing_sim/.venv/bin/python -B /home/rllab/selective_probing_minimal_sim/minimal_scene/replay_episode.py /home/rllab/selective_probing_minimal_sim/validation/insertion_lateral_extremes20_20261112/episodes/insertion/I01_m15 /home/rllab/selective_probing_minimal_sim/validation/insertion_lateral_extremes20_20261112/episodes/insertion/I02_m15 /home/rllab/selective_probing_minimal_sim/validation/insertion_lateral_extremes20_20261112/episodes/insertion/I03_m15 /home/rllab/selective_probing_minimal_sim/validation/insertion_lateral_extremes20_20261112/episodes/insertion/I04_m15 /home/rllab/selective_probing_minimal_sim/validation/insertion_lateral_extremes20_20261112/episodes/insertion/I05_m15 /home/rllab/selective_probing_minimal_sim/validation/insertion_lateral_extremes20_20261112/episodes/insertion/I06_m15 /home/rllab/selective_probing_minimal_sim/validation/insertion_lateral_extremes20_20261112/episodes/insertion/I07_m15 /home/rllab/selective_probing_minimal_sim/validation/insertion_lateral_extremes20_20261112/episodes/insertion/I08_m15 /home/rllab/selective_probing_minimal_sim/validation/insertion_lateral_extremes20_20261112/episodes/insertion/I09_m15 /home/rllab/selective_probing_minimal_sim/validation/insertion_lateral_extremes20_20261112/episodes/insertion/I10_m15",
+    "/home/rllab/selective_probing_sim/.venv/bin/python -B /home/rllab/selective_probing_minimal_sim/minimal_scene/replay_episode.py /home/rllab/selective_probing_minimal_sim/validation/insertion_lateral_extremes20_20261112/episodes/insertion/I01_p15 /home/rllab/selective_probing_minimal_sim/validation/insertion_lateral_extremes20_20261112/episodes/insertion/I02_p15 /home/rllab/selective_probing_minimal_sim/validation/insertion_lateral_extremes20_20261112/episodes/insertion/I03_p15 /home/rllab/selective_probing_minimal_sim/validation/insertion_lateral_extremes20_20261112/episodes/insertion/I04_p15 /home/rllab/selective_probing_minimal_sim/validation/insertion_lateral_extremes20_20261112/episodes/insertion/I05_p15 /home/rllab/selective_probing_minimal_sim/validation/insertion_lateral_extremes20_20261112/episodes/insertion/I06_p15 /home/rllab/selective_probing_minimal_sim/validation/insertion_lateral_extremes20_20261112/episodes/insertion/I07_p15 /home/rllab/selective_probing_minimal_sim/validation/insertion_lateral_extremes20_20261112/episodes/insertion/I08_p15 /home/rllab/selective_probing_minimal_sim/validation/insertion_lateral_extremes20_20261112/episodes/insertion/I09_p15 /home/rllab/selective_probing_minimal_sim/validation/insertion_lateral_extremes20_20261112/episodes/insertion/I10_p15"
+  ],
+  "notes": [
+    "No new simulations or integration performed. Saved scenes compiled for geom IDs; where current contacts exist, final integration state restored and mj_fwdPosition called for static contact reconstruction, with saved flex vertex match verified.",
+    "Object rotation maxima and relative displacement maxima are sampled metrics, not continuous-time maxima.",
+    "Signed lateral lean at the last saved tilt frame is atan2(-object_fit_R[1,2],object_fit_R[2,2]) in degrees; positive means top toward -y; null means no tilt frame.",
+    "Grip assessment excludes intentional release and subsequent observation. Unknown means no established carry evidence.",
+    "Depth source distinguishes evaluated post-release depths from terminal unevaluated metrics.",
+    "Positive endpoint depths alone do not prove aperture entry: the recorded fully_out flag is retained and can force J=0.",
+    "Actual fixture contacts require recorded dist<=0; loaded counts additionally require positive applied normal force. Counts are logged records, not unique events.",
+    "Force contacts are t-dt; current robot_fixture metrics are t. Final static current-contact mapping prevents missing a collision first detected at stop time. Historical current contacts without a recoverable mapped contact remain unknown for gripper versus arm.",
+    "Planned collision-gate rejections are separate from actual robot fixture contacts.",
+    "J is preserved verbatim. Rotation, relative movement and grip loss are observations, not a causal attribution or success override."
+  ],
+  "J1_observations": []
+}

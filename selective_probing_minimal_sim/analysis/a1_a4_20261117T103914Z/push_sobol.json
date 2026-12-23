@@ -1,0 +1,111 @@
+{
+  "task": "push",
+  "source_json": "analysis/push_null_zero_hypothesis_20261116T050625Z/sobol_results.json",
+  "source_bootstrap": "analysis/push_null_zero_hypothesis_20261116T050625Z/sobol_bootstrap.npz",
+  "estimates": [
+    {
+      "variable": "mass_kg",
+      "S1": 0.16222785608075227,
+      "S1_CI95": [
+        0.01659857095209498,
+        0.3113577475381612
+      ],
+      "ST": 0.3948512644561529,
+      "ST_CI95": [
+        0.256564152386856,
+        0.5525871833912706
+      ]
+    },
+    {
+      "variable": "keff_N_mm",
+      "S1": 0.09761140947621189,
+      "S1_CI95": [
+        0.006005327646337459,
+        0.20471406971240622
+      ],
+      "ST": 0.15783451455659636,
+      "ST_CI95": [
+        0.07686585926866081,
+        0.25484859872201693
+      ]
+    },
+    {
+      "variable": "mu_table",
+      "S1": 0.029486078736075675,
+      "S1_CI95": [
+        -0.12959177762959587,
+        0.18251114821412676
+      ],
+      "ST": 0.3880435583660469,
+      "ST_CI95": [
+        0.2553137146953678,
+        0.541634317108802
+      ]
+    },
+    {
+      "variable": "speed_m_s",
+      "S1": 0.05925081544108635,
+      "S1_CI95": [
+        0.00040758356301939835,
+        0.14273192186352643
+      ],
+      "ST": 0.05436754467545695,
+      "ST_CI95": [
+        0.006837907625511239,
+        0.12309541995546637
+      ]
+    },
+    {
+      "variable": "height_ratio",
+      "S1": 0.17826702206637499,
+      "S1_CI95": [
+        -0.02525461826492167,
+        0.3887360345898086
+      ],
+      "ST": 0.5349938206658499,
+      "ST_CI95": [
+        0.3773704470802503,
+        0.7079321977759423
+      ]
+    },
+    {
+      "variable": "lateral_offset_ratio",
+      "S1": 0.2184323718522551,
+      "S1_CI95": [
+        0.09312221285194522,
+        0.35296304777019494
+      ],
+      "ST": 0.3293968786133733,
+      "ST_CI95": [
+        0.21892446053931433,
+        0.46513018949945656
+      ]
+    }
+  ],
+  "N": 128,
+  "D": 6,
+  "rows": 1024,
+  "bootstrap_resamples": 20000,
+  "bootstrap_seed": 20261116,
+  "S1_estimator": "Saltelli",
+  "ST_estimator": "Jansen",
+  "CI_method": "complete-block percentile bootstrap, pointwise 95%, no clipping",
+  "score_definition": "user-approved derived J: original non-null J, null -> 0",
+  "source_historical_status": "source artifact was labeled hypothesis; latest user now authorizes this derived score for analysis/training",
+  "original_null_rows": 210,
+  "all_stored_bootstrap_replicates_verified": true,
+  "selected_C2_property": "mass_kg",
+  "selection_rule": "highest point-estimate ST among three properties only",
+  "property_top1_bootstrap_fraction": {
+    "mass_kg": 0.5254,
+    "keff_N_mm": 0.0,
+    "mu_table": 0.4746
+  },
+  "ST_mass_minus_mu": 0.006807706090105947,
+  "ST_mass_minus_mu_CI95": [
+    -0.19510956560867623,
+    0.20992961434250787
+  ],
+  "statistically_clear_mass_over_mu": false,
+  "uncertainty": "Mass is the point-estimate winner; bootstrap does not establish a clear winner over table friction."
+}

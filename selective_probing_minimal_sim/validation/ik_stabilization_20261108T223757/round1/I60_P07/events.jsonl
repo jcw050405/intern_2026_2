@@ -1,0 +1,5 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "settle", "time_s": 0.0}
+{"type": "phase_enter", "phase": "preapproach_raise", "time_s": 0.49999999999997263}
+{"type": "phase_enter", "phase": "approach", "time_s": 1.5000000000000846}
+{"type": "physical_stop", "reason": "robot_environment_contact", "phase": "approach", "time_s": 3.4052499999994725}

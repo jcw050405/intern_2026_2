@@ -1,0 +1,115 @@
+{
+  "cases": [
+    {
+      "sample_id": "pilot_01",
+      "status": "completed",
+      "J": 0.0,
+      "termination_phase": "done",
+      "phases": [
+        "initial",
+        "settle",
+        "approach_clearance",
+        "approach",
+        "close",
+        "grasp_settle",
+        "lift",
+        "transport",
+        "tilt",
+        "align",
+        "insert",
+        "tilt_return",
+        "release",
+        "post_release",
+        "done"
+      ],
+      "gap_mm": 44.1,
+      "trajectory_frames": 3460,
+      "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_slot098_pilot_20261217/episodes/insertion/pilot_01",
+      "mass_kg": 0.17536926099999997,
+      "actual_keff_N_mm": 0.9745121401361522,
+      "mu_table": 0.173476691916585,
+      "action": {
+        "grip_force_N": 4.024050327949226,
+        "height_ratio": 0.7592996779829264,
+        "tilt_deg": -13.073886539787054
+      },
+      "Q_depth": 0.0,
+      "Q_shape": 1.0,
+      "fully_out": false
+    },
+    {
+      "sample_id": "pilot_02",
+      "status": "completed",
+      "J": 0.0,
+      "termination_phase": "done",
+      "phases": [
+        "initial",
+        "settle",
+        "approach_clearance",
+        "approach",
+        "close",
+        "grasp_settle",
+        "lift",
+        "transport",
+        "tilt",
+        "align",
+        "insert",
+        "tilt_return",
+        "post_release",
+        "done"
+      ],
+      "gap_mm": 44.1,
+      "trajectory_frames": 3354,
+      "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_slot098_pilot_20261217/episodes/insertion/pilot_02",
+      "mass_kg": 0.17335824699999997,
+      "actual_keff_N_mm": 0.4280774980717977,
+      "mu_table": 0.8501754849217832,
+      "action": {
+        "grip_force_N": 3.275111739523709,
+        "height_ratio": 0.8987846024334432,
+        "tilt_deg": 13.813011422753334
+      },
+      "Q_depth": 1.0,
+      "Q_shape": 1.0,
+      "fully_out": true
+    },
+    {
+      "sample_id": "pilot_03",
+      "status": "completed",
+      "J": 1.0,
+      "termination_phase": "done",
+      "phases": [
+        "initial",
+        "settle",
+        "approach_clearance",
+        "approach",
+        "close",
+        "grasp_settle",
+        "lift",
+        "transport",
+        "tilt",
+        "align",
+        "insert",
+        "tilt_return",
+        "release",
+        "post_release",
+        "done"
+      ],
+      "gap_mm": 44.1,
+      "trajectory_frames": 3613,
+      "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_slot098_pilot_20261217/episodes/insertion/pilot_03",
+      "mass_kg": 0.17999999999999997,
+      "actual_keff_N_mm": 0.4087357271360173,
+      "mu_table": 0.9,
+      "action": {
+        "grip_force_N": 6.0,
+        "height_ratio": 0.5,
+        "tilt_deg": -15.0
+      },
+      "Q_depth": 1.0,
+      "Q_shape": 1.0,
+      "fully_out": false
+    }
+  ],
+  "score_evaluated_count": 3
+}

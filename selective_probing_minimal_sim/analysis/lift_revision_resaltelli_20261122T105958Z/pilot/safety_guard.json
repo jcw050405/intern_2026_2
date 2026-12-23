@@ -1,0 +1,9 @@
+{
+  "numerical_failures": [
+    {
+      "sample_id": "lift_pilot_04",
+      "error": "FloatingPointError('Observed tetrahedron inversion')",
+      "phase": "failure_observation"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "run_id": "push_dt025",
+  "started_unix": 1792511020.616629,
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "executable": "/home/rllab/selective_probing_sim/.venv/bin/python",
+  "host": "rllab-pc",
+  "mujoco": "3.13.0",
+  "randomness": "none",
+  "config_source": "/home/rllab/selective_probing_minimal_sim/minimal_scene/config/push_task_development.json",
+  "config_source_sha256": "01c595b0c9c38e64df903c6593d2b50cfecdbe0528f124e8acc40bcaa06430fb",
+  "sources": {
+    "push_task.py": "8db53609c8a504843e2b76ac4dd8cb060d4308e24be5b53f07a5310f77f2c2fd",
+    "push_observation.py": "cf980ea0a3a3c9d865e92fa213475fe6932920bc42dbecc217fee2fa175dea6b",
+    "sim_observation.py": "f7971b2727a1bda2d94304d37106c1f2af6c26bbdce31a0495c4617b923341db",
+    "episode_log.py": "15b5373bb136c30c0ba0c524ac975087639ffef4d77fd8f5811edaf13e801f01",
+    "push_development.py": "7b7d74c9554f282eb5d7611126d66e8d88fb432a332ae64f1f7716cbdbc56356",
+    "build_piper_scene.py": "f95933c76f02efe2592955085e8a7748b6657c9d8e36d27f18ce38fdc38f43ae"
+  },
+  "robot_source_sha256": "a7b5b5d3b2a68d5c553b2ee9665d54a422bd8bf1fa6f3251bc11834993d37098"
+}

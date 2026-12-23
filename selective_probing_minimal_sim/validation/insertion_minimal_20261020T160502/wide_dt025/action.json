@@ -1,0 +1,48 @@
+{
+  "status": "approved engineering baseline; uncalibrated fixture; not final research condition",
+  "timestep_s": 0.00025,
+  "grasp_height_ratio_H0": 0.8,
+  "final_gap_m": 0.027,
+  "closing_gap_speed_m_s": 0.01,
+  "insertion_speed_m_s": 0.01,
+  "transfer_speed_m_s": 0.02,
+  "target_depth_m": 0.015,
+  "entry_clearance_m": 0.005,
+  "settle_s": 0.5,
+  "grasp_settle_s": 0.2,
+  "terminal_observe_s": 0.2,
+  "detail_period_s": 0.01,
+  "table_top_m": 0.35,
+  "nominal_block_center_m": [
+    0.47,
+    0.0014,
+    0.3655
+  ],
+  "fixture": {
+    "mouth_world_m": [
+      0.56,
+      0.0014,
+      0.385
+    ],
+    "gap_m": 0.042,
+    "length_m": 0.08,
+    "wall_thickness_m": 0.005,
+    "cavity_depth_m": 0.02,
+    "friction": [
+      0.5,
+      0.005,
+      0.0001
+    ],
+    "solref": [
+      0.02,
+      1.0
+    ],
+    "solimp": [
+      0.9,
+      0.95,
+      0.001,
+      0.5,
+      2.0
+    ]
+  }
+}

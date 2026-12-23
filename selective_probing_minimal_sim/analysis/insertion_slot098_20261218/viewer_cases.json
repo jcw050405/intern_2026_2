@@ -1,0 +1,14 @@
+{
+  "near_one": [
+    "/home/rllab/selective_probing_minimal_sim/data_collection/insertion_saltelli_slot098_20261217/episodes/insertion/insertion_0001"
+  ],
+  "zero": [
+    "/home/rllab/selective_probing_minimal_sim/data_collection/insertion_saltelli_slot098_20261217/episodes/insertion/insertion_0000"
+  ],
+  "partial": [
+    "/home/rllab/selective_probing_minimal_sim/data_collection/insertion_saltelli_slot098_20261217/episodes/insertion/insertion_0413"
+  ],
+  "raw_null": [
+    "/home/rllab/selective_probing_minimal_sim/data_collection/insertion_saltelli_slot098_20261217/episodes/insertion/insertion_0010"
+  ]
+}

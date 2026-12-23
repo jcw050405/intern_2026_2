@@ -1,0 +1,13 @@
+{
+  "completed_task_episodes": 588,
+  "reconciled_summary_receipt_ledger_design_rows": 588,
+  "task_input_verified": 588,
+  "initial_state_equal_triples": 196,
+  "statistics_independently_recomputed": true,
+  "point_predictions_reloaded_and_checked": true,
+  "A_B_artifacts_unchanged": true,
+  "old_collection_still_stopped": true,
+  "raw_trajectories": "existing completion hashes retained; file sizes checked; no full rehash/replay",
+  "source_wrapper_and_core_hashes_match": true,
+  "new_episodes_during_finalization": 0
+}

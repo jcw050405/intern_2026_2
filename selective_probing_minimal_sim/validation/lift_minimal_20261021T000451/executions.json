@@ -1,0 +1,97 @@
+[
+  {
+    "label": "lift_dt05_a",
+    "status": "completed",
+    "returncode": 0,
+    "origin": "initial single execution"
+  },
+  {
+    "label": "lift_dt05_b",
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/lift_task.py",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/lift_minimal_20261021T000451/lift_dt05_b",
+      "--dt",
+      "0.0005"
+    ],
+    "status": "passed",
+    "start_unix": 1792509176.4424846,
+    "returncode": 0,
+    "end_unix": 1792509255.203877
+  },
+  {
+    "label": "lift_dt05_c",
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/lift_task.py",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/lift_minimal_20261021T000451/lift_dt05_c",
+      "--dt",
+      "0.0005"
+    ],
+    "status": "passed",
+    "start_unix": 1792509176.4430518,
+    "returncode": 0,
+    "end_unix": 1792509254.8110812
+  },
+  {
+    "label": "lift_dt025",
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/lift_task.py",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/lift_minimal_20261021T000451/lift_dt025",
+      "--dt",
+      "0.00025"
+    ],
+    "status": "passed",
+    "start_unix": 1792509176.4437737,
+    "returncode": 0,
+    "end_unix": 1792509319.961623
+  },
+  {
+    "label": "legacy_grasp",
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "-c",
+      "import sys,unittest,contextlib\nsys.path.insert(0,'/home/rllab/selective_probing_minimal_sim/validation/lift_minimal_20261021T000451/legacy_grasp/minimal_scene')\nimport test_grasp_development as t\nt.tempfile.TemporaryDirectory=lambda:contextlib.nullcontext('/home/rllab/selective_probing_minimal_sim/validation/lift_minimal_20261021T000451/legacy_grasp/episode')\nresult=unittest.TextTestRunner(verbosity=2).run(unittest.TestSuite([t.GraspEpisodeCheck('test_one_episode_records_actual_lift_and_unresolved_score')]))\nraise SystemExit(not result.wasSuccessful())\n"
+    ],
+    "status": "passed",
+    "start_unix": 1792509254.8112955,
+    "returncode": 0,
+    "end_unix": 1792509282.7360435
+  },
+  {
+    "label": "legacy_push",
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "-c",
+      "import sys,unittest,contextlib\nsys.path.insert(0,'/home/rllab/selective_probing_minimal_sim/validation/lift_minimal_20261021T000451/legacy_push/minimal_scene')\nimport test_push_development as t\nt.tempfile.TemporaryDirectory=lambda:contextlib.nullcontext('/home/rllab/selective_probing_minimal_sim/validation/lift_minimal_20261021T000451/legacy_push/episode')\nresult=unittest.TextTestRunner(verbosity=2).run(unittest.TestSuite([t.PushEpisodeCheck('test_contact_push_release_and_final_position_are_recorded')]))\nraise SystemExit(not result.wasSuccessful())\n"
+    ],
+    "status": "passed",
+    "start_unix": 1792509255.2040963,
+    "returncode": 0,
+    "end_unix": 1792509266.0408723
+  },
+  {
+    "label": "lift_final_dt05",
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/lift_task.py",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/lift_minimal_20261021T000451/lift_final_dt05"
+    ],
+    "status": "passed",
+    "reason": "verify final provenance recovery fix with unchanged dynamics",
+    "start_unix": 1792509380.1307871,
+    "returncode": 0,
+    "end_unix": 1792509456.4568832
+  }
+]

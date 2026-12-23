@@ -1,0 +1,15 @@
+{
+  "status": "development_only_contact_coefficient_check",
+  "mujoco_version": "3.13.0",
+  "mu_table_configured": 0.2,
+  "mu_grip_configured": 0.8,
+  "table_contact_count_after_settle": 16,
+  "pad_contact_count_during_hold": 61,
+  "table_contact_sliding_mu": [
+    0.2
+  ],
+  "pad_contact_sliding_mu": [
+    0.8
+  ],
+  "simulated_seconds": 2.4999999999998357
+}

@@ -1,0 +1,30 @@
+{
+  "run_id": "narrow_gate",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "executable": "/home/rllab/selective_probing_sim/.venv/bin/python",
+  "mujoco": "3.13.0",
+  "host": "rllab-pc",
+  "started_unix": 1792512701.89136,
+  "randomness": "none",
+  "config_source_sha256": "59a3a0ff101fd3afe89409b62fd091c1d2f482383979cbde94013b6bf8bb2ecb",
+  "sources": {
+    "insertion_task.py": "3543463be03238c528c062daf6542c1a47d0f7ef95a85dbc4621b3fd3a5d1582",
+    "insertion_scene.py": "ed0a4b1d0cdce83ca5d60221515e0a4e36a0264f48031ebc566f4adfd5d13945",
+    "insertion_preflight.py": "819cd2d644bd56639e42cb868ba25a85eae9d7c14f9a14a5d7a41fca985cc0f2",
+    "insertion_geometry.py": "141f6565c2abbbfd111d85f046912c9e54049f7f5433b94d8594cb58930b2a72",
+    "insertion_observation.py": "e3dac2b79713abd43f04ab2bf408cd660f9a8d5da5a320550bf1c04ed503a487",
+    "push_observation.py": "cf980ea0a3a3c9d865e92fa213475fe6932920bc42dbecc217fee2fa175dea6b",
+    "sim_observation.py": "f7971b2727a1bda2d94304d37106c1f2af6c26bbdce31a0495c4617b923341db",
+    "episode_log.py": "15b5373bb136c30c0ba0c524ac975087639ffef4d77fd8f5811edaf13e801f01",
+    "push_development.py": "7b7d74c9554f282eb5d7611126d66e8d88fb432a332ae64f1f7716cbdbc56356",
+    "build_piper_scene.py": "f95933c76f02efe2592955085e8a7748b6657c9d8e36d27f18ce38fdc38f43ae"
+  },
+  "robot_source_sha256": "a7b5b5d3b2a68d5c553b2ee9665d54a422bd8bf1fa6f3251bc11834993d37098",
+  "coordinates": {
+    "slot": "world-aligned x length, y gap, z upward; origin at mouth",
+    "depth": "mouth_z - lowest flex NODE z, only inside-aperture node variant can trigger raw crossing; collision envelope variant adds flex radius",
+    "state": "current t",
+    "applied_forces": "previous step t-dt",
+    "units": "m,s,N,rad; actuator outputs are simulator units"
+  }
+}

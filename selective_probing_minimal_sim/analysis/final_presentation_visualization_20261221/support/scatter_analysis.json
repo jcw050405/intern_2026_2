@@ -1,0 +1,52 @@
+{
+  "lift": {
+    "source": "/home/rllab/selective_probing_minimal_sim/analysis/lift_push_final_20261122T112342Z/lift_main",
+    "rows": 1024,
+    "valid": 1010,
+    "original_null": 14,
+    "score_policy": "Original J only; null shown below zero in a separate strip, never imputed",
+    "columns": [
+      "mass_kg",
+      "keff_N_mm",
+      "mu_table",
+      "grip_force_N",
+      "height_ratio",
+      "acceleration_m_s2"
+    ],
+    "units": "Mass plotted in g; all other variables retain original physical units",
+    "PNG": "/home/rllab/selective_probing_minimal_sim/analysis/final_presentation_visualization_20261221/lift_feature_vs_J_scatter.png",
+    "size": [
+      3600,
+      2250
+    ],
+    "dpi": 300,
+    "source_results_sha256": "e0504642fe079fc7f792fa7149a215ab09d39611255c57faaa1ad3c4ba51bfc1",
+    "reused_data_sha256": "8c14bd9e3027916235f629bf258140c7ae86a604bd3e5ccb1dc046e46bfd3997",
+    "PNG_sha256": "2a3edaf09a98146f4417ef73d60a928cbfe7f670423006c825a253d2e73a02d6"
+  },
+  "push": {
+    "source": "/home/rllab/selective_probing_minimal_sim/data_collection/push_saltelli_compensation8_20261208",
+    "rows": 1024,
+    "valid": 772,
+    "original_null": 252,
+    "score_policy": "Original J only; null shown below zero in a separate strip, never imputed",
+    "columns": [
+      "mass_kg",
+      "keff_N_mm",
+      "mu_table",
+      "speed_m_s",
+      "height_ratio",
+      "lateral_offset_ratio"
+    ],
+    "units": "Mass plotted in g; all other variables retain original physical units",
+    "PNG": "/home/rllab/selective_probing_minimal_sim/analysis/final_presentation_visualization_20261221/push_feature_vs_J_scatter.png",
+    "size": [
+      3600,
+      2250
+    ],
+    "dpi": 300,
+    "source_results_sha256": "a6c26f46db11f8626fe6b94e4c888f69b688fa9bb60c0d0fc8efac9a49358f84",
+    "reused_data_sha256": "73a4d0ed21fab8ed4f54eb1db285fbaffeee8fcc2baec4917eb52af1496a1790",
+    "PNG_sha256": "1afd72a10f5399ee66929057decb29d9aac6dd8d43ab2c001bdfdf3b4e94daa8"
+  }
+}

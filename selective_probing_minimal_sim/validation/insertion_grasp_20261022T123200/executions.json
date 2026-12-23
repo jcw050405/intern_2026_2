@@ -1,0 +1,55 @@
+[
+  {
+    "label": "transport_a",
+    "status": "executed",
+    "purpose": "first physical grasp and transport gate",
+    "physics_run_number": 1,
+    "returncode": 0,
+    "simulated_result": "physical_stop in lift",
+    "observed_status": "physical_stop"
+  },
+  {
+    "label": "transport_b",
+    "status": "executed",
+    "physics_run_number": 2,
+    "rationale": "upper-pad support declined in trial1; command25% compression and nearby lower simple fixture reduce required carry distance/time without changing physical parameters",
+    "returncode": 0,
+    "simulated_result": "robot_table_interference_raw during approach",
+    "observed_status": "physical_stop"
+  },
+  {
+    "label": "transport_c",
+    "status": "executed",
+    "physics_run_number": 3,
+    "rationale": "same candidateB action/scene with verified preapproach raise path fix",
+    "returncode": 0,
+    "simulated_result": "clean approach; loss of one finger during transport",
+    "observed_status": "physical_stop"
+  },
+  {
+    "label": "diagnostic_full_a",
+    "status": "executed",
+    "physics_run_number": 4,
+    "scope": "separate non-adopted pad solref .005/1 comparison; original conditions kept intact",
+    "returncode": 0,
+    "simulated_result": "raw15mm reached but 4.110mm penetration; not accepted physically",
+    "observed_status": "completed"
+  },
+  {
+    "label": "diagnostic_full_b",
+    "status": "executed",
+    "physics_run_number": 5,
+    "scope": "persist tilt target; isolated slot solref .005/1 additionally; non-adopted diagnostic",
+    "returncode": 1,
+    "simulated_result": "inversion at slot mouth12.213mm depth",
+    "observed_status": "numerical_invalid"
+  },
+  {
+    "label": "diagnostic_upright",
+    "status": "executed",
+    "physics_run_number": 8,
+    "scope": "last native slot: tilt0 only vs5; corner-loading diagnostic; total10 including2 regressions",
+    "returncode": 1,
+    "observed_status": "numerical_invalid"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "full_walls": {
+    "pass": false,
+    "error": "RuntimeError('IK target not reached: [0.3649699384815507, 0.001400000000000003, 0.429] err=1.3055025350344995e-05')"
+  },
+  "short_upright": {
+    "pass": false,
+    "error": "RuntimeError('IK target not reached: [0.3649699384815507, 0.001400000000000003, 0.429] err=1.3055025350344995e-05')"
+  },
+  "short_tilt": {
+    "pass": false,
+    "error": "RuntimeError('IK target not reached: [0.3649699384815507, 0.001400000000000003, 0.429] err=1.3055025350344995e-05')"
+  },
+  "short_lower": {
+    "pass": false,
+    "error": "RuntimeError('IK target not reached: [0.3889699384815507, 0.001400000000000003, 0.426] err=1.2302372386986788e-05')"
+  }
+}

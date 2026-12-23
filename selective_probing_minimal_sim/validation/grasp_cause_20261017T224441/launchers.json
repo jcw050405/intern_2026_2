@@ -1,0 +1,171 @@
+[
+  {
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/validation/grasp_cause_20261017T224441/run_causes.py",
+      "--label",
+      "hold_arm_fixed",
+      "--weld",
+      "arm",
+      "--variant",
+      "base"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/validation/grasp_cause_20261017T224441/run_causes.py",
+      "--label",
+      "hold_gripper_fixed",
+      "--weld",
+      "gripper",
+      "--variant",
+      "base"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/validation/grasp_cause_20261017T224441/run_causes.py",
+      "--label",
+      "hold_all_fixed",
+      "--weld",
+      "all",
+      "--variant",
+      "base"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/validation/grasp_cause_20261017T224441/run_causes.py",
+      "--label",
+      "hold_ref",
+      "--weld",
+      "none",
+      "--variant",
+      "ref"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/validation/grasp_cause_20261017T224441/run_causes.py",
+      "--label",
+      "hold_imp",
+      "--weld",
+      "none",
+      "--variant",
+      "imp"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/validation/grasp_cause_20261017T224441/run_causes.py",
+      "--label",
+      "hold_both",
+      "--weld",
+      "none",
+      "--variant",
+      "both"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/validation/grasp_cause_20261017T224441/run_causes.py",
+      "--label",
+      "hold_all_fixed_both",
+      "--weld",
+      "all",
+      "--variant",
+      "both"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/validation/grasp_cause_20261017T224441/run_causes.py",
+      "--label",
+      "hold_stiffness4",
+      "--weld",
+      "none",
+      "--variant",
+      "stiffness4"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/validation/grasp_cause_20261017T224441/run_causes.py",
+      "--label",
+      "hold_damping2",
+      "--weld",
+      "none",
+      "--variant",
+      "damping2"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/validation/grasp_cause_20261017T224441/run_causes.py",
+      "--label",
+      "hold_noslip",
+      "--weld",
+      "none",
+      "--variant",
+      "noslip"
+    ],
+    "returncode": 1
+  },
+  {
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/validation/grasp_cause_20261017T224441/run_causes.py",
+      "--label",
+      "hold_all_fixed_noslip",
+      "--weld",
+      "all",
+      "--variant",
+      "noslip"
+    ],
+    "returncode": 1
+  },
+  {
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/validation/grasp_cause_20261017T224441/run_causes.py",
+      "--label",
+      "both_full",
+      "--weld",
+      "none",
+      "--variant",
+      "both",
+      "--prepare"
+    ],
+    "returncode": 0
+  }
+]

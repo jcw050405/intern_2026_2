@@ -1,0 +1,10 @@
+{
+  "pass": true,
+  "max_ik_position_error_m": 1.5282326758434723e-05,
+  "max_ik_rotation_error_rad": 6.0230709431135305e-06,
+  "min_robot_fixture_distance_m": 0.0015123715019128728,
+  "min_robot_table_distance_m": 0.002685037580699212,
+  "first_fixture_collision": null,
+  "first_self_collision": null,
+  "scope": "<=1mm/1deg sampled collision geometry, nominal ideal carried object only; actual physics still required"
+}

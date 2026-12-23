@@ -1,0 +1,23 @@
+{
+  "lift": {
+    "saved_predictions_and_metrics_verified": true,
+    "block_splits_disjoint": true,
+    "final_model_reload_verified": true,
+    "physical_normalization_verified": true,
+    "heldout_absolute_error_p95": 0.28396410009517603,
+    "heldout_absolute_error_max": 0.9173365162927062,
+    "heldout_absolute_errors_over_0_5": 3
+  },
+  "push": {
+    "saved_predictions_and_metrics_verified": true,
+    "block_splits_disjoint": true,
+    "final_model_reload_verified": true,
+    "physical_normalization_verified": true,
+    "heldout_absolute_error_p95": 0.4022482771754299,
+    "heldout_absolute_error_max": 0.6321366149833839,
+    "heldout_absolute_errors_over_0_5": 7
+  },
+  "consumed_input_metadata_unchanged": 14354,
+  "content_hash_check": "All consumed input SHA256 values were rechecked by run.py after learning; metadata rechecked here.",
+  "independent_muJoCo_or_action_selection_evaluation": false
+}

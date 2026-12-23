@@ -1,0 +1,26 @@
+{
+  "lift": {
+    "count": 14,
+    "types": {
+      "numerical_invalid / None": 11,
+      "numerical_invalid / grip_force_target_not_settled": 1,
+      "numerical_invalid / height_tracking_travel_limit": 1,
+      "numerical_invalid / bilateral_contact_lost_rise": 1
+    }
+  },
+  "push": {
+    "count": 252,
+    "types": {
+      "numerical_invalid / None": 175,
+      "physical_stop / robot_environment_contact": 77
+    }
+  },
+  "insertion": {
+    "count": 128,
+    "types": {
+      "numerical_invalid / None": 111,
+      "physical_stop / release_not_observed": 16,
+      "physical_stop / early_fixture_contact_transport": 1
+    }
+  }
+}

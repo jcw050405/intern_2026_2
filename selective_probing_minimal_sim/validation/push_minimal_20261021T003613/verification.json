@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "mujoco": "3.13.0",
+  "native_simulation_episodes": 6,
+  "budget_ceiling": 8,
+  "fast_tests_passed": 21,
+  "native_legacy_push_test_passed": true,
+  "original_files_tracked": 662,
+  "original_files_unchanged": 661,
+  "only_authorized_existing_file_updated": [
+    "docs/SIMULATION_TECHNICAL_STATUS.md"
+  ],
+  "original_status_document_backup_verified": true,
+  "robot_model_git_clean": true,
+  "final_source_matches_three_postfix_push_runs": true,
+  "first_run_source_snapshot_verified": true,
+  "analysis_checks": {
+    "six_episodes_passed": true,
+    "record_integrity": true,
+    "three_dt05_trajectories_exactly_equal": true,
+    "lift_trajectory_exactly_equal_to_previous": true,
+    "compiled_legacy_physics_identical_except_dt": true
+  },
+  "sha256": {
+    "analysis.json": "dc69279e46661780d0fa83faf5b6c738aa94729254edd44953a74e0fcb5366f6",
+    "REPORT.md": "512417aa5f0aaf7a20357c62da66cdc3b599e036f8f87495128c58953af47bbb",
+    "executions.json": "51c2db9d3ae64492dfacee7f546848e1c2ae8214e9258d8568d01eba12cb6d25",
+    "tests_final_task.log": "ae1c2c7fbbad5d68bfcb5257cdba24f651ea02e72a96e0be40c7da3c9c7681fa",
+    "tests_final_observation.log": "eb7183ffcac49e663fa7b515fa43dab5db1aa7878e6e0d0d829602711cd43179"
+  },
+  "remaining_limitations": [
+    "real-world calibration absent",
+    "contact penetration remains",
+    "Lift retention unresolved",
+    "only one Push physical/action condition",
+    "research success thresholds and scores unapproved",
+    "failure branches unit-tested, not all exercised in native episodes"
+  ]
+}

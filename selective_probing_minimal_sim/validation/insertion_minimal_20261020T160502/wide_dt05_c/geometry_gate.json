@@ -1,0 +1,10 @@
+{
+  "pass": true,
+  "min_robot_fixture_distance_m": 0.0024854231126008345,
+  "max_ik_position_error_m": 4.122107989606955e-06,
+  "first_collision": null,
+  "first_insert_collision": null,
+  "distance_queries": 6237,
+  "resolution_m": 0.001,
+  "scope": "sampled ideal closed-gripper kinematics; no physical grasp guarantee; runtime contact monitoring required"
+}

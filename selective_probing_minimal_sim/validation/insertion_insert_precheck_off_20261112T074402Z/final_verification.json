@@ -1,0 +1,15 @@
+{
+  "task_episodes_executed": 1,
+  "source_config_design_match": true,
+  "original_files_size_mtime_unchanged": 114526,
+  "unchanged_prefix_frames": 2584,
+  "preceding_trajectory_bitwise_identical": true,
+  "trajectory_crc_ok": true,
+  "frames": 3260,
+  "insert_entered": true,
+  "first_EE_slot_contact_time_s": null,
+  "first_object_slot_contact_time_s": 29.510000000049892,
+  "final_inverted_tetrahedra": 2,
+  "status": "numerical_invalid",
+  "J": null
+}

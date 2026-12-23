@@ -1,0 +1,11 @@
+{
+  "status": "개발용 임시값 — 통합 PiPER 장면의 독립 물성 변화 검사, 실제 시료 추정 아님",
+  "cases": [
+    {"name": "piper_baseline", "episode": "compress", "change": {}},
+    {"name": "young_50000_pa", "episode": "compress", "change": {"young_pa": 50000}},
+    {"name": "damping_0p1_s", "episode": "compress", "change": {"elasticity_damping_s": 0.1}},
+    {"name": "drag_baseline", "episode": "drag", "change": {}},
+    {"name": "grip_0p1", "episode": "drag", "change": {"mu_grip": 0.1}},
+    {"name": "table_0p9", "episode": "drag", "change": {"mu_table": 0.9}}
+  ]
+}

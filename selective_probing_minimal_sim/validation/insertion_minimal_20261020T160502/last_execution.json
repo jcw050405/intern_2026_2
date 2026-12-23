@@ -1,0 +1,15 @@
+{
+  "label": "wide_dt05_verified",
+  "purpose": "final rotation-vs-tilt observation-definition fix; last approved slot",
+  "start_unix": 1792513228.609537,
+  "command": [
+    "/home/rllab/selective_probing_sim/.venv/bin/python",
+    "-B",
+    "/home/rllab/selective_probing_minimal_sim/minimal_scene/insertion_task.py",
+    "--output",
+    "/home/rllab/selective_probing_minimal_sim/validation/insertion_minimal_20261020T160502/wide_dt05_verified"
+  ],
+  "returncode": 0,
+  "status": "executed",
+  "end_unix": 1792513260.1356897
+}

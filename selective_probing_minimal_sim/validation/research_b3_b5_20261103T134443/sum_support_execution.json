@@ -1,0 +1,19 @@
+{
+  "command": [
+    "/home/rllab/selective_probing_sim/.venv/bin/python",
+    "-B",
+    "minimal_scene/research_tasks.py",
+    "--task",
+    "insertion",
+    "--config",
+    "validation/research_b3_b5_20261103T134443/insertion_support_candidate.json",
+    "--calibration",
+    "validation/research_b3_b5_20261103T134443/calibration_squishy_band/calibration.json",
+    "--output",
+    "validation/research_b3_b5_20261103T134443/insertion_sum_support_01"
+  ],
+  "start_unix": 1793682588.416225,
+  "end_unix": 1793682649.3643112,
+  "returncode": 0,
+  "rationale": "One approved-action candidate: total normal2.9N gives nominal mu*sum=1.45N vs1.3023N weight;1.5N candidate cannot nominally support this specimen. No change to material/mu/gain."
+}

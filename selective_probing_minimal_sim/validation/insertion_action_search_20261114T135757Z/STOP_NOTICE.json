@@ -1,0 +1,11 @@
+{
+  "quota": {
+    "known": true,
+    "remaining_percent": 65.0,
+    "used_percent": 35.0,
+    "reset_unix": 1794679572,
+    "recorded_at": "2026-11-14T14:38:47.225Z"
+  },
+  "time_unix": 1794667299.846174,
+  "policy": "No new jobs; finish and save active episodes"
+}

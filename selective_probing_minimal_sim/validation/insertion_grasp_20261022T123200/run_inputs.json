@@ -1,0 +1,50 @@
+{
+  "transport_a": {
+    "input_config_source": "source_v1/config_grasp_insertion_development.json",
+    "stop_after_transport": true,
+    "dt_override_s": 0.0005,
+    "recording_status": "post-run reconstructed from executed tool calls; config source hash cross-checked"
+  },
+  "transport_b": {
+    "input_config_source": "candidate_b.json",
+    "stop_after_transport": true,
+    "dt_override_s": 0.0005,
+    "recording_status": "post-run reconstructed from executed tool calls; config source hash cross-checked"
+  },
+  "transport_c": {
+    "input_config_source": "candidate_b.json",
+    "stop_after_transport": true,
+    "dt_override_s": 0.0005,
+    "recording_status": "post-run reconstructed from executed tool calls; config source hash cross-checked"
+  },
+  "diagnostic_full_a": {
+    "input_config_source": "diagnostic_contact.json",
+    "stop_after_transport": false,
+    "dt_override_s": 0.0005,
+    "recording_status": "post-run reconstructed from executed tool calls; config source hash cross-checked"
+  },
+  "diagnostic_full_b": {
+    "input_config_source": "diagnostic_contacts_b.json",
+    "stop_after_transport": false,
+    "dt_override_s": 0.0005,
+    "recording_status": "post-run reconstructed from executed tool calls; config source hash cross-checked"
+  },
+  "diagnostic_repeat": {
+    "input_config_source": "diagnostic_contacts_b.json",
+    "stop_after_transport": false,
+    "dt_override_s": 0.0005,
+    "recording_status": "post-run reconstructed from executed tool calls; config source hash cross-checked"
+  },
+  "diagnostic_dt025": {
+    "input_config_source": "diagnostic_contacts_b.json",
+    "stop_after_transport": false,
+    "dt_override_s": 0.00025,
+    "recording_status": "post-run reconstructed from executed tool calls; config source hash cross-checked"
+  },
+  "diagnostic_upright": {
+    "input_config_source": "diagnostic_upright.json",
+    "stop_after_transport": false,
+    "dt_override_s": 0.0005,
+    "recording_status": "post-run reconstructed from executed tool calls; config source hash cross-checked"
+  }
+}

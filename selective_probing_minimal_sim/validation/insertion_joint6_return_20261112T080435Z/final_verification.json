@@ -1,0 +1,13 @@
+{
+  "episodes_executed": 1,
+  "source_config_design_fingerprints_match": true,
+  "old_record_files_size_mtime_unchanged": 114756,
+  "trajectory_frames": 3260,
+  "trajectory_crc_ok": true,
+  "whole_trajectory_identical_to_previous": true,
+  "return_target_rad": 0.0,
+  "return_reached": false,
+  "return_actual_angles": null,
+  "status": "numerical_invalid",
+  "J": null
+}

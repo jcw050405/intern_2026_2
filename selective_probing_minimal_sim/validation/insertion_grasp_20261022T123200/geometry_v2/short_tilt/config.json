@@ -1,0 +1,43 @@
+{
+  "status": "2026-10-22 user-authorized three-action grasp-based development; final ranges/score pending",
+  "precompression_fraction": 0.2,
+  "grasp_height_ratio_H0": 0.95,
+  "insertion_tilt_deg": 5,
+  "timestep_s": 0.0005,
+  "target_depth_m": 0.015,
+  "insertion_speed_m_s": 0.01,
+  "closing_gap_speed_m_s": 0.01,
+  "transport_speed_m_s": 0.02,
+  "lift_command_m": 0.05,
+  "settle_s": 0.5,
+  "grasp_settle_s": 0.2,
+  "terminal_hold_s": 0.2,
+  "detail_period_s": 0.01,
+  "fixture": {
+    "mouth_world_m": [
+      0.56,
+      0.0014,
+      0.385
+    ],
+    "gap_m": 0.027,
+    "length_m": 0.028,
+    "wall_thickness_m": 0.005,
+    "cavity_depth_m": 0.02,
+    "friction": [
+      0.5,
+      0.005,
+      0.0001
+    ],
+    "solref": [
+      0.02,
+      1.0
+    ],
+    "solimp": [
+      0.9,
+      0.95,
+      0.001,
+      0.5,
+      2.0
+    ]
+  }
+}

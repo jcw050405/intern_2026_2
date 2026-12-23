@@ -1,0 +1,66 @@
+{
+  "initial": {
+    "observation_calls": 1,
+    "min_node_z_world_m": 0.167610921,
+    "min_collision_envelope_above_wall_top_m": -0.024800000266158778,
+    "wall_contact_observations": 0,
+    "first_wall_contact_s": null,
+    "min_wrist_z_m": 0.20341092126615884
+  },
+  "settle": {
+    "observation_calls": 2000,
+    "min_node_z_world_m": 0.16728363514997996,
+    "min_collision_envelope_above_wall_top_m": -0.025127286116178815,
+    "wall_contact_observations": 0,
+    "first_wall_contact_s": null,
+    "min_wrist_z_m": 0.20341092126615884
+  },
+  "preapproach_raise": {
+    "observation_calls": 4001,
+    "min_node_z_world_m": 0.16737405791338422,
+    "min_collision_envelope_above_wall_top_m": -0.025036863352774552,
+    "wall_contact_observations": 0,
+    "first_wall_contact_s": null,
+    "min_wrist_z_m": 0.2034109212935626
+  },
+  "approach": {
+    "observation_calls": 2966,
+    "min_node_z_world_m": 0.1673741588882562,
+    "min_collision_envelope_above_wall_top_m": -0.02503676237790256,
+    "wall_contact_observations": 0,
+    "first_wall_contact_s": null,
+    "min_wrist_z_m": 0.21391099206880113
+  },
+  "close": {
+    "observation_calls": 9766,
+    "min_node_z_world_m": 0.1673740776349364,
+    "min_collision_envelope_above_wall_top_m": -0.025036843631222383,
+    "wall_contact_observations": 0,
+    "first_wall_contact_s": null,
+    "min_wrist_z_m": 0.2082103299964427
+  },
+  "grasp_settle": {
+    "observation_calls": 8325,
+    "min_node_z_world_m": 0.16732368678011306,
+    "min_collision_envelope_above_wall_top_m": -0.025087234486045717,
+    "wall_contact_observations": 0,
+    "first_wall_contact_s": null,
+    "min_wrist_z_m": 0.20818905220996642
+  },
+  "lift": {
+    "observation_calls": 14662,
+    "min_node_z_world_m": 0.16732396337423264,
+    "min_collision_envelope_above_wall_top_m": -0.025086957891926137,
+    "wall_contact_observations": 0,
+    "first_wall_contact_s": null,
+    "min_wrist_z_m": 0.20821692063031091
+  },
+  "transport": {
+    "observation_calls": 12820,
+    "min_node_z_world_m": 0.220632586318892,
+    "min_collision_envelope_above_wall_top_m": 0.028221665052733214,
+    "wall_contact_observations": 0,
+    "first_wall_contact_s": null,
+    "min_wrist_z_m": 0.26743965036333284
+  }
+}

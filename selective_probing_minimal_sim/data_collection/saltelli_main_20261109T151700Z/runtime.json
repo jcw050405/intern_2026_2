@@ -1,0 +1,9 @@
+{
+  "pid": 592362,
+  "start_ticks": 123123879,
+  "started_at_unix": 1794237441.8652825,
+  "workers": 6,
+  "state": "attempts_finished",
+  "heartbeat_at_unix": 1794329135.9048228,
+  "ended_at_unix": 1794329135.9048202
+}

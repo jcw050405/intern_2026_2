@@ -1,0 +1,21 @@
+sample_id,task,state,status,J,valid_score_row,wall_seconds,worker_pid,ended_at_unix,error
+I01_m15,insertion,finished,completed_physical_failure,0.0,True,252.26099580107257,795891,1794464194.1280081,
+I01_p15,insertion,finished,completed_physical_failure,0.0,True,250.05480110412464,795894,1794464191.933884,
+I02_m15,insertion,finished,numerical_invalid,,False,195.70312702702358,795895,1794464137.5899215,FloatingPointError('Observed tetrahedron inversion')
+I02_p15,insertion,finished,numerical_invalid,,False,194.3441072748974,795896,1794464136.2409925,FloatingPointError('Observed tetrahedron inversion')
+I03_m15,insertion,finished,geometry_blocked,,False,440.54354011197574,795898,1794464382.4621642,
+I03_p15,insertion,finished,physical_stop,,False,451.6060924679041,795897,1794464393.5279377,
+I04_m15,insertion,finished,completed_physical_failure,0.0,True,185.13303248211741,795896,1794464321.431687,
+I04_p15,insertion,finished,completed_physical_failure,0.0,True,186.536433508154,795895,1794464324.1825345,
+I05_m15,insertion,finished,numerical_invalid,,False,233.52951180306263,795894,1794464425.5255892,FloatingPointError('Observed tetrahedron inversion')
+I05_p15,insertion,finished,numerical_invalid,,False,231.04132362711243,795891,1794464425.2309697,FloatingPointError('Observed tetrahedron inversion')
+I06_m15,insertion,finished,execution_error,,False,362.9129438120872,795896,1794464684.3996472,IKError('No bounded monotone insertion route with unchanged endpoint')
+I06_p15,insertion,finished,geometry_blocked,,False,348.260594207095,795895,1794464672.4982617,
+I07_m15,insertion,finished,execution_error,,False,363.96133252605796,795898,1794464746.4405534,IKError('No bounded monotone insertion route with unchanged endpoint')
+I07_p15,insertion,finished,execution_error,,False,357.4647386739962,795897,1794464751.0805876,IKError('No bounded monotone insertion route with unchanged endpoint')
+I08_m15,insertion,finished,execution_error,,False,368.9507558911573,795891,1794464794.2332096,IKError('No bounded monotone insertion route with unchanged endpoint')
+I08_p15,insertion,finished,geometry_blocked,,False,347.98813007888384,795894,1794464773.5848908,
+I09_m15,insertion,finished,numerical_invalid,,False,390.39995910110883,795895,1794465062.9157786,FloatingPointError('Observed tetrahedron inversion')
+I09_p15,insertion,finished,numerical_invalid,,False,351.80061186500825,795896,1794465036.2909834,FloatingPointError('Observed tetrahedron inversion')
+I10_m15,insertion,finished,completed_physical_failure,0.0,True,291.7327161319554,795898,1794465038.259291,
+I10_p15,insertion,finished,completed_physical_failure,0.0,True,287.9084238728974,795897,1794465039.0706415,

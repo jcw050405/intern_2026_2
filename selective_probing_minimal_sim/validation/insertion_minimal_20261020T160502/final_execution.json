@@ -1,0 +1,15 @@
+{
+  "label": "wide_dt05_final",
+  "purpose": "post-review error-path fixes default-trajectory regression",
+  "command": [
+    "/home/rllab/selective_probing_sim/.venv/bin/python",
+    "-B",
+    "/home/rllab/selective_probing_minimal_sim/minimal_scene/insertion_task.py",
+    "--output",
+    "/home/rllab/selective_probing_minimal_sim/validation/insertion_minimal_20261020T160502/wide_dt05_final"
+  ],
+  "start_unix": 1792512835.0700862,
+  "returncode": 0,
+  "end_unix": 1792512866.949195,
+  "status": "executed"
+}

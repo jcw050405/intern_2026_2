@@ -1,0 +1,54 @@
+{
+  "full_walls": {
+    "pass": false,
+    "max_ik_position_error_m": 1.9908046117777057e-05,
+    "max_ik_rotation_error_rad": 7.924954016419736e-06,
+    "min_robot_fixture_distance_m": -0.0015000356021323547,
+    "min_robot_table_distance_m": 0.002685037580699212,
+    "first_fixture_collision": {
+      "phase": "insert",
+      "robot_geom_id": 88,
+      "robot_geom": "link7_collision_1",
+      "fixture": "insertion_wall_left",
+      "distance_m": -0.0005161711242377146
+    },
+    "first_self_collision": null,
+    "scope": "<=1mm/1deg sampled collision geometry, nominal ideal carried object only; actual physics still required"
+  },
+  "short_upright": {
+    "pass": true,
+    "max_ik_position_error_m": 1.9908046117777057e-05,
+    "max_ik_rotation_error_rad": 7.924954016419736e-06,
+    "min_robot_fixture_distance_m": 0.001001928487334691,
+    "min_robot_table_distance_m": 0.002685037580699212,
+    "first_fixture_collision": null,
+    "first_self_collision": null,
+    "scope": "<=1mm/1deg sampled collision geometry, nominal ideal carried object only; actual physics still required"
+  },
+  "short_tilt": {
+    "pass": true,
+    "max_ik_position_error_m": 1.9908046117777057e-05,
+    "max_ik_rotation_error_rad": 7.454837396711942e-06,
+    "min_robot_fixture_distance_m": 0.001512362470153858,
+    "min_robot_table_distance_m": 0.002685037580699212,
+    "first_fixture_collision": null,
+    "first_self_collision": null,
+    "scope": "<=1mm/1deg sampled collision geometry, nominal ideal carried object only; actual physics still required"
+  },
+  "short_lower": {
+    "pass": false,
+    "max_ik_position_error_m": 1.8540589506629508e-05,
+    "max_ik_rotation_error_rad": 7.28817906442281e-06,
+    "min_robot_fixture_distance_m": -0.0014750553812083488,
+    "min_robot_table_distance_m": 0.002685037580699212,
+    "first_fixture_collision": {
+      "phase": "insert",
+      "robot_geom_id": 87,
+      "robot_geom": "link7_collision_0",
+      "fixture": "insertion_wall_left",
+      "distance_m": -0.0005037839559776191
+    },
+    "first_self_collision": null,
+    "scope": "<=1mm/1deg sampled collision geometry, nominal ideal carried object only; actual physics still required"
+  }
+}

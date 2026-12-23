@@ -1,0 +1,9 @@
+{
+  "task": "push",
+  "status": "recorded_snapshot",
+  "J": null,
+  "source_episode": "/home/rllab/selective_probing_minimal_sim/validation/home_contact_frames_20261104_r1/push",
+  "source_frame": 0,
+  "source_status": "completed",
+  "role": "initial"
+}

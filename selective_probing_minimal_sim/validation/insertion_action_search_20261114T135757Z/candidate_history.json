@@ -1,0 +1,44 @@
+[
+  {
+    "id": "C01",
+    "force": 6.0,
+    "height": 0.5,
+    "tilt": -15.0,
+    "scale": 0.6
+  },
+  {
+    "id": "C02",
+    "force": 6.0,
+    "height": 0.7,
+    "tilt": 0.0,
+    "scale": 0.6
+  },
+  {
+    "id": "C03",
+    "force": 4.5,
+    "height": 0.9,
+    "tilt": 0.0,
+    "scale": 0.6
+  },
+  {
+    "id": "C04",
+    "force": 3.0,
+    "height": 0.7,
+    "tilt": 15.0,
+    "scale": 0.6
+  },
+  {
+    "id": "C05",
+    "force": 6.0,
+    "height": 0.9,
+    "tilt": 0.0,
+    "scale": 0.8
+  },
+  {
+    "id": "C06",
+    "force": 6.0,
+    "height": 0.7,
+    "tilt": -15.0,
+    "scale": 0.4
+  }
+]

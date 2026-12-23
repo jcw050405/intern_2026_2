@@ -1,0 +1,41 @@
+{
+  "seed": 20261117,
+  "candidates": [
+    {
+      "hidden": [
+        32,
+        32
+      ],
+      "lr": 0.003
+    },
+    {
+      "hidden": [
+        64,
+        32
+      ],
+      "lr": 0.003
+    },
+    {
+      "hidden": [
+        64,
+        64
+      ],
+      "lr": 0.001
+    }
+  ],
+  "common": {
+    "l2": 0.0001,
+    "batch_size": 64,
+    "max_epochs": 2000,
+    "patience": 150,
+    "eval_every": 10
+  },
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "executable": "/home/rllab/selective_probing_sim/.venv/bin/python",
+  "numpy": "2.5.3",
+  "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+  "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 /home/rllab/selective_probing_sim/.venv/bin/python -B /home/rllab/selective_probing_minimal_sim/analysis/a1_a4_20261117T103914Z/run.py",
+  "authorization": "Latest user request 2026-11-17: Lift/Push A1–A4; Push null210->0 derived only",
+  "no_new_simulation": true,
+  "no_insertion_work": true
+}

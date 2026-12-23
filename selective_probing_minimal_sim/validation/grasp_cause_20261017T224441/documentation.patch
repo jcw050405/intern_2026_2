@@ -1,0 +1,16 @@
+--- before/docs/SIMULATION_TECHNICAL_STATUS.md
++++ after/docs/SIMULATION_TECHNICAL_STATUS.md
+@@ -65,3 +65,13 @@
+ - First inspect what files/code/results actually reside on the desktop; then plan only targeted migration of reusable code (MuJoCo scene, PiPER model, logging, Push) to the new design.
+ - Prioritize physical plausibility (penetration, floating/falling below table, gripper and object relative motion, timestep convergence) before major thousands-of-run Sobol generation.
+ - Do not run full sweep or rewrite tasks until exact unapproved research parameters are clarified.
++
++## Verified desktop follow-up — 2026-10-17 grasp/contact diagnosis
++
++Status: **bounded cause-isolation completed; physical validity unresolved; no permanent model change**. See [current diagnosis status](GRASP_CAUSE_ANALYSIS_2026-10-17.md) and [full report](../validation/grasp_cause_20261017T224441/REPORT.md). The historical observations above remain historical.
++
++- Reused MuJoCo 3.13.0 and the previous 0.5/0.25 ms evidence. 17 diagnostic attempts: 15 completed, two NoSlip conditions rejected by the discrete+flex engine before stepping. Original source, data, robot assets and prior validation records were preserved; changes to contact/coupling/solver settings exist only in diagnostic models.
++- At 0.5 ms, baseline hold bottom dropped 11.156703 mm. Pad translation contributed -6.308638 mm to center motion and relative motion contributed -5.816998 mm, alongside rotation effects. This is distinct from the earlier 1 ms result. Arm-only and all-robot welded diagnostics still slipped; they are ideal interventions, not realizable PiPER controls.
++- Actual gap exceeded the 27 mm command by 1.153370 mm, decomposed into 0.605572 mm servo contribution and 0.547799 mm soft finger-coupling contribution. Recorded actuator outputs were below limits. Contact support initially had margin but terminal normal forces yielded a vertical support upper bound 0.293618 N versus 0.294300 N weight.
++- Contact compliance and friction regularization strongly affect the outcome without changing mu, mass, bulk stiffness/damping or actuator gains. All-robot welded impratio100 diagnosis reduced bottom drift from 7.574676 to 0.262338 mm. This setting is neither calibrated nor adopted; changed-condition timestep convergence is pending. NoSlip is unsupported for this scene/integrator and was not bypassed.
++- Six focused tests passed; existing controller replay and resumed full integration state matched exactly. This establishes diagnosis reproducibility, not real-world physical validity. Next work should calibrate contact/coupling intent, verify selected settings at finer timesteps, and then implement load tracking and actual-height Lift transitions. Research decisions and unapproved parameters remain unchanged.

@@ -1,0 +1,34 @@
+{
+  "status": "bounded_verification_concluded_physical_limitations_remain",
+  "force_definition": "bilateral_sum_contact_normals_N",
+  "force_definition_pending": false,
+  "active_config": "minimal_scene/config/research_b3_b5.json",
+  "existing_source_changes": [
+    "minimal_scene/grasp_insertion_task.py",
+    "minimal_scene/grasp_insertion_geometry.py",
+    "minimal_scene/lift_task.py",
+    "minimal_scene/push_task.py"
+  ],
+  "old_raw_results_and_generated_models_unchanged": true,
+  "focused_tests": 13,
+  "prior_full_tests": 71,
+  "representative_runs": [
+    "lift_sum_02",
+    "push_02",
+    "insertion_sum_support_01"
+  ],
+  "followup_task_episode_count": 5,
+  "doll_calibration": "failed_no_fabricated_mapping",
+  "physics_production_ready": false,
+  "valid_insertion_15mm_success": false,
+  "native_insertion_release_evaluation_reached": false,
+  "viewer_actual_display": ":1",
+  "viewer_logged": "viewer_joined.log",
+  "no_production_dataset": true,
+  "no_training": true,
+  "no_independent_evaluation": true,
+  "viewer_process_returncode": 0,
+  "viewer_thread_cleanup_fixed": true,
+  "prior_viewer_exit139_preserved": true,
+  "viewer_reconstruction_error_m": 0.0
+}

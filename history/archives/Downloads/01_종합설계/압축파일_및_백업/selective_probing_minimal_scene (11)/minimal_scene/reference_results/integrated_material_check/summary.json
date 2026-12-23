@@ -1,0 +1,197 @@
+{
+  "status": "development-only one-variable material check; no score or calibration",
+  "mujoco_version": "3.13.0",
+  "robot_model": "Menagerie agilex_piper (see README for source commit)",
+  "case_config": "config/integrated_material_check.json",
+  "truth_only": true,
+  "cases": [
+    {
+      "case": "piper_baseline",
+      "episode": "compress",
+      "changed": {},
+      "parameters": {
+        "young_pa": 10000,
+        "elasticity_damping_s": 0.01,
+        "mu_grip": 0.5,
+        "mu_table": 0.5
+      },
+      "csv": "reference_results/integrated_material_check/piper_baseline.csv",
+      "metrics": {
+        "settled_width_y_m": 0.030173721015143748,
+        "held_width_y_m": 0.02910579753342605,
+        "compression_y_m": 0.0010679234817176989,
+        "recovered_width_y_m": 0.030196221077151822,
+        "held_gripper_actuator_force_N": -1.0169449889346254,
+        "width_y_open_approx_0p1s_m": 0.0301803108346334,
+        "width_y_open_approx_0p3s_m": 0.030212865965801357,
+        "joint7_open_approx_0p1s_m": 0.015363230622205539,
+        "joint7_open_approx_0p3s_m": 0.019764999523017694
+      },
+      "checks": {
+        "finite_state": true,
+        "robot_table_clear": true,
+        "penetration_below_5mm": true
+      },
+      "max_penetration_m": 0.001058252472046035,
+      "wall_seconds": 3.6525674089998574,
+      "status": "completed"
+    },
+    {
+      "case": "young_50000_pa",
+      "episode": "compress",
+      "changed": {
+        "young_pa": 50000
+      },
+      "parameters": {
+        "young_pa": 50000,
+        "elasticity_damping_s": 0.01,
+        "mu_grip": 0.5,
+        "mu_table": 0.5
+      },
+      "csv": "reference_results/integrated_material_check/young_50000_pa.csv",
+      "metrics": {
+        "settled_width_y_m": 0.0300376917721767,
+        "held_width_y_m": 0.02973125102666658,
+        "compression_y_m": 0.0003064407455101205,
+        "recovered_width_y_m": 0.030038967771357318,
+        "held_gripper_actuator_force_N": -1.4498644753628334,
+        "width_y_open_approx_0p1s_m": 0.030036862229145513,
+        "width_y_open_approx_0p3s_m": 0.030038908606356884,
+        "joint7_open_approx_0p1s_m": 0.015366714140123902,
+        "joint7_open_approx_0p3s_m": 0.019764999495537176
+      },
+      "checks": {
+        "finite_state": true,
+        "robot_table_clear": true,
+        "penetration_below_5mm": true
+      },
+      "max_penetration_m": 0.0011212675637798635,
+      "wall_seconds": 3.6990153340000234,
+      "status": "completed"
+    },
+    {
+      "case": "damping_0p1_s",
+      "episode": "compress",
+      "changed": {
+        "elasticity_damping_s": 0.1
+      },
+      "parameters": {
+        "young_pa": 10000,
+        "elasticity_damping_s": 0.1,
+        "mu_grip": 0.5,
+        "mu_table": 0.5
+      },
+      "csv": "reference_results/integrated_material_check/damping_0p1_s.csv",
+      "metrics": {
+        "settled_width_y_m": 0.03017033612792864,
+        "held_width_y_m": 0.029159084835963134,
+        "compression_y_m": 0.001011251291965505,
+        "recovered_width_y_m": 0.03019059838435957,
+        "held_gripper_actuator_force_N": -1.0334608916171213,
+        "width_y_open_approx_0p1s_m": 0.02949612003447776,
+        "width_y_open_approx_0p3s_m": 0.030093100734459647,
+        "joint7_open_approx_0p1s_m": 0.015362476744269823,
+        "joint7_open_approx_0p3s_m": 0.019764999939803764
+      },
+      "checks": {
+        "finite_state": true,
+        "robot_table_clear": true,
+        "penetration_below_5mm": true
+      },
+      "max_penetration_m": 0.0011045516007125115,
+      "wall_seconds": 4.114857304999987,
+      "status": "completed"
+    },
+    {
+      "case": "drag_baseline",
+      "episode": "drag",
+      "changed": {},
+      "parameters": {
+        "young_pa": 10000,
+        "elasticity_damping_s": 0.01,
+        "mu_grip": 0.5,
+        "mu_table": 0.5
+      },
+      "csv": "reference_results/integrated_material_check/drag_baseline.csv",
+      "metrics": {
+        "object_displacement_x_m": 0.06860075284521894,
+        "max_relative_shift_m": 0.0013154377414148427,
+        "two_sided_contact_fraction_diagnostic": 1.0,
+        "mean_arm_actuator_force_norm_Nm_during_drag": 0.46007985668203233,
+        "mean_abs_gripper_actuator_force_N_during_drag": 0.7398170104812519,
+        "block_width_y_at_drag_start_m": 0.029542421893943446,
+        "max_pad_height_error_during_drag_m": 0.0024920994064696195
+      },
+      "checks": {
+        "finite_state": true,
+        "robot_table_clear": true,
+        "penetration_below_5mm": true
+      },
+      "max_penetration_m": 0.0008716757247582384,
+      "wall_seconds": 16.875714020000032,
+      "status": "completed"
+    },
+    {
+      "case": "grip_0p1",
+      "episode": "drag",
+      "changed": {
+        "mu_grip": 0.1
+      },
+      "parameters": {
+        "young_pa": 10000,
+        "elasticity_damping_s": 0.01,
+        "mu_grip": 0.1,
+        "mu_table": 0.5
+      },
+      "csv": "reference_results/integrated_material_check/grip_0p1.csv",
+      "metrics": {
+        "object_displacement_x_m": 0.0415292446658756,
+        "max_relative_shift_m": 0.028634112067512017,
+        "two_sided_contact_fraction_diagnostic": 1.0,
+        "mean_arm_actuator_force_norm_Nm_during_drag": 0.4720150900805018,
+        "mean_abs_gripper_actuator_force_N_during_drag": 0.6081372745728035,
+        "block_width_y_at_drag_start_m": 0.02953254207080179,
+        "max_pad_height_error_during_drag_m": 0.005342673338625939
+      },
+      "checks": {
+        "finite_state": true,
+        "robot_table_clear": true,
+        "penetration_below_5mm": true
+      },
+      "max_penetration_m": 0.0013007876485591804,
+      "wall_seconds": 19.252185949000022,
+      "status": "completed"
+    },
+    {
+      "case": "table_0p9",
+      "episode": "drag",
+      "changed": {
+        "mu_table": 0.9
+      },
+      "parameters": {
+        "young_pa": 10000,
+        "elasticity_damping_s": 0.01,
+        "mu_grip": 0.5,
+        "mu_table": 0.9
+      },
+      "csv": "reference_results/integrated_material_check/table_0p9.csv",
+      "metrics": {
+        "object_displacement_x_m": 0.06719501072925244,
+        "max_relative_shift_m": 0.001843666533970968,
+        "two_sided_contact_fraction_diagnostic": 1.0,
+        "mean_arm_actuator_force_norm_Nm_during_drag": 0.47153548687608177,
+        "mean_abs_gripper_actuator_force_N_during_drag": 0.7444894545148271,
+        "block_width_y_at_drag_start_m": 0.0296667626189897,
+        "max_pad_height_error_during_drag_m": 0.0028038772320517352
+      },
+      "checks": {
+        "finite_state": true,
+        "robot_table_clear": true,
+        "penetration_below_5mm": true
+      },
+      "max_penetration_m": 0.000921862348178651,
+      "wall_seconds": 16.999324888000046,
+      "status": "completed"
+    }
+  ]
+}

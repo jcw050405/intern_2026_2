@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/home/rllab/selective_probing_minimal_sim/analysis/main_review_20261116T044748Z/review_collection.py", line 237, in <module>
+    ordered=diverse(candidates)
+            ^^^^^^^^^^^^^^^^^^^
+  File "/home/rllab/selective_probing_minimal_sim/analysis/main_review_20261116T044748Z/review_collection.py", line 227, in diverse
+    j=max(remaining,key=lambda k:float(min(np.sum((u[k]-u[i])**2) for i in order)))
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/rllab/selective_probing_minimal_sim/analysis/main_review_20261116T044748Z/review_collection.py", line 227, in <lambda>
+    j=max(remaining,key=lambda k:float(min(np.sum((u[k]-u[i])**2) for i in order)))
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/rllab/selective_probing_minimal_sim/analysis/main_review_20261116T044748Z/review_collection.py", line 227, in <genexpr>
+    j=max(remaining,key=lambda k:float(min(np.sum((u[k]-u[i])**2) for i in order)))
+                                           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/rllab/selective_probing_sim/.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py", line 2337, in _sum_dispatcher
+    def _sum_dispatcher(a, axis=None, dtype=None, out=None, keepdims=None,
+    
+KeyboardInterrupt

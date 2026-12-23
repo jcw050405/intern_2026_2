@@ -1,0 +1,14 @@
+{
+  "results": {
+    "push": {
+      "returncode": 0,
+      "status": "completed",
+      "J": 0.606440875135218,
+      "valid": true,
+      "error": null,
+      "phase": "done",
+      "wall_seconds": 115.47638660296798
+    }
+  },
+  "collection_started": false
+}

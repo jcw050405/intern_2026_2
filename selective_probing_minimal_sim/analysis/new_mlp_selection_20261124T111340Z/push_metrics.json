@@ -1,0 +1,109 @@
+{
+  "architecture": [
+    6,
+    64,
+    32,
+    1
+  ],
+  "hidden_activation": "tanh",
+  "output_activation": "sigmoid",
+  "target": "continuous score J regression",
+  "loss": "MSE + 0.5*l2*sum(weight^2)",
+  "optimizer": "Adam beta1=.9 beta2=.999 eps=1e-8",
+  "config": {
+    "l2": 0.0001,
+    "batch_size": 64,
+    "max_epochs": 2000,
+    "patience": 150,
+    "eval_every": 10,
+    "hidden": [
+      64,
+      32
+    ],
+    "lr": 0.001
+  },
+  "selected_epochs": 1650,
+  "split_seed": 20261124,
+  "validation_fit_seed": 20262124,
+  "deployment_fit_seed": 20263124,
+  "training_rows_for_heldout_model": 816,
+  "heldout_rows": 208,
+  "deployment_training_rows": 1024,
+  "heldout_metrics": {
+    "n": 208,
+    "MAE": 0.1102266032468662,
+    "RMSE": 0.17885705999018636,
+    "R2": 0.7786605342320118,
+    "zero_J": {
+      "n": 49,
+      "MAE": 0.07293055395106131,
+      "RMSE": 0.10607399878969051
+    }
+  },
+  "heldout_subsets": {
+    "original_valid": {
+      "n": 159,
+      "MAE": 0.12172035428771175,
+      "RMSE": 0.19591031507978052,
+      "R2": 0.17767119000840859,
+      "zero_J": {
+        "n": 0,
+        "MAE": null,
+        "RMSE": null
+      }
+    },
+    "null_to_zero": {
+      "n": 49,
+      "MAE": 0.07293055395106131,
+      "RMSE": 0.10607399878969051,
+      "R2": null,
+      "zero_J": {
+        "n": 49,
+        "MAE": 0.07293055395106131,
+        "RMSE": 0.10607399878969051
+      }
+    }
+  },
+  "training_mean_baseline_heldout_metrics": {
+    "n": 208,
+    "MAE": 0.3310241742998764,
+    "RMSE": 0.38078720547806,
+    "R2": -0.003255102607366167,
+    "zero_J": {
+      "n": 49,
+      "MAE": 0.6160029682576669,
+      "RMSE": 0.6160029682576668
+    }
+  },
+  "validation_model_training_metrics": {
+    "n": 816,
+    "MAE": 0.06726616347543958,
+    "RMSE": 0.10910311987575241,
+    "R2": 0.9186939222406583,
+    "zero_J": {
+      "n": 160,
+      "MAE": 0.061214525907082706,
+      "RMSE": 0.09891077478929865
+    }
+  },
+  "deployment_training_metrics_NOT_validation": {
+    "n": 1024,
+    "MAE": 0.0687416521885345,
+    "RMSE": 0.10891523588314815,
+    "R2": 0.9188047186251466,
+    "zero_J": {
+      "n": 209,
+      "MAE": 0.06088519164275791,
+      "RMSE": 0.0997838238728124
+    }
+  },
+  "model_reload_exact": true,
+  "independent_simulation_evaluation": false,
+  "action_selection_evaluated": false,
+  "limitations": [
+    "One fixed heldout split, limited 128 base blocks; no independent simulation or real-world evaluation.",
+    "Heldout metrics apply to the 816-row validation model, not the all-1024-row deployment refit.",
+    "Inner CV is used for model/epoch selection and is optimistic as a performance estimate.",
+    "Push target includes zero-assigned numerical/safety/release errors under explicit user approval."
+  ]
+}

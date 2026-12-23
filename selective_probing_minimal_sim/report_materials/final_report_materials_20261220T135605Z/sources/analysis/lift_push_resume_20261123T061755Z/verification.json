@@ -1,0 +1,22 @@
+{
+  "original_712_immutable_record_hashes_unchanged": 2848,
+  "original_712_trajectories_unchanged": true,
+  "score_and_physics_source_unchanged": true,
+  "tasks": {
+    "lift": {
+      "finished": 1024,
+      "valid_scores_recomputed": 1010,
+      "seed": 2026112203,
+      "runtime": "attempts_finished"
+    },
+    "push": {
+      "finished": 1024,
+      "valid_scores_recomputed": 815,
+      "seed": 2026112204,
+      "runtime": "attempts_finished"
+    }
+  },
+  "no_source_modifications": true,
+  "Sobol_archives_and_CI_verified": true,
+  "bootstrap_replicates_per_task": 20000
+}

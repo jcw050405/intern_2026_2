@@ -1,0 +1,21 @@
+{
+  "checks": {
+    "original_53_files_unchanged": true,
+    "selected_48_cpu_csv_identical": true,
+    "cpu_episodes_48": true,
+    "original_cpu_environment_313": true,
+    "gpu_runs_completed_finite_no_buffer_overflow": true,
+    "cpu_version_parity": true,
+    "elasticity_5x": true,
+    "damping_10x": true,
+    "table_and_pad_friction_independent": true,
+    "both_cuda_devices_used": true,
+    "actual_cuda_kernel_events": true,
+    "dual_processes_exit_zero": true,
+    "warnings_disclosed": true,
+    "monitor_stopped": true,
+    "menagerie_clean": true
+  },
+  "all_pass": true,
+  "note": "Passing these integrity checks does not certify physical validity or end-to-end GPU speedup."
+}

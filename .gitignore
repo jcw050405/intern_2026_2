@@ -1,0 +1,39 @@
+# Environments and local build artifacts
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+*.so
+*.mjb
+*.lock
+.cache/
+.pytest_cache/
+plot_cache/
+plot_packages/
+sampler_packages/
+*.log
+MUJOCO_LOG.TXT
+# Credentials, browser profiles and private artifacts
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+auth.json
+credentials.json
+session_id
+# Video outputs and archives
+*.mp4
+*.webm
+*.avi
+*.mov
+*.mkv
+*.gif
+*.wmv
+*.zip
+*.tar
+*.tar.gz
+# Raw large simulation output; the archived representatives are explicitly tracked.
+*.jsonl.gz

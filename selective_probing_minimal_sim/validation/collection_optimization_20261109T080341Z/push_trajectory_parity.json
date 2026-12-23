@@ -1,0 +1,24 @@
+{
+  "all_keys_equal": true,
+  "arrays": {
+    "time_s": true,
+    "phase": true,
+    "qpos": true,
+    "qvel": true,
+    "ctrl": true,
+    "actuator_output": true,
+    "actuator_force_time_s": true,
+    "applied_force_valid": true,
+    "vertices": true,
+    "center": true,
+    "object_fit_R": true,
+    "pad_pos": true,
+    "pad_R": true,
+    "wrist_pos": true,
+    "wrist_R": true,
+    "relative_center": true,
+    "padlocal_vertices": true,
+    "object_velocity_world": true,
+    "arm_reference_qpos": true
+  }
+}

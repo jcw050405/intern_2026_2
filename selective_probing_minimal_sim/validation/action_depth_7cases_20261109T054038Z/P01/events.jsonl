@@ -1,0 +1,10 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "settle", "time_s": 0.0}
+{"type": "phase_enter", "phase": "preapproach_raise", "time_s": 0.5000000000000003}
+{"type": "motion_settle", "phase": "preapproach_raise", "time_s": 3.0015000000001697, "velocity_max_rad_s": 0.0180081006857179, "settled": true}
+{"type": "phase_enter", "phase": "approach", "time_s": 3.0015000000001697}
+{"type": "phase_enter", "phase": "close", "time_s": 9.851000000000548}
+{"type": "phase_enter", "phase": "grasp_settle", "time_s": 12.244500000003473}
+{"type": "physical_failure", "reason": "grip_force_target_not_settled", "phase": "grasp_settle", "time_s": 15.24450000000714}
+{"type": "phase_enter", "phase": "failure_observation", "time_s": 15.24450000000714}
+{"type": "phase_enter", "phase": "done", "time_s": 19.2445000000005}

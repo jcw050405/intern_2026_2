@@ -1,0 +1,4 @@
+{
+  "pass": false,
+  "error": "RuntimeError('IK target not reached: [0.3649699384815507, 0.001400000000000003, 0.429] err=1.3055025350344995e-05')"
+}

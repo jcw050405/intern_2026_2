@@ -1,0 +1,217 @@
+{
+  "lift": {
+    "task": "lift",
+    "planned": 1024,
+    "finished": 1024,
+    "pending": 0,
+    "valid": 1024,
+    "J_zero": 690,
+    "J_one": 321,
+    "J_partial": 13,
+    "J_null": 0,
+    "endpoint_fraction_among_valid": 0.9873046875,
+    "quantiles_valid": {
+      "min": 0.0,
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 1.0,
+      "max": 1.0
+    },
+    "near_zero_le_0_05_valid": 690,
+    "near_one_ge_0_95_valid": 333,
+    "null_status_counts": {},
+    "null_primary_cause_counts": {},
+    "zero_status_counts": {
+      "completed_physical_failure": 690
+    },
+    "zero_physical_failure_reasons": {
+      "bilateral_contact_lost_rise": 669,
+      "grip_force_target_not_settled": 21
+    },
+    "valid_shape_plateau_count": 1024,
+    "zero_cause_counts": {
+      "R_hold_zero": 690
+    },
+    "partial_score_components": [
+      {
+        "sample_id": "lift_0177",
+        "J": 0.9268750000001014,
+        "R_hold": 0.9268750000001014,
+        "Q_shape": 1.0
+      },
+      {
+        "sample_id": "lift_0359",
+        "J": 0.9760000000001178,
+        "R_hold": 0.9760000000001178,
+        "Q_shape": 1.0
+      },
+      {
+        "sample_id": "lift_0440",
+        "J": 0.9812500000001195,
+        "R_hold": 0.9812500000001195,
+        "Q_shape": 1.0
+      },
+      {
+        "sample_id": "lift_0443",
+        "J": 0.9812500000001195,
+        "R_hold": 0.9812500000001195,
+        "Q_shape": 1.0
+      },
+      {
+        "sample_id": "lift_0445",
+        "J": 0.9841250000001205,
+        "R_hold": 0.9841250000001205,
+        "Q_shape": 1.0
+      },
+      {
+        "sample_id": "lift_0550",
+        "J": 0.9902500000001225,
+        "R_hold": 0.9902500000001225,
+        "Q_shape": 1.0
+      },
+      {
+        "sample_id": "lift_0624",
+        "J": 0.9962500000001245,
+        "R_hold": 0.9962500000001245,
+        "Q_shape": 1.0
+      },
+      {
+        "sample_id": "lift_0626",
+        "J": 0.9898750000001224,
+        "R_hold": 0.9898750000001224,
+        "Q_shape": 1.0
+      },
+      {
+        "sample_id": "lift_0627",
+        "J": 0.9958750000001244,
+        "R_hold": 0.9958750000001244,
+        "Q_shape": 1.0
+      },
+      {
+        "sample_id": "lift_0645",
+        "J": 0.9868750000001214,
+        "R_hold": 0.9868750000001214,
+        "Q_shape": 1.0
+      },
+      {
+        "sample_id": "lift_0837",
+        "J": 0.9931250000001235,
+        "R_hold": 0.9931250000001235,
+        "Q_shape": 1.0
+      },
+      {
+        "sample_id": "lift_0838",
+        "J": 0.973625000000117,
+        "R_hold": 0.973625000000117,
+        "Q_shape": 1.0
+      },
+      {
+        "sample_id": "lift_0900",
+        "J": 0.9848750000001207,
+        "R_hold": 0.9848750000001207,
+        "Q_shape": 1.0
+      }
+    ]
+  },
+  "push": {
+    "task": "push",
+    "planned": 1024,
+    "finished": 1024,
+    "pending": 0,
+    "valid": 814,
+    "J_zero": 0,
+    "J_one": 0,
+    "J_partial": 814,
+    "J_null": 210,
+    "endpoint_fraction_among_valid": 0.0,
+    "quantiles_valid": {
+      "min": 1.3104872314751589e-05,
+      "q25": 0.6784695411776257,
+      "median": 0.8632767984817541,
+      "q75": 0.9478938985742593,
+      "max": 0.9981347047080007
+    },
+    "near_zero_le_0_05_valid": 19,
+    "near_one_ge_0_95_valid": 198,
+    "null_status_counts": {
+      "physical_stop": 122,
+      "numerical_invalid": 88
+    },
+    "null_primary_cause_counts": {
+      "release_not_observed": 33,
+      "numerical_invalid": 88,
+      "robot_environment_contact": 89
+    },
+    "zero_status_counts": {},
+    "zero_physical_failure_reasons": {},
+    "valid_shape_plateau_count": null,
+    "zero_cause_counts": {
+      "fallen_true": 0
+    }
+  },
+  "insertion": {
+    "task": "insertion",
+    "planned": 1024,
+    "finished": 674,
+    "pending": 350,
+    "valid": 590,
+    "J_zero": 587,
+    "J_one": 0,
+    "J_partial": 3,
+    "J_null": 84,
+    "endpoint_fraction_among_valid": 0.9949152542372881,
+    "quantiles_valid": {
+      "min": 0.0,
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 0.0,
+      "max": 0.9663322151160244
+    },
+    "near_zero_le_0_05_valid": 587,
+    "near_one_ge_0_95_valid": 2,
+    "null_status_counts": {
+      "numerical_invalid": 71,
+      "physical_stop": 13
+    },
+    "null_primary_cause_counts": {
+      "numerical_invalid": 71,
+      "release_not_observed": 12,
+      "early_fixture_contact_transport": 1
+    },
+    "zero_status_counts": {
+      "completed": 587
+    },
+    "zero_physical_failure_reasons": {
+      "completed": 587
+    },
+    "valid_shape_plateau_count": 590,
+    "zero_cause_counts": {
+      "fully_out_true": 74,
+      "not_fully_out_and_depth_nonpositive": 513,
+      "zero_depth_missing_fallback": 0
+    },
+    "partial_score_components": [
+      {
+        "sample_id": "insertion_0208",
+        "J": 0.9633035866853897,
+        "Q_depth": 0.9633035866853897,
+        "Q_shape": 1.0,
+        "depth_m": 0.014449553800280845
+      },
+      {
+        "sample_id": "insertion_0210",
+        "J": 0.4631937442059586,
+        "Q_depth": 0.4631937442059586,
+        "Q_shape": 1.0,
+        "depth_m": 0.006947906163089379
+      },
+      {
+        "sample_id": "insertion_0211",
+        "J": 0.9663322151160244,
+        "Q_depth": 0.9663322151160244,
+        "Q_shape": 1.0,
+        "depth_m": 0.014494983226740366
+      }
+    ]
+  }
+}

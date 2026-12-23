@@ -1,0 +1,16 @@
+--- before/docs/SIMULATION_TECHNICAL_STATUS.md
++++ after/docs/SIMULATION_TECHNICAL_STATUS.md
+@@ -75,3 +75,13 @@
+ - Actual gap exceeded the 27 mm command by 1.153370 mm, decomposed into 0.605572 mm servo contribution and 0.547799 mm soft finger-coupling contribution. Recorded actuator outputs were below limits. Contact support initially had margin but terminal normal forces yielded a vertical support upper bound 0.293618 N versus 0.294300 N weight.
+ - Contact compliance and friction regularization strongly affect the outcome without changing mu, mass, bulk stiffness/damping or actuator gains. All-robot welded impratio100 diagnosis reduced bottom drift from 7.574676 to 0.262338 mm. This setting is neither calibrated nor adopted; changed-condition timestep convergence is pending. NoSlip is unsupported for this scene/integrator and was not bypassed.
+ - Six focused tests passed; existing controller replay and resumed full integration state matched exactly. This establishes diagnosis reproducibility, not real-world physical validity. Next work should calibrate contact/coupling intent, verify selected settings at finer timesteps, and then implement load tracking and actual-height Lift transitions. Research decisions and unapproved parameters remain unchanged.
++
++## Verified desktop follow-up — 2026-10-21 minimal Lift implementation
++
++Status: **minimal execution/observation/logging implemented; physical calibration and research assessment pending**. See [Lift status](LIFT_MINIMAL_STATUS_2026-10-21.md) and [full report](../validation/lift_minimal_20261021T000451/REPORT.md).
++
++- Added `lift_task.py`, `sim_observation.py`, `episode_log.py`, a development config and focused tests. Reused existing IK and scene builder; original Grasp/Push, robot XML and raw results were preserved. No material/contact/actuator tuning, GPU or Sobol work.
++- Actual task-validation episodes: seven within the approved eight-run ceiling, including isolated original Grasp/Push regressions. Ten fast tests passed. Identical 0.5 ms Lift runs and the final recovery fix produced exactly matching recorded trajectories.
++- The bounded rise ended at node-bottom clearance 49.977627 mm (0.5 ms) / 49.996566 mm (0.25 ms). Each entered a separate four-second `observe_failure`. Late inertial crossings reached peaks 51.291710 / 51.309859 mm; observation ended at 39.213644 / 39.410312 mm. `target_not_reached` refers to the bounded rise, not the whole episode. Late crossings were not relabeled as a successful hold.
++- End-height timestep difference was 0.196667 mm. Warning counters and observed tetra inversions were zero; contact penetration, relative slip, pad pose drift and gap/coupling errors remain. No research success, calibrated grip force or J_Lift was assigned. Actual successful-hold physics was not exercised; event logic was unit tested.
++- 50 mm/four seconds and vertex-min target definition are development validation settings under the latest user instruction. Final evaluation tolerances and real-world accuracy remain unresolved. A single initialization-provenance error found by independent review was reproduced and fixed; original model behavior was unchanged.

@@ -1,0 +1,421 @@
+{
+  "status": "passed for bounded cause-isolation; physical model not calibrated or permanently changed",
+  "checked_at": "2026-10-17T23:04:21.101938+09:00",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "executable": "/home/rllab/selective_probing_sim/.venv/bin/python",
+  "mujoco": "3.13.0",
+  "counts": {
+    "attempted": 17,
+    "completed": 15,
+    "unsupported": 2
+  },
+  "physics_steps_completed": 156590,
+  "preservation": {
+    "checked": 2746,
+    "unchanged": 2745,
+    "authorized_document_updates": [
+      "docs/SIMULATION_TECHNICAL_STATUS.md"
+    ],
+    "unapproved_changes": []
+  },
+  "authorized_doc_updates": {
+    "docs/SIMULATION_TECHNICAL_STATUS.md": {
+      "before_sha256": "a00711b548c2ab78d7422e8255acc0cd4bf061e6761164937896eaee1089e586",
+      "after_sha256": "45fa0d44d23b91a1828e125d0b8c2981130b3a8dff12ec6cab6b016795153199",
+      "backup": "documentation_before/SIMULATION_TECHNICAL_STATUS.md",
+      "authorization": "User explicitly requested project status update; appended verified facts only."
+    }
+  },
+  "robot_git_clean": true,
+  "robot_commit": "4d038b3feae26ec82b46a4d586379114012a8ac7",
+  "focused_tests_passed": 6,
+  "test_log": "regression_final_v2.log",
+  "old_regression_8_tests": "prior evidence reused, not rerun",
+  "replay_exact": {
+    "close": {
+      "qpos": true,
+      "qvel": true,
+      "ctrl": true,
+      "vertices": true
+    },
+    "lift": {
+      "qpos": true,
+      "qvel": true,
+      "ctrl": true,
+      "vertices": true
+    },
+    "hold": {
+      "qpos": true,
+      "qvel": true,
+      "ctrl": true,
+      "vertices": true
+    }
+  },
+  "restart_exact": {
+    "qpos": true,
+    "qvel": true,
+    "ctrl": true,
+    "integration": true
+  },
+  "model_invariants_asserted": [
+    "mass",
+    "bulk flex stiffness/damping",
+    "flex radius",
+    "geom friction",
+    "actuator gain/bias/force range/control range"
+  ],
+  "effective_model_metadata": {
+    "both_full": {
+      "nq": 200,
+      "dt": 0.0005,
+      "impratio": 10.0,
+      "noslip_iterations": 0,
+      "eq_solref": [
+        [
+          0.02,
+          1.0
+        ]
+      ],
+      "eq_solimp": [
+        [
+          0.9,
+          0.95,
+          0.001,
+          0.5,
+          2.0
+        ]
+      ],
+      "flex_damping": [
+        0.01
+      ],
+      "structural_xml_sha256": "f79ab898ca45729a0644abc3314136d67a50056b7b954fb1a8050c57174bdab3",
+      "effective_mjb_sha256": null
+    },
+    "hold_all_fixed": {
+      "nq": 192,
+      "dt": 0.0005,
+      "impratio": 10.0,
+      "noslip_iterations": 0,
+      "eq_solref": [],
+      "eq_solimp": [],
+      "flex_damping": [
+        0.01
+      ],
+      "structural_xml_sha256": "9a980549a8e0e15c175c0bd59486c0953c59a1e3a4bd09c4f95ccd31ad43992b",
+      "effective_mjb_sha256": "302196a1835d148b714573467f28ce6934568582fb1c18fa982d96080f24a216"
+    },
+    "hold_all_fixed_both": {
+      "nq": 192,
+      "dt": 0.0005,
+      "impratio": 10.0,
+      "noslip_iterations": 0,
+      "eq_solref": [],
+      "eq_solimp": [],
+      "flex_damping": [
+        0.01
+      ],
+      "structural_xml_sha256": "9a980549a8e0e15c175c0bd59486c0953c59a1e3a4bd09c4f95ccd31ad43992b",
+      "effective_mjb_sha256": "1fed4a3c98face101287f92920af5799d104899e4f5b7952094e6d8ad0fbac1f"
+    },
+    "hold_all_fixed_impratio100": {
+      "nq": 192,
+      "dt": 0.0005,
+      "impratio": 100.0,
+      "noslip_iterations": 0,
+      "eq_solref": [],
+      "eq_solimp": [],
+      "flex_damping": [
+        0.01
+      ],
+      "structural_xml_sha256": "9a980549a8e0e15c175c0bd59486c0953c59a1e3a4bd09c4f95ccd31ad43992b",
+      "effective_mjb_sha256": "69b19c50f18bc6b8587e127b821b8075c6c5b4d64ff213735b756b309bef3d9b"
+    },
+    "hold_arm_fixed": {
+      "nq": 194,
+      "dt": 0.0005,
+      "impratio": 10.0,
+      "noslip_iterations": 0,
+      "eq_solref": [
+        [
+          0.02,
+          1.0
+        ]
+      ],
+      "eq_solimp": [
+        [
+          0.9,
+          0.95,
+          0.001,
+          0.5,
+          2.0
+        ]
+      ],
+      "flex_damping": [
+        0.01
+      ],
+      "structural_xml_sha256": "8154b497557b4d488ae8a8daeee5cf8d52d26a8662561b632c988e8e66856f3e",
+      "effective_mjb_sha256": "35fc1157daa95755179352f353f7680a261075e1e009638167e52a6aad1e5a08"
+    },
+    "hold_base": {
+      "nq": 200,
+      "dt": 0.0005,
+      "impratio": 10.0,
+      "noslip_iterations": 0,
+      "eq_solref": [
+        [
+          0.02,
+          1.0
+        ]
+      ],
+      "eq_solimp": [
+        [
+          0.9,
+          0.95,
+          0.001,
+          0.5,
+          2.0
+        ]
+      ],
+      "flex_damping": [
+        0.01
+      ],
+      "structural_xml_sha256": "3ac696a1827873f109fa6cb4bc4892fb3eed5a9a91097be23f431c62fc41e4cc",
+      "effective_mjb_sha256": "a300f7e46bfe4822c62182846898c3cc2d81c625db9529c2d46723ecc47904e5"
+    },
+    "hold_both": {
+      "nq": 200,
+      "dt": 0.0005,
+      "impratio": 10.0,
+      "noslip_iterations": 0,
+      "eq_solref": [
+        [
+          0.02,
+          1.0
+        ]
+      ],
+      "eq_solimp": [
+        [
+          0.9,
+          0.95,
+          0.001,
+          0.5,
+          2.0
+        ]
+      ],
+      "flex_damping": [
+        0.01
+      ],
+      "structural_xml_sha256": "3ac696a1827873f109fa6cb4bc4892fb3eed5a9a91097be23f431c62fc41e4cc",
+      "effective_mjb_sha256": "72460933047a4df523d19500897b41fa61a04cb0aec4a6410e794dd3c8d12db7"
+    },
+    "hold_coupling_ref": {
+      "nq": 200,
+      "dt": 0.0005,
+      "impratio": 10.0,
+      "noslip_iterations": 0,
+      "eq_solref": [
+        [
+          0.005,
+          1.0
+        ]
+      ],
+      "eq_solimp": [
+        [
+          0.9,
+          0.95,
+          0.001,
+          0.5,
+          2.0
+        ]
+      ],
+      "flex_damping": [
+        0.01
+      ],
+      "structural_xml_sha256": "3ac696a1827873f109fa6cb4bc4892fb3eed5a9a91097be23f431c62fc41e4cc",
+      "effective_mjb_sha256": "3c4da255d0b7a9a354ce767ee677ef3a6ae9c652902677c67887dcae7ee07dd9"
+    },
+    "hold_damping2": {
+      "nq": 200,
+      "dt": 0.0005,
+      "impratio": 10.0,
+      "noslip_iterations": 0,
+      "eq_solref": [
+        [
+          0.02,
+          1.0
+        ]
+      ],
+      "eq_solimp": [
+        [
+          0.9,
+          0.95,
+          0.001,
+          0.5,
+          2.0
+        ]
+      ],
+      "flex_damping": [
+        0.01
+      ],
+      "structural_xml_sha256": "3ac696a1827873f109fa6cb4bc4892fb3eed5a9a91097be23f431c62fc41e4cc",
+      "effective_mjb_sha256": "096a822bcf31d164d5d6b87c59ce4222e68cf75b33ef1adf075a6dc93c6d7f22"
+    },
+    "hold_gripper_fixed": {
+      "nq": 198,
+      "dt": 0.0005,
+      "impratio": 10.0,
+      "noslip_iterations": 0,
+      "eq_solref": [],
+      "eq_solimp": [],
+      "flex_damping": [
+        0.01
+      ],
+      "structural_xml_sha256": "c5ba9908140ee6255d9ed04841a98ce16fbcfba67da50f209622a07d6830fac6",
+      "effective_mjb_sha256": "46739b9533abbd9f157057505f5111e32b64c0a48abee3668d4a0920e8d9f918"
+    },
+    "hold_imp": {
+      "nq": 200,
+      "dt": 0.0005,
+      "impratio": 10.0,
+      "noslip_iterations": 0,
+      "eq_solref": [
+        [
+          0.02,
+          1.0
+        ]
+      ],
+      "eq_solimp": [
+        [
+          0.9,
+          0.95,
+          0.001,
+          0.5,
+          2.0
+        ]
+      ],
+      "flex_damping": [
+        0.01
+      ],
+      "structural_xml_sha256": "3ac696a1827873f109fa6cb4bc4892fb3eed5a9a91097be23f431c62fc41e4cc",
+      "effective_mjb_sha256": "a55ad43e9267699cc78d4aac903040eb5a37228ce5b11204d14e0e3c68ae16b3"
+    },
+    "hold_impratio100": {
+      "nq": 200,
+      "dt": 0.0005,
+      "impratio": 100.0,
+      "noslip_iterations": 0,
+      "eq_solref": [
+        [
+          0.02,
+          1.0
+        ]
+      ],
+      "eq_solimp": [
+        [
+          0.9,
+          0.95,
+          0.001,
+          0.5,
+          2.0
+        ]
+      ],
+      "flex_damping": [
+        0.01
+      ],
+      "structural_xml_sha256": "3ac696a1827873f109fa6cb4bc4892fb3eed5a9a91097be23f431c62fc41e4cc",
+      "effective_mjb_sha256": "9ed39842924dfbdb595f73a8f5ea6b034b45f122d66be76fc737decded38066a"
+    },
+    "hold_ref": {
+      "nq": 200,
+      "dt": 0.0005,
+      "impratio": 10.0,
+      "noslip_iterations": 0,
+      "eq_solref": [
+        [
+          0.02,
+          1.0
+        ]
+      ],
+      "eq_solimp": [
+        [
+          0.9,
+          0.95,
+          0.001,
+          0.5,
+          2.0
+        ]
+      ],
+      "flex_damping": [
+        0.01
+      ],
+      "structural_xml_sha256": "3ac696a1827873f109fa6cb4bc4892fb3eed5a9a91097be23f431c62fc41e4cc",
+      "effective_mjb_sha256": "714602bc5825c6f310119853a9ec0a1b5d66b4c5cf81acf582c063c47b2e9b6c"
+    },
+    "hold_stiffness4": {
+      "nq": 200,
+      "dt": 0.0005,
+      "impratio": 10.0,
+      "noslip_iterations": 0,
+      "eq_solref": [
+        [
+          0.02,
+          1.0
+        ]
+      ],
+      "eq_solimp": [
+        [
+          0.9,
+          0.95,
+          0.001,
+          0.5,
+          2.0
+        ]
+      ],
+      "flex_damping": [
+        0.01
+      ],
+      "structural_xml_sha256": "3ac696a1827873f109fa6cb4bc4892fb3eed5a9a91097be23f431c62fc41e4cc",
+      "effective_mjb_sha256": "f6fb8e70e9e06619501907054005bc5f94863c801e752859213fc04028ca5e30"
+    },
+    "reference_full": {
+      "nq": 200,
+      "dt": 0.0005,
+      "impratio": 10.0,
+      "noslip_iterations": 0,
+      "eq_solref": [
+        [
+          0.02,
+          1.0
+        ]
+      ],
+      "eq_solimp": [
+        [
+          0.9,
+          0.95,
+          0.001,
+          0.5,
+          2.0
+        ]
+      ],
+      "flex_damping": [
+        0.01
+      ],
+      "structural_xml_sha256": "3ac696a1827873f109fa6cb4bc4892fb3eed5a9a91097be23f431c62fc41e4cc",
+      "effective_mjb_sha256": null
+    }
+  },
+  "source_hashes": {
+    "run_causes.py": "868ae4912b340f559fb0f199860dce36a8998442dbcc4378aeacf4878549ad54",
+    "analyze_causes.py": "4569f294b4e532fdca7e49553a632a9f08a22af68fa9bbeeb2a9bd9435cb43b4",
+    "test_cause_tools.py": "ddabaca3e221b99dc7d4d7c7e6a58017c9b05e7632cf97c99ea53d0f7012da2c",
+    "cause_tools.py": "cfc868d9a33884d23e1a70ad85f2ada5e105ecc455c574fa5a9e41aaee749b76"
+  },
+  "report_sha256": "3c38d087f81c2561920c3f1b86e0e5eb1d3f5ec83ca986bfccff06fc7796c90a",
+  "data_analysis_sha256": "a547b9c30101233de0d2aa01ed1bacf43d23fb020b6c59f4cd02ee13848f5d38",
+  "limitations": [
+    "NoSlip unsupported in discrete+flex",
+    "changed conditions not refined to 0.25 ms",
+    "welded robot is idealized",
+    "no real-world calibration or Lift success claim"
+  ]
+}

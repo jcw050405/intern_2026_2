@@ -1,0 +1,110 @@
+{
+  "sample": {
+    "task": "insertion",
+    "sample_id": "insertion_0911",
+    "row_index": 911,
+    "base_index": 113,
+    "matrix": "B",
+    "swap_index": null,
+    "swap_variable": null,
+    "seed": 20261105,
+    "columns": [
+      "mass_kg",
+      "keff_N_mm",
+      "mu_table",
+      "grip_force_N",
+      "height_ratio",
+      "tilt_deg"
+    ],
+    "values": [
+      0.17763642272911967,
+      0.6025110966525972,
+      0.18740404630079865,
+      3.3581730276346207,
+      0.5941083796322346,
+      -2.252505859360099
+    ],
+    "normalized": [
+      0.8822969617322087,
+      0.43215870950371027,
+      0.0971156070008874,
+      0.11939100921154022,
+      0.23527094908058643,
+      0.42491647135466337
+    ]
+  },
+  "state": "finished",
+  "valid_score_row": true,
+  "submitted_at_unix": 1797576802.222576,
+  "coordinator_pid": 145447,
+  "result": {
+    "stage": "episode",
+    "config_path": "/home/rllab/selective_probing_minimal_sim/data_collection/insertion_saltelli_slot098_20261217/inputs/insertion_0911.json",
+    "calibration_path": "/home/rllab/selective_probing_minimal_sim/data_collection/insertion_saltelli_slot098_20261217/calibrations/d63ec4040bdcc403104d74a7d83d75b8a9909ea22733d3d288d8d230dd8fe788/calibration.json",
+    "calibration_key": "d63ec4040bdcc403104d74a7d83d75b8a9909ea22733d3d288d8d230dd8fe788",
+    "task_executed": true,
+    "calibrated_keff_N_mm": 0.6215528011491331,
+    "young_pa": 15133.64522919515,
+    "episode_path": "/home/rllab/selective_probing_minimal_sim/data_collection/insertion_saltelli_slot098_20261217/episodes/insertion/insertion_0911",
+    "returncode": 0,
+    "status": "completed",
+    "J": 0.0,
+    "numerically_valid": true,
+    "score_valid": true,
+    "evaluation_complete": true,
+    "error": null,
+    "error_kind": null,
+    "traceback": null,
+    "failure_reason": null,
+    "simulated_seconds": 34.357000000073036,
+    "termination_phase": "done",
+    "input_verified": true,
+    "mass_verification": {
+      "requested_kg": 0.17763642272911967,
+      "xml_kg": 0.177636423,
+      "compiled_flex_kg": 0.17763642300000002,
+      "xml_error_kg": 2.7088031817612546e-10,
+      "compiled_error_kg": 2.7088034593170107e-10,
+      "tolerance_kg": 1.7773642272911969e-09,
+      "passed": true
+    },
+    "actual_mass_kg": 0.17763642300000002,
+    "actual_mu_table": 0.18740404630079865,
+    "actual_mu_grip": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "actual_young_xml_pa": 15133.6452,
+    "dt": 0.00025,
+    "calibration_spec": {
+      "object": "squishy",
+      "dimensions": [
+        0.045,
+        0.045,
+        0.045
+      ],
+      "mass_kg": 0.17763642272911967,
+      "keff_N_mm": 0.6025110966525972,
+      "calibration_source": "59f77f50e0db61db1572e97fe176021944c1c1b31095f3e062457ae7b34b360e",
+      "mujoco": "3.13.0"
+    },
+    "ended_at_unix": 1797577239.792469,
+    "wall_seconds": 437.5683789710165,
+    "worker_pid": 145457,
+    "cache_hit": false,
+    "calibration_wall_seconds": 10.961963873996865,
+    "worker_peak_rss_kib": 843356,
+    "children_peak_rss_kib": 843356,
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    },
+    "episode_complete": "episodes/insertion/insertion_0911/episode_complete.json",
+    "episode_J": 0.0
+  },
+  "ended_at_unix": 1797577239.792469
+}

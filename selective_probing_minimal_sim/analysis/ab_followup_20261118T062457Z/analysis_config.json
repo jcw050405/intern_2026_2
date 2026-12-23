@@ -1,0 +1,36 @@
+{
+  "source": "validation/ab_independent_20261117T130603Z",
+  "completed_candidates": [
+    {
+      "ended_at_unix": 1794932171.5350778,
+      "path": "validation/ab_independent_20261117T130603Z"
+    }
+  ],
+  "policy": "original null -> derived zero for BOTH tasks; original experiment and previous analysis preserved",
+  "approved_property_bounds": {
+    "mass_kg": [
+      0.01,
+      0.2
+    ],
+    "keff_N_mm": [
+      0.3,
+      1.0
+    ],
+    "mu_table": [
+      0.1,
+      1.0
+    ]
+  },
+  "regions": "approved range equal-width thirds, lower inclusive / upper exclusive except final upper inclusive",
+  "sign_counts": "exact >0, <0, ==0; no tolerance changes sign counts",
+  "bootstrap": {
+    "seed": 20261118,
+    "resamples": 10000,
+    "unit": "one paired scenario containing C0/C1/C2",
+    "method": "pointwise percentile 95% CI of mean paired contrasts; 98 empirical scenario rows resampled jointly",
+    "shared_indices_across_contrasts_and_tasks": true,
+    "limitation": "84 uniform + 14 fixed boundary scenarios; empirical mixture bootstrap is exploratory, not exact iid-prior or simultaneous coverage"
+  },
+  "no_27_region_analysis": true,
+  "no_additional_statistical_tests": true
+}

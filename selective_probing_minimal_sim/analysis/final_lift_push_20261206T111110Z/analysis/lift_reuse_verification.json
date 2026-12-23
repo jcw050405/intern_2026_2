@@ -1,0 +1,49 @@
+{
+  "dataset": {
+    "rows": 1024,
+    "complete_blocks": 128,
+    "raw_valid": 1010,
+    "raw_zero": 415,
+    "raw_positive": 595,
+    "raw_one": 44,
+    "raw_partial": 551,
+    "raw_null": 14,
+    "raw_null_causes": {
+      "tetrahedron_inversion": 14
+    },
+    "derived_zero": 429,
+    "derived_positive": 595
+  },
+  "selected_C2_property": "mass_kg",
+  "checkpoint": "validation/lift_hurdle_push_20261206T081004Z/lift/lift_hurdle_final.npz",
+  "checkpoint_sha256": "de9cbb48ffaf806fd763a15c8c8bb24ccdf2f3b85c28589a476e8120dc43e56f",
+  "checkpoint_architecture": [
+    6,
+    32,
+    16,
+    1
+  ],
+  "training_metrics_from_checkpoint_metadata": {
+    "n": 1024,
+    "positive": 595,
+    "raw_null": 14,
+    "MAE": 0.0337702675852524,
+    "RMSE": 0.09330813466281002,
+    "R2": 0.9602771905806806
+  },
+  "predictions_verified_against_saved_archive": 1024,
+  "maximum_prediction_abs_difference": 0.0,
+  "sobol_points_intervals_and_scores_verified_against_saved_archive": true,
+  "frozen_source_sha256": {
+    "analysis/new_mlp_selection_20261124T111340Z/lift_data.npz": "33d10e1350a36d93a40694c327771d004480897315402fe83a31cc9b9f3b8177",
+    "analysis/new_mlp_selection_20261124T111340Z/lift_data.csv": "473667f86613a10d96f483f2f3bac16ebb91fe45d40f26b10afecb0cc778cc89",
+    "analysis/new_mlp_selection_20261124T111340Z/lift_normalization.json": "a5e23c7b6eedc7615538d967d1f33772b767ccd8e80f2f2e32dc17bf8c4bbdcc",
+    "analysis/lift_push_resume_20261123T061755Z/lift_sobol_bootstrap.npz": "23470113f06c54f78c9be39fdf5f9ba0f1fa96fb0070f05dd1c7faefb5861745",
+    "analysis/lift_push_resume_20261123T061755Z/lift_sobol.json": "41ca6fc46c43f54eb0b7aa37622cb88802eb93f220329add853eb1afbe09930d",
+    "validation/lift_hurdle_push_20261206T081004Z/lift/final_training.json": "7a557da79baf258c266c16ef6d6899665f834da51c806177c0cc12165018623d",
+    "validation/lift_hurdle_push_20261206T081004Z/lift/training_predictions.npz": "3193a8e703018dfc39cf3183b6fa76a3cb253072ee0969dae54928a7f524acb1",
+    "validation/lift_hurdle_push_20261206T081004Z/lift/lift_hurdle_final.npz": "de9cbb48ffaf806fd763a15c8c8bb24ccdf2f3b85c28589a476e8120dc43e56f"
+  },
+  "training_jobs": 0,
+  "new_physics_episodes": 0
+}

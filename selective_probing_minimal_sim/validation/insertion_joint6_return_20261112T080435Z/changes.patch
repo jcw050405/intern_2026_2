@@ -1,0 +1,85 @@
+--- before/minimal_scene/research_tasks.py
++++ after/minimal_scene/research_tasks.py
+@@ -146,6 +146,8 @@
+         pad_force_sides={g:side for side in (0,1) for g in obs.pads[side*2:side*2+2]}
+         contact_force_buffer=np.zeros(6)
+         if task=='insertion':
++            summary['joint6_return']=dict(target_rad=0.,status='not_reached',
++                actual_start_rad=None,actual_end_rad=None,held_position_joint_reference_rad=None)
+             log.write_json('insertion_endpoints.json',dict(score_version='fixed_initial_end_edges_min_depth_v1',
+                 definition='initial bottom z layer, min/max initial x edges; all y IDs frozen; max actual z per edge',
+                 insertion_axis_world=[0,0,-1],mouth_world_m=fixture['mouth_world_m'],
+@@ -298,7 +300,8 @@
+             nonlocal q
+             p=obs.s.xpos[wrist].copy();R=obs.s.xmat[wrist].reshape(3,3).copy()
+             if task=='insertion':
+-                try:seg=joint_planner.segment(q,np.asarray(target),gap,name,tilt_rad=tilt_rad)
++                try:seg=(joint_planner.return_segment(q,gap) if name=='tilt_return'
++                         else joint_planner.segment(q,np.asarray(target),gap,name,tilt_rad=tilt_rad))
+                 except ValueError as exc:raise IKError('Restricted Insertion IK: '+str(exc)) from exc
+             else:seg=task_pose_segment(m,d.qpos[:6],p,R,np.asarray(target),Rtarget,gap,name)
+             if task in ['lift','push','insertion']:
+@@ -318,7 +321,7 @@
+                 q=np.array(items[j]['q'])*(1-w)+np.array(items[j+1]['q'])*w
+                 state=advance(q,np.array(items[j]['p'])*(1-w)+np.array(items[j+1]['p'])*w)
+                 if task!='insertion' and grasp_required and not all(state['counts']):record(state);raise PhysicalStop('bilateral_contact_lost_'+name)
+-            if (grasp_required and name in ['lift','transport','tilt','align']) or (task=='insertion' and name in ['approach_clearance','approach','lift','transport','tilt','align']) or (task=='push' and name in ['preapproach_raise','contact_height_align','push_preapproach','lateral_align']) or (task=='lift' and name=='preapproach_raise'):
++            if (grasp_required and name in ['lift','transport','tilt','align']) or (task=='insertion' and name in ['approach_clearance','approach','lift','transport','tilt','align','tilt_return']) or (task=='push' and name in ['preapproach_raise','contact_height_align','push_preapproach','lateral_align']) or (task=='lift' and name=='preapproach_raise'):
+                 stable=0.
+                 for _ in range(round(2./dt)):
+                     state=advance(q,np.asarray(items[-1]['p']))
+@@ -401,6 +404,7 @@
+                 log.write_json('joint_roles.json',dict(fixed_joint_targets_rad={'joint1':0.,'joint4':0.},
+                     position_joints=['joint2','joint3','joint5'],tilt_joint='joint6',
+                     tilt_target_rad=math.radians(a['tilt_deg']),grasp_loss_checks=False,
++                    tilt_return_target_rad=0.,tilt_return_position_joints='hold inserted Joint 2/3/5 commands',
+                     target_reference='frozen initial nominal object geometry; no object-state replanning',
+                     home_wrist_R_world=Rgrasp.tolist(),home_joint6_axis_world=Rgrasp[:,2].tolist()))
+                 move(home_p+[0,0,clearance],Rgrasp,'approach_clearance',.02)
+@@ -514,6 +518,11 @@
+                 ends=np.r_[obs.end_vertex_ids[0],obs.end_vertex_ids[1]]
+                 descent=fixture['mouth_world_m'][2]-.015-float(vertices[ends,2].max())
+                 move(p+[0,0,descent],Rtilt,'insert',.01)
++                return_p,return_R=joint_planner.fk(q,gap)
++                summary['joint6_return'].update(status='started',actual_start_rad=float(d.qpos[5]),
++                    held_position_joint_reference_rad=q[[1,2,4]].tolist())
++                move(return_p,return_R,'tilt_return',.02)
++                summary['joint6_return'].update(status='completed',actual_end_rad=float(d.qpos[5]))
+                 state=release_gripper_and_observe();evaluate_insertion(state)
+         summary.update(status='completed',evaluation_complete=True,score_observation_time_s=float(d.time));transition('done');record(obs.state(d))
+     except PhysicalStop as exc:
+--- before/minimal_scene/insertion_joint_ik.py
++++ after/minimal_scene/insertion_joint_ik.py
+@@ -92,6 +92,12 @@
+                 return q.copy()
+         raise ValueError('bounded Insertion J2/J3/J5 IK target is unreachable')
+ 
++    def return_segment(self,seed,gap):
++        """Return J6 to zero at the inserted J2/J3/J5 command, without IK."""
++        q=self._validate(seed)
++        p,_=self.fk(q,gap)
++        return self.segment(q,p,gap,'tilt_return',tilt_rad=0.)
++
+     def segment(self,seed,target,gap,phase,tilt_rad=None):
+         q=self._validate(seed);target=np.asarray(target,dtype=float)
+         if target.shape!=(3,) or not np.all(np.isfinite(target)) or not np.isfinite(gap) or gap<0:
+--- before/minimal_scene/test_insertion_joint_ik.py
++++ after/minimal_scene/test_insertion_joint_ik.py
+@@ -72,6 +72,17 @@
+         seg=planner.segment(q,p+[0,0,-.015],.045,'insert')
+         self.check_path(seg,q,R)
+ 
++    def test_return_to_zero_holds_all_position_joint_commands(self):
++        planner=self.planner();seed=np.array([0,.4,-.2,0,-.2,np.deg2rad(10)])
++        segment=planner.return_segment(seed,.04)
++        self.check_path(segment,seed)
++        for item in segment['items']:
++            np.testing.assert_array_equal(np.asarray(item['q'])[:5],seed[:5])
++            self.assertGreaterEqual(item['q'][5],0.)
++            self.assertLessEqual(item['q'][5],seed[5])
++        self.assertEqual(segment['phase'],'tilt_return')
++        self.assertEqual(segment['items'][-1]['q'][5],0.)
++
+     def test_unreachable_out_of_plane_or_invalid_tilt_is_rejected(self):
+         planner=self.planner();p,_=self.fk(np.zeros(6))
+         for target,tilt in [(p+[0,.001,0],None),(p+[5,0,0],None),(p,np.deg2rad(16))]:

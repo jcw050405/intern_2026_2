@@ -1,0 +1,6924 @@
+{
+  "scope": "cause-isolation engineering diagnostics; no physical calibration or task success claim",
+  "conditions": {
+    "both_full": {
+      "status": "completed",
+      "bottom_after_lift_mm": 51.30573331572441,
+      "bottom_after_hold_mm": 45.67846580437324,
+      "decomposition": {
+        "center_change_mm": -6.005902884032521,
+        "pad_translation_mm": -6.310317975123825,
+        "wrist_rotation_lever_mm": 0.6831712546459917,
+        "relative_motion_mm": -0.37875616355468306
+      },
+      "wrist_drop_mm": 2.013776260428368,
+      "wrist_rotation_deg": 2.0670619430229813,
+      "model": {
+        "nq": 200,
+        "nv": 200,
+        "dt": 0.0005,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "noslip_iterations": 0,
+        "mass_kg": 0.03,
+        "actuator_names": [
+          "joint1",
+          "joint2",
+          "joint3",
+          "joint4",
+          "joint5",
+          "joint6",
+          "gripper"
+        ],
+        "ctrlrange": [
+          [
+            -2.618,
+            2.618
+          ],
+          [
+            0.0,
+            3.14
+          ],
+          [
+            -2.697,
+            0.0
+          ],
+          [
+            -1.832,
+            1.832
+          ],
+          [
+            -1.22,
+            1.22
+          ],
+          [
+            -3.14,
+            3.14
+          ],
+          [
+            0.0,
+            0.035
+          ]
+        ],
+        "forcerange": [
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -10.0,
+            10.0
+          ]
+        ],
+        "gainprm": [
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            40.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            10.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            10.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2000.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "biasprm": [
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -40.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -10.0,
+            -1.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -10.0,
+            -1.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -2000.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "pad_solref": [
+          [
+            0.01,
+            1.0
+          ],
+          [
+            0.01,
+            1.0
+          ]
+        ],
+        "pad_solimp": [
+          [
+            0.95,
+            0.99,
+            0.0001,
+            0.5,
+            2.0
+          ],
+          [
+            0.95,
+            0.99,
+            0.0001,
+            0.5,
+            2.0
+          ]
+        ],
+        "pad_friction": [
+          [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        ]
+      },
+      "wall_instrumented_s": 57.42310163399088,
+      "max_contact_penetration_mm": 0.7982708941737885,
+      "min_volume_ratio": 0.9644580367226727,
+      "warnings": 0,
+      "inverted_observed": 0,
+      "max_force_projection_error_N": 3.890891876060064e-16,
+      "max_momentum_balance_error_N": 3.8823633625228136e-05,
+      "mean_momentum_balance_error_N": 2.17959146994265e-06,
+      "min_finger_contact_counts": {
+        "finger7": 35,
+        "finger8": 42
+      },
+      "end": {
+        "finger7_normal_N": 0.5299664300887932,
+        "finger8_normal_N": 0.5304248293373918,
+        "finger_support_z_N": 0.2943853173879961,
+        "normal_support_z_N": -0.004898335061577793,
+        "tangent_support_z_N": 0.29928365244957383,
+        "vertical_capacity_upper_N": 0.5252826237955771,
+        "normal_weighted_tangent_speed_m_s": 9.220931853329041e-05,
+        "normal_weight_saturated_fraction": 0.003598222880946261,
+        "inner_pad_gap_m": 0.02880661758201201
+      },
+      "tail_mean": {
+        "finger_support_z_N": 0.294289973434793,
+        "vertical_capacity_upper_N": 0.5250372841978111,
+        "normal_weighted_tangent_speed_m_s": 9.254840143162584e-05,
+        "normal_weight_saturated_fraction": 0.003829958746167368
+      },
+      "actuators": {
+        "joint1": {
+          "end_qpos": -4.820966730537547e-06,
+          "end_ctrl": 6.519821297930919e-07,
+          "end_length_error": -5.473061783731435e-06,
+          "max_abs_length_error": 7.546762047837894e-06,
+          "peak_abs_output": 0.000582108275080694,
+          "end_output": 0.0004366567684601836,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint2": {
+          "end_qpos": 1.5811429150816012,
+          "end_ctrl": 1.5794118529041399,
+          "end_length_error": 0.0017310617044421495,
+          "max_abs_length_error": 0.002236398118518723,
+          "peak_abs_output": 0.13848959645349623,
+          "end_output": -0.13848959645349623,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint3": {
+          "end_qpos": -1.5562866142033094,
+          "end_ctrl": -1.5579317233100316,
+          "end_length_error": 0.001645127425026427,
+          "max_abs_length_error": 0.010937067974783776,
+          "peak_abs_output": 0.41591497845192293,
+          "end_output": -0.1314268252892532,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint4": {
+          "end_qpos": -2.7829904871196046e-05,
+          "end_ctrl": 1.6696879383899972e-07,
+          "end_length_error": -2.7997172751120114e-05,
+          "max_abs_length_error": 2.8055616480101913e-05,
+          "peak_abs_output": 0.0011260130324688485,
+          "end_output": 0.0011172421079075783,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint5": {
+          "end_qpos": 0.2049934736395388,
+          "end_ctrl": 0.20001972303946525,
+          "end_length_error": 0.004973425023549138,
+          "max_abs_length_error": 0.036433385285211256,
+          "peak_abs_output": 0.2767895603154631,
+          "end_output": -0.050711393048245235,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint6": {
+          "end_qpos": -6.114953702087091e-05,
+          "end_ctrl": -5.021092838034587e-07,
+          "end_length_error": -6.0647691451542484e-05,
+          "max_abs_length_error": 6.686414094008145e-05,
+          "peak_abs_output": 0.000646074147116221,
+          "end_output": 0.0006058836261495566,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "gripper": {
+          "end_qpos": 0.014030137152509984,
+          "end_ctrl": 0.0135,
+          "end_length_error": 0.0005301356380842878,
+          "max_abs_length_error": 0.000534590776752655,
+          "peak_abs_output": 1.0690722279737734,
+          "end_output": -1.060238518294117,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        }
+      },
+      "hold_windows": {
+        "0-0.2s": {
+          "vertical_capacity_upper_N": 0.5324664635280653,
+          "normal_weighted_tangent_speed_m_s": 9.4453553332082e-05,
+          "normal_weight_saturated_fraction": 0.02269629552088428,
+          "finger_support_z_N": 0.28993990948778625,
+          "min_capacity_N": 0.5297245557472202
+        },
+        "0.5-1s": {
+          "vertical_capacity_upper_N": 0.5314824833125565,
+          "normal_weighted_tangent_speed_m_s": 9.489095152347052e-05,
+          "normal_weight_saturated_fraction": 0.00890933527979393,
+          "finger_support_z_N": 0.29444776126737815,
+          "min_capacity_N": 0.5277020729255497
+        },
+        "2-3s": {
+          "vertical_capacity_upper_N": 0.5261938563006465,
+          "normal_weighted_tangent_speed_m_s": 9.259332360704548e-05,
+          "normal_weight_saturated_fraction": 0.0028584602546067157,
+          "finger_support_z_N": 0.29432277118722283,
+          "min_capacity_N": 0.5247031652788823
+        },
+        "3-4s": {
+          "vertical_capacity_upper_N": 0.5250372841978111,
+          "normal_weighted_tangent_speed_m_s": 9.254840143162584e-05,
+          "normal_weight_saturated_fraction": 0.003829958746167368,
+          "finger_support_z_N": 0.294289973434793,
+          "min_capacity_N": 0.5237747002762783
+        }
+      },
+      "bottom_drop_mm": 5.627267511351171,
+      "end_capacity_over_weight": 1.7848543112319983,
+      "contact_point_percentiles": {
+        "normal_N": [
+          0.0024737573363314697,
+          0.01076242566204007,
+          0.027481332296656454,
+          0.04402673427419824
+        ],
+        "utilization": [
+          0.03143716209371184,
+          0.6014882084341188,
+          0.7691274839013676,
+          1.0000000000000002
+        ],
+        "tangent_speed_m_s": [
+          2.275289512958236e-05,
+          9.001316308683152e-05,
+          0.00010804139722260117,
+          0.00021067180178954467
+        ]
+      },
+      "friction_positive_power_fraction": 0.0007125044531528322,
+      "contact_parameters_actual": [
+        [
+          0.01,
+          1.0,
+          0.95,
+          0.99,
+          0.0001
+        ]
+      ],
+      "material_markers": {
+        "link7_collision_0": {
+          "vertex_ids": [
+            33,
+            34,
+            49,
+            50,
+            51
+          ],
+          "tangent_displacement_median_mm": 0.3888122497767509,
+          "local_x_displacement_median_mm": -0.38751622946772724,
+          "normal_displacement_median_mm": 0.0013541621606658234,
+          "initial_in_face_footprint_count": 5,
+          "final_in_face_footprint_count": 5,
+          "marker_count": 5
+        },
+        "link7_collision_1": {
+          "vertex_ids": [
+            1,
+            2,
+            3,
+            17,
+            18,
+            19,
+            32,
+            35
+          ],
+          "tangent_displacement_median_mm": 0.3700128715666293,
+          "local_x_displacement_median_mm": -0.3688035626074272,
+          "normal_displacement_median_mm": 0.0003663986544910538,
+          "initial_in_face_footprint_count": 7,
+          "final_in_face_footprint_count": 7,
+          "marker_count": 8
+        },
+        "link8_collision_0": {
+          "vertex_ids": [
+            45,
+            46,
+            61,
+            62,
+            63
+          ],
+          "tangent_displacement_median_mm": 0.3291210888394238,
+          "local_x_displacement_median_mm": -0.32449096424461643,
+          "normal_displacement_median_mm": 0.0019528817269283925,
+          "initial_in_face_footprint_count": 5,
+          "final_in_face_footprint_count": 5,
+          "marker_count": 5
+        },
+        "link8_collision_1": {
+          "vertex_ids": [
+            13,
+            14,
+            15,
+            29,
+            30,
+            31,
+            44,
+            46,
+            47
+          ],
+          "tangent_displacement_median_mm": 0.32015910251381424,
+          "local_x_displacement_median_mm": -0.31614431313383873,
+          "normal_displacement_median_mm": 0.0011205908064066891,
+          "initial_in_face_footprint_count": 7,
+          "final_in_face_footprint_count": 7,
+          "marker_count": 9
+        }
+      },
+      "gap_decomposition_mm": {
+        "command": 27.0,
+        "actual": 28.80661758254398,
+        "servo_contribution": 1.0602743050199677,
+        "equality_contribution": 0.7463432775240108,
+        "equality_error": -0.7463432775240108
+      }
+    },
+    "hold_all_fixed": {
+      "status": "completed",
+      "bottom_after_lift_mm": 49.95057512227691,
+      "bottom_after_hold_mm": 42.375899329843314,
+      "decomposition": {
+        "center_change_mm": -7.774356721968689,
+        "pad_translation_mm": 1.1102230246251565e-13,
+        "wrist_rotation_lever_mm": -7.1712353165471e-15,
+        "relative_motion_mm": -7.774356721968794
+      },
+      "wrist_drop_mm": -1.1102230246251565e-13,
+      "wrist_rotation_deg": 1.7075472925031877e-06,
+      "model": {
+        "nq": 192,
+        "nv": 192,
+        "dt": 0.0005,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "noslip_iterations": 0,
+        "mass_kg": 0.03,
+        "actuator_names": [],
+        "ctrlrange": [],
+        "forcerange": [],
+        "gainprm": [],
+        "biasprm": [],
+        "pad_solref": [
+          [
+            0.02,
+            1.0
+          ],
+          [
+            0.02,
+            1.0
+          ]
+        ],
+        "pad_solimp": [
+          [
+            0.9,
+            0.95,
+            0.001,
+            0.5,
+            2.0
+          ],
+          [
+            0.9,
+            0.95,
+            0.001,
+            0.5,
+            2.0
+          ]
+        ],
+        "pad_friction": [
+          [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        ]
+      },
+      "wall_instrumented_s": 20.390428472994245,
+      "max_contact_penetration_mm": 0.8077835910066234,
+      "min_volume_ratio": 0.9634149987464262,
+      "warnings": 0,
+      "inverted_observed": 0,
+      "max_force_projection_error_N": 3.151092980116144e-16,
+      "max_momentum_balance_error_N": 1.8757896221086883e-05,
+      "mean_momentum_balance_error_N": 1.4081178051356445e-06,
+      "min_finger_contact_counts": {
+        "finger7": 21,
+        "finger8": 27
+      },
+      "end": {
+        "finger7_normal_N": 0.30081954056739507,
+        "finger8_normal_N": 0.3025079985352122,
+        "finger_support_z_N": 0.2908912579900406,
+        "normal_support_z_N": -0.010634734864190332,
+        "tangent_support_z_N": 0.301525992854231,
+        "vertical_capacity_upper_N": 0.2909275754715061,
+        "normal_weighted_tangent_speed_m_s": 0.022297906025116044,
+        "normal_weight_saturated_fraction": 1.0,
+        "inner_pad_gap_m": 0.028293993012363683
+      },
+      "tail_mean": {
+        "finger_support_z_N": 0.2933593363870116,
+        "vertical_capacity_upper_N": 0.30139205861008533,
+        "normal_weighted_tangent_speed_m_s": 0.0056854486203052725,
+        "normal_weight_saturated_fraction": 0.750203162590715
+      },
+      "actuators": {},
+      "hold_windows": {
+        "0-0.2s": {
+          "vertical_capacity_upper_N": 0.344637566240818,
+          "normal_weighted_tangent_speed_m_s": 0.0010259403681487508,
+          "normal_weight_saturated_fraction": 0.14254359060635782,
+          "finger_support_z_N": 0.292402118449648,
+          "min_capacity_N": 0.34288831345035303
+        },
+        "0.5-1s": {
+          "vertical_capacity_upper_N": 0.34073995589085476,
+          "normal_weighted_tangent_speed_m_s": 0.0006567281694482693,
+          "normal_weight_saturated_fraction": 0.18309961947837738,
+          "finger_support_z_N": 0.29425446256776416,
+          "min_capacity_N": 0.3362172791070279
+        },
+        "2-3s": {
+          "vertical_capacity_upper_N": 0.3119771354418987,
+          "normal_weighted_tangent_speed_m_s": 0.0009883363990339706,
+          "normal_weight_saturated_fraction": 0.5357352490991023,
+          "finger_support_z_N": 0.2942932635311635,
+          "min_capacity_N": 0.29598872784106545
+        },
+        "3-4s": {
+          "vertical_capacity_upper_N": 0.30139205861008533,
+          "normal_weighted_tangent_speed_m_s": 0.0056854486203052725,
+          "normal_weight_saturated_fraction": 0.750203162590715,
+          "finger_support_z_N": 0.2933593363870116,
+          "min_capacity_N": 0.28815760696996723
+        }
+      },
+      "bottom_drop_mm": 7.574675792433595,
+      "end_capacity_over_weight": 0.9885408612691339,
+      "contact_point_percentiles": {
+        "normal_N": [
+          1.660702586674699e-05,
+          0.009042502721594705,
+          0.012278359338691163,
+          0.030257138370934494
+        ],
+        "utilization": [
+          0.04110379510792707,
+          0.9749236802681864,
+          1.0,
+          1.0000000000000004
+        ],
+        "tangent_speed_m_s": [
+          3.06326294547384e-05,
+          0.0006823086963787925,
+          0.0023101232501440607,
+          0.02535070246763609
+        ]
+      },
+      "friction_positive_power_fraction": 0.012660358934644265,
+      "contact_parameters_actual": [
+        [
+          0.02,
+          1.0,
+          0.9,
+          0.95,
+          0.001
+        ]
+      ],
+      "material_markers": {
+        "link7_collision_0": {
+          "vertex_ids": [
+            33,
+            34,
+            49,
+            50
+          ],
+          "tangent_displacement_median_mm": 7.917733893940769,
+          "local_x_displacement_median_mm": -7.870058013571129,
+          "normal_displacement_median_mm": -0.06812710999551863,
+          "initial_in_face_footprint_count": 4,
+          "final_in_face_footprint_count": 2,
+          "marker_count": 4
+        },
+        "link7_collision_1": {
+          "vertex_ids": [
+            1,
+            2,
+            3,
+            17,
+            18,
+            19,
+            35
+          ],
+          "tangent_displacement_median_mm": 7.499060853079657,
+          "local_x_displacement_median_mm": -7.445414740991455,
+          "normal_displacement_median_mm": 0.12187695966818556,
+          "initial_in_face_footprint_count": 7,
+          "final_in_face_footprint_count": 4,
+          "marker_count": 7
+        },
+        "link8_collision_0": {
+          "vertex_ids": [
+            45,
+            46,
+            61,
+            62,
+            63
+          ],
+          "tangent_displacement_median_mm": 7.958335008813248,
+          "local_x_displacement_median_mm": -7.881678696561872,
+          "normal_displacement_median_mm": 0.14343003678285363,
+          "initial_in_face_footprint_count": 5,
+          "final_in_face_footprint_count": 3,
+          "marker_count": 5
+        },
+        "link8_collision_1": {
+          "vertex_ids": [
+            13,
+            14,
+            15,
+            29,
+            30,
+            31,
+            45,
+            46,
+            47
+          ],
+          "tangent_displacement_median_mm": 7.660971729598532,
+          "local_x_displacement_median_mm": -7.609236993610292,
+          "normal_displacement_median_mm": 0.1399634376139671,
+          "initial_in_face_footprint_count": 7,
+          "final_in_face_footprint_count": 4,
+          "marker_count": 9
+        }
+      }
+    },
+    "hold_all_fixed_both": {
+      "status": "completed",
+      "bottom_after_lift_mm": 49.95057512227691,
+      "bottom_after_hold_mm": 49.55432159295364,
+      "decomposition": {
+        "center_change_mm": -0.2543244188096261,
+        "pad_translation_mm": 1.1102230246251565e-13,
+        "wrist_rotation_lever_mm": -7.1712353165471e-15,
+        "relative_motion_mm": -0.2543244188097328
+      },
+      "wrist_drop_mm": -1.1102230246251565e-13,
+      "wrist_rotation_deg": 1.7075472925031877e-06,
+      "model": {
+        "nq": 192,
+        "nv": 192,
+        "dt": 0.0005,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "noslip_iterations": 0,
+        "mass_kg": 0.03,
+        "actuator_names": [],
+        "ctrlrange": [],
+        "forcerange": [],
+        "gainprm": [],
+        "biasprm": [],
+        "pad_solref": [
+          [
+            0.01,
+            1.0
+          ],
+          [
+            0.01,
+            1.0
+          ]
+        ],
+        "pad_solimp": [
+          [
+            0.95,
+            0.99,
+            0.0001,
+            0.5,
+            2.0
+          ],
+          [
+            0.95,
+            0.99,
+            0.0001,
+            0.5,
+            2.0
+          ]
+        ],
+        "pad_friction": [
+          [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        ]
+      },
+      "wall_instrumented_s": 12.555265157003305,
+      "max_contact_penetration_mm": 0.7212822481213652,
+      "min_volume_ratio": 0.9463563625943012,
+      "warnings": 0,
+      "inverted_observed": 0,
+      "max_force_projection_error_N": 5.854758295284349e-16,
+      "max_momentum_balance_error_N": 1.6029846846659944e-05,
+      "mean_momentum_balance_error_N": 1.827598951813968e-06,
+      "min_finger_contact_counts": {
+        "finger7": 34,
+        "finger8": 42
+      },
+      "end": {
+        "finger7_normal_N": 0.6506249183844043,
+        "finger8_normal_N": 0.6511490609744777,
+        "finger_support_z_N": 0.29424422918850474,
+        "normal_support_z_N": -0.019020896512319262,
+        "tangent_support_z_N": 0.3132651257008239,
+        "vertical_capacity_upper_N": 0.6317113126316336,
+        "normal_weighted_tangent_speed_m_s": 8.900669973066026e-05,
+        "normal_weight_saturated_fraction": 0.0013891336991087785,
+        "inner_pad_gap_m": 0.028293993012363683
+      },
+      "tail_mean": {
+        "finger_support_z_N": 0.2942749886986875,
+        "vertical_capacity_upper_N": 0.633950935411268,
+        "normal_weighted_tangent_speed_m_s": 8.846442990483196e-05,
+        "normal_weight_saturated_fraction": 0.0037052831292277585
+      },
+      "actuators": {},
+      "hold_windows": {
+        "0-0.2s": {
+          "vertical_capacity_upper_N": 0.6664631085601648,
+          "normal_weighted_tangent_speed_m_s": 0.0002829252323055229,
+          "normal_weight_saturated_fraction": 0.06693989199713118,
+          "finger_support_z_N": 0.2929869065689378,
+          "min_capacity_N": 0.5932591612252403
+        },
+        "0.5-1s": {
+          "vertical_capacity_upper_N": 0.656586631767761,
+          "normal_weighted_tangent_speed_m_s": 9.888486962700505e-05,
+          "normal_weight_saturated_fraction": 0.009156720744938585,
+          "finger_support_z_N": 0.29425880842289354,
+          "min_capacity_N": 0.6527534269966611
+        },
+        "2-3s": {
+          "vertical_capacity_upper_N": 0.6400386599519068,
+          "normal_weighted_tangent_speed_m_s": 8.888217804876598e-05,
+          "normal_weight_saturated_fraction": 0.003786347242380431,
+          "finger_support_z_N": 0.2943241573945814,
+          "min_capacity_N": 0.6362607375638667
+        },
+        "3-4s": {
+          "vertical_capacity_upper_N": 0.633950935411268,
+          "normal_weighted_tangent_speed_m_s": 8.846442990483196e-05,
+          "normal_weight_saturated_fraction": 0.0037052831292277585,
+          "finger_support_z_N": 0.2942749886986875,
+          "min_capacity_N": 0.6301061650918185
+        }
+      },
+      "bottom_drop_mm": 0.39625352932326763,
+      "end_capacity_over_weight": 2.146487640610376,
+      "contact_point_percentiles": {
+        "normal_N": [
+          4.501738487566997e-06,
+          0.01257240171117517,
+          0.03913290775972084,
+          0.06481480744259581
+        ],
+        "utilization": [
+          0.004902857315814072,
+          0.5242459062140525,
+          0.7270355845998832,
+          1.0000000000000002
+        ],
+        "tangent_speed_m_s": [
+          1.548546659929583e-07,
+          8.30410668240446e-05,
+          0.00011732563940084472,
+          0.0042089366599987466
+        ]
+      },
+      "friction_positive_power_fraction": 0.00753990273199073,
+      "contact_parameters_actual": [
+        [
+          0.01,
+          1.0,
+          0.95,
+          0.99,
+          0.0001
+        ]
+      ],
+      "material_markers": {
+        "link7_collision_0": {
+          "vertex_ids": [
+            33,
+            34,
+            49,
+            50
+          ],
+          "tangent_displacement_median_mm": 0.27047640426555125,
+          "local_x_displacement_median_mm": -0.25322270795006036,
+          "normal_displacement_median_mm": 0.5138759400417133,
+          "initial_in_face_footprint_count": 4,
+          "final_in_face_footprint_count": 4,
+          "marker_count": 4
+        },
+        "link7_collision_1": {
+          "vertex_ids": [
+            1,
+            2,
+            3,
+            17,
+            18,
+            19,
+            35
+          ],
+          "tangent_displacement_median_mm": 0.2063653669840681,
+          "local_x_displacement_median_mm": -0.20147545722361793,
+          "normal_displacement_median_mm": 0.5549196658024415,
+          "initial_in_face_footprint_count": 7,
+          "final_in_face_footprint_count": 7,
+          "marker_count": 7
+        },
+        "link8_collision_0": {
+          "vertex_ids": [
+            45,
+            46,
+            61,
+            62,
+            63
+          ],
+          "tangent_displacement_median_mm": 0.24036145903805742,
+          "local_x_displacement_median_mm": -0.2129276098588215,
+          "normal_displacement_median_mm": 0.48873642530844214,
+          "initial_in_face_footprint_count": 5,
+          "final_in_face_footprint_count": 5,
+          "marker_count": 5
+        },
+        "link8_collision_1": {
+          "vertex_ids": [
+            13,
+            14,
+            15,
+            29,
+            30,
+            31,
+            45,
+            46,
+            47
+          ],
+          "tangent_displacement_median_mm": 0.22093147095588667,
+          "local_x_displacement_median_mm": -0.2174224603429275,
+          "normal_displacement_median_mm": 0.48739075453303227,
+          "initial_in_face_footprint_count": 7,
+          "final_in_face_footprint_count": 7,
+          "marker_count": 9
+        }
+      }
+    },
+    "hold_all_fixed_impratio100": {
+      "status": "completed",
+      "bottom_after_lift_mm": 49.95057512227691,
+      "bottom_after_hold_mm": 49.688237132981484,
+      "decomposition": {
+        "center_change_mm": -0.24019503365008132,
+        "pad_translation_mm": 1.1102230246251565e-13,
+        "wrist_rotation_lever_mm": -7.1712353165471e-15,
+        "relative_motion_mm": -0.24019503365018685
+      },
+      "wrist_drop_mm": -1.1102230246251565e-13,
+      "wrist_rotation_deg": 1.7075472925031877e-06,
+      "model": {
+        "nq": 192,
+        "nv": 192,
+        "dt": 0.0005,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "noslip_iterations": 0,
+        "impratio": 100.0,
+        "eq_solref": [],
+        "eq_solimp": [],
+        "mass_kg": 0.03,
+        "actuator_names": [],
+        "ctrlrange": [],
+        "forcerange": [],
+        "gainprm": [],
+        "biasprm": [],
+        "pad_solref": [
+          [
+            0.02,
+            1.0
+          ],
+          [
+            0.02,
+            1.0
+          ]
+        ],
+        "pad_solimp": [
+          [
+            0.9,
+            0.95,
+            0.001,
+            0.5,
+            2.0
+          ],
+          [
+            0.9,
+            0.95,
+            0.001,
+            0.5,
+            2.0
+          ]
+        ],
+        "pad_friction": [
+          [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        ]
+      },
+      "wall_instrumented_s": 33.32255789299961,
+      "max_contact_penetration_mm": 0.7264160870389396,
+      "min_volume_ratio": 0.9689916309866213,
+      "warnings": 0,
+      "inverted_observed": 0,
+      "max_force_projection_error_N": 3.977668262569633e-16,
+      "max_momentum_balance_error_N": 0.00024247755315325037,
+      "mean_momentum_balance_error_N": 5.6322722604430855e-06,
+      "min_finger_contact_counts": {
+        "finger7": 35,
+        "finger8": 43
+      },
+      "end": {
+        "finger7_normal_N": 0.35171896685014914,
+        "finger8_normal_N": 0.3521999097763708,
+        "finger_support_z_N": 0.2952138576176709,
+        "normal_support_z_N": -0.006408981057615056,
+        "tangent_support_z_N": 0.30162283867528594,
+        "vertical_capacity_upper_N": 0.34549793125451167,
+        "normal_weighted_tangent_speed_m_s": 0.0001123409122682534,
+        "normal_weight_saturated_fraction": 0.5704986335714056,
+        "inner_pad_gap_m": 0.028293993012363683
+      },
+      "tail_mean": {
+        "finger_support_z_N": 0.2942823015281395,
+        "vertical_capacity_upper_N": 0.34310628569513496,
+        "normal_weighted_tangent_speed_m_s": 0.00011283460730521581,
+        "normal_weight_saturated_fraction": 0.4226404798472505
+      },
+      "actuators": {},
+      "hold_windows": {
+        "0-0.2s": {
+          "vertical_capacity_upper_N": 0.3458199967092471,
+          "normal_weighted_tangent_speed_m_s": 0.0006564686622942623,
+          "normal_weight_saturated_fraction": 0.31394491414787035,
+          "finger_support_z_N": 0.2924220211959469,
+          "min_capacity_N": 0.3421579028038723
+        },
+        "0.5-1s": {
+          "vertical_capacity_upper_N": 0.34599994868189426,
+          "normal_weighted_tangent_speed_m_s": 0.00010536504350391521,
+          "normal_weight_saturated_fraction": 0.35961987502665255,
+          "finger_support_z_N": 0.2943261106451138,
+          "min_capacity_N": 0.3433712471121001
+        },
+        "2-3s": {
+          "vertical_capacity_upper_N": 0.3445153343839323,
+          "normal_weighted_tangent_speed_m_s": 0.00010672564151773591,
+          "normal_weight_saturated_fraction": 0.39909684536337137,
+          "finger_support_z_N": 0.2943629956647032,
+          "min_capacity_N": 0.34059996160256345
+        },
+        "3-4s": {
+          "vertical_capacity_upper_N": 0.34310628569513496,
+          "normal_weighted_tangent_speed_m_s": 0.00011283460730521581,
+          "normal_weight_saturated_fraction": 0.4226404798472505,
+          "finger_support_z_N": 0.2942823015281395,
+          "min_capacity_N": 0.3387874873124343
+        }
+      },
+      "bottom_drop_mm": 0.26233798929542473,
+      "end_capacity_over_weight": 1.1739651078984426,
+      "contact_point_percentiles": {
+        "normal_N": [
+          0.0014680583669397437,
+          0.00883209248194708,
+          0.011933614027483582,
+          0.02587688170733077
+        ],
+        "utilization": [
+          0.006332774535402808,
+          0.9609349360703678,
+          1.0,
+          1.0000000000000004
+        ],
+        "tangent_speed_m_s": [
+          5.017318213528928e-06,
+          0.00010335144253955392,
+          0.00013487298382139706,
+          0.007827888858497284
+        ]
+      },
+      "friction_positive_power_fraction": 0.020512820512820513,
+      "contact_parameters_actual": [
+        [
+          0.02,
+          1.0,
+          0.9,
+          0.95,
+          0.001
+        ]
+      ],
+      "material_markers": {
+        "link7_collision_0": {
+          "vertex_ids": [
+            33,
+            34,
+            49,
+            50
+          ],
+          "tangent_displacement_median_mm": 0.2756188000151349,
+          "local_x_displacement_median_mm": -0.2734228985221957,
+          "normal_displacement_median_mm": -0.0015074146122817742,
+          "initial_in_face_footprint_count": 4,
+          "final_in_face_footprint_count": 4,
+          "marker_count": 4
+        },
+        "link7_collision_1": {
+          "vertex_ids": [
+            1,
+            2,
+            3,
+            17,
+            18,
+            19,
+            35
+          ],
+          "tangent_displacement_median_mm": 0.2808057089621354,
+          "local_x_displacement_median_mm": -0.2787362134095755,
+          "normal_displacement_median_mm": -0.0028470142834761437,
+          "initial_in_face_footprint_count": 7,
+          "final_in_face_footprint_count": 7,
+          "marker_count": 7
+        },
+        "link8_collision_0": {
+          "vertex_ids": [
+            45,
+            46,
+            61,
+            62,
+            63
+          ],
+          "tangent_displacement_median_mm": 0.2024014053956144,
+          "local_x_displacement_median_mm": -0.20192326757871376,
+          "normal_displacement_median_mm": 0.002240394620912911,
+          "initial_in_face_footprint_count": 5,
+          "final_in_face_footprint_count": 5,
+          "marker_count": 5
+        },
+        "link8_collision_1": {
+          "vertex_ids": [
+            13,
+            14,
+            15,
+            29,
+            30,
+            31,
+            45,
+            46,
+            47
+          ],
+          "tangent_displacement_median_mm": 0.19593070870267057,
+          "local_x_displacement_median_mm": -0.19538527218946522,
+          "normal_displacement_median_mm": 0.002167567003117602,
+          "initial_in_face_footprint_count": 7,
+          "final_in_face_footprint_count": 7,
+          "marker_count": 9
+        }
+      }
+    },
+    "hold_all_fixed_noslip": {
+      "status": "unsupported",
+      "error": "FatalError('mj_checkDiscrete: discrete integrator: PGS and noslip not yet supported with flex')"
+    },
+    "hold_arm_fixed": {
+      "status": "completed",
+      "bottom_after_lift_mm": 49.95057512227691,
+      "bottom_after_hold_mm": 46.52338405072598,
+      "decomposition": {
+        "center_change_mm": -3.4595109972644367,
+        "pad_translation_mm": 1.466173793485126e-06,
+        "wrist_rotation_lever_mm": -7.1712353165471e-15,
+        "relative_motion_mm": -3.4595124634382257
+      },
+      "wrist_drop_mm": -1.1102230246251565e-13,
+      "wrist_rotation_deg": 1.7075472925031877e-06,
+      "model": {
+        "nq": 194,
+        "nv": 194,
+        "dt": 0.0005,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "noslip_iterations": 0,
+        "mass_kg": 0.03,
+        "actuator_names": [
+          "gripper"
+        ],
+        "ctrlrange": [
+          [
+            0.0,
+            0.035
+          ]
+        ],
+        "forcerange": [
+          [
+            -10.0,
+            10.0
+          ]
+        ],
+        "gainprm": [
+          [
+            2000.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "biasprm": [
+          [
+            0.0,
+            -2000.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "pad_solref": [
+          [
+            0.02,
+            1.0
+          ],
+          [
+            0.02,
+            1.0
+          ]
+        ],
+        "pad_solimp": [
+          [
+            0.9,
+            0.95,
+            0.001,
+            0.5,
+            2.0
+          ],
+          [
+            0.9,
+            0.95,
+            0.001,
+            0.5,
+            2.0
+          ]
+        ],
+        "pad_friction": [
+          [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        ]
+      },
+      "wall_instrumented_s": 21.59866720699938,
+      "max_contact_penetration_mm": 0.8290592000789346,
+      "min_volume_ratio": 0.9650141269790766,
+      "warnings": 0,
+      "inverted_observed": 0,
+      "max_force_projection_error_N": 3.461503725233205e-16,
+      "max_momentum_balance_error_N": 2.1417228178643665e-05,
+      "mean_momentum_balance_error_N": 1.7857118318929446e-06,
+      "min_finger_contact_counts": {
+        "finger7": 27,
+        "finger8": 36
+      },
+      "end": {
+        "finger7_normal_N": 0.31810068672394176,
+        "finger8_normal_N": 0.3147966759014201,
+        "finger_support_z_N": 0.2963977680111381,
+        "normal_support_z_N": -0.014951816296567092,
+        "tangent_support_z_N": 0.31134958430770526,
+        "vertical_capacity_upper_N": 0.29890664811679385,
+        "normal_weighted_tangent_speed_m_s": 0.004845248818393701,
+        "normal_weight_saturated_fraction": 0.9804713893412861,
+        "inner_pad_gap_m": 0.028166496426766816
+      },
+      "tail_mean": {
+        "finger_support_z_N": 0.2941509789747992,
+        "vertical_capacity_upper_N": 0.3145590594877126,
+        "normal_weighted_tangent_speed_m_s": 0.001391472296112154,
+        "normal_weight_saturated_fraction": 0.4511908278463341
+      },
+      "actuators": {
+        "gripper": {
+          "end_qpos": 0.013807676021547205,
+          "end_ctrl": 0.0135,
+          "end_length_error": 0.0003077008800247572,
+          "max_abs_length_error": 0.00035148915195310805,
+          "peak_abs_output": 0.7031587889870075,
+          "end_output": -0.6151200675189052,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        }
+      },
+      "hold_windows": {
+        "0-0.2s": {
+          "vertical_capacity_upper_N": 0.3439957702075706,
+          "normal_weighted_tangent_speed_m_s": 0.0010294574182433253,
+          "normal_weight_saturated_fraction": 0.13484797904615536,
+          "finger_support_z_N": 0.2922463775619336,
+          "min_capacity_N": 0.3426505778075969
+        },
+        "0.5-1s": {
+          "vertical_capacity_upper_N": 0.34156726356777484,
+          "normal_weighted_tangent_speed_m_s": 0.0006566811623908264,
+          "normal_weight_saturated_fraction": 0.16685160815445385,
+          "finger_support_z_N": 0.2942557504822617,
+          "min_capacity_N": 0.33847863722313276
+        },
+        "2-3s": {
+          "vertical_capacity_upper_N": 0.31864812010771504,
+          "normal_weighted_tangent_speed_m_s": 0.0009073374518864391,
+          "normal_weight_saturated_fraction": 0.41218358320006887,
+          "finger_support_z_N": 0.29407728288221613,
+          "min_capacity_N": 0.30094835296424166
+        },
+        "3-4s": {
+          "vertical_capacity_upper_N": 0.3145590594877126,
+          "normal_weighted_tangent_speed_m_s": 0.001391472296112154,
+          "normal_weight_saturated_fraction": 0.4511908278463341,
+          "finger_support_z_N": 0.2941509789747992,
+          "min_capacity_N": 0.28844890995439865
+        }
+      },
+      "bottom_drop_mm": 3.4271910715509293,
+      "end_capacity_over_weight": 1.0156528987998432,
+      "contact_point_percentiles": {
+        "normal_N": [
+          6.198424924350654e-06,
+          0.00917366138229134,
+          0.012314806742734948,
+          0.024116859996593146
+        ],
+        "utilization": [
+          0.02939276329157957,
+          0.9545855246550167,
+          1.0,
+          1.0000000000000004
+        ],
+        "tangent_speed_m_s": [
+          1.3295635407956962e-05,
+          0.0006779923568753514,
+          0.0010993508474792942,
+          0.010139980133450778
+        ]
+      },
+      "friction_positive_power_fraction": 0.014434960287380944,
+      "contact_parameters_actual": [
+        [
+          0.02,
+          1.0,
+          0.9,
+          0.95,
+          0.001
+        ]
+      ],
+      "material_markers": {
+        "link7_collision_0": {
+          "vertex_ids": [
+            33,
+            34,
+            49,
+            50
+          ],
+          "tangent_displacement_median_mm": 3.598606959335395,
+          "local_x_displacement_median_mm": -3.5760385943701607,
+          "normal_displacement_median_mm": -0.09255599237800596,
+          "initial_in_face_footprint_count": 4,
+          "final_in_face_footprint_count": 2,
+          "marker_count": 4
+        },
+        "link7_collision_1": {
+          "vertex_ids": [
+            1,
+            2,
+            3,
+            17,
+            18,
+            19,
+            35
+          ],
+          "tangent_displacement_median_mm": 3.37619283039567,
+          "local_x_displacement_median_mm": -3.351870395648132,
+          "normal_displacement_median_mm": -0.05351520164383625,
+          "initial_in_face_footprint_count": 7,
+          "final_in_face_footprint_count": 5,
+          "marker_count": 7
+        },
+        "link8_collision_0": {
+          "vertex_ids": [
+            45,
+            46,
+            61,
+            62,
+            63
+          ],
+          "tangent_displacement_median_mm": 3.387476133430569,
+          "local_x_displacement_median_mm": -3.371195861990718,
+          "normal_displacement_median_mm": 0.00500547524410859,
+          "initial_in_face_footprint_count": 5,
+          "final_in_face_footprint_count": 3,
+          "marker_count": 5
+        },
+        "link8_collision_1": {
+          "vertex_ids": [
+            13,
+            14,
+            15,
+            29,
+            30,
+            31,
+            45,
+            46,
+            47
+          ],
+          "tangent_displacement_median_mm": 3.354039826355037,
+          "local_x_displacement_median_mm": -3.3354349055361086,
+          "normal_displacement_median_mm": 0.0001374202106079435,
+          "initial_in_face_footprint_count": 7,
+          "final_in_face_footprint_count": 6,
+          "marker_count": 9
+        }
+      },
+      "gap_decomposition_mm": {
+        "command": 27.0,
+        "actual": 28.166496427283718,
+        "servo_contribution": 0.6153520430944095,
+        "equality_contribution": 0.5511443841893088,
+        "equality_error": -0.5511443841893088
+      }
+    },
+    "hold_base": {
+      "status": "completed",
+      "bottom_after_lift_mm": 49.95057512227691,
+      "bottom_after_hold_mm": 38.793872337806675,
+      "decomposition": {
+        "center_change_mm": -11.442898991882943,
+        "pad_translation_mm": -6.308638354395601,
+        "wrist_rotation_lever_mm": 0.6827373961166553,
+        "relative_motion_mm": -5.816998033603992
+      },
+      "wrist_drop_mm": 2.0126521490387295,
+      "wrist_rotation_deg": 2.066795868528618,
+      "model": {
+        "nq": 200,
+        "nv": 200,
+        "dt": 0.0005,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "noslip_iterations": 0,
+        "mass_kg": 0.03,
+        "actuator_names": [
+          "joint1",
+          "joint2",
+          "joint3",
+          "joint4",
+          "joint5",
+          "joint6",
+          "gripper"
+        ],
+        "ctrlrange": [
+          [
+            -2.618,
+            2.618
+          ],
+          [
+            0.0,
+            3.14
+          ],
+          [
+            -2.697,
+            0.0
+          ],
+          [
+            -1.832,
+            1.832
+          ],
+          [
+            -1.22,
+            1.22
+          ],
+          [
+            -3.14,
+            3.14
+          ],
+          [
+            0.0,
+            0.035
+          ]
+        ],
+        "forcerange": [
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -10.0,
+            10.0
+          ]
+        ],
+        "gainprm": [
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            40.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            10.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            10.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2000.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "biasprm": [
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -40.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -10.0,
+            -1.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -10.0,
+            -1.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -2000.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "pad_solref": [
+          [
+            0.02,
+            1.0
+          ],
+          [
+            0.02,
+            1.0
+          ]
+        ],
+        "pad_solimp": [
+          [
+            0.9,
+            0.95,
+            0.001,
+            0.5,
+            2.0
+          ],
+          [
+            0.9,
+            0.95,
+            0.001,
+            0.5,
+            2.0
+          ]
+        ],
+        "pad_friction": [
+          [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        ]
+      },
+      "wall_instrumented_s": 23.55559816400637,
+      "max_contact_penetration_mm": 0.8584871034054004,
+      "min_volume_ratio": 0.9659580163333922,
+      "warnings": 0,
+      "inverted_observed": 0,
+      "max_force_projection_error_N": 3.5355309296071137e-16,
+      "max_momentum_balance_error_N": 4.65847124289445e-05,
+      "mean_momentum_balance_error_N": 3.2642163262895342e-06,
+      "min_finger_contact_counts": {
+        "finger7": 22,
+        "finger8": 27
+      },
+      "end": {
+        "finger7_normal_N": 0.3005345111845409,
+        "finger8_normal_N": 0.3016472798175279,
+        "finger_support_z_N": 0.2935122491623841,
+        "normal_support_z_N": -0.007414910027900354,
+        "tangent_support_z_N": 0.30092715919028445,
+        "vertical_capacity_upper_N": 0.29361831703411523,
+        "normal_weighted_tangent_speed_m_s": 0.009568155797451277,
+        "normal_weight_saturated_fraction": 1.0,
+        "inner_pad_gap_m": 0.028153370142441254
+      },
+      "tail_mean": {
+        "finger_support_z_N": 0.2940952064202652,
+        "vertical_capacity_upper_N": 0.3067144666393729,
+        "normal_weighted_tangent_speed_m_s": 0.0035355585651268345,
+        "normal_weight_saturated_fraction": 0.6641811622211802
+      },
+      "actuators": {
+        "joint1": {
+          "end_qpos": -2.8304589860237477e-07,
+          "end_ctrl": 6.519821297930919e-07,
+          "end_length_error": -9.369124999688267e-07,
+          "max_abs_length_error": 5.048162545938582e-06,
+          "peak_abs_output": 0.0003965203077525474,
+          "end_output": 5.776286283785656e-05,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint2": {
+          "end_qpos": 1.5811409434362733,
+          "end_ctrl": 1.5794118529041399,
+          "end_length_error": 0.001729090967143465,
+          "max_abs_length_error": 0.0021774055789602897,
+          "peak_abs_output": 0.1384046734472122,
+          "end_output": -0.1383228841157944,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint3": {
+          "end_qpos": -1.5562879618362457,
+          "end_ctrl": -1.5579317233100316,
+          "end_length_error": 0.0016437805423126228,
+          "max_abs_length_error": 0.010262375511947974,
+          "peak_abs_output": 0.38190569118025053,
+          "end_output": -0.13131186581267684,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint4": {
+          "end_qpos": -1.7829507079408995e-05,
+          "end_ctrl": 1.6696879383899972e-07,
+          "end_length_error": -1.7994189534906352e-05,
+          "max_abs_length_error": 2.0814546114713795e-05,
+          "peak_abs_output": 0.0008390668175379161,
+          "end_output": 0.0007429223090390082,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint5": {
+          "end_qpos": 0.20498884613473192,
+          "end_ctrl": 0.20001972303946525,
+          "end_length_error": 0.004968798564488092,
+          "max_abs_length_error": 0.03585741658054456,
+          "peak_abs_output": 0.2766329758204582,
+          "end_output": -0.05066231703780666,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint6": {
+          "end_qpos": -2.693485100760913e-05,
+          "end_ctrl": -5.021092838034587e-07,
+          "end_length_error": -2.6426586959283834e-05,
+          "max_abs_length_error": 4.358365163282082e-05,
+          "peak_abs_output": 0.00034110154141165006,
+          "end_output": 0.0002826439163707696,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "gripper": {
+          "end_qpos": 0.013802785750880916,
+          "end_ctrl": 0.0135,
+          "end_length_error": 0.0003027849317763717,
+          "max_abs_length_error": 0.0003501637084972094,
+          "peak_abs_output": 0.7005649992327854,
+          "end_output": -0.6055968350054108,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        }
+      },
+      "hold_windows": {
+        "0-0.2s": {
+          "vertical_capacity_upper_N": 0.34256441301250884,
+          "normal_weighted_tangent_speed_m_s": 0.0006446867152965591,
+          "normal_weight_saturated_fraction": 0.16230211267335948,
+          "finger_support_z_N": 0.28983668165706356,
+          "min_capacity_N": 0.3395378917911945
+        },
+        "0.5-1s": {
+          "vertical_capacity_upper_N": 0.34013250596873656,
+          "normal_weighted_tangent_speed_m_s": 0.0006635606780623211,
+          "normal_weight_saturated_fraction": 0.20115600065498454,
+          "finger_support_z_N": 0.29454608669579035,
+          "min_capacity_N": 0.3374144494718547
+        },
+        "2-3s": {
+          "vertical_capacity_upper_N": 0.31749001684152695,
+          "normal_weighted_tangent_speed_m_s": 0.0008786648996502658,
+          "normal_weight_saturated_fraction": 0.37403222232753336,
+          "finger_support_z_N": 0.2943585573704352,
+          "min_capacity_N": 0.30190411505318737
+        },
+        "3-4s": {
+          "vertical_capacity_upper_N": 0.3067144666393729,
+          "normal_weighted_tangent_speed_m_s": 0.0035355585651268345,
+          "normal_weight_saturated_fraction": 0.6641811622211802,
+          "finger_support_z_N": 0.2940952064202652,
+          "min_capacity_N": 0.2895239243310226
+        }
+      },
+      "bottom_drop_mm": 11.156702784470234,
+      "end_capacity_over_weight": 0.9976837140133035,
+      "contact_point_percentiles": {
+        "normal_N": [
+          2.5550970906197268e-05,
+          0.00928169145354256,
+          0.012630708631491058,
+          0.035754841009106926
+        ],
+        "utilization": [
+          0.03684191793659047,
+          0.9660778744594494,
+          1.0,
+          1.0000000000000004
+        ],
+        "tangent_speed_m_s": [
+          3.789623556384195e-05,
+          0.0006851798691966152,
+          0.0018535124232725007,
+          0.013530728996542861
+        ]
+      },
+      "friction_positive_power_fraction": 0.006503624415689994,
+      "contact_parameters_actual": [
+        [
+          0.02,
+          1.0,
+          0.9,
+          0.95,
+          0.001
+        ]
+      ],
+      "material_markers": {
+        "link7_collision_0": {
+          "vertex_ids": [
+            33,
+            34,
+            49,
+            50
+          ],
+          "tangent_displacement_median_mm": 5.855807975739136,
+          "local_x_displacement_median_mm": -5.7942179131370395,
+          "normal_displacement_median_mm": -0.11740904130831524,
+          "initial_in_face_footprint_count": 4,
+          "final_in_face_footprint_count": 2,
+          "marker_count": 4
+        },
+        "link7_collision_1": {
+          "vertex_ids": [
+            1,
+            2,
+            3,
+            17,
+            18,
+            19,
+            35
+          ],
+          "tangent_displacement_median_mm": 5.611843590916103,
+          "local_x_displacement_median_mm": -5.5474718850587275,
+          "normal_displacement_median_mm": 0.01024044600418314,
+          "initial_in_face_footprint_count": 7,
+          "final_in_face_footprint_count": 4,
+          "marker_count": 7
+        },
+        "link8_collision_0": {
+          "vertex_ids": [
+            45,
+            46,
+            61,
+            62,
+            63
+          ],
+          "tangent_displacement_median_mm": 5.866695968750666,
+          "local_x_displacement_median_mm": -5.817957351893192,
+          "normal_displacement_median_mm": 0.025001575009029296,
+          "initial_in_face_footprint_count": 5,
+          "final_in_face_footprint_count": 3,
+          "marker_count": 5
+        },
+        "link8_collision_1": {
+          "vertex_ids": [
+            13,
+            14,
+            15,
+            29,
+            30,
+            31,
+            45,
+            46,
+            47
+          ],
+          "tangent_displacement_median_mm": 5.790013264480197,
+          "local_x_displacement_median_mm": -5.725611669724481,
+          "normal_displacement_median_mm": 0.023689381225290834,
+          "initial_in_face_footprint_count": 7,
+          "final_in_face_footprint_count": 4,
+          "marker_count": 9
+        }
+      },
+      "gap_decomposition_mm": {
+        "command": 27.0,
+        "actual": 28.153370142957908,
+        "servo_contribution": 0.6055715017618326,
+        "equality_contribution": 0.547798641196074,
+        "equality_error": -0.547798641196074
+      }
+    },
+    "hold_both": {
+      "status": "completed",
+      "bottom_after_lift_mm": 49.95057512227691,
+      "bottom_after_hold_mm": 44.28870611922703,
+      "decomposition": {
+        "center_change_mm": -6.022681364410976,
+        "pad_translation_mm": -6.3107692536312765,
+        "wrist_rotation_lever_mm": 0.6828588540860199,
+        "relative_motion_mm": -0.3947709648657182
+      },
+      "wrist_drop_mm": 2.014015246706302,
+      "wrist_rotation_deg": 2.067157965483308,
+      "model": {
+        "nq": 200,
+        "nv": 200,
+        "dt": 0.0005,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "noslip_iterations": 0,
+        "mass_kg": 0.03,
+        "actuator_names": [
+          "joint1",
+          "joint2",
+          "joint3",
+          "joint4",
+          "joint5",
+          "joint6",
+          "gripper"
+        ],
+        "ctrlrange": [
+          [
+            -2.618,
+            2.618
+          ],
+          [
+            0.0,
+            3.14
+          ],
+          [
+            -2.697,
+            0.0
+          ],
+          [
+            -1.832,
+            1.832
+          ],
+          [
+            -1.22,
+            1.22
+          ],
+          [
+            -3.14,
+            3.14
+          ],
+          [
+            0.0,
+            0.035
+          ]
+        ],
+        "forcerange": [
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -10.0,
+            10.0
+          ]
+        ],
+        "gainprm": [
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            40.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            10.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            10.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2000.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "biasprm": [
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -40.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -10.0,
+            -1.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -10.0,
+            -1.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -2000.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "pad_solref": [
+          [
+            0.01,
+            1.0
+          ],
+          [
+            0.01,
+            1.0
+          ]
+        ],
+        "pad_solimp": [
+          [
+            0.95,
+            0.99,
+            0.0001,
+            0.5,
+            2.0
+          ],
+          [
+            0.95,
+            0.99,
+            0.0001,
+            0.5,
+            2.0
+          ]
+        ],
+        "pad_friction": [
+          [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        ]
+      },
+      "wall_instrumented_s": 14.661093217000598,
+      "max_contact_penetration_mm": 0.7212822481213802,
+      "min_volume_ratio": 0.9617495527464407,
+      "warnings": 0,
+      "inverted_observed": 0,
+      "max_force_projection_error_N": 4.939095372664276e-16,
+      "max_momentum_balance_error_N": 9.080825379617062e-05,
+      "mean_momentum_balance_error_N": 4.189094008836901e-06,
+      "min_finger_contact_counts": {
+        "finger7": 35,
+        "finger8": 42
+      },
+      "end": {
+        "finger7_normal_N": 0.517635984068539,
+        "finger8_normal_N": 0.5177022222310484,
+        "finger_support_z_N": 0.29431837559758783,
+        "normal_support_z_N": -0.013699345759723085,
+        "tangent_support_z_N": 0.30801772135731087,
+        "vertical_capacity_upper_N": 0.5038733794172867,
+        "normal_weighted_tangent_speed_m_s": 9.767815149993567e-05,
+        "normal_weight_saturated_fraction": 0.015420761975200961,
+        "inner_pad_gap_m": 0.02877611102245819
+      },
+      "tail_mean": {
+        "finger_support_z_N": 0.2943044181126163,
+        "vertical_capacity_upper_N": 0.5049902941527561,
+        "normal_weighted_tangent_speed_m_s": 9.783323335181233e-05,
+        "normal_weight_saturated_fraction": 0.008978392964487054
+      },
+      "actuators": {
+        "joint1": {
+          "end_qpos": -4.448528220838876e-06,
+          "end_ctrl": 6.519821297930919e-07,
+          "end_length_error": -5.100470986074841e-06,
+          "max_abs_length_error": 6.828558009648661e-06,
+          "peak_abs_output": 0.0008771611394138195,
+          "end_output": 0.00040827346616211007,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint2": {
+          "end_qpos": 1.5811426888226565,
+          "end_ctrl": 1.5794118529041399,
+          "end_length_error": 0.0017308354510325863,
+          "max_abs_length_error": 0.00217739120992122,
+          "peak_abs_output": 0.13847150026178667,
+          "end_output": -0.13847150026178667,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint3": {
+          "end_qpos": -1.5562867829937568,
+          "end_ctrl": -1.5579317233100316,
+          "end_length_error": 0.001644958669658525,
+          "max_abs_length_error": 0.010262485862070791,
+          "peak_abs_output": 0.3820036645405196,
+          "end_output": -0.13141305327054909,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint4": {
+          "end_qpos": -2.5195614073096776e-05,
+          "end_ctrl": 1.6696879383899972e-07,
+          "end_length_error": -2.5362816082285508e-05,
+          "max_abs_length_error": 2.654620775743678e-05,
+          "peak_abs_output": 0.0010652474324804057,
+          "end_output": 0.0010117357327201844,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint5": {
+          "end_qpos": 0.20499224554234396,
+          "end_ctrl": 0.20001972303946525,
+          "end_length_error": 0.0049721972893242705,
+          "max_abs_length_error": 0.035856882302869514,
+          "peak_abs_output": 0.2765512245771833,
+          "end_output": -0.05069815719104209,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint6": {
+          "end_qpos": -5.184442283807455e-05,
+          "end_ctrl": -5.021092838034587e-07,
+          "end_length_error": -5.134293535242014e-05,
+          "max_abs_length_error": 5.265714377704081e-05,
+          "peak_abs_output": 0.0005306254099166827,
+          "end_output": 0.0005113897688480712,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "gripper": {
+          "end_qpos": 0.014019280131209778,
+          "end_ctrl": 0.0135,
+          "end_length_error": 0.0005192801982143499,
+          "max_abs_length_error": 0.0005433542733089027,
+          "peak_abs_output": 1.0894924113398368,
+          "end_output": -1.0385663113083083,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        }
+      },
+      "hold_windows": {
+        "0-0.2s": {
+          "vertical_capacity_upper_N": 0.515586382396945,
+          "normal_weighted_tangent_speed_m_s": 0.00012353178232994675,
+          "normal_weight_saturated_fraction": 0.10042442841078965,
+          "finger_support_z_N": 0.2898668002634339,
+          "min_capacity_N": 0.4490785555876807
+        },
+        "0.5-1s": {
+          "vertical_capacity_upper_N": 0.5153377454834661,
+          "normal_weighted_tangent_speed_m_s": 0.00010322322511655867,
+          "normal_weight_saturated_fraction": 0.017173717383847816,
+          "finger_support_z_N": 0.29448260935270004,
+          "min_capacity_N": 0.5137063851302911
+        },
+        "2-3s": {
+          "vertical_capacity_upper_N": 0.5079340456852016,
+          "normal_weighted_tangent_speed_m_s": 9.777066586065324e-05,
+          "normal_weight_saturated_fraction": 0.008534467485736443,
+          "finger_support_z_N": 0.2943072996885695,
+          "min_capacity_N": 0.5062109250370574
+        },
+        "3-4s": {
+          "vertical_capacity_upper_N": 0.5049902941527561,
+          "normal_weighted_tangent_speed_m_s": 9.783323335181233e-05,
+          "normal_weight_saturated_fraction": 0.008978392964487054,
+          "finger_support_z_N": 0.2943044181126163,
+          "min_capacity_N": 0.5034147427658288
+        }
+      },
+      "bottom_drop_mm": 5.66186900304988,
+      "end_capacity_over_weight": 1.7121079830692718,
+      "contact_point_percentiles": {
+        "normal_N": [
+          7.114474783975127e-05,
+          0.009943356964070013,
+          0.029901105388602273,
+          0.055638755865932144
+        ],
+        "utilization": [
+          0.027044683170705224,
+          0.6801269286088696,
+          0.8881413522817848,
+          1.0000000000000002
+        ],
+        "tangent_speed_m_s": [
+          6.080078515405091e-06,
+          9.538626710593412e-05,
+          0.00011580806047650477,
+          0.001465010765577107
+        ]
+      },
+      "friction_positive_power_fraction": 0.0004221464523461601,
+      "contact_parameters_actual": [
+        [
+          0.01,
+          1.0,
+          0.95,
+          0.99,
+          0.0001
+        ]
+      ],
+      "material_markers": {
+        "link7_collision_0": {
+          "vertex_ids": [
+            33,
+            34,
+            49,
+            50
+          ],
+          "tangent_displacement_median_mm": 0.427702994135577,
+          "local_x_displacement_median_mm": -0.4198250144041856,
+          "normal_displacement_median_mm": 0.5120108505949393,
+          "initial_in_face_footprint_count": 4,
+          "final_in_face_footprint_count": 4,
+          "marker_count": 4
+        },
+        "link7_collision_1": {
+          "vertex_ids": [
+            1,
+            2,
+            3,
+            17,
+            18,
+            19,
+            35
+          ],
+          "tangent_displacement_median_mm": 0.35741441375045213,
+          "local_x_displacement_median_mm": -0.3546616698216279,
+          "normal_displacement_median_mm": 0.5611324951398599,
+          "initial_in_face_footprint_count": 7,
+          "final_in_face_footprint_count": 7,
+          "marker_count": 7
+        },
+        "link8_collision_0": {
+          "vertex_ids": [
+            45,
+            46,
+            61,
+            62,
+            63
+          ],
+          "tangent_displacement_median_mm": 0.38282424791166225,
+          "local_x_displacement_median_mm": -0.36852984210055595,
+          "normal_displacement_median_mm": 0.49339241645661275,
+          "initial_in_face_footprint_count": 5,
+          "final_in_face_footprint_count": 5,
+          "marker_count": 5
+        },
+        "link8_collision_1": {
+          "vertex_ids": [
+            13,
+            14,
+            15,
+            29,
+            30,
+            31,
+            45,
+            46,
+            47
+          ],
+          "tangent_displacement_median_mm": 0.3684067976764436,
+          "local_x_displacement_median_mm": -0.36426760509608924,
+          "normal_displacement_median_mm": 0.4921090995067272,
+          "initial_in_face_footprint_count": 7,
+          "final_in_face_footprint_count": 7,
+          "marker_count": 9
+        }
+      },
+      "gap_decomposition_mm": {
+        "command": 27.0,
+        "actual": 28.776111022989458,
+        "servo_contribution": 1.0385602624195558,
+        "equality_contribution": 0.7375507605699004,
+        "equality_error": -0.7375507605699004
+      }
+    },
+    "hold_coupling_ref": {
+      "status": "completed",
+      "bottom_after_lift_mm": 49.95057512227691,
+      "bottom_after_hold_mm": 41.82899649968641,
+      "decomposition": {
+        "center_change_mm": -8.32281133537921,
+        "pad_translation_mm": -6.3106087018506285,
+        "wrist_rotation_lever_mm": 0.6828504067782811,
+        "relative_motion_mm": -2.69505304030687
+      },
+      "wrist_drop_mm": 2.013925360620117,
+      "wrist_rotation_deg": 2.067138071531289,
+      "model": {
+        "nq": 200,
+        "nv": 200,
+        "dt": 0.0005,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "noslip_iterations": 0,
+        "impratio": 10.0,
+        "eq_solref": [
+          [
+            0.005,
+            1.0
+          ]
+        ],
+        "eq_solimp": [
+          [
+            0.9,
+            0.95,
+            0.001,
+            0.5,
+            2.0
+          ]
+        ],
+        "mass_kg": 0.03,
+        "actuator_names": [
+          "joint1",
+          "joint2",
+          "joint3",
+          "joint4",
+          "joint5",
+          "joint6",
+          "gripper"
+        ],
+        "ctrlrange": [
+          [
+            -2.618,
+            2.618
+          ],
+          [
+            0.0,
+            3.14
+          ],
+          [
+            -2.697,
+            0.0
+          ],
+          [
+            -1.832,
+            1.832
+          ],
+          [
+            -1.22,
+            1.22
+          ],
+          [
+            -3.14,
+            3.14
+          ],
+          [
+            0.0,
+            0.035
+          ]
+        ],
+        "forcerange": [
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -10.0,
+            10.0
+          ]
+        ],
+        "gainprm": [
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            40.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            10.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            10.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2000.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "biasprm": [
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -40.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -10.0,
+            -1.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -10.0,
+            -1.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -2000.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "pad_solref": [
+          [
+            0.02,
+            1.0
+          ],
+          [
+            0.02,
+            1.0
+          ]
+        ],
+        "pad_solimp": [
+          [
+            0.9,
+            0.95,
+            0.001,
+            0.5,
+            2.0
+          ],
+          [
+            0.9,
+            0.95,
+            0.001,
+            0.5,
+            2.0
+          ]
+        ],
+        "pad_friction": [
+          [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        ]
+      },
+      "wall_instrumented_s": 20.660671025005286,
+      "max_contact_penetration_mm": 0.8217552478109617,
+      "min_volume_ratio": 0.9625249174862499,
+      "warnings": 0,
+      "inverted_observed": 0,
+      "max_force_projection_error_N": 3.7438633319705976e-16,
+      "max_momentum_balance_error_N": 3.9758240042589404e-05,
+      "mean_momentum_balance_error_N": 3.665480892507273e-06,
+      "min_finger_contact_counts": {
+        "finger7": 32,
+        "finger8": 38
+      },
+      "end": {
+        "finger7_normal_N": 0.38845449530484744,
+        "finger8_normal_N": 0.3950552286874192,
+        "finger_support_z_N": 0.2942068956486639,
+        "normal_support_z_N": -0.02391794201285901,
+        "tangent_support_z_N": 0.3181248376615229,
+        "vertical_capacity_upper_N": 0.36185825863439286,
+        "normal_weighted_tangent_speed_m_s": 0.0008456138307882478,
+        "normal_weight_saturated_fraction": 0.25769007551337336,
+        "inner_pad_gap_m": 0.027817444925296322
+      },
+      "tail_mean": {
+        "finger_support_z_N": 0.29426379314759915,
+        "vertical_capacity_upper_N": 0.3795122456288786,
+        "normal_weighted_tangent_speed_m_s": 0.000709787787149416,
+        "normal_weight_saturated_fraction": 0.10567570165285531
+      },
+      "actuators": {
+        "joint1": {
+          "end_qpos": -9.141413613531729e-07,
+          "end_ctrl": 6.519821297930919e-07,
+          "end_length_error": -1.5666864203514114e-06,
+          "max_abs_length_error": 5.131094152752363e-06,
+          "peak_abs_output": 0.0026079254179361905,
+          "end_output": 0.00011762161098556426,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint2": {
+          "end_qpos": 1.5811425836886968,
+          "end_ctrl": 1.5794118529041399,
+          "end_length_error": 0.0017307303376645766,
+          "max_abs_length_error": 0.002177359526349454,
+          "peak_abs_output": 0.1384664047016031,
+          "end_output": -0.13846317893855087,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint3": {
+          "end_qpos": -1.5562868427757233,
+          "end_ctrl": -1.5579317233100316,
+          "end_length_error": 0.0016448989884609855,
+          "max_abs_length_error": 0.01026233549089639,
+          "peak_abs_output": 0.3818473367100239,
+          "end_output": -0.13140724801270665,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint4": {
+          "end_qpos": -1.5733448257519936e-05,
+          "end_ctrl": 1.6696879383899972e-07,
+          "end_length_error": -1.5901379161791322e-05,
+          "max_abs_length_error": 1.9871497466100018e-05,
+          "peak_abs_output": 0.0008301697686830234,
+          "end_output": 0.0006265689370630586,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint5": {
+          "end_qpos": 0.20499205370697432,
+          "end_ctrl": 0.20001972303946525,
+          "end_length_error": 0.004972005674813484,
+          "max_abs_length_error": 0.035857839733306945,
+          "peak_abs_output": 0.27661771081263287,
+          "end_output": -0.050695469398084114,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint6": {
+          "end_qpos": -2.0591724058744066e-05,
+          "end_ctrl": -5.021092838034587e-07,
+          "end_length_error": -2.0091306556837682e-05,
+          "max_abs_length_error": 4.3484758808271214e-05,
+          "peak_abs_output": 0.0003263398675871917,
+          "end_output": 0.00019616566678911122,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "gripper": {
+          "end_qpos": 0.013876628844413912,
+          "end_ctrl": 0.0135,
+          "end_length_error": 0.00037662120114687926,
+          "max_abs_length_error": 0.0004505525494689251,
+          "peak_abs_output": 0.9271269728630394,
+          "end_output": -0.7533086213466831,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        }
+      },
+      "hold_windows": {
+        "0-0.2s": {
+          "vertical_capacity_upper_N": 0.4157334371380589,
+          "normal_weighted_tangent_speed_m_s": 0.0006094441790298274,
+          "normal_weight_saturated_fraction": 0.018687240501480754,
+          "finger_support_z_N": 0.2899594482688366,
+          "min_capacity_N": 0.4087716789582031
+        },
+        "0.5-1s": {
+          "vertical_capacity_upper_N": 0.4078252420437298,
+          "normal_weighted_tangent_speed_m_s": 0.000595354853528388,
+          "normal_weight_saturated_fraction": 0.0466067676596805,
+          "finger_support_z_N": 0.29446093291637243,
+          "min_capacity_N": 0.40443294051720263
+        },
+        "2-3s": {
+          "vertical_capacity_upper_N": 0.3710339556262276,
+          "normal_weighted_tangent_speed_m_s": 0.0007095072831409244,
+          "normal_weight_saturated_fraction": 0.13331508403287548,
+          "finger_support_z_N": 0.29439209401888833,
+          "min_capacity_N": 0.3568945349227195
+        },
+        "3-4s": {
+          "vertical_capacity_upper_N": 0.3795122456288786,
+          "normal_weighted_tangent_speed_m_s": 0.000709787787149416,
+          "normal_weight_saturated_fraction": 0.10567570165285531,
+          "finger_support_z_N": 0.29426379314759915,
+          "min_capacity_N": 0.35523251838231784
+        }
+      },
+      "bottom_drop_mm": 8.121578622590498,
+      "end_capacity_over_weight": 1.2295557547889666,
+      "contact_point_percentiles": {
+        "normal_N": [
+          5.159368741769225e-07,
+          0.011225829018300715,
+          0.014839874943050847,
+          0.02856569288650739
+        ],
+        "utilization": [
+          0.024093157981715234,
+          0.7901667129619862,
+          1.0,
+          1.0000000000000004
+        ],
+        "tangent_speed_m_s": [
+          3.538144982091188e-05,
+          0.0006249214212829364,
+          0.0007500454512807454,
+          0.00958340614824271
+        ]
+      },
+      "friction_positive_power_fraction": 0.009511358065043309,
+      "contact_parameters_actual": [
+        [
+          0.02,
+          1.0,
+          0.9,
+          0.95,
+          0.001
+        ]
+      ],
+      "material_markers": {
+        "link7_collision_0": {
+          "vertex_ids": [
+            33,
+            34,
+            49,
+            50
+          ],
+          "tangent_displacement_median_mm": 2.838615868437202,
+          "local_x_displacement_median_mm": -2.802637349783887,
+          "normal_displacement_median_mm": -0.16386969129165313,
+          "initial_in_face_footprint_count": 4,
+          "final_in_face_footprint_count": 3,
+          "marker_count": 4
+        },
+        "link7_collision_1": {
+          "vertex_ids": [
+            1,
+            2,
+            3,
+            17,
+            18,
+            19,
+            35
+          ],
+          "tangent_displacement_median_mm": 2.6232274453115063,
+          "local_x_displacement_median_mm": -2.589791067920196,
+          "normal_displacement_median_mm": -0.10564844688943417,
+          "initial_in_face_footprint_count": 7,
+          "final_in_face_footprint_count": 6,
+          "marker_count": 7
+        },
+        "link8_collision_0": {
+          "vertex_ids": [
+            45,
+            46,
+            61,
+            62,
+            63
+          ],
+          "tangent_displacement_median_mm": 2.6138663642790605,
+          "local_x_displacement_median_mm": -2.571304211648119,
+          "normal_displacement_median_mm": -0.11124702598240555,
+          "initial_in_face_footprint_count": 5,
+          "final_in_face_footprint_count": 4,
+          "marker_count": 5
+        },
+        "link8_collision_1": {
+          "vertex_ids": [
+            13,
+            14,
+            15,
+            29,
+            30,
+            31,
+            45,
+            46,
+            47
+          ],
+          "tangent_displacement_median_mm": 2.54996478499834,
+          "local_x_displacement_median_mm": -2.5190227723091962,
+          "normal_displacement_median_mm": -0.11185659311846799,
+          "initial_in_face_footprint_count": 7,
+          "final_in_face_footprint_count": 6,
+          "marker_count": 9
+        }
+      },
+      "gap_decomposition_mm": {
+        "command": 27.0,
+        "actual": 27.817444925798174,
+        "servo_contribution": 0.7532576888278248,
+        "equality_contribution": 0.06418723697034986,
+        "equality_error": -0.06418723697034986
+      }
+    },
+    "hold_damping2": {
+      "status": "completed",
+      "bottom_after_lift_mm": 49.95057512227691,
+      "bottom_after_hold_mm": 43.355024792010646,
+      "decomposition": {
+        "center_change_mm": -7.007678537152007,
+        "pad_translation_mm": -6.311097274282751,
+        "wrist_rotation_lever_mm": 0.6828848211288255,
+        "relative_motion_mm": -1.3794660839980855
+      },
+      "wrist_drop_mm": 2.0141881120806504,
+      "wrist_rotation_deg": 2.0672396375936035,
+      "model": {
+        "nq": 200,
+        "nv": 200,
+        "dt": 0.0005,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "noslip_iterations": 0,
+        "mass_kg": 0.03,
+        "actuator_names": [
+          "joint1",
+          "joint2",
+          "joint3",
+          "joint4",
+          "joint5",
+          "joint6",
+          "gripper"
+        ],
+        "ctrlrange": [
+          [
+            -2.618,
+            2.618
+          ],
+          [
+            0.0,
+            3.14
+          ],
+          [
+            -2.697,
+            0.0
+          ],
+          [
+            -1.832,
+            1.832
+          ],
+          [
+            -1.22,
+            1.22
+          ],
+          [
+            -3.14,
+            3.14
+          ],
+          [
+            0.0,
+            0.035
+          ]
+        ],
+        "forcerange": [
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -10.0,
+            10.0
+          ]
+        ],
+        "gainprm": [
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            40.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            10.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            10.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2000.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "biasprm": [
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -40.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -10.0,
+            -1.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -10.0,
+            -1.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -2000.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "pad_solref": [
+          [
+            -2500.0,
+            -200.0
+          ],
+          [
+            -2500.0,
+            -200.0
+          ]
+        ],
+        "pad_solimp": [
+          [
+            0.9,
+            0.95,
+            0.001,
+            0.5,
+            2.0
+          ],
+          [
+            0.9,
+            0.95,
+            0.001,
+            0.5,
+            2.0
+          ]
+        ],
+        "pad_friction": [
+          [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        ]
+      },
+      "wall_instrumented_s": 24.918934930989053,
+      "max_contact_penetration_mm": 0.7282752201742658,
+      "min_volume_ratio": 0.9681206524188827,
+      "warnings": 0,
+      "inverted_observed": 0,
+      "max_force_projection_error_N": 3.5421636744513914e-16,
+      "max_momentum_balance_error_N": 4.307608537607535e-05,
+      "mean_momentum_balance_error_N": 3.6329547242718627e-06,
+      "min_finger_contact_counts": {
+        "finger7": 35,
+        "finger8": 43
+      },
+      "end": {
+        "finger7_normal_N": 0.3643712048902761,
+        "finger8_normal_N": 0.3347301016778337,
+        "finger_support_z_N": 0.29459433878941743,
+        "normal_support_z_N": -0.02437348337703838,
+        "tangent_support_z_N": 0.3189678221664557,
+        "vertical_capacity_upper_N": 0.31810997047340395,
+        "normal_weighted_tangent_speed_m_s": 0.00041741755341358325,
+        "normal_weight_saturated_fraction": 0.4347430034165065,
+        "inner_pad_gap_m": 0.02824872521067772
+      },
+      "tail_mean": {
+        "finger_support_z_N": 0.29422523033075904,
+        "vertical_capacity_upper_N": 0.33086917347320116,
+        "normal_weighted_tangent_speed_m_s": 0.00036628859118245665,
+        "normal_weight_saturated_fraction": 0.272120289901232
+      },
+      "actuators": {
+        "joint1": {
+          "end_qpos": -1.7555815204931674e-06,
+          "end_ctrl": 6.519821297930919e-07,
+          "end_length_error": -2.407468425720545e-06,
+          "max_abs_length_error": 5.048514503430772e-06,
+          "peak_abs_output": 0.0003843073132675572,
+          "end_output": 0.00019502582710400484,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint2": {
+          "end_qpos": 1.581142764223842,
+          "end_ctrl": 1.5794118529041399,
+          "end_length_error": 0.0017309109706771242,
+          "max_abs_length_error": 0.002177403162029412,
+          "peak_abs_output": 0.13847725980944858,
+          "end_output": -0.13847617858756678,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint3": {
+          "end_qpos": -1.5562866522563,
+          "end_ctrl": -1.5579317233100316,
+          "end_length_error": 0.0016450894718613718,
+          "max_abs_length_error": 0.010262414476952975,
+          "peak_abs_output": 0.38194626969116996,
+          "end_output": -0.13142264558192096,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint4": {
+          "end_qpos": -1.8737957952640488e-05,
+          "end_ctrl": 1.6696879383899972e-07,
+          "end_length_error": -1.8905700519918406e-05,
+          "max_abs_length_error": 2.0812558682759336e-05,
+          "peak_abs_output": 0.0008386222706501884,
+          "end_output": 0.0007490050010617944,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint5": {
+          "end_qpos": 0.20499346376095606,
+          "end_ctrl": 0.20001972303946525,
+          "end_length_error": 0.004973416485466453,
+          "max_abs_length_error": 0.035857234030580165,
+          "peak_abs_output": 0.2766116815132953,
+          "end_output": -0.05070708588642914,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint6": {
+          "end_qpos": -3.1702577522534165e-05,
+          "end_ctrl": -5.021092838034587e-07,
+          "end_length_error": -3.1202257990141996e-05,
+          "max_abs_length_error": 4.358028843940359e-05,
+          "peak_abs_output": 0.0003411388854313788,
+          "end_output": 0.00030664593571698114,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "gripper": {
+          "end_qpos": 0.013834696258670051,
+          "end_ctrl": 0.0135,
+          "end_length_error": 0.00033469012003032456,
+          "max_abs_length_error": 0.0003501078989044115,
+          "peak_abs_output": 0.7003211166293717,
+          "end_output": -0.6694328408530765,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        }
+      },
+      "hold_windows": {
+        "0-0.2s": {
+          "vertical_capacity_upper_N": 0.34307529719477686,
+          "normal_weighted_tangent_speed_m_s": 0.00032552662742397077,
+          "normal_weight_saturated_fraction": 0.16236591105537815,
+          "finger_support_z_N": 0.2900222166942732,
+          "min_capacity_N": 0.3415942895776497
+        },
+        "0.5-1s": {
+          "vertical_capacity_upper_N": 0.34170785136148346,
+          "normal_weighted_tangent_speed_m_s": 0.00033081231233645134,
+          "normal_weight_saturated_fraction": 0.21866214695223632,
+          "finger_support_z_N": 0.2944928787340315,
+          "min_capacity_N": 0.3396345766400533
+        },
+        "2-3s": {
+          "vertical_capacity_upper_N": 0.33749162732489146,
+          "normal_weighted_tangent_speed_m_s": 0.000329778293453012,
+          "normal_weight_saturated_fraction": 0.19373824456739647,
+          "finger_support_z_N": 0.29429747542012236,
+          "min_capacity_N": 0.3348883936286314
+        },
+        "3-4s": {
+          "vertical_capacity_upper_N": 0.33086917347320116,
+          "normal_weighted_tangent_speed_m_s": 0.00036628859118245665,
+          "normal_weight_saturated_fraction": 0.272120289901232,
+          "finger_support_z_N": 0.29422523033075904,
+          "min_capacity_N": 0.3101927780582981
+        }
+      },
+      "bottom_drop_mm": 6.5955503302662635,
+      "end_capacity_over_weight": 1.0809037392912129,
+      "contact_point_percentiles": {
+        "normal_N": [
+          0.00012376038894769528,
+          0.008791604295942201,
+          0.01173277105226753,
+          0.020075826943518924
+        ],
+        "utilization": [
+          0.03656715920773032,
+          0.928604808885522,
+          1.0,
+          1.0000000000000004
+        ],
+        "tangent_speed_m_s": [
+          5.491982035890639e-05,
+          0.000328687359096585,
+          0.0003651544102348265,
+          0.00521945169090729
+        ]
+      },
+      "friction_positive_power_fraction": 0.0017779471060735943,
+      "contact_parameters_actual": [
+        [
+          -2500.0,
+          -200.0,
+          0.9,
+          0.95,
+          0.001
+        ]
+      ],
+      "material_markers": {
+        "link7_collision_0": {
+          "vertex_ids": [
+            33,
+            34,
+            49,
+            50
+          ],
+          "tangent_displacement_median_mm": 1.4116780664383548,
+          "local_x_displacement_median_mm": -1.3993202947181262,
+          "normal_displacement_median_mm": -0.05094494586094797,
+          "initial_in_face_footprint_count": 4,
+          "final_in_face_footprint_count": 4,
+          "marker_count": 4
+        },
+        "link7_collision_1": {
+          "vertex_ids": [
+            1,
+            2,
+            3,
+            17,
+            18,
+            19,
+            35
+          ],
+          "tangent_displacement_median_mm": 1.3996955958470485,
+          "local_x_displacement_median_mm": -1.385273855246432,
+          "normal_displacement_median_mm": -0.01872868700959849,
+          "initial_in_face_footprint_count": 7,
+          "final_in_face_footprint_count": 7,
+          "marker_count": 7
+        },
+        "link8_collision_0": {
+          "vertex_ids": [
+            45,
+            46,
+            61,
+            62,
+            63
+          ],
+          "tangent_displacement_median_mm": 1.2644436552602079,
+          "local_x_displacement_median_mm": -1.250252489142711,
+          "normal_displacement_median_mm": 0.006369678699231791,
+          "initial_in_face_footprint_count": 5,
+          "final_in_face_footprint_count": 5,
+          "marker_count": 5
+        },
+        "link8_collision_1": {
+          "vertex_ids": [
+            13,
+            14,
+            15,
+            29,
+            30,
+            31,
+            45,
+            46,
+            47
+          ],
+          "tangent_displacement_median_mm": 1.3329111140731595,
+          "local_x_displacement_median_mm": -1.3229760497300156,
+          "normal_displacement_median_mm": 0.010711375105928143,
+          "initial_in_face_footprint_count": 7,
+          "final_in_face_footprint_count": 7,
+          "marker_count": 9
+        }
+      },
+      "gap_decomposition_mm": {
+        "command": 27.0,
+        "actual": 28.248725211196636,
+        "servo_contribution": 0.6693925173401026,
+        "equality_contribution": 0.5793326938565331,
+        "equality_error": -0.5793326938565331
+      }
+    },
+    "hold_gripper_fixed": {
+      "status": "completed",
+      "bottom_after_lift_mm": 49.95057512227691,
+      "bottom_after_hold_mm": 3.238622401064706,
+      "decomposition": {
+        "center_change_mm": -45.93562690204717,
+        "pad_translation_mm": -6.152295997789103,
+        "wrist_rotation_lever_mm": 0.6737526375505286,
+        "relative_motion_mm": -40.457083541808615
+      },
+      "wrist_drop_mm": 1.9125043536798447,
+      "wrist_rotation_deg": 2.039696347608603,
+      "model": {
+        "nq": 198,
+        "nv": 198,
+        "dt": 0.0005,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "noslip_iterations": 0,
+        "mass_kg": 0.03,
+        "actuator_names": [
+          "joint1",
+          "joint2",
+          "joint3",
+          "joint4",
+          "joint5",
+          "joint6"
+        ],
+        "ctrlrange": [
+          [
+            -2.618,
+            2.618
+          ],
+          [
+            0.0,
+            3.14
+          ],
+          [
+            -2.697,
+            0.0
+          ],
+          [
+            -1.832,
+            1.832
+          ],
+          [
+            -1.22,
+            1.22
+          ],
+          [
+            -3.14,
+            3.14
+          ]
+        ],
+        "forcerange": [
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ]
+        ],
+        "gainprm": [
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            40.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            10.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            10.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "biasprm": [
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -40.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -10.0,
+            -1.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -10.0,
+            -1.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "pad_solref": [
+          [
+            0.02,
+            1.0
+          ],
+          [
+            0.02,
+            1.0
+          ]
+        ],
+        "pad_solimp": [
+          [
+            0.9,
+            0.95,
+            0.001,
+            0.5,
+            2.0
+          ],
+          [
+            0.9,
+            0.95,
+            0.001,
+            0.5,
+            2.0
+          ]
+        ],
+        "pad_friction": [
+          [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        ]
+      },
+      "wall_instrumented_s": 23.061211977998028,
+      "max_contact_penetration_mm": 0.7961710065367504,
+      "min_volume_ratio": 0.929765848989081,
+      "warnings": 0,
+      "inverted_observed": 0,
+      "max_force_projection_error_N": 3.888627549739877e-16,
+      "max_momentum_balance_error_N": 3.620247630993476e-05,
+      "mean_momentum_balance_error_N": 2.9870794691095846e-06,
+      "min_finger_contact_counts": {
+        "finger7": 0,
+        "finger8": 0
+      },
+      "end": {
+        "finger7_normal_N": 0.0,
+        "finger8_normal_N": 0.0,
+        "finger_support_z_N": 0.0,
+        "normal_support_z_N": 0.0,
+        "tangent_support_z_N": 0.0,
+        "vertical_capacity_upper_N": 0.0,
+        "normal_weighted_tangent_speed_m_s": 0.0,
+        "normal_weight_saturated_fraction": 0.0,
+        "inner_pad_gap_m": 0.02829399301236369
+      },
+      "tail_mean": {
+        "finger_support_z_N": 0.274476654529881,
+        "vertical_capacity_upper_N": 0.2782340645291302,
+        "normal_weighted_tangent_speed_m_s": 0.02194734328729159,
+        "normal_weight_saturated_fraction": 0.82975282528513
+      },
+      "actuators": {
+        "joint1": {
+          "end_qpos": 8.576515074987132e-07,
+          "end_ctrl": 6.519821297930919e-07,
+          "end_length_error": 2.1782273476160167e-07,
+          "max_abs_length_error": 5.046767748644347e-06,
+          "peak_abs_output": 0.0009768019113075156,
+          "end_output": 0.00010781400924862924,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint2": {
+          "end_qpos": 1.581007251871009,
+          "end_ctrl": 1.5794118529041399,
+          "end_length_error": 0.0015968404805490888,
+          "max_abs_length_error": 0.0021774060329844414,
+          "peak_abs_output": 0.13830513863292992,
+          "end_output": -0.11337711596058853,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint3": {
+          "end_qpos": -1.5563684748946527,
+          "end_ctrl": -1.5579317233100316,
+          "end_length_error": 0.001564101303465515,
+          "max_abs_length_error": 0.010262376043223664,
+          "peak_abs_output": 0.38190613545640417,
+          "end_output": -0.116619998475187,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint4": {
+          "end_qpos": -1.8083964297592873e-05,
+          "end_ctrl": 1.6696879383899972e-07,
+          "end_length_error": -1.826338313717599e-05,
+          "max_abs_length_error": 2.0814060635109554e-05,
+          "peak_abs_output": 0.0011287102154637885,
+          "end_output": 0.0006094768976753538,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint5": {
+          "end_qpos": 0.204730076707236,
+          "end_ctrl": 0.20001972303946525,
+          "end_length_error": 0.004712619849315175,
+          "max_abs_length_error": 0.03585741660741734,
+          "peak_abs_output": 0.27663244433261824,
+          "end_output": -0.040341301012337905,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint6": {
+          "end_qpos": -3.052904180319281e-05,
+          "end_ctrl": -5.021092838034587e-07,
+          "end_length_error": -3.002646280604267e-05,
+          "max_abs_length_error": 4.3583660322258934e-05,
+          "peak_abs_output": 0.00040002260757706975,
+          "end_output": 0.00030297246651926434,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        }
+      },
+      "hold_windows": {
+        "0-0.2s": {
+          "vertical_capacity_upper_N": 0.34290465898899963,
+          "normal_weighted_tangent_speed_m_s": 0.0006414561451677866,
+          "normal_weight_saturated_fraction": 0.13557375143453826,
+          "finger_support_z_N": 0.28989097607842823,
+          "min_capacity_N": 0.33874530085999044
+        },
+        "0.5-1s": {
+          "vertical_capacity_upper_N": 0.33881204709914586,
+          "normal_weighted_tangent_speed_m_s": 0.0006658331067399316,
+          "normal_weight_saturated_fraction": 0.2077165875081746,
+          "finger_support_z_N": 0.2943976067225071,
+          "min_capacity_N": 0.33518124443430225
+        },
+        "2-3s": {
+          "vertical_capacity_upper_N": 0.30831759361104377,
+          "normal_weighted_tangent_speed_m_s": 0.000971354758667968,
+          "normal_weight_saturated_fraction": 0.5189805964309321,
+          "finger_support_z_N": 0.29433537927259956,
+          "min_capacity_N": 0.29617049534173556
+        },
+        "3-4s": {
+          "vertical_capacity_upper_N": 0.2782340645291302,
+          "normal_weighted_tangent_speed_m_s": 0.02194734328729159,
+          "normal_weight_saturated_fraction": 0.82975282528513,
+          "finger_support_z_N": 0.274476654529881,
+          "min_capacity_N": 0.0
+        }
+      },
+      "bottom_drop_mm": 46.71195272121221,
+      "end_capacity_over_weight": 0.0,
+      "contact_point_percentiles": {
+        "normal_N": [
+          6.358936974064721e-06,
+          0.009174473497615729,
+          0.012596734625027087,
+          0.07290013116300309
+        ],
+        "utilization": [
+          0.04707346795233446,
+          0.9821472799660754,
+          1.0,
+          1.0000000000000004
+        ],
+        "tangent_speed_m_s": [
+          6.400341841728052e-05,
+          0.0006983738185341437,
+          0.004434059499540366,
+          0.2467521425750426
+        ]
+      },
+      "friction_positive_power_fraction": 0.00528671624431678,
+      "contact_parameters_actual": [
+        [
+          0.02,
+          1.0,
+          0.9,
+          0.95,
+          0.001
+        ]
+      ],
+      "material_markers": {
+        "link7_collision_0": {
+          "vertex_ids": [
+            33,
+            34,
+            49,
+            50
+          ],
+          "tangent_displacement_median_mm": 39.66540670168209,
+          "local_x_displacement_median_mm": -39.31710845336721,
+          "normal_displacement_median_mm": -1.382269396049819,
+          "initial_in_face_footprint_count": 4,
+          "final_in_face_footprint_count": 0,
+          "marker_count": 4
+        },
+        "link7_collision_1": {
+          "vertex_ids": [
+            1,
+            2,
+            3,
+            17,
+            18,
+            19,
+            35
+          ],
+          "tangent_displacement_median_mm": 39.21788254922091,
+          "local_x_displacement_median_mm": -38.87250787602399,
+          "normal_displacement_median_mm": -0.7564665204112472,
+          "initial_in_face_footprint_count": 7,
+          "final_in_face_footprint_count": 0,
+          "marker_count": 7
+        },
+        "link8_collision_0": {
+          "vertex_ids": [
+            45,
+            46,
+            61,
+            62,
+            63
+          ],
+          "tangent_displacement_median_mm": 42.10097617325555,
+          "local_x_displacement_median_mm": -41.694801226313764,
+          "normal_displacement_median_mm": -0.08955541809281281,
+          "initial_in_face_footprint_count": 5,
+          "final_in_face_footprint_count": 0,
+          "marker_count": 5
+        },
+        "link8_collision_1": {
+          "vertex_ids": [
+            13,
+            14,
+            15,
+            29,
+            30,
+            31,
+            45,
+            46,
+            47
+          ],
+          "tangent_displacement_median_mm": 41.845783817374844,
+          "local_x_displacement_median_mm": -41.415864347014434,
+          "normal_displacement_median_mm": -0.20968129919581327,
+          "initial_in_face_footprint_count": 7,
+          "final_in_face_footprint_count": 0,
+          "marker_count": 9
+        }
+      }
+    },
+    "hold_imp": {
+      "status": "completed",
+      "bottom_after_lift_mm": 49.95057512227691,
+      "bottom_after_hold_mm": 44.27298408206454,
+      "decomposition": {
+        "center_change_mm": -6.03815698779947,
+        "pad_translation_mm": -6.310862651504657,
+        "wrist_rotation_lever_mm": 0.6828650464100314,
+        "relative_motion_mm": -0.4101593827048474
+      },
+      "wrist_drop_mm": 2.014070116835631,
+      "wrist_rotation_deg": 2.067175947269708,
+      "model": {
+        "nq": 200,
+        "nv": 200,
+        "dt": 0.0005,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "noslip_iterations": 0,
+        "mass_kg": 0.03,
+        "actuator_names": [
+          "joint1",
+          "joint2",
+          "joint3",
+          "joint4",
+          "joint5",
+          "joint6",
+          "gripper"
+        ],
+        "ctrlrange": [
+          [
+            -2.618,
+            2.618
+          ],
+          [
+            0.0,
+            3.14
+          ],
+          [
+            -2.697,
+            0.0
+          ],
+          [
+            -1.832,
+            1.832
+          ],
+          [
+            -1.22,
+            1.22
+          ],
+          [
+            -3.14,
+            3.14
+          ],
+          [
+            0.0,
+            0.035
+          ]
+        ],
+        "forcerange": [
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -10.0,
+            10.0
+          ]
+        ],
+        "gainprm": [
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            40.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            10.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            10.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2000.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "biasprm": [
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -40.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -10.0,
+            -1.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -10.0,
+            -1.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -2000.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "pad_solref": [
+          [
+            0.02,
+            1.0
+          ],
+          [
+            0.02,
+            1.0
+          ]
+        ],
+        "pad_solimp": [
+          [
+            0.95,
+            0.99,
+            0.0001,
+            0.5,
+            2.0
+          ],
+          [
+            0.95,
+            0.99,
+            0.0001,
+            0.5,
+            2.0
+          ]
+        ],
+        "pad_friction": [
+          [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        ]
+      },
+      "wall_instrumented_s": 15.638669735999429,
+      "max_contact_penetration_mm": 0.7212822481213802,
+      "min_volume_ratio": 0.962751999390607,
+      "warnings": 0,
+      "inverted_observed": 0,
+      "max_force_projection_error_N": 4.055915555162003e-16,
+      "max_momentum_balance_error_N": 8.80675557806829e-05,
+      "mean_momentum_balance_error_N": 8.361366880929227e-06,
+      "min_finger_contact_counts": {
+        "finger7": 35,
+        "finger8": 42
+      },
+      "end": {
+        "finger7_normal_N": 0.48971293169267693,
+        "finger8_normal_N": 0.49063551407006023,
+        "finger_support_z_N": 0.2941355456810403,
+        "normal_support_z_N": -0.0131121128558971,
+        "tangent_support_z_N": 0.3072476585369374,
+        "vertical_capacity_upper_N": 0.47694342476527385,
+        "normal_weighted_tangent_speed_m_s": 9.619049192576416e-05,
+        "normal_weight_saturated_fraction": 0.0,
+        "inner_pad_gap_m": 0.0287011222582187
+      },
+      "tail_mean": {
+        "finger_support_z_N": 0.29430636466938476,
+        "vertical_capacity_upper_N": 0.47893310358600355,
+        "normal_weighted_tangent_speed_m_s": 9.737574797288564e-05,
+        "normal_weight_saturated_fraction": 0.02223002533460898
+      },
+      "actuators": {
+        "joint1": {
+          "end_qpos": -3.5020925749766386e-06,
+          "end_ctrl": 6.519821297930919e-07,
+          "end_length_error": -4.154068272439515e-06,
+          "max_abs_length_error": 6.048480078003133e-06,
+          "peak_abs_output": 0.0006297640816148081,
+          "end_output": 0.0003344964314816674,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint2": {
+          "end_qpos": 1.581142747565684,
+          "end_ctrl": 1.5794118529041399,
+          "end_length_error": 0.0017308942429619112,
+          "max_abs_length_error": 0.0021774018005613627,
+          "peak_abs_output": 0.13847575494081354,
+          "end_output": -0.13847575494081354,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint3": {
+          "end_qpos": -1.5562867476349622,
+          "end_ctrl": -1.5579317233100316,
+          "end_length_error": 0.0016449940569862598,
+          "max_abs_length_error": 0.01026241578284548,
+          "peak_abs_output": 0.3819499821838548,
+          "end_output": -0.13141575524947768,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint4": {
+          "end_qpos": -2.631479685017494e-05,
+          "end_ctrl": 1.6696879383899972e-07,
+          "end_length_error": -2.6482238763800237e-05,
+          "max_abs_length_error": 2.7566514190424393e-05,
+          "peak_abs_output": 0.001106356861744872,
+          "end_output": 0.0010554373540149742,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint5": {
+          "end_qpos": 0.20499246236702784,
+          "end_ctrl": 0.20001972303946525,
+          "end_length_error": 0.00497241417896474,
+          "max_abs_length_error": 0.03585718480628544,
+          "peak_abs_output": 0.276587648882445,
+          "end_output": -0.050700349852739635,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint6": {
+          "end_qpos": -5.7665886576578486e-05,
+          "end_ctrl": -5.021092838034587e-07,
+          "end_length_error": -5.716450311143893e-05,
+          "max_abs_length_error": 5.743961288736522e-05,
+          "peak_abs_output": 0.0005754872513775579,
+          "end_output": 0.0005695174815761922,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "gripper": {
+          "end_qpos": 0.013992564562305326,
+          "end_ctrl": 0.0135,
+          "end_length_error": 0.0004925759480256149,
+          "max_abs_length_error": 0.0005047400800293582,
+          "peak_abs_output": 1.0095219778620574,
+          "end_output": -0.9851189270918219,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        }
+      },
+      "hold_windows": {
+        "0-0.2s": {
+          "vertical_capacity_upper_N": 0.475336287939956,
+          "normal_weighted_tangent_speed_m_s": 0.00013514454977366753,
+          "normal_weight_saturated_fraction": 0.10004165098398214,
+          "finger_support_z_N": 0.2898846355092051,
+          "min_capacity_N": 0.38226430969441105
+        },
+        "0.5-1s": {
+          "vertical_capacity_upper_N": 0.48610615929159556,
+          "normal_weighted_tangent_speed_m_s": 0.00010202291116042922,
+          "normal_weight_saturated_fraction": 0.04838575346928509,
+          "finger_support_z_N": 0.29443743042104514,
+          "min_capacity_N": 0.48440710220163535
+        },
+        "2-3s": {
+          "vertical_capacity_upper_N": 0.48099557859521147,
+          "normal_weighted_tangent_speed_m_s": 9.558337312506695e-05,
+          "normal_weight_saturated_fraction": 0.017826877885349847,
+          "finger_support_z_N": 0.294330206851278,
+          "min_capacity_N": 0.47896876645842157
+        },
+        "3-4s": {
+          "vertical_capacity_upper_N": 0.47893310358600355,
+          "normal_weighted_tangent_speed_m_s": 9.737574797288564e-05,
+          "normal_weight_saturated_fraction": 0.02223002533460898,
+          "finger_support_z_N": 0.29430636466938476,
+          "min_capacity_N": 0.47684252393291954
+        }
+      },
+      "bottom_drop_mm": 5.67759104021237,
+      "end_capacity_over_weight": 1.6206028704222692,
+      "contact_point_percentiles": {
+        "normal_N": [
+          0.002383601679693819,
+          0.011297252680815297,
+          0.02119021241537568,
+          0.03192799803954976
+        ],
+        "utilization": [
+          0.041676281126129505,
+          0.7067625295426813,
+          0.9307017577663471,
+          1.0000000000000002
+        ],
+        "tangent_speed_m_s": [
+          8.33847091575597e-06,
+          9.418614181261824e-05,
+          0.00011841660683201359,
+          0.0008107608817237758
+        ]
+      },
+      "friction_positive_power_fraction": 0.0023051948051948054,
+      "contact_parameters_actual": [
+        [
+          0.02,
+          1.0,
+          0.95,
+          0.99,
+          0.0001
+        ]
+      ],
+      "material_markers": {
+        "link7_collision_0": {
+          "vertex_ids": [
+            33,
+            34,
+            49,
+            50
+          ],
+          "tangent_displacement_median_mm": 0.4028414904695767,
+          "local_x_displacement_median_mm": -0.39719757707839043,
+          "normal_displacement_median_mm": 0.4525983351279124,
+          "initial_in_face_footprint_count": 4,
+          "final_in_face_footprint_count": 4,
+          "marker_count": 4
+        },
+        "link7_collision_1": {
+          "vertex_ids": [
+            1,
+            2,
+            3,
+            17,
+            18,
+            19,
+            35
+          ],
+          "tangent_displacement_median_mm": 0.402135165877449,
+          "local_x_displacement_median_mm": -0.4020729369271173,
+          "normal_displacement_median_mm": 0.4922201830009818,
+          "initial_in_face_footprint_count": 7,
+          "final_in_face_footprint_count": 7,
+          "marker_count": 7
+        },
+        "link8_collision_0": {
+          "vertex_ids": [
+            45,
+            46,
+            61,
+            62,
+            63
+          ],
+          "tangent_displacement_median_mm": 0.3642401929291114,
+          "local_x_displacement_median_mm": -0.3564907184392116,
+          "normal_displacement_median_mm": 0.4507400326366987,
+          "initial_in_face_footprint_count": 5,
+          "final_in_face_footprint_count": 5,
+          "marker_count": 5
+        },
+        "link8_collision_1": {
+          "vertex_ids": [
+            13,
+            14,
+            15,
+            29,
+            30,
+            31,
+            45,
+            46,
+            47
+          ],
+          "tangent_displacement_median_mm": 0.36424019292914683,
+          "local_x_displacement_median_mm": -0.3564907184392423,
+          "normal_displacement_median_mm": 0.43830769215111914,
+          "initial_in_face_footprint_count": 7,
+          "final_in_face_footprint_count": 7,
+          "marker_count": 9
+        }
+      },
+      "gap_decomposition_mm": {
+        "command": 27.0,
+        "actual": 28.70112225874822,
+        "servo_contribution": 0.9851291246106529,
+        "equality_contribution": 0.7159931341375655,
+        "equality_error": -0.7159931341375655
+      }
+    },
+    "hold_impratio100": {
+      "status": "completed",
+      "bottom_after_lift_mm": 49.95057512227691,
+      "bottom_after_hold_mm": 44.27138635569017,
+      "decomposition": {
+        "center_change_mm": -6.1143566057965115,
+        "pad_translation_mm": -6.31141591207196,
+        "wrist_rotation_lever_mm": 0.6829062623971064,
+        "relative_motion_mm": -0.48584695612166207
+      },
+      "wrist_drop_mm": 2.014372039045642,
+      "wrist_rotation_deg": 2.0673033643667673,
+      "model": {
+        "nq": 200,
+        "nv": 200,
+        "dt": 0.0005,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "noslip_iterations": 0,
+        "impratio": 100.0,
+        "eq_solref": [
+          [
+            0.02,
+            1.0
+          ]
+        ],
+        "eq_solimp": [
+          [
+            0.9,
+            0.95,
+            0.001,
+            0.5,
+            2.0
+          ]
+        ],
+        "mass_kg": 0.03,
+        "actuator_names": [
+          "joint1",
+          "joint2",
+          "joint3",
+          "joint4",
+          "joint5",
+          "joint6",
+          "gripper"
+        ],
+        "ctrlrange": [
+          [
+            -2.618,
+            2.618
+          ],
+          [
+            0.0,
+            3.14
+          ],
+          [
+            -2.697,
+            0.0
+          ],
+          [
+            -1.832,
+            1.832
+          ],
+          [
+            -1.22,
+            1.22
+          ],
+          [
+            -3.14,
+            3.14
+          ],
+          [
+            0.0,
+            0.035
+          ]
+        ],
+        "forcerange": [
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -10.0,
+            10.0
+          ]
+        ],
+        "gainprm": [
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            40.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            10.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            10.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2000.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "biasprm": [
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -40.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -10.0,
+            -1.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -10.0,
+            -1.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -2000.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "pad_solref": [
+          [
+            0.02,
+            1.0
+          ],
+          [
+            0.02,
+            1.0
+          ]
+        ],
+        "pad_solimp": [
+          [
+            0.9,
+            0.95,
+            0.001,
+            0.5,
+            2.0
+          ],
+          [
+            0.9,
+            0.95,
+            0.001,
+            0.5,
+            2.0
+          ]
+        ],
+        "pad_friction": [
+          [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        ]
+      },
+      "wall_instrumented_s": 41.617329958011396,
+      "max_contact_penetration_mm": 0.7225889609552766,
+      "min_volume_ratio": 0.9688824481403664,
+      "warnings": 0,
+      "inverted_observed": 0,
+      "max_force_projection_error_N": 3.592814223581875e-16,
+      "max_momentum_balance_error_N": 0.0003068920504641304,
+      "mean_momentum_balance_error_N": 1.597951944606441e-05,
+      "min_finger_contact_counts": {
+        "finger7": 35,
+        "finger8": 43
+      },
+      "end": {
+        "finger7_normal_N": 0.3466733812512006,
+        "finger8_normal_N": 0.3481706614781621,
+        "finger_support_z_N": 0.2950698942738599,
+        "normal_support_z_N": -0.006672312946095964,
+        "tangent_support_z_N": 0.3017422072199559,
+        "vertical_capacity_upper_N": 0.3406898926817598,
+        "normal_weighted_tangent_speed_m_s": 0.00012184102087549922,
+        "normal_weight_saturated_fraction": 0.42810287600793145,
+        "inner_pad_gap_m": 0.028290412096763785
+      },
+      "tail_mean": {
+        "finger_support_z_N": 0.29429640183259526,
+        "vertical_capacity_upper_N": 0.34138236305466796,
+        "normal_weighted_tangent_speed_m_s": 0.00011643161148500493,
+        "normal_weight_saturated_fraction": 0.4563313628759328
+      },
+      "actuators": {
+        "joint1": {
+          "end_qpos": -2.3542373157867905e-06,
+          "end_ctrl": 6.519821297930919e-07,
+          "end_length_error": -3.0076396887737864e-06,
+          "max_abs_length_error": 5.049912830342925e-06,
+          "peak_abs_output": 0.00039354273983165984,
+          "end_output": 0.0002283920668928086,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint2": {
+          "end_qpos": 1.5811429443583236,
+          "end_ctrl": 1.5794118529041399,
+          "end_length_error": 0.0017310910136407731,
+          "max_abs_length_error": 0.002177403884097151,
+          "peak_abs_output": 0.1384924260409548,
+          "end_output": -0.13849087451886533,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint3": {
+          "end_qpos": -1.556286529776184,
+          "end_ctrl": -1.5579317233100316,
+          "end_length_error": 0.0016452119187198022,
+          "max_abs_length_error": 0.010262411550580275,
+          "peak_abs_output": 0.38194808429877014,
+          "end_output": -0.13143233904021656,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint4": {
+          "end_qpos": -2.0528470779695047e-05,
+          "end_ctrl": 1.6696879383899972e-07,
+          "end_length_error": -2.069579272827767e-05,
+          "max_abs_length_error": 2.130638983922532e-05,
+          "peak_abs_output": 0.0008576103206641977,
+          "end_output": 0.0008261026275436474,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint5": {
+          "end_qpos": 0.20499427547308258,
+          "end_ctrl": 0.20001972303946525,
+          "end_length_error": 0.004974227210801596,
+          "max_abs_length_error": 0.03585719050179245,
+          "peak_abs_output": 0.27659102111960343,
+          "end_output": -0.05071760042718765,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint6": {
+          "end_qpos": -3.653935185613667e-05,
+          "end_ctrl": -5.021092838034587e-07,
+          "end_length_error": -3.603725209388429e-05,
+          "max_abs_length_error": 4.357888105097592e-05,
+          "peak_abs_output": 0.00036705225274773695,
+          "end_output": 0.0003607754362385607,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "gripper": {
+          "end_qpos": 0.013848847831448997,
+          "end_ctrl": 0.0135,
+          "end_length_error": 0.0003488653813425377,
+          "max_abs_length_error": 0.0003509621410380942,
+          "peak_abs_output": 0.7019105542803601,
+          "end_output": -0.6975642360774224,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        }
+      },
+      "hold_windows": {
+        "0-0.2s": {
+          "vertical_capacity_upper_N": 0.34331133128353913,
+          "normal_weighted_tangent_speed_m_s": 0.00014246888831437088,
+          "normal_weight_saturated_fraction": 0.410392018896394,
+          "finger_support_z_N": 0.2899536210162003,
+          "min_capacity_N": 0.3420429161572553
+        },
+        "0.5-1s": {
+          "vertical_capacity_upper_N": 0.34367009054778164,
+          "normal_weighted_tangent_speed_m_s": 0.00012491999495890812,
+          "normal_weight_saturated_fraction": 0.4829718098786948,
+          "finger_support_z_N": 0.29455121480600693,
+          "min_capacity_N": 0.3420943135694017
+        },
+        "2-3s": {
+          "vertical_capacity_upper_N": 0.34230037650294437,
+          "normal_weighted_tangent_speed_m_s": 0.0001105302359767415,
+          "normal_weight_saturated_fraction": 0.4451703892034221,
+          "finger_support_z_N": 0.2943328928858836,
+          "min_capacity_N": 0.33985119197735547
+        },
+        "3-4s": {
+          "vertical_capacity_upper_N": 0.34138236305466796,
+          "normal_weighted_tangent_speed_m_s": 0.00011643161148500493,
+          "normal_weight_saturated_fraction": 0.4563313628759328,
+          "finger_support_z_N": 0.29429640183259526,
+          "min_capacity_N": 0.33837523669702657
+        }
+      },
+      "bottom_drop_mm": 5.679188766586741,
+      "end_capacity_over_weight": 1.1576279058163772,
+      "contact_point_percentiles": {
+        "normal_N": [
+          2.10746967977991e-05,
+          0.008827782164617149,
+          0.011869280350395122,
+          0.026441575446677256
+        ],
+        "utilization": [
+          0.010868742893075451,
+          0.981928854940401,
+          1.0,
+          1.0000000000000004
+        ],
+        "tangent_speed_m_s": [
+          1.2835846307919462e-05,
+          0.00011245272974939747,
+          0.00015293487515770176,
+          0.0006598891687023843
+        ]
+      },
+      "friction_positive_power_fraction": 0.009395973154362415,
+      "contact_parameters_actual": [
+        [
+          0.02,
+          1.0,
+          0.9,
+          0.95,
+          0.001
+        ]
+      ],
+      "material_markers": {
+        "link7_collision_0": {
+          "vertex_ids": [
+            33,
+            34,
+            49,
+            50
+          ],
+          "tangent_displacement_median_mm": 0.502774825569977,
+          "local_x_displacement_median_mm": -0.498447016565907,
+          "normal_displacement_median_mm": -0.0038756437478321398,
+          "initial_in_face_footprint_count": 4,
+          "final_in_face_footprint_count": 4,
+          "marker_count": 4
+        },
+        "link7_collision_1": {
+          "vertex_ids": [
+            1,
+            2,
+            3,
+            17,
+            18,
+            19,
+            35
+          ],
+          "tangent_displacement_median_mm": 0.5382103813671772,
+          "local_x_displacement_median_mm": -0.5354944462447851,
+          "normal_displacement_median_mm": -0.0025562089427449627,
+          "initial_in_face_footprint_count": 7,
+          "final_in_face_footprint_count": 7,
+          "marker_count": 7
+        },
+        "link8_collision_0": {
+          "vertex_ids": [
+            45,
+            46,
+            61,
+            62,
+            63
+          ],
+          "tangent_displacement_median_mm": 0.4179900276659891,
+          "local_x_displacement_median_mm": -0.4118001667347372,
+          "normal_displacement_median_mm": 0.001149489546675101,
+          "initial_in_face_footprint_count": 5,
+          "final_in_face_footprint_count": 5,
+          "marker_count": 5
+        },
+        "link8_collision_1": {
+          "vertex_ids": [
+            13,
+            14,
+            15,
+            29,
+            30,
+            31,
+            45,
+            46,
+            47
+          ],
+          "tangent_displacement_median_mm": 0.4424329489215602,
+          "local_x_displacement_median_mm": -0.43879024422514973,
+          "normal_displacement_median_mm": 0.001379962104935354,
+          "initial_in_face_footprint_count": 7,
+          "final_in_face_footprint_count": 7,
+          "marker_count": 9
+        }
+      },
+      "gap_decomposition_mm": {
+        "command": 27.0,
+        "actual": 28.29041209728366,
+        "servo_contribution": 0.6976956628979951,
+        "equality_contribution": 0.5927164343856647,
+        "equality_error": -0.5927164343856647
+      }
+    },
+    "hold_noslip": {
+      "status": "unsupported",
+      "error": "FatalError('mj_checkDiscrete: discrete integrator: PGS and noslip not yet supported with flex')"
+    },
+    "hold_ref": {
+      "status": "completed",
+      "bottom_after_lift_mm": 49.95057512227691,
+      "bottom_after_hold_mm": 42.80692277794923,
+      "decomposition": {
+        "center_change_mm": -7.514405987858241,
+        "pad_translation_mm": -6.310798453279642,
+        "wrist_rotation_lever_mm": 0.6828629660614893,
+        "relative_motion_mm": -1.8864705006400924
+      },
+      "wrist_drop_mm": 2.0140231150815313,
+      "wrist_rotation_deg": 2.0671724104766565,
+      "model": {
+        "nq": 200,
+        "nv": 200,
+        "dt": 0.0005,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "noslip_iterations": 0,
+        "mass_kg": 0.03,
+        "actuator_names": [
+          "joint1",
+          "joint2",
+          "joint3",
+          "joint4",
+          "joint5",
+          "joint6",
+          "gripper"
+        ],
+        "ctrlrange": [
+          [
+            -2.618,
+            2.618
+          ],
+          [
+            0.0,
+            3.14
+          ],
+          [
+            -2.697,
+            0.0
+          ],
+          [
+            -1.832,
+            1.832
+          ],
+          [
+            -1.22,
+            1.22
+          ],
+          [
+            -3.14,
+            3.14
+          ],
+          [
+            0.0,
+            0.035
+          ]
+        ],
+        "forcerange": [
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -10.0,
+            10.0
+          ]
+        ],
+        "gainprm": [
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            40.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            10.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            10.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2000.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "biasprm": [
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -40.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -10.0,
+            -1.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -10.0,
+            -1.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -2000.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "pad_solref": [
+          [
+            0.01,
+            1.0
+          ],
+          [
+            0.01,
+            1.0
+          ]
+        ],
+        "pad_solimp": [
+          [
+            0.9,
+            0.95,
+            0.001,
+            0.5,
+            2.0
+          ],
+          [
+            0.9,
+            0.95,
+            0.001,
+            0.5,
+            2.0
+          ]
+        ],
+        "pad_friction": [
+          [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        ]
+      },
+      "wall_instrumented_s": 20.507687174002058,
+      "max_contact_penetration_mm": 0.7212822481213802,
+      "min_volume_ratio": 0.9613544035257771,
+      "warnings": 0,
+      "inverted_observed": 0,
+      "max_force_projection_error_N": 4.189518609899445e-16,
+      "max_momentum_balance_error_N": 3.0977184152764515e-05,
+      "mean_momentum_balance_error_N": 2.7667585696697696e-06,
+      "min_finger_contact_counts": {
+        "finger7": 32,
+        "finger8": 42
+      },
+      "end": {
+        "finger7_normal_N": 0.42157005303065875,
+        "finger8_normal_N": 0.42778394314008167,
+        "finger_support_z_N": 0.29400269151565506,
+        "normal_support_z_N": -0.01155479875725854,
+        "tangent_support_z_N": 0.3055574902729137,
+        "vertical_capacity_upper_N": 0.4116943306434176,
+        "normal_weighted_tangent_speed_m_s": 0.0005088147570744405,
+        "normal_weight_saturated_fraction": 0.09312862969958925,
+        "inner_pad_gap_m": 0.02850777595744103
+      },
+      "tail_mean": {
+        "finger_support_z_N": 0.2942037037862902,
+        "vertical_capacity_upper_N": 0.40782067260215127,
+        "normal_weighted_tangent_speed_m_s": 0.0005147221150595921,
+        "normal_weight_saturated_fraction": 0.1175796374658628
+      },
+      "actuators": {
+        "joint1": {
+          "end_qpos": -1.556072090052593e-06,
+          "end_ctrl": 6.519821297930919e-07,
+          "end_length_error": -2.2092843526795366e-06,
+          "max_abs_length_error": 6.073250661743825e-06,
+          "peak_abs_output": 0.0006986393349493163,
+          "end_output": 0.00016567699095343098,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint2": {
+          "end_qpos": 1.5811426455224182,
+          "end_ctrl": 1.5794118529041399,
+          "end_length_error": 0.0017307924405058905,
+          "max_abs_length_error": 0.00217740051124804,
+          "peak_abs_output": 0.13847309742189395,
+          "end_output": -0.13846546391341974,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint3": {
+          "end_qpos": -1.556286766095167,
+          "end_ctrl": -1.5579317233100316,
+          "end_length_error": 0.0016449757926551012,
+          "max_abs_length_error": 0.010262403589655245,
+          "peak_abs_output": 0.3819437686730254,
+          "end_output": -0.13141241584965258,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint4": {
+          "end_qpos": -2.0220289216048943e-05,
+          "end_ctrl": 1.6696879383899972e-07,
+          "end_length_error": -2.038912319311575e-05,
+          "max_abs_length_error": 2.448470861491283e-05,
+          "peak_abs_output": 0.0009865999745741663,
+          "end_output": 0.0007964777024066054,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint5": {
+          "end_qpos": 0.204992525547898,
+          "end_ctrl": 0.20001972303946525,
+          "end_length_error": 0.004972478883741777,
+          "max_abs_length_error": 0.035857236125712066,
+          "peak_abs_output": 0.276608797757405,
+          "end_output": -0.05069641187344942,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint6": {
+          "end_qpos": -3.964940239798674e-05,
+          "end_ctrl": -5.021092838034587e-07,
+          "end_length_error": -3.915133375493027e-05,
+          "max_abs_length_error": 4.527824634206886e-05,
+          "peak_abs_output": 0.0004564082927598632,
+          "end_output": 0.0003790926003473654,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "gripper": {
+          "end_qpos": 0.013924225093246156,
+          "end_ctrl": 0.0135,
+          "end_length_error": 0.0004242286647011123,
+          "max_abs_length_error": 0.0004646270251642201,
+          "peak_abs_output": 0.9319122995651306,
+          "end_output": -0.8485123477321501,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        }
+      },
+      "hold_windows": {
+        "0-0.2s": {
+          "vertical_capacity_upper_N": 0.4399528651103237,
+          "normal_weighted_tangent_speed_m_s": 0.0004416319553463728,
+          "normal_weight_saturated_fraction": 0.01375610779277336,
+          "finger_support_z_N": 0.2898245796961925,
+          "min_capacity_N": 0.4147345235503477
+        },
+        "0.5-1s": {
+          "vertical_capacity_upper_N": 0.43559484459129844,
+          "normal_weighted_tangent_speed_m_s": 0.00044302470824647707,
+          "normal_weight_saturated_fraction": 0.05509106295947864,
+          "finger_support_z_N": 0.29432986471244793,
+          "min_capacity_N": 0.4332615192141659
+        },
+        "2-3s": {
+          "vertical_capacity_upper_N": 0.4260225108805285,
+          "normal_weighted_tangent_speed_m_s": 0.00045217343712614566,
+          "normal_weight_saturated_fraction": 0.06899792830308728,
+          "finger_support_z_N": 0.29434749811971894,
+          "min_capacity_N": 0.42200993937201753
+        },
+        "3-4s": {
+          "vertical_capacity_upper_N": 0.40782067260215127,
+          "normal_weighted_tangent_speed_m_s": 0.0005147221150595921,
+          "normal_weight_saturated_fraction": 0.1175796374658628,
+          "finger_support_z_N": 0.2942037037862902,
+          "min_capacity_N": 0.3688665108234721
+        }
+      },
+      "bottom_drop_mm": 7.143652344327677,
+      "end_capacity_over_weight": 1.3988934102732504,
+      "contact_point_percentiles": {
+        "normal_N": [
+          5.3084232735397024e-05,
+          0.011041643726253315,
+          0.01613512568191158,
+          0.02755702034834469
+        ],
+        "utilization": [
+          0.07368040692482845,
+          0.7425863541060279,
+          0.9999999999999999,
+          1.0000000000000002
+        ],
+        "tangent_speed_m_s": [
+          5.1994158036699115e-05,
+          0.00044656774351032425,
+          0.0005203580989906864,
+          0.01066904222170864
+        ]
+      },
+      "friction_positive_power_fraction": 0.0040871064563509805,
+      "contact_parameters_actual": [
+        [
+          0.01,
+          1.0,
+          0.9,
+          0.95,
+          0.001
+        ]
+      ],
+      "material_markers": {
+        "link7_collision_0": {
+          "vertex_ids": [
+            33,
+            34,
+            49,
+            50
+          ],
+          "tangent_displacement_median_mm": 1.8230655839759613,
+          "local_x_displacement_median_mm": -1.8051602043090613,
+          "normal_displacement_median_mm": 0.2939963607826888,
+          "initial_in_face_footprint_count": 4,
+          "final_in_face_footprint_count": 3,
+          "marker_count": 4
+        },
+        "link7_collision_1": {
+          "vertex_ids": [
+            1,
+            2,
+            3,
+            17,
+            18,
+            19,
+            35
+          ],
+          "tangent_displacement_median_mm": 1.877381480803719,
+          "local_x_displacement_median_mm": -1.8711420314912601,
+          "normal_displacement_median_mm": 0.3112707862004574,
+          "initial_in_face_footprint_count": 7,
+          "final_in_face_footprint_count": 6,
+          "marker_count": 7
+        },
+        "link8_collision_0": {
+          "vertex_ids": [
+            45,
+            46,
+            61,
+            62,
+            63
+          ],
+          "tangent_displacement_median_mm": 1.791727578526979,
+          "local_x_displacement_median_mm": -1.768961741319507,
+          "normal_displacement_median_mm": 0.27129488700297805,
+          "initial_in_face_footprint_count": 5,
+          "final_in_face_footprint_count": 5,
+          "marker_count": 5
+        },
+        "link8_collision_1": {
+          "vertex_ids": [
+            13,
+            14,
+            15,
+            29,
+            30,
+            31,
+            45,
+            46,
+            47
+          ],
+          "tangent_displacement_median_mm": 1.855771411735017,
+          "local_x_displacement_median_mm": -1.840507849762918,
+          "normal_displacement_median_mm": 0.26917235257357086,
+          "initial_in_face_footprint_count": 7,
+          "final_in_face_footprint_count": 7,
+          "marker_count": 9
+        }
+      },
+      "gap_decomposition_mm": {
+        "command": 27.0,
+        "actual": 28.507775957966032,
+        "servo_contribution": 0.8484501864923117,
+        "equality_contribution": 0.6593257714737187,
+        "equality_error": -0.6593257714737187
+      }
+    },
+    "hold_stiffness4": {
+      "status": "completed",
+      "bottom_after_lift_mm": 49.95057512227691,
+      "bottom_after_hold_mm": 40.22836887299025,
+      "decomposition": {
+        "center_change_mm": -10.003340379499292,
+        "pad_translation_mm": -6.310467093478877,
+        "wrist_rotation_lever_mm": 0.682839814717866,
+        "relative_motion_mm": -4.3757131007382775
+      },
+      "wrist_drop_mm": 2.0138377158396836,
+      "wrist_rotation_deg": 2.067102965721253,
+      "model": {
+        "nq": 200,
+        "nv": 200,
+        "dt": 0.0005,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "noslip_iterations": 0,
+        "mass_kg": 0.03,
+        "actuator_names": [
+          "joint1",
+          "joint2",
+          "joint3",
+          "joint4",
+          "joint5",
+          "joint6",
+          "gripper"
+        ],
+        "ctrlrange": [
+          [
+            -2.618,
+            2.618
+          ],
+          [
+            0.0,
+            3.14
+          ],
+          [
+            -2.697,
+            0.0
+          ],
+          [
+            -1.832,
+            1.832
+          ],
+          [
+            -1.22,
+            1.22
+          ],
+          [
+            -3.14,
+            3.14
+          ],
+          [
+            0.0,
+            0.035
+          ]
+        ],
+        "forcerange": [
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -10.0,
+            10.0
+          ]
+        ],
+        "gainprm": [
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            40.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            10.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            10.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2000.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "biasprm": [
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -40.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -10.0,
+            -1.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -10.0,
+            -1.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -2000.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "pad_solref": [
+          [
+            -10000.0,
+            -100.0
+          ],
+          [
+            -10000.0,
+            -100.0
+          ]
+        ],
+        "pad_solimp": [
+          [
+            0.9,
+            0.95,
+            0.001,
+            0.5,
+            2.0
+          ],
+          [
+            0.9,
+            0.95,
+            0.001,
+            0.5,
+            2.0
+          ]
+        ],
+        "pad_friction": [
+          [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        ]
+      },
+      "wall_instrumented_s": 21.02446109900484,
+      "max_contact_penetration_mm": 0.7212822481213802,
+      "min_volume_ratio": 0.9584693412292814,
+      "warnings": 0,
+      "inverted_observed": 0,
+      "max_force_projection_error_N": 3.5108341382149787e-16,
+      "max_momentum_balance_error_N": 2.8408397408951948e-05,
+      "mean_momentum_balance_error_N": 2.605255287193644e-06,
+      "min_finger_contact_counts": {
+        "finger7": 25,
+        "finger8": 32
+      },
+      "end": {
+        "finger7_normal_N": 0.400846084279745,
+        "finger8_normal_N": 0.39457339019552234,
+        "finger_support_z_N": 0.29397015816369276,
+        "normal_support_z_N": -0.019189754418015265,
+        "tangent_support_z_N": 0.31315991258170817,
+        "vertical_capacity_upper_N": 0.37331144659407517,
+        "normal_weighted_tangent_speed_m_s": 0.0015958639171585764,
+        "normal_weight_saturated_fraction": 0.2895211533974349,
+        "inner_pad_gap_m": 0.028403503374193624
+      },
+      "tail_mean": {
+        "finger_support_z_N": 0.2944066398142333,
+        "vertical_capacity_upper_N": 0.38089227475622645,
+        "normal_weighted_tangent_speed_m_s": 0.0014319788986149832,
+        "normal_weight_saturated_fraction": 0.21933738540222525
+      },
+      "actuators": {
+        "joint1": {
+          "end_qpos": -7.335300066967752e-07,
+          "end_ctrl": 6.519821297930919e-07,
+          "end_length_error": -1.385165006696818e-06,
+          "max_abs_length_error": 6.350138653452147e-06,
+          "peak_abs_output": 0.0007963489042137358,
+          "end_output": 0.00010426074853862142,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint2": {
+          "end_qpos": 1.5811425127409293,
+          "end_ctrl": 1.5794118529041399,
+          "end_length_error": 0.0017306585449163858,
+          "max_abs_length_error": 0.0021774022151865857,
+          "peak_abs_output": 0.13846655910418804,
+          "end_output": -0.13846655910418804,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint3": {
+          "end_qpos": -1.5562869232795828,
+          "end_ctrl": -1.5579317233100316,
+          "end_length_error": 0.0016448180030828041,
+          "max_abs_length_error": 0.010262353514310929,
+          "peak_abs_output": 0.3818835186399099,
+          "end_output": -0.13140580481393727,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint4": {
+          "end_qpos": -2.0361649697225317e-05,
+          "end_ctrl": 1.6696879383899972e-07,
+          "end_length_error": -2.0528013430990194e-05,
+          "max_abs_length_error": 2.2990437852248838e-05,
+          "peak_abs_output": 0.0009349364237341325,
+          "end_output": 0.000824363203216249,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint5": {
+          "end_qpos": 0.20499160292997867,
+          "end_ctrl": 0.20001972303946525,
+          "end_length_error": 0.004971552755801023,
+          "max_abs_length_error": 0.03585748908441885,
+          "peak_abs_output": 0.27662034230769894,
+          "end_output": -0.05069763564551266,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint6": {
+          "end_qpos": -3.669104448046278e-05,
+          "end_ctrl": -5.021092838034587e-07,
+          "end_length_error": -3.618700987922234e-05,
+          "max_abs_length_error": 4.3631613810030773e-05,
+          "peak_abs_output": 0.00040252515905955864,
+          "end_output": 0.0003679091339211457,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "gripper": {
+          "end_qpos": 0.013887919758650287,
+          "end_ctrl": 0.0135,
+          "end_length_error": 0.0003879241234029905,
+          "max_abs_length_error": 0.0004968025142036338,
+          "peak_abs_output": 1.0147205652548372,
+          "end_output": -0.775696151204631,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        }
+      },
+      "hold_windows": {
+        "0-0.2s": {
+          "vertical_capacity_upper_N": 0.442374691887073,
+          "normal_weighted_tangent_speed_m_s": 0.0008686127394215359,
+          "normal_weight_saturated_fraction": 0.012702481182326034,
+          "finger_support_z_N": 0.2900330271270459,
+          "min_capacity_N": 0.4364248736968657
+        },
+        "0.5-1s": {
+          "vertical_capacity_upper_N": 0.43142581812285075,
+          "normal_weighted_tangent_speed_m_s": 0.0008917275822161872,
+          "normal_weight_saturated_fraction": 0.0678723660567643,
+          "finger_support_z_N": 0.2944505792927963,
+          "min_capacity_N": 0.4253892882756501
+        },
+        "2-3s": {
+          "vertical_capacity_upper_N": 0.41075162357452866,
+          "normal_weighted_tangent_speed_m_s": 0.0010230156962107982,
+          "normal_weight_saturated_fraction": 0.09152482309356928,
+          "finger_support_z_N": 0.2942885158127392,
+          "min_capacity_N": 0.4042398399190492
+        },
+        "3-4s": {
+          "vertical_capacity_upper_N": 0.38089227475622645,
+          "normal_weighted_tangent_speed_m_s": 0.0014319788986149832,
+          "normal_weight_saturated_fraction": 0.21933738540222525,
+          "finger_support_z_N": 0.2944066398142333,
+          "min_capacity_N": 0.3488840162181908
+        }
+      },
+      "bottom_drop_mm": 9.722206249286657,
+      "end_capacity_over_weight": 1.268472465491251,
+      "contact_point_percentiles": {
+        "normal_N": [
+          2.112017333450249e-05,
+          0.011632298168695562,
+          0.017634995725397718,
+          0.04139174929698628
+        ],
+        "utilization": [
+          0.009022347775844427,
+          0.7616870226231224,
+          1.0,
+          1.0000000000000004
+        ],
+        "tangent_speed_m_s": [
+          3.0100073876833765e-05,
+          0.000961988355948521,
+          0.001378554510712355,
+          0.013399646366277416
+        ]
+      },
+      "friction_positive_power_fraction": 0.005267535347934572,
+      "contact_parameters_actual": [
+        [
+          -10000.0,
+          -100.0,
+          0.9,
+          0.95,
+          0.001
+        ]
+      ],
+      "material_markers": {
+        "link7_collision_0": {
+          "vertex_ids": [
+            33,
+            34,
+            49,
+            50
+          ],
+          "tangent_displacement_median_mm": 4.311688778102942,
+          "local_x_displacement_median_mm": -4.269230623479114,
+          "normal_displacement_median_mm": 0.19562221358128798,
+          "initial_in_face_footprint_count": 4,
+          "final_in_face_footprint_count": 2,
+          "marker_count": 4
+        },
+        "link7_collision_1": {
+          "vertex_ids": [
+            1,
+            2,
+            3,
+            17,
+            18,
+            19,
+            35
+          ],
+          "tangent_displacement_median_mm": 4.43662727270484,
+          "local_x_displacement_median_mm": -4.4081116421922255,
+          "normal_displacement_median_mm": 0.2793012356428677,
+          "initial_in_face_footprint_count": 7,
+          "final_in_face_footprint_count": 5,
+          "marker_count": 7
+        },
+        "link8_collision_0": {
+          "vertex_ids": [
+            45,
+            46,
+            61,
+            62,
+            63
+          ],
+          "tangent_displacement_median_mm": 4.095418190589199,
+          "local_x_displacement_median_mm": -4.065526005630452,
+          "normal_displacement_median_mm": 0.274718126299151,
+          "initial_in_face_footprint_count": 5,
+          "final_in_face_footprint_count": 3,
+          "marker_count": 5
+        },
+        "link8_collision_1": {
+          "vertex_ids": [
+            13,
+            14,
+            15,
+            29,
+            30,
+            31,
+            45,
+            46,
+            47
+          ],
+          "tangent_displacement_median_mm": 4.289174327565807,
+          "local_x_displacement_median_mm": -4.258043577542944,
+          "normal_displacement_median_mm": 0.2764756820077259,
+          "initial_in_face_footprint_count": 7,
+          "final_in_face_footprint_count": 5,
+          "marker_count": 9
+        }
+      },
+      "gap_decomposition_mm": {
+        "command": 27.0,
+        "actual": 28.403503374716205,
+        "servo_contribution": 0.7758395173005743,
+        "equality_contribution": 0.6276638574156304,
+        "equality_error": -0.6276638574156304
+      }
+    },
+    "reference_full": {
+      "status": "completed",
+      "bottom_after_lift_mm": 49.95057512227691,
+      "bottom_after_hold_mm": 38.793872337806675,
+      "decomposition": {
+        "center_change_mm": -11.442898991882943,
+        "pad_translation_mm": -6.308638354395601,
+        "wrist_rotation_lever_mm": 0.6827373961166553,
+        "relative_motion_mm": -5.816998033603992
+      },
+      "wrist_drop_mm": 2.0126521490387295,
+      "wrist_rotation_deg": 2.066795868528618,
+      "model": {
+        "nq": 200,
+        "nv": 200,
+        "dt": 0.0005,
+        "solver": 2,
+        "iterations": 100,
+        "tolerance": 1e-08,
+        "noslip_iterations": 0,
+        "mass_kg": 0.03,
+        "actuator_names": [
+          "joint1",
+          "joint2",
+          "joint3",
+          "joint4",
+          "joint5",
+          "joint6",
+          "gripper"
+        ],
+        "ctrlrange": [
+          [
+            -2.618,
+            2.618
+          ],
+          [
+            0.0,
+            3.14
+          ],
+          [
+            -2.697,
+            0.0
+          ],
+          [
+            -1.832,
+            1.832
+          ],
+          [
+            -1.22,
+            1.22
+          ],
+          [
+            -3.14,
+            3.14
+          ],
+          [
+            0.0,
+            0.035
+          ]
+        ],
+        "forcerange": [
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -100.0,
+            100.0
+          ],
+          [
+            -10.0,
+            10.0
+          ]
+        ],
+        "gainprm": [
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            80.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            40.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            10.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            10.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2000.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "biasprm": [
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -80.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -40.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -10.0,
+            -1.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -10.0,
+            -1.5,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -2000.0,
+            -5.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "pad_solref": [
+          [
+            0.02,
+            1.0
+          ],
+          [
+            0.02,
+            1.0
+          ]
+        ],
+        "pad_solimp": [
+          [
+            0.9,
+            0.95,
+            0.001,
+            0.5,
+            2.0
+          ],
+          [
+            0.9,
+            0.95,
+            0.001,
+            0.5,
+            2.0
+          ]
+        ],
+        "pad_friction": [
+          [
+            0.5,
+            0.005,
+            0.0001
+          ],
+          [
+            0.5,
+            0.005,
+            0.0001
+          ]
+        ]
+      },
+      "wall_instrumented_s": 69.71621995999885,
+      "max_contact_penetration_mm": 0.8595755008436705,
+      "min_volume_ratio": 0.9659580163333922,
+      "warnings": 0,
+      "inverted_observed": 0,
+      "max_force_projection_error_N": 4.0030711056610287e-16,
+      "max_momentum_balance_error_N": 4.078872629297068e-05,
+      "mean_momentum_balance_error_N": 3.3478428494181355e-06,
+      "min_finger_contact_counts": {
+        "finger7": 22,
+        "finger8": 27
+      },
+      "end": {
+        "finger7_normal_N": 0.3005345111845409,
+        "finger8_normal_N": 0.3016472798175279,
+        "finger_support_z_N": 0.2935122491623841,
+        "normal_support_z_N": -0.007414910027900354,
+        "tangent_support_z_N": 0.30092715919028445,
+        "vertical_capacity_upper_N": 0.29361831703411523,
+        "normal_weighted_tangent_speed_m_s": 0.009568155797451277,
+        "normal_weight_saturated_fraction": 1.0,
+        "inner_pad_gap_m": 0.028153370142441254
+      },
+      "tail_mean": {
+        "finger_support_z_N": 0.293913542299091,
+        "vertical_capacity_upper_N": 0.3065341466376066,
+        "normal_weighted_tangent_speed_m_s": 0.0035304754114088882,
+        "normal_weight_saturated_fraction": 0.6594180815757548
+      },
+      "actuators": {
+        "joint1": {
+          "end_qpos": -2.8304589860237477e-07,
+          "end_ctrl": 6.519821297930919e-07,
+          "end_length_error": -9.369124999688267e-07,
+          "max_abs_length_error": 5.076853520101137e-06,
+          "peak_abs_output": 0.0003898218484387953,
+          "end_output": 5.776286283785656e-05,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint2": {
+          "end_qpos": 1.5811409434362733,
+          "end_ctrl": 1.5794118529041399,
+          "end_length_error": 0.001729090967143465,
+          "max_abs_length_error": 0.0022367840460386645,
+          "peak_abs_output": 0.1384015534098353,
+          "end_output": -0.1383228841157944,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint3": {
+          "end_qpos": -1.5562879618362457,
+          "end_ctrl": -1.5579317233100316,
+          "end_length_error": 0.0016437805423126228,
+          "max_abs_length_error": 0.010936753314745085,
+          "peak_abs_output": 0.41589420956242407,
+          "end_output": -0.13131186581267684,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint4": {
+          "end_qpos": -1.7829507079408995e-05,
+          "end_ctrl": 1.6696879383899972e-07,
+          "end_length_error": -1.7994189534906352e-05,
+          "max_abs_length_error": 2.0998246313737023e-05,
+          "peak_abs_output": 0.0008340274479037498,
+          "end_output": 0.0007429223090390082,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint5": {
+          "end_qpos": 0.20498884613473192,
+          "end_ctrl": 0.20001972303946525,
+          "end_length_error": 0.004968798564488092,
+          "max_abs_length_error": 0.036435985810428534,
+          "peak_abs_output": 0.27683701419774653,
+          "end_output": -0.05066231703780666,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "joint6": {
+          "end_qpos": -2.693485100760913e-05,
+          "end_ctrl": -5.021092838034587e-07,
+          "end_length_error": -2.6426586959283834e-05,
+          "max_abs_length_error": 4.3867492791516285e-05,
+          "peak_abs_output": 0.00041690072027988695,
+          "end_output": 0.0002826439163707696,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        },
+        "gripper": {
+          "end_qpos": 0.013802785750880916,
+          "end_ctrl": 0.0135,
+          "end_length_error": 0.0003027849317763717,
+          "max_abs_length_error": 0.000350235204533313,
+          "peak_abs_output": 0.7006257224399164,
+          "end_output": -0.6055968350054108,
+          "force_limit_hits": 0,
+          "ctrl_out_of_range": 0
+        }
+      },
+      "hold_windows": {
+        "0-0.2s": {
+          "vertical_capacity_upper_N": 0.3427324481622813,
+          "normal_weighted_tangent_speed_m_s": 0.0006435642327064787,
+          "normal_weight_saturated_fraction": 0.1510834988262918,
+          "finger_support_z_N": 0.2899106899298721,
+          "min_capacity_N": 0.34142688137684407
+        },
+        "0.5-1s": {
+          "vertical_capacity_upper_N": 0.3397511332362405,
+          "normal_weighted_tangent_speed_m_s": 0.0006638242306224372,
+          "normal_weight_saturated_fraction": 0.20274929622462373,
+          "finger_support_z_N": 0.29430353279855487,
+          "min_capacity_N": 0.3370177707647015
+        },
+        "2-3s": {
+          "vertical_capacity_upper_N": 0.3175998610202756,
+          "normal_weighted_tangent_speed_m_s": 0.0008800179542185047,
+          "normal_weight_saturated_fraction": 0.37018026063532294,
+          "finger_support_z_N": 0.294255560131258,
+          "min_capacity_N": 0.3015452571147575
+        },
+        "3-4s": {
+          "vertical_capacity_upper_N": 0.3065341466376066,
+          "normal_weighted_tangent_speed_m_s": 0.0035304754114088882,
+          "normal_weight_saturated_fraction": 0.6594180815757548,
+          "finger_support_z_N": 0.293913542299091,
+          "min_capacity_N": 0.289785400521783
+        }
+      },
+      "bottom_drop_mm": 11.156702784470234,
+      "end_capacity_over_weight": 0.9976837140133035,
+      "contact_point_percentiles": {
+        "normal_N": [
+          2.9785842115900535e-06,
+          0.009283084679890648,
+          0.012639625211784137,
+          0.030175143987908888
+        ],
+        "utilization": [
+          0.011800865129863112,
+          0.9646264254381212,
+          1.0,
+          1.0000000000000004
+        ],
+        "tangent_speed_m_s": [
+          3.7459813504093965e-05,
+          0.0006850028961137881,
+          0.0018863035703067122,
+          0.013530728996542861
+        ]
+      },
+      "friction_positive_power_fraction": 0.006926845750971448,
+      "contact_parameters_actual": [
+        [
+          0.02,
+          1.0,
+          0.9,
+          0.95,
+          0.001
+        ]
+      ],
+      "material_markers": {
+        "link7_collision_0": {
+          "vertex_ids": [
+            33,
+            34,
+            49,
+            50
+          ],
+          "tangent_displacement_median_mm": 5.855807975739136,
+          "local_x_displacement_median_mm": -5.7942179131370395,
+          "normal_displacement_median_mm": -0.11740904130831524,
+          "initial_in_face_footprint_count": 4,
+          "final_in_face_footprint_count": 2,
+          "marker_count": 4
+        },
+        "link7_collision_1": {
+          "vertex_ids": [
+            1,
+            2,
+            3,
+            17,
+            18,
+            19,
+            35
+          ],
+          "tangent_displacement_median_mm": 5.611843590916103,
+          "local_x_displacement_median_mm": -5.5474718850587275,
+          "normal_displacement_median_mm": 0.01024044600418314,
+          "initial_in_face_footprint_count": 7,
+          "final_in_face_footprint_count": 4,
+          "marker_count": 7
+        },
+        "link8_collision_0": {
+          "vertex_ids": [
+            45,
+            46,
+            61,
+            62,
+            63
+          ],
+          "tangent_displacement_median_mm": 5.866695968750666,
+          "local_x_displacement_median_mm": -5.817957351893192,
+          "normal_displacement_median_mm": 0.025001575009029296,
+          "initial_in_face_footprint_count": 5,
+          "final_in_face_footprint_count": 3,
+          "marker_count": 5
+        },
+        "link8_collision_1": {
+          "vertex_ids": [
+            13,
+            14,
+            15,
+            29,
+            30,
+            31,
+            45,
+            46,
+            47
+          ],
+          "tangent_displacement_median_mm": 5.790013264480197,
+          "local_x_displacement_median_mm": -5.725611669724481,
+          "normal_displacement_median_mm": 0.023689381225290834,
+          "initial_in_face_footprint_count": 7,
+          "final_in_face_footprint_count": 4,
+          "marker_count": 9
+        }
+      },
+      "gap_decomposition_mm": {
+        "command": 27.0,
+        "actual": 28.153370142957908,
+        "servo_contribution": 0.6055715017618326,
+        "equality_contribution": 0.547798641196074,
+        "equality_error": -0.547798641196074
+      }
+    }
+  },
+  "old_replay_exact": {
+    "close": {
+      "qpos": true,
+      "qvel": true,
+      "ctrl": true,
+      "vertices": true
+    },
+    "lift": {
+      "qpos": true,
+      "qvel": true,
+      "ctrl": true,
+      "vertices": true
+    },
+    "hold": {
+      "qpos": true,
+      "qvel": true,
+      "ctrl": true,
+      "vertices": true
+    }
+  },
+  "restart_exact": {
+    "qpos": true,
+    "qvel": true,
+    "ctrl": true,
+    "integration": true
+  },
+  "preservation": {
+    "checked": 2746,
+    "unchanged": 2745,
+    "authorized_document_updates": [
+      "docs/SIMULATION_TECHNICAL_STATUS.md"
+    ],
+    "unapproved_changes": []
+  },
+  "counts": {
+    "attempted": 17,
+    "completed": 15,
+    "unsupported": 2
+  }
+}

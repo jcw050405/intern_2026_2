@@ -1,0 +1,12 @@
+{
+  "status": "개발용 임시값 — 승인 범위 안의 단일 행동. 실제 시료/로봇 보정 아님",
+  "scene_config": "piper_visual_demo.json",
+  "final_gap_ratio_W0": 0.9,
+  "grasp_height_ratio_H0": 0.55,
+  "closing_gap_speed_m_s": 0.007,
+  "lift_speed_m_s": 0.02,
+  "object_bottom_target_above_table_m": 0.05,
+  "hold_s": 4.0,
+  "settle_s": 0.5,
+  "record_every_steps": 10
+}

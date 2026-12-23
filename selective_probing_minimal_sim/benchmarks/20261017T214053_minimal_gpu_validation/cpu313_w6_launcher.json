@@ -1,0 +1,18 @@
+{
+  "command": [
+    "/home/rllab/selective_probing_sim/.venv/bin/python",
+    "-B",
+    "benchmarks/20261017T214053_minimal_gpu_validation/cpu_bench.py",
+    "--label",
+    "cpu313_w6",
+    "--workers",
+    "6",
+    "--episodes",
+    "12"
+  ],
+  "start_unix": 1792241011.9597883,
+  "end_unix": 1792241021.617909,
+  "returncode": 0,
+  "stdout": "{\"label\": \"cpu313_w6\", \"workers\": 6, \"episodes\": 12, \"total_wall_s\": 9.614425145002315, \"aggregate_steps\": 42000, \"steps_per_s\": 4368.435904026157, \"episodes_per_s\": 1.2481245440074733, \"sim_time_per_wall\": 4.368435904026157, \"process_cpu_s\": 57.31602}\n",
+  "stderr": ""
+}

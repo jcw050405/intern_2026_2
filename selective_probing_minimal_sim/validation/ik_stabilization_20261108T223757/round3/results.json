@@ -1,0 +1,134 @@
+{
+  "REP_I60": {
+    "task": "insertion",
+    "status": "execution_error",
+    "J": null,
+    "score_valid": false,
+    "error": "IKError('Cartesian path requires a discontinuous wrist branch')",
+    "error_kind": "ik",
+    "failure_reason": null,
+    "termination_phase": "grasp_settle",
+    "simulated_seconds": 14.83974999998809,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_applied_penetration_m": 0.0002577406304762835,
+    "wall_seconds": 165.19180771708488
+  },
+  "I60_P05": {
+    "task": "insertion",
+    "status": "execution_error",
+    "J": null,
+    "score_valid": false,
+    "error": "IKError('Cartesian path requires a discontinuous wrist branch')",
+    "error_kind": "ik",
+    "failure_reason": null,
+    "termination_phase": "grasp_settle",
+    "simulated_seconds": 15.552999999986428,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_applied_penetration_m": 0.00011886166604162306,
+    "wall_seconds": 176.74621387710795
+  },
+  "I60_P06": {
+    "task": "insertion",
+    "status": "execution_error",
+    "J": null,
+    "score_valid": false,
+    "error": "IKError('Cartesian path requires a discontinuous wrist branch')",
+    "error_kind": "ik",
+    "failure_reason": null,
+    "termination_phase": "grasp_settle",
+    "simulated_seconds": 14.76224999998827,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_applied_penetration_m": 0.0007070756966330797,
+    "wall_seconds": 190.51552370912395
+  },
+  "I60_P07": {
+    "task": "insertion",
+    "status": "execution_error",
+    "J": null,
+    "score_valid": false,
+    "error": "IKError('Cartesian path requires a discontinuous wrist branch')",
+    "error_kind": "ik",
+    "failure_reason": null,
+    "termination_phase": "grasp_settle",
+    "simulated_seconds": 14.582749999988689,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_applied_penetration_m": 0.00012596603538102616,
+    "wall_seconds": 174.54224615497515
+  },
+  "I60_P02": {
+    "task": "lift",
+    "status": "completed",
+    "J": 1.0,
+    "score_valid": true,
+    "error": null,
+    "error_kind": null,
+    "failure_reason": null,
+    "termination_phase": "done",
+    "simulated_seconds": 16.49450000000691,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_applied_penetration_m": 0.0005326301181078583,
+    "wall_seconds": 99.68345632217824
+  },
+  "REP_LIFT": {
+    "task": "lift",
+    "status": "physical_stop",
+    "J": null,
+    "score_valid": false,
+    "error": null,
+    "error_kind": null,
+    "failure_reason": "robot_environment_contact",
+    "termination_phase": "approach",
+    "simulated_seconds": 5.422999999999714,
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "max_applied_penetration_m": 0.0001646787610774681,
+    "wall_seconds": 25.802607760066167
+  }
+}

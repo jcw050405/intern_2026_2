@@ -1,0 +1,59 @@
+{
+  "status": "\uac1c\ubc1c\uc6a9 \uc784\uc2dc\uac12 \u2014 \ub208\uc73c\ub85c \ubcfc \uc218 \uc788\ub294 \ubcc0\ud615\uc744 \uc704\ud55c \uc2dc\uc5f0. \uc2e4\uc81c \uc2dc\ub8cc\uc758 \ubb3c\uc131\uc774\ub098 PiPER \uad6c\ub3d9\ub825 \uc544\ub2d8",
+  "mujoco_version": "3.13.0",
+  "block_width_m": 0.03,
+  "block_height_m": 0.03,
+  "block_depth_m": 0.03,
+  "block_mass_kg": 0.03,
+  "young_pa": 10000,
+  "elasticity_damping_s": 0.01,
+  "poisson_ratio": 0.2,
+  "mesh_grid": [
+    4,
+    4,
+    4
+  ],
+  "block_initial_center_m": [
+    0,
+    0,
+    0.0155
+  ],
+  "timestep_s": 0.001,
+  "contact_friction_development_only": 0.5,
+  "mu_grip": 0.5,
+  "mu_table": 0.5,
+  "development_motion": {
+    "settle_s": 0.5,
+    "initial_gap_m": 0.042,
+    "target_gap_m": 0.027,
+    "close_gap_speed_m_s": 0.01,
+    "hold_s": 0.5,
+    "open_gap_speed_m_s": 0.02,
+    "recovery_s": 1.5,
+    "record_every_steps": 10
+  },
+  "piper_scene_development_only": {
+    "table_center_m": [
+      0.485,
+      0.0,
+      0.34
+    ],
+    "table_halfsize_m": [
+      0.045,
+      0.08,
+      0.01
+    ],
+    "block_center_m": [
+      0.47,
+      0.0014,
+      0.3655
+    ],
+    "initial_gripper_joint7_m": 0.035,
+    "settle_s": 0.5,
+    "close_command_joint7_m": 0.013,
+    "close_s": 1.0,
+    "hold_s": 0.5,
+    "reopen_s": 1.0,
+    "gripper_position_kp_N_per_m": 2000
+  }
+}

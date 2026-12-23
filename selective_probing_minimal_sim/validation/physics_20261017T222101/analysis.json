@@ -1,0 +1,807 @@
+{
+  "scope": "measured development conditions only; no final research validity claim",
+  "runs": {
+    "arm_hold_dt1": {
+      "status": "completed",
+      "steps": 4000,
+      "wall_instrumented_s": 4.571694347992889,
+      "dt_ms": 1.0,
+      "maximum_applied_penetration_mm": 0.8083550172540163,
+      "min_node_bottom_mm": -0.5083550180699972,
+      "min_collision_envelope_mm": -0.8083550180699971,
+      "min_volume_ratio": 0.9761049720969026,
+      "max_inverted_tetrahedra": 0,
+      "max_warnings": 0,
+      "max_solver_iterations": 8,
+      "phase_bottom_mm": {
+        "arm_hold": -0.30974242618485825
+      },
+      "maximum_applied_penetration_by_pair_sampled_mm": {
+        "table": 0.8080827373797844,
+        "finger7": 0.0,
+        "finger8": 0.0,
+        "other": 0.0
+      },
+      "all_saved_states_finite": true
+    },
+    "arm_loaded_state_no_contact": {
+      "status": "completed",
+      "steps": 4000,
+      "wall_instrumented_s": 4.57437032800226,
+      "dt_ms": 1.0,
+      "maximum_applied_penetration_mm": 0.8083553116431961,
+      "min_node_bottom_mm": -0.5083553124591769,
+      "min_collision_envelope_mm": -0.8083553124591768,
+      "min_volume_ratio": 0.9761049589845148,
+      "max_inverted_tetrahedra": 0,
+      "max_warnings": 0,
+      "max_solver_iterations": 8,
+      "phase_bottom_mm": {
+        "arm_hold": -0.3097424261990136
+      },
+      "maximum_applied_penetration_by_pair_sampled_mm": {
+        "table": 0.8080830302763246,
+        "finger7": 0.0,
+        "finger8": 0.0,
+        "other": 0.0
+      },
+      "all_saved_states_finite": true
+    },
+    "compression_dt025": {
+      "status": "completed",
+      "steps": 14000,
+      "wall_instrumented_s": 16.16367660999822,
+      "dt_ms": 0.25,
+      "maximum_applied_penetration_mm": 1.0285486295308506,
+      "min_node_bottom_mm": -0.4599143673553654,
+      "min_collision_envelope_mm": -0.7599143673553653,
+      "min_volume_ratio": 0.9354077393729981,
+      "max_inverted_tetrahedra": 0,
+      "max_warnings": 0,
+      "max_solver_iterations": 6,
+      "phase_bottom_mm": {
+        "settle": -0.27274813466192893,
+        "close": -0.3340605065923954,
+        "hold": -0.3107042727201106,
+        "open": -0.27616127190493134,
+        "recovery": -0.27682221510326976
+      },
+      "maximum_applied_penetration_by_pair_sampled_mm": {
+        "table": 0.7600764176321838,
+        "finger7": 1.028422482400851,
+        "finger8": 0.7582976985441222,
+        "other": 0.0
+      },
+      "all_saved_states_finite": true
+    },
+    "compression_dt05": {
+      "status": "completed",
+      "steps": 7000,
+      "wall_instrumented_s": 9.149349453989998,
+      "dt_ms": 0.5,
+      "maximum_applied_penetration_mm": 1.031555985679915,
+      "min_node_bottom_mm": -0.4958426184189426,
+      "min_collision_envelope_mm": -0.7958426184189425,
+      "min_volume_ratio": 0.9354425203215103,
+      "max_inverted_tetrahedra": 0,
+      "max_warnings": 0,
+      "max_solver_iterations": 9,
+      "phase_bottom_mm": {
+        "settle": -0.28846209240895004,
+        "close": -0.351837765079124,
+        "hold": -0.31225845333376046,
+        "open": -0.27902333611661523,
+        "recovery": -0.2852955473707699
+      },
+      "maximum_applied_penetration_by_pair_sampled_mm": {
+        "table": 0.7952244267572879,
+        "finger7": 1.031555985679915,
+        "finger8": 0.758490205002848,
+        "other": 0.0
+      },
+      "all_saved_states_finite": true
+    },
+    "compression_dt1": {
+      "status": "completed",
+      "steps": 3500,
+      "wall_instrumented_s": 4.864651982003124,
+      "dt_ms": 1.0,
+      "maximum_applied_penetration_mm": 1.0583298511494985,
+      "min_node_bottom_mm": -0.5083550180699972,
+      "min_collision_envelope_mm": -0.8083550180699971,
+      "min_volume_ratio": 0.9356522412722603,
+      "max_inverted_tetrahedra": 0,
+      "max_warnings": 0,
+      "max_solver_iterations": 9,
+      "phase_bottom_mm": {
+        "settle": -0.32912463815669946,
+        "close": -0.41605259505516323,
+        "hold": -0.3254280257202671,
+        "open": -0.3273140757132278,
+        "recovery": -0.2966731369061695
+      },
+      "maximum_applied_penetration_by_pair_sampled_mm": {
+        "table": 0.8080827373797844,
+        "finger7": 1.0582524720460351,
+        "finger8": 0.76069739115212,
+        "other": 0.0
+      },
+      "all_saved_states_finite": true
+    },
+    "compression_final": {
+      "status": "completed",
+      "steps": 3500,
+      "wall_instrumented_s": 5.29008182999678,
+      "dt_ms": 1.0,
+      "maximum_applied_penetration_mm": 1.0583298511494985,
+      "min_node_bottom_mm": -0.5083550180699972,
+      "min_collision_envelope_mm": -0.8083550180699971,
+      "min_volume_ratio": 0.9356522412722603,
+      "max_inverted_tetrahedra": 0,
+      "max_warnings": 0,
+      "max_solver_iterations": 9,
+      "phase_bottom_mm": {
+        "settle": -0.32912463815669946,
+        "close": -0.41605259505516323,
+        "hold": -0.3254280257202671,
+        "open": -0.3273140757132278,
+        "recovery": -0.2966731369061695
+      },
+      "maximum_applied_penetration_by_pair_sampled_mm": {
+        "table": 0.8080827373797844,
+        "finger7": 1.0582524720460351,
+        "finger8": 0.76069739115212,
+        "other": 0.0
+      },
+      "all_saved_states_finite": true
+    },
+    "compression_solver_tight": {
+      "status": "completed",
+      "steps": 3500,
+      "wall_instrumented_s": 5.344107494995114,
+      "dt_ms": 1.0,
+      "maximum_applied_penetration_mm": 1.0536910423207808,
+      "min_node_bottom_mm": -0.5083550862971433,
+      "min_collision_envelope_mm": -0.8083550862971433,
+      "min_volume_ratio": 0.9355368653237763,
+      "max_inverted_tetrahedra": 0,
+      "max_warnings": 0,
+      "max_solver_iterations": 9,
+      "phase_bottom_mm": {
+        "settle": -0.3291245251222288,
+        "close": -0.4033624279555139,
+        "hold": -0.3385748618011577,
+        "open": -0.3002251596461638,
+        "recovery": -0.3292574872196721
+      },
+      "maximum_applied_penetration_by_pair_sampled_mm": {
+        "table": 0.80808280580888,
+        "finger7": 1.0533008307639746,
+        "finger8": 0.7609025408866964,
+        "other": 0.0
+      },
+      "all_saved_states_finite": true
+    },
+    "compression_sync": {
+      "status": "completed",
+      "steps": 3500,
+      "wall_instrumented_s": 5.428080972007592,
+      "dt_ms": 1.0,
+      "maximum_applied_penetration_mm": 1.0583298511494985,
+      "min_node_bottom_mm": -0.5083550180699972,
+      "min_collision_envelope_mm": -0.8083550180699971,
+      "min_volume_ratio": 0.9356522412722603,
+      "max_inverted_tetrahedra": 0,
+      "max_warnings": 0,
+      "max_solver_iterations": 9,
+      "phase_bottom_mm": {
+        "settle": -0.32912463815669946,
+        "close": -0.41605259505516323,
+        "hold": -0.3254280257202671,
+        "open": -0.3273140757132278,
+        "recovery": -0.2966731369061695
+      },
+      "maximum_applied_penetration_by_pair_sampled_mm": {
+        "table": 0.8080827373797844,
+        "finger7": 1.0582524720460351,
+        "finger8": 0.76069739115212,
+        "other": 0.0
+      },
+      "all_saved_states_finite": true
+    },
+    "grasp_dt025": {
+      "status": "completed",
+      "steps": 52588,
+      "wall_instrumented_s": 96.64585662800528,
+      "dt_ms": 0.25,
+      "maximum_applied_penetration_mm": 0.8557133637802309,
+      "min_node_bottom_mm": -0.4599143673553654,
+      "min_collision_envelope_mm": -0.7599143673553653,
+      "min_volume_ratio": 0.9561529512431277,
+      "max_inverted_tetrahedra": 0,
+      "max_warnings": 0,
+      "max_solver_iterations": 9,
+      "phase_bottom_mm": {
+        "settle": -0.27274813466192893,
+        "prepose": -0.2737638741808681,
+        "close": -0.31696924140894,
+        "lift": 49.968682224451676,
+        "hold": 39.074477406309875
+      },
+      "maximum_applied_penetration_by_pair_sampled_mm": {
+        "table": 0.7600764176321838,
+        "finger7": 0.855672300830197,
+        "finger8": 0.7533273976526795,
+        "other": 0.0
+      },
+      "all_saved_states_finite": true
+    },
+    "grasp_dt05": {
+      "status": "completed",
+      "steps": 26295,
+      "wall_instrumented_s": 53.05455824699311,
+      "dt_ms": 0.5,
+      "maximum_applied_penetration_mm": 0.8595755008436705,
+      "min_node_bottom_mm": -0.4958426184189426,
+      "min_collision_envelope_mm": -0.7958426184189425,
+      "min_volume_ratio": 0.9560007723552136,
+      "max_inverted_tetrahedra": 0,
+      "max_warnings": 0,
+      "max_solver_iterations": 11,
+      "phase_bottom_mm": {
+        "settle": -0.28846209240895004,
+        "prepose": -0.284329874149716,
+        "close": -0.32912753212726265,
+        "lift": 49.95057512227686,
+        "hold": 38.79387233780663
+      },
+      "maximum_applied_penetration_by_pair_sampled_mm": {
+        "table": 0.7952244267572879,
+        "finger7": 0.859566357041291,
+        "finger8": 0.7551110952590433,
+        "other": 0.0
+      },
+      "all_saved_states_finite": true
+    },
+    "grasp_dt1": {
+      "status": "completed",
+      "steps": 13147,
+      "wall_instrumented_s": 29.962783727998612,
+      "dt_ms": 1.0,
+      "maximum_applied_penetration_mm": 0.8717331710114247,
+      "min_node_bottom_mm": -0.5083550180699972,
+      "min_collision_envelope_mm": -0.8083550180699971,
+      "min_volume_ratio": 0.9537051147027903,
+      "max_inverted_tetrahedra": 0,
+      "max_warnings": 0,
+      "max_solver_iterations": 9,
+      "phase_bottom_mm": {
+        "settle": -0.32912463815669946,
+        "prepose": -0.3240704727526713,
+        "close": -0.3635550942623824,
+        "lift": 49.91325735457814,
+        "hold": 32.41046337955695
+      },
+      "maximum_applied_penetration_by_pair_sampled_mm": {
+        "table": 0.8080827373797844,
+        "finger7": 0.8717331710114247,
+        "finger8": 0.7573215525687628,
+        "other": 0.0
+      },
+      "all_saved_states_finite": true
+    },
+    "grasp_final": {
+      "status": "completed",
+      "steps": 13147,
+      "wall_instrumented_s": 36.0862670159986,
+      "dt_ms": 1.0,
+      "maximum_applied_penetration_mm": 0.8717331710114247,
+      "min_node_bottom_mm": -0.5083550180699972,
+      "min_collision_envelope_mm": -0.8083550180699971,
+      "min_volume_ratio": 0.9537051147027903,
+      "max_inverted_tetrahedra": 0,
+      "max_warnings": 0,
+      "max_solver_iterations": 9,
+      "phase_bottom_mm": {
+        "settle": -0.32912463815669946,
+        "prepose": -0.3240704727526713,
+        "close": -0.3635550942623824,
+        "lift": 49.91325735457814,
+        "hold": 32.41046337955695
+      },
+      "maximum_applied_penetration_by_pair_sampled_mm": {
+        "table": 0.8080827373797844,
+        "finger7": 0.8717331710114247,
+        "finger8": 0.7573215525687628,
+        "other": 0.0
+      },
+      "all_saved_states_finite": true
+    },
+    "grasp_solver_tight_dt025": {
+      "status": "completed",
+      "steps": 52588,
+      "wall_instrumented_s": 97.94955668300099,
+      "dt_ms": 0.25,
+      "maximum_applied_penetration_mm": 0.8568760319230556,
+      "min_node_bottom_mm": -0.4599142536264502,
+      "min_collision_envelope_mm": -0.7599142536264502,
+      "min_volume_ratio": 0.9561570435211888,
+      "max_inverted_tetrahedra": 0,
+      "max_warnings": 0,
+      "max_solver_iterations": 9,
+      "phase_bottom_mm": {
+        "settle": -0.27480372231885286,
+        "prepose": -0.27296177000651034,
+        "close": -0.3159257216446745,
+        "lift": 49.9672481072317,
+        "hold": 38.969442651000335
+      },
+      "maximum_applied_penetration_by_pair_sampled_mm": {
+        "table": 0.7600763039617332,
+        "finger7": 0.8566932962591348,
+        "finger8": 0.7517221475746736,
+        "other": 0.0
+      },
+      "all_saved_states_finite": true
+    },
+    "grasp_solver_tight_dt1": {
+      "status": "completed",
+      "steps": 13147,
+      "wall_instrumented_s": 31.397405014009564,
+      "dt_ms": 1.0,
+      "maximum_applied_penetration_mm": 0.8836462994947064,
+      "min_node_bottom_mm": -0.5083550862971433,
+      "min_collision_envelope_mm": -0.8083550862971433,
+      "min_volume_ratio": 0.9539991546668729,
+      "max_inverted_tetrahedra": 0,
+      "max_warnings": 0,
+      "max_solver_iterations": 10,
+      "phase_bottom_mm": {
+        "settle": -0.3291245251222288,
+        "prepose": -0.32407037317127263,
+        "close": -0.3535698007647772,
+        "lift": 49.90808013682991,
+        "hold": 32.32744114413295
+      },
+      "maximum_applied_penetration_by_pair_sampled_mm": {
+        "table": 0.80808280580888,
+        "finger7": 0.8827070723635002,
+        "finger8": 0.7593051460350764,
+        "other": 0.0
+      },
+      "all_saved_states_finite": true
+    },
+    "grasp_sync": {
+      "status": "completed",
+      "steps": 13147,
+      "wall_instrumented_s": 36.21086501599348,
+      "dt_ms": 1.0,
+      "maximum_applied_penetration_mm": 0.8717331710114247,
+      "min_node_bottom_mm": -0.5083550180699972,
+      "min_collision_envelope_mm": -0.8083550180699971,
+      "min_volume_ratio": 0.9537051147027903,
+      "max_inverted_tetrahedra": 0,
+      "max_warnings": 0,
+      "max_solver_iterations": 9,
+      "phase_bottom_mm": {
+        "settle": -0.32912463815669946,
+        "prepose": -0.3240704727526713,
+        "close": -0.3635550942623824,
+        "lift": 49.91325735457814,
+        "hold": 32.41046337955695
+      },
+      "maximum_applied_penetration_by_pair_sampled_mm": {
+        "table": 0.8080827373797844,
+        "finger7": 0.8717331710114247,
+        "finger8": 0.7573215525687628,
+        "other": 0.0
+      },
+      "all_saved_states_finite": true
+    },
+    "push_dt025": {
+      "status": "completed",
+      "steps": 24175,
+      "wall_instrumented_s": 47.35156839400588,
+      "dt_ms": 0.25,
+      "maximum_applied_penetration_mm": 1.1680640409926881,
+      "min_node_bottom_mm": -0.5090603583059929,
+      "min_collision_envelope_mm": -0.8090603583059929,
+      "min_volume_ratio": 0.9305503678156216,
+      "max_inverted_tetrahedra": 0,
+      "max_warnings": 0,
+      "max_solver_iterations": 7,
+      "phase_bottom_mm": {
+        "settle": -0.28062416369466736,
+        "approach": -0.2801708393890736,
+        "push": -0.2994455690154465,
+        "release": -0.2870809789817155,
+        "post_release": -0.286039723897338
+      },
+      "maximum_applied_penetration_by_pair_sampled_mm": {
+        "table": 0.8088710895158331,
+        "finger7": 1.1679739763545909,
+        "finger8": 1.1264086288610946,
+        "other": 0.0
+      },
+      "all_saved_states_finite": true
+    },
+    "push_dt05": {
+      "status": "completed",
+      "steps": 12087,
+      "wall_instrumented_s": 26.827752241995768,
+      "dt_ms": 0.5,
+      "maximum_applied_penetration_mm": 1.1679860701078617,
+      "min_node_bottom_mm": -0.516537236384609,
+      "min_collision_envelope_mm": -0.816537236384609,
+      "min_volume_ratio": 0.9305275896281167,
+      "max_inverted_tetrahedra": 0,
+      "max_warnings": 0,
+      "max_solver_iterations": 7,
+      "phase_bottom_mm": {
+        "settle": -0.29083643138543525,
+        "approach": -0.30822308934640685,
+        "push": -0.3095552522768188,
+        "release": -0.3052707730033435,
+        "post_release": -0.2973551261464171
+      },
+      "maximum_applied_penetration_by_pair_sampled_mm": {
+        "table": 0.816895074058252,
+        "finger7": 1.1678836395934353,
+        "finger8": 1.126233039188056,
+        "other": 0.0
+      },
+      "all_saved_states_finite": true
+    },
+    "push_dt1": {
+      "status": "completed",
+      "steps": 6044,
+      "wall_instrumented_s": 11.772353950989782,
+      "dt_ms": 1.0,
+      "maximum_applied_penetration_mm": 1.1720119551513386,
+      "min_node_bottom_mm": -0.7049024415975904,
+      "min_collision_envelope_mm": -1.0049024415975902,
+      "min_volume_ratio": 0.9249979606723514,
+      "max_inverted_tetrahedra": 0,
+      "max_warnings": 0,
+      "max_solver_iterations": 8,
+      "phase_bottom_mm": {
+        "settle": -0.3453543818494522,
+        "approach": -0.3410439051719696,
+        "push": -0.3536425803101675,
+        "release": -0.3529842040867395,
+        "post_release": -0.30899108248443574
+      },
+      "maximum_applied_penetration_by_pair_sampled_mm": {
+        "table": 1.0062180648583774,
+        "finger7": 1.1719851235177432,
+        "finger8": 1.1282978586814456,
+        "other": 0.0
+      },
+      "all_saved_states_finite": true
+    },
+    "push_final": {
+      "status": "completed",
+      "steps": 6042,
+      "wall_instrumented_s": 14.75029084700509,
+      "dt_ms": 1.0,
+      "maximum_applied_penetration_mm": 1.1723052001620922,
+      "min_node_bottom_mm": -0.6901808932537803,
+      "min_collision_envelope_mm": -0.9901808932537802,
+      "min_volume_ratio": 0.9262787901523817,
+      "max_inverted_tetrahedra": 0,
+      "max_warnings": 0,
+      "max_solver_iterations": 7,
+      "phase_bottom_mm": {
+        "settle": -0.3453543818494522,
+        "approach": -0.3410439051719696,
+        "push": -0.44888714070544755,
+        "release": -0.39138799360809684,
+        "post_release": -0.3335695102163385
+      },
+      "maximum_applied_penetration_by_pair_sampled_mm": {
+        "table": 0.986920948095182,
+        "finger7": 1.1722892430376661,
+        "finger8": 1.1284040148618952,
+        "other": 0.0
+      },
+      "all_saved_states_finite": true
+    },
+    "push_sync": {
+      "status": "failed",
+      "error": "NameError(\"name 'observation_scratch' is not defined\")"
+    },
+    "push_sync_fixed": {
+      "status": "completed",
+      "steps": 6042,
+      "wall_instrumented_s": 15.724926837996463,
+      "dt_ms": 1.0,
+      "maximum_applied_penetration_mm": 1.1723052001620922,
+      "min_node_bottom_mm": -0.6901808932537803,
+      "min_collision_envelope_mm": -0.9901808932537802,
+      "min_volume_ratio": 0.9262787901523817,
+      "max_inverted_tetrahedra": 0,
+      "max_warnings": 0,
+      "max_solver_iterations": 7,
+      "phase_bottom_mm": {
+        "settle": -0.3453543818494522,
+        "approach": -0.3410439051719696,
+        "push": -0.44888714070544755,
+        "release": -0.39138799360809684,
+        "post_release": -0.3335695102163385
+      },
+      "maximum_applied_penetration_by_pair_sampled_mm": {
+        "table": 0.986920948095182,
+        "finger7": 1.1722892430376661,
+        "finger8": 1.1284040148618952,
+        "other": 0.0
+      },
+      "all_saved_states_finite": true
+    },
+    "settle_dt1": {
+      "status": "completed",
+      "steps": 2000,
+      "wall_instrumented_s": 2.3526937300048303,
+      "dt_ms": 1.0,
+      "maximum_applied_penetration_mm": 0.8083550172540163,
+      "min_node_bottom_mm": -0.5083550180699972,
+      "min_collision_envelope_mm": -0.8083550180699971,
+      "min_volume_ratio": 0.9761049720969026,
+      "max_inverted_tetrahedra": 0,
+      "max_warnings": 0,
+      "max_solver_iterations": 8,
+      "phase_bottom_mm": {
+        "settle": -0.3493826966540683
+      },
+      "maximum_applied_penetration_by_pair_sampled_mm": {
+        "table": 0.8080827373797844,
+        "finger7": 0.0,
+        "finger8": 0.0,
+        "other": 0.0
+      },
+      "all_saved_states_finite": true
+    }
+  },
+  "before_after": {
+    "compression": {
+      "same_saved_shape": true,
+      "exact_equal": {
+        "qpos": true,
+        "ctrl": true,
+        "vertices": true
+      },
+      "before_summary": {
+        "scene": "/home/rllab/selective_probing_minimal_sim/validation/physics_20261017T222101/runs/compression_dt1/scene.xml",
+        "config": "/home/rllab/selective_probing_minimal_sim/validation/physics_20261017T222101/baseline/minimal_scene/config/piper_visual_demo.json",
+        "csv": "/home/rllab/selective_probing_minimal_sim/validation/physics_20261017T222101/runs/compression_dt1/legacy.csv",
+        "young_pa": 10000,
+        "gripper_kp_N_per_m": 2000.0,
+        "simulated_seconds": 3.4999999999997256,
+        "wall_seconds": 4.627897822007071,
+        "peak_finger_flex_contacts": 78,
+        "peak_robot_table_contacts": 0,
+        "max_penetration_m": 0.001058252472046035,
+        "final_block_center_m": [
+          0.4700647224525024,
+          0.0014728229937337582,
+          0.36445620843627924
+        ],
+        "final_block_widths_m": [
+          0.030185876888468632,
+          0.030196221077151822,
+          0.029615012804128982
+        ]
+      },
+      "after_summary": {
+        "scene": "/home/rllab/selective_probing_minimal_sim/validation/physics_20261017T222101/runs/compression_final/scene.xml",
+        "config": "/home/rllab/selective_probing_minimal_sim/validation/physics_20261017T222101/working/minimal_scene/config/piper_visual_demo.json",
+        "csv": "/home/rllab/selective_probing_minimal_sim/validation/physics_20261017T222101/runs/compression_final/legacy.csv",
+        "young_pa": 10000,
+        "gripper_kp_N_per_m": 2000.0,
+        "simulated_seconds": 3.4999999999997256,
+        "wall_seconds": 4.979603704006877,
+        "peak_finger_flex_contacts": 78,
+        "peak_robot_table_contacts": 0,
+        "max_penetration_m": 0.001057865763776322,
+        "final_block_center_m": [
+          0.47006512216620694,
+          0.0014724884064704,
+          0.3644564852813354
+        ],
+        "final_block_widths_m": [
+          0.03018585120137851,
+          0.030195566868167396,
+          0.02962093180261649
+        ]
+      },
+      "endpoint_regression_passed": true
+    },
+    "grasp": {
+      "same_saved_shape": true,
+      "exact_equal": {
+        "qpos": true,
+        "ctrl": true,
+        "vertices": true
+      },
+      "before_summary": {
+        "status": "development episode; hold judgment unresolved",
+        "preview_speed_factor": 1,
+        "assessment_eligible": false,
+        "assessment_reason": "hold judgment and model calibration unresolved",
+        "config": "/home/rllab/selective_probing_minimal_sim/validation/physics_20261017T222101/baseline/minimal_scene/config/grasp_development.json",
+        "scene_config": "/home/rllab/selective_probing_minimal_sim/validation/physics_20261017T222101/baseline/minimal_scene/config/piper_visual_demo.json",
+        "csv": "/home/rllab/selective_probing_minimal_sim/validation/physics_20261017T222101/runs/grasp_dt1/legacy.csv",
+        "model": "/home/rllab/selective_probing_minimal_sim/validation/physics_20261017T222101/runs/grasp_dt1/scene.xml",
+        "command_final_gap_m": 0.027,
+        "command_close_gap_speed_m_s": 0.00699983721308807,
+        "command_lift_speed_m_s": 0.02,
+        "command_grasp_height_above_table_m": 0.0165,
+        "command_lift_height_m": 0.05,
+        "command_hold_s": 4.0,
+        "actual_gripper_lift_m": 0.04836010080044262,
+        "actual_object_bottom_after_lift_m": 0.04989280545635938,
+        "actual_object_bottom_after_hold_m": 0.0324521392572939,
+        "hold_object_height_drop_m": 0.01744066619906548,
+        "actual_joint_gap_m": 0.028137775909206613,
+        "simulated_seconds": 13.146999999998153,
+        "wall_seconds": 28.892855074998806,
+        "W0_measured_after_settle_m": 0.030173721015143748,
+        "max_epsilon": 0.029216023519102786,
+        "Q_shape": 1.0,
+        "R_hold": null,
+        "J_grasp": null,
+        "score_pending": "hold state/observability, target tolerance and shape filtering",
+        "max_finger_flex_contacts": 79,
+        "max_robot_table_contacts": 0,
+        "max_penetration_m": 0.0008717331710114247
+      },
+      "after_summary": {
+        "status": "development episode; hold judgment unresolved",
+        "preview_speed_factor": 1,
+        "assessment_eligible": false,
+        "assessment_reason": "hold judgment and model calibration unresolved",
+        "config": "/home/rllab/selective_probing_minimal_sim/validation/physics_20261017T222101/working/minimal_scene/config/grasp_development.json",
+        "scene_config": "/home/rllab/selective_probing_minimal_sim/validation/physics_20261017T222101/working/minimal_scene/config/piper_visual_demo.json",
+        "csv": "/home/rllab/selective_probing_minimal_sim/validation/physics_20261017T222101/runs/grasp_final/legacy.csv",
+        "model": "/home/rllab/selective_probing_minimal_sim/validation/physics_20261017T222101/runs/grasp_final/scene.xml",
+        "command_final_gap_m": 0.027,
+        "command_close_gap_speed_m_s": 0.00699983721308807,
+        "command_lift_speed_m_s": 0.02,
+        "command_grasp_height_above_table_m": 0.0165,
+        "command_lift_height_m": 0.05,
+        "command_hold_s": 4.0,
+        "actual_gripper_lift_m": 0.04836010393187268,
+        "actual_object_bottom_after_lift_m": 0.04991325735457813,
+        "actual_object_bottom_after_hold_m": 0.03241046337955694,
+        "hold_object_height_drop_m": 0.01750279397502119,
+        "actual_joint_gap_m": 0.028137775909206613,
+        "simulated_seconds": 13.146999999998153,
+        "wall_seconds": 35.02714840800036,
+        "W0_measured_after_settle_m": 0.03017272085199283,
+        "max_epsilon": 0.02918384404262998,
+        "Q_shape": 1.0,
+        "R_hold": null,
+        "J_grasp": null,
+        "score_pending": "hold state/observability, target tolerance and shape filtering",
+        "max_finger_flex_contacts": 79,
+        "max_robot_table_contacts": 0,
+        "max_penetration_m": 0.0008717331710114247
+      },
+      "endpoint_regression_passed": true
+    },
+    "push": {
+      "same_saved_shape": true,
+      "exact_equal": {
+        "qpos": false,
+        "ctrl": false,
+        "vertices": false
+      },
+      "before_summary": {
+        "status": "development Push; r_pos and s_pos unresolved",
+        "csv": "/home/rllab/selective_probing_minimal_sim/validation/physics_20261017T222101/runs/push_dt1/legacy.csv",
+        "scene_config": "/home/rllab/selective_probing_minimal_sim/validation/physics_20261017T222101/baseline/minimal_scene/config/push_scene_development.json",
+        "command_push_distance_m": 0.07,
+        "command_push_speed_m_s": 0.02,
+        "actual_wrist_push_travel_m": 0.07014594042479289,
+        "first_contact_detected": true,
+        "first_contact_time_s": 1.8279999999999095,
+        "contact_release_detected": true,
+        "release_time_s": 5.744000000000253,
+        "post_release_observation_s": 0.3000000000001002,
+        "object_displacement_x_m": 0.06665103495827962,
+        "object_bottom_above_table_m": -0.00030744839362922827,
+        "target_planar_error_m": 0.0033776463437822334,
+        "Q_pos": null,
+        "score_pending": "r_pos and s_pos, off-table/tipping judgment",
+        "simulated_seconds": 6.044000000000353,
+        "wall_seconds": 9.912189427006524,
+        "max_finger_flex_contacts": 26,
+        "max_robot_table_contacts": 0,
+        "max_penetration_m": 0.0011720119551513386,
+        "min_table_flex_contacts_during_push": 20
+      },
+      "after_summary": {
+        "status": "development Push; r_pos and s_pos unresolved",
+        "csv": "/home/rllab/selective_probing_minimal_sim/validation/physics_20261017T222101/runs/push_final/legacy.csv",
+        "scene_config": "/home/rllab/selective_probing_minimal_sim/validation/physics_20261017T222101/working/minimal_scene/config/push_scene_development.json",
+        "command_push_distance_m": 0.07,
+        "command_push_speed_m_s": 0.02,
+        "actual_wrist_push_travel_m": 0.07014586576575621,
+        "first_contact_detected": true,
+        "first_contact_time_s": 1.8269999999999096,
+        "contact_release_detected": true,
+        "release_time_s": 5.742000000000252,
+        "post_release_observation_s": 0.3000000000001002,
+        "object_displacement_x_m": 0.06661890374489898,
+        "object_bottom_above_table_m": -0.0003335695102163472,
+        "target_planar_error_m": 0.0034078745992502536,
+        "Q_pos": null,
+        "score_pending": "r_pos and s_pos, off-table/tipping judgment",
+        "simulated_seconds": 6.042000000000352,
+        "wall_seconds": 12.85561792900262,
+        "max_finger_flex_contacts": 26,
+        "max_robot_table_contacts": 0,
+        "max_penetration_m": 0.0011723052001620922,
+        "min_table_flex_contacts_during_push": 20
+      },
+      "endpoint_regression_passed": true
+    }
+  },
+  "grasp_hold_decomposition_mm": {
+    "center_change": -17.710070244897235,
+    "pad_translation": -6.297575941484224,
+    "wrist_rotation_lever": 0.6800948141697759,
+    "object_relative_motion": -12.092589117582762,
+    "bottom_change": -17.50279397502119,
+    "rigid_shape_rotation_support_change": 0.20793264748948137,
+    "nonrigid_bottom_residual_change": -0.0006563776134369675,
+    "wrist_rotation_degrees": 2.0632683052914635
+  },
+  "grasp_forces": {
+    "weight_N": 0.2943,
+    "end_normal_finger7_N": 0.2978715740021967,
+    "end_normal_finger8_N": 0.2967456146058066,
+    "end_vertical_support_N": 0.27959645327704397,
+    "tail_mean_vertical_support_N": 0.2920595471256129,
+    "max_friction_utilization": 1.0000000000000004
+  },
+  "unloaded_table_tail": {
+    "mean_support_N": 0.2941534069233171,
+    "mean_node_bottom_mm": -0.3257331383807962
+  },
+  "arm_no_contact": {
+    "arm_hold_dt1": {
+      "wrist_z": 0.432562945299226,
+      "pad_mid_z": 0.4164968482208081,
+      "arm_error_max_rad": 5.479562014906476e-18,
+      "finger7_contacts": 0,
+      "finger8_contacts": 0
+    },
+    "arm_loaded_state_no_contact": {
+      "wrist_z": 0.432551388236311,
+      "pad_mid_z": 0.41647430799444296,
+      "arm_error_max_rad": 7.949938460058426e-05,
+      "finger7_contacts": 0,
+      "finger8_contacts": 0
+    }
+  },
+  "grasp_dt_common_time": {
+    "grasp_dt1": {
+      "center_z_rms_mm": 0.7245164573823136,
+      "center_z_max_mm": 6.376119721300311
+    },
+    "grasp_dt05": {
+      "center_z_rms_mm": 0.033931421164685366,
+      "center_z_max_mm": 0.2680488764491007
+    }
+  },
+  "preservation": {
+    "checked_files": 2475,
+    "changed_originals": []
+  },
+  "execution_counts": {
+    "diagnostic_attempts": 22,
+    "completed": 21,
+    "existing_regression_episode_runs": 6,
+    "unit_tests_without_task_episodes": 3
+  }
+}

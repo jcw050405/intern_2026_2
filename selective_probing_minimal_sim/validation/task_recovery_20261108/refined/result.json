@@ -1,0 +1,23 @@
+{
+  "results": {
+    "push": {
+      "returncode": 1,
+      "status": "execution_error",
+      "J": null,
+      "valid": false,
+      "error": "IKError('Push IK failed for dx=0.0099, dz=0.0000')",
+      "phase": "push",
+      "wall_seconds": 66.5951252579689
+    },
+    "insertion": {
+      "returncode": 0,
+      "status": "completed",
+      "J": 1.0,
+      "valid": true,
+      "error": null,
+      "phase": "done",
+      "wall_seconds": 264.59174506296404
+    }
+  },
+  "collection_started": false
+}

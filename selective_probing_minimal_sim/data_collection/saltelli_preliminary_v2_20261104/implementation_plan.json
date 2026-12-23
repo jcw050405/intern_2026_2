@@ -1,0 +1,18 @@
+{
+  "spec": "User request: versioned 3072-row preliminary collection, continue per-row IK/numerical failures, stop system/integrity errors",
+  "steps": [
+    "Synthetic tests for continue/error/resume integrity",
+    "Reuse EpisodeExecutor via separate preliminary entrypoint",
+    "Copy immutable design; freeze full source/config fingerprints",
+    "Run exact original order headless with lock, checkpoints and space guard",
+    "Generate aggregate quality report without dropping or imputing rows"
+  ],
+  "no_changes": [
+    "Task runner",
+    "IK",
+    "scores",
+    "physics",
+    "material calibration",
+    "existing collection"
+  ]
+}

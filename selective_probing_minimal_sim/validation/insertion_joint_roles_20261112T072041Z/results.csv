@@ -1,0 +1,2 @@
+sample_id,task,state,status,J,valid_score_row,wall_seconds,worker_pid,ended_at_unix,error
+I01,insertion,finished,geometry_blocked,,False,279.6685830911156,800010,1794468542.37639,

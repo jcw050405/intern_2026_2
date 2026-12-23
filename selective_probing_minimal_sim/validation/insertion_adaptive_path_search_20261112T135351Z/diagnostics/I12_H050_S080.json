@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_adaptive_path_search_20261112T135351Z/episodes/insertion/I12_H050_S080",
+  "category": "D",
+  "status": "physical_stop",
+  "J": null,
+  "score_valid": false,
+  "evaluation_complete": false,
+  "numerically_valid": true,
+  "null_resolved": false,
+  "path_resolved": false,
+  "task_success": false,
+  "real_grasp": true,
+  "real_carry": true,
+  "transport_entered": true,
+  "insert_entered": true,
+  "inputs": {
+    "height_ratio": 0.5,
+    "grip_force_N": 3.0,
+    "tilt_deg": 15.0,
+    "requested_descent_scale": 0.8
+  },
+  "grip": {
+    "bilateral_at_settle": true,
+    "positive_normals_at_settle": true,
+    "force_settled": true,
+    "normal_sum_N": 2.872129019792185,
+    "carry_contact_samples": 1604,
+    "carry_samples": 1604,
+    "carry_contact_fraction": 1.0,
+    "established_then_loss": false,
+    "first_loss_phase": null,
+    "center_lift_m": 0.08316041443540079,
+    "max_relative_slip_m": 0.0030721368703439814,
+    "loss_is_diagnostic_only": true
+  },
+  "descent": {
+    "baseline_signed_descent_m": -0.07511182794165605,
+    "requested_scale": 0.8,
+    "commanded_signed_descent_m": -0.060089462353324845,
+    "actual_insert_signed_descent_m": -0.05637681538178868,
+    "origin": [
+      0.14598719289111797,
+      0.0014162460075516376,
+      0.3371519958347745
+    ],
+    "target": [
+      0.14598719289111797,
+      0.0014162460075516376,
+      0.27706253348144966
+    ],
+    "unavailable_reason": null,
+    "actual_reference": "last pre-insert metric to last insert metric"
+  },
+  "final_depth": {
+    "evaluated_m": null,
+    "left_m": -0.0008778093776556917,
+    "right_m": -0.0011764398675615517,
+    "effective_m": -0.0011764398675615517
+  },
+  "actual_cal": {
+    "properties": {
+      "mass_kg": 0.01,
+      "keff_N_mm": 0.4,
+      "mu_table": 1.0
+    },
+    "calibration_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_adaptive_path_search_20261112T135351Z/calibrations/5b0dcacf21e0ad027f4666475402d17a743f5eb18a2206de7cb3e4f4a0ba65e3/calibration.json",
+    "mass_verification": {
+      "requested_kg": 0.01,
+      "xml_kg": 0.01,
+      "compiled_flex_kg": 0.01,
+      "xml_error_kg": 0.0,
+      "compiled_error_kg": 0.0,
+      "tolerance_kg": 1.01e-10,
+      "passed": true
+    },
+    "reporting_only": true
+  },
+  "pose": {
+    "final_matrix": [
+      [
+        0.9992650111313591,
+        -0.01601712396800034,
+        0.03482655981342951
+      ],
+      [
+        0.02473411349899309,
+        0.9635004204666968,
+        -0.2665617440480087
+      ],
+      [
+        -0.029285852524104563,
+        0.2672272282165329,
+        0.9631884277448755
+      ]
+    ],
+    "final_zyx_deg": [
+      1.4179131498683357,
+      1.678195694603485,
+      15.506155275701293
+    ],
+    "max_sampled_rotation_deg": 15.639502884442157,
+    "matrix_reference": "object_fit_R: rotation from initial reference configuration"
+  },
+  "error_kind": "physical_stop",
+  "reason": "robot_environment_contact",
+  "error_phase": "insert",
+  "observed_error_phase": "insert",
+  "gate_cause": "contact",
+  "gate_evidence": null,
+  "return_status": "not_reached",
+  "replay_possible": true
+}

@@ -1,0 +1,11 @@
+sample_id,task,state,status,J,valid_score_row,wall_seconds,worker_pid,error
+L01,lift,finished,physical_stop,,False,73.99928697990254,588393,
+L02,lift,finished,completed_physical_failure,0.0,True,106.28641590499319,588396,
+L03,lift,finished,physical_stop,,False,76.63366758008488,588397,
+L04,lift,finished,completed,1.0,True,140.4651073529385,588398,
+L05,lift,finished,physical_stop,,False,65.05710277403705,588399,
+I01,insertion,finished,completed_physical_failure,0.0,True,195.7752542900853,588400,
+I02,insertion,finished,physical_stop,,False,246.3224384339992,588399,
+I03,insertion,finished,physical_stop,,False,371.13330913498066,588393,
+I04,insertion,finished,completed,0.0,True,326.811957443133,588397,
+I05,insertion,finished,completed_physical_failure,0.0,True,226.46479528094642,588396,

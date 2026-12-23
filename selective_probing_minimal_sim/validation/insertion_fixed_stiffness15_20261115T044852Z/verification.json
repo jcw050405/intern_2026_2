@@ -1,0 +1,83 @@
+{
+  "verified_episodes": 15,
+  "unique_calibrations": 5,
+  "cache_hits": 10,
+  "cache_misses": 5,
+  "input_checks": true,
+  "calibration_tolerance_and_protocol_checks": true,
+  "all_trajectories_crc_finite_and_completion_hash_verified": true,
+  "replay_frames": {
+    "K1_A1": {
+      "count": 3612,
+      "last_time_s": 35.99725000008087
+    },
+    "K1_A2": {
+      "count": 2285,
+      "last_time_s": 22.783500000017774
+    },
+    "K1_A3": {
+      "count": 3386,
+      "last_time_s": 33.73975000007009
+    },
+    "K2_A1": {
+      "count": 2033,
+      "last_time_s": 20.28000000000582
+    },
+    "K2_A2": {
+      "count": 2968,
+      "last_time_s": 29.55950000005013
+    },
+    "K2_A3": {
+      "count": 3399,
+      "last_time_s": 33.860250000070664
+    },
+    "K3_A1": {
+      "count": 1672,
+      "last_time_s": 16.67999999998863
+    },
+    "K3_A2": {
+      "count": 1681,
+      "last_time_s": 16.759999999989013
+    },
+    "K3_A3": {
+      "count": 1701,
+      "last_time_s": 16.959999999989968
+    },
+    "K4_A1": {
+      "count": 11,
+      "last_time_s": 0.10000000000000007
+    },
+    "K4_A2": {
+      "count": 11,
+      "last_time_s": 0.10000000000000007
+    },
+    "K4_A3": {
+      "count": 11,
+      "last_time_s": 0.10000000000000007
+    },
+    "K5_A1": {
+      "count": 9,
+      "last_time_s": 0.08000000000000006
+    },
+    "K5_A2": {
+      "count": 9,
+      "last_time_s": 0.08000000000000006
+    },
+    "K5_A3": {
+      "count": 9,
+      "last_time_s": 0.08000000000000006
+    }
+  },
+  "score_ast_unchanged": true,
+  "task_path_and_physics_ast_unchanged_after_removing_scope_check": true,
+  "compression_protocol_ast_unchanged": true,
+  "formal_stiffness_bounds": [
+    0.4,
+    1.0
+  ],
+  "targeted_unit_tests_passed": 50,
+  "positive_ids": [
+    "K1_A1"
+  ],
+  "runtime_source_fingerprints_unchanged": true
+}

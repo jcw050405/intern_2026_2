@@ -1,0 +1,11 @@
+{
+  "planned_rows": 588,
+  "training_property_and_input_overlap": 0,
+  "source_fingerprints_match": true,
+  "A_B_unchanged": true,
+  "disk_free_bytes": 171426283520,
+  "episode_budget": 588,
+  "required_virtual_calibration": "existing protocol, shared by exact mass/k across six scenario episodes; no extra task-score samples",
+  "selected_actions_cover_full_6D": false,
+  "no_random_action_episode_budget": true
+}

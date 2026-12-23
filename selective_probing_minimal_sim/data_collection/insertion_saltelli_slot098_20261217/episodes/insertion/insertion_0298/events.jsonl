@@ -1,0 +1,12 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "settle", "time_s": 0.0}
+{"type": "phase_enter", "phase": "approach_clearance", "time_s": 0.49999999999997263}
+{"type": "motion_settle", "phase": "approach_clearance", "time_s": 5.185000000000591, "velocity_max_rad_s": 0.017982188453377238, "settled": true}
+{"type": "phase_enter", "phase": "approach", "time_s": 5.185000000000591}
+{"type": "motion_settle", "phase": "approach", "time_s": 11.125499999996746, "velocity_max_rad_s": 0.017984612148130467, "settled": true}
+{"type": "phase_enter", "phase": "close", "time_s": 11.125499999996746}
+{"type": "phase_enter", "phase": "grasp_settle", "time_s": 13.542249999991114}
+{"type": "phase_enter", "phase": "lift", "time_s": 16.178499999986236}
+{"type": "motion_settle", "phase": "lift", "time_s": 20.87850000000868, "velocity_max_rad_s": 0.017972183008608023, "settled": true}
+{"type": "phase_enter", "phase": "transport", "time_s": 20.87850000000868}
+{"type": "physical_stop", "reason": "early_fixture_contact_transport", "phase": "transport", "time_s": 22.34500000001568}

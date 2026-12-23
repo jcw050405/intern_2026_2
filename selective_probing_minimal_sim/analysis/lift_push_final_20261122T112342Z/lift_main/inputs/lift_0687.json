@@ -1,0 +1,94 @@
+{
+  "status": "2026-11-03 approved B3-B5; execution settings are explicit engineering defaults, not extra research actions",
+  "object": "squishy",
+  "initial_pose": {
+    "arm_qpos_rad": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "approval": "user-confirmed default Viewer zero-arm pose"
+  },
+  "initial_layout": {
+    "mode": "home_contact_frames",
+    "front_clearance_m": 0.005,
+    "push_working_clearance_m": 0.04,
+    "working_clearance_m": 0.04,
+    "insertion_working_clearance_m": 0.08,
+    "reference_height_ratio": {
+      "lift": 0.55,
+      "push": 0.55,
+      "insertion": 0.8
+    }
+  },
+  "contact_model": {
+    "solref": [
+      0.004,
+      1.0
+    ]
+  },
+  "calibration": "/home/rllab/selective_probing_minimal_sim/analysis/lift_push_final_20261122T112342Z/lift_main/calibrations/8c908e04d50e7b6cf1d103fc96b70b903c66b7ae87b540c68b349fa6295cd711/calibration.json",
+  "properties": {
+    "mass_kg": 0.014816784141585231,
+    "keff_N_mm": 0.875568149704486,
+    "mu_table": 0.6286305397748947
+  },
+  "actions": {
+    "lift": {
+      "grip_force_N": 3.8496275793761012,
+      "height_ratio": 0.6230042601935566,
+      "acceleration_m_s2": 0.1716440584510565
+    },
+    "push": {
+      "speed_m_s": 0.02,
+      "height_ratio": 0.55,
+      "lateral_offset_ratio": 0.1
+    },
+    "insertion": {
+      "grip_force_N": 3.0,
+      "height_ratio": 0.8,
+      "tilt_deg": 5.0
+    }
+  },
+  "execution": {
+    "timestep_s": 0.0005,
+    "force_definition": "sum",
+    "detail_period_s": 0.01,
+    "lift_speed_limit_m_s": 0.02,
+    "push_start_offset_m": -0.075,
+    "push_approach_limit_m": 0.09,
+    "push_command_distance_m": 0.07,
+    "insertion_lift_m": 0.078,
+    "insertion_descent_scale": 0.6
+  },
+  "fixture": {
+    "width_ratio": 0.95,
+    "mouth_world_m": [
+      0.51,
+      0.0014,
+      0.375
+    ],
+    "length_m": 0.028,
+    "wall_thickness_m": 0.005,
+    "cavity_depth_m": 0.02,
+    "friction": [
+      0.5,
+      0.005,
+      0.0001
+    ],
+    "solref": [
+      0.02,
+      1.0
+    ],
+    "solimp": [
+      0.9,
+      0.95,
+      0.001,
+      0.5,
+      2.0
+    ]
+  }
+}

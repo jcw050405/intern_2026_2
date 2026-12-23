@@ -1,0 +1,26 @@
+{
+  "cases": 20,
+  "elapsed_seconds": 7532.14690776309,
+  "total_task_episodes": 118,
+  "max_attempts_per_case": 10,
+  "categories": {
+    "A": 12,
+    "B": 6,
+    "C": 0,
+    "D": 2
+  },
+  "selected_valid_J": 18,
+  "normal_path_resolved": 12,
+  "previously_null_now_normal_path": 12,
+  "previously_null_now_valid_real_grasp": 17,
+  "positive_J_real_path": [
+    "I03",
+    "I17"
+  ],
+  "J1_real_path": [
+    "I03",
+    "I17"
+  ],
+  "source_config_design_match": true,
+  "main_collection_started": false
+}

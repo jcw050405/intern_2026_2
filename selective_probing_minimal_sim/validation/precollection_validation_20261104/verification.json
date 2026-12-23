@@ -1,0 +1,645 @@
+{
+  "calibrations": {
+    "C01": {
+      "target": 0.4,
+      "measured": 0.40066365520993996,
+      "error_percent": 0.16591380248498488,
+      "fit_points": 208,
+      "r2": 0.9987275001179811,
+      "max_penetration_mm": 0.8737465948125508,
+      "min_volume_ratio": 0.9315635012083462,
+      "bilateral_forces_positive_in_all_samples_after_first": true,
+      "max_width_mm": 45.0,
+      "trials": 3,
+      "protocol_contact_solref_s": 0.004
+    },
+    "C02": {
+      "target": 1.0,
+      "measured": 1.0230880605531063,
+      "error_percent": 2.3088060553106304,
+      "fit_points": 180,
+      "r2": 0.9986096712244498,
+      "max_penetration_mm": 0.28574073000845773,
+      "min_volume_ratio": 0.9310091129264284,
+      "bilateral_forces_positive_in_all_samples_after_first": true,
+      "max_width_mm": 45.0,
+      "trials": 2,
+      "protocol_contact_solref_s": 0.004
+    }
+  },
+  "pilots": {
+    "P01": {
+      "task": "lift",
+      "status": "completed",
+      "J": 1.0,
+      "score_valid": true,
+      "numerically_valid": true,
+      "evaluation_complete": true,
+      "error": null,
+      "traceback": null,
+      "failure_reason": null,
+      "termination_phase": "done",
+      "simulated_seconds": 12.384500000003644,
+      "max_applied_penetration_m": 0.0005501087082235797,
+      "min_observed_volume_ratio": 0.9664349386166998,
+      "applied_properties": {
+        "mass_kg": 0.01,
+        "keff_N_mm": 0.4,
+        "mu_table": 0.1
+      },
+      "calibrated_keff_N_mm": 0.40066365520993996,
+      "young_xml_pa": 10144.164,
+      "action": {
+        "grip_force_N": 2.0,
+        "height_ratio": 0.55,
+        "acceleration_m_s2": 0.1
+      },
+      "input_checks": {
+        "mass": true,
+        "mass_xml": true,
+        "young": true,
+        "mu_table": true,
+        "mu_grip": true,
+        "action": true,
+        "dt": true,
+        "config_hash": true
+      },
+      "baseline_scene_differences": [
+        {
+          "tag": "geom",
+          "baseline": {
+            "name": "research_table",
+            "type": "box",
+            "pos": "0.57 0 0.34",
+            "size": "0.13 0.08 0.01",
+            "rgba": "0.65 0.65 0.65 1",
+            "friction": "1.0 0.005 0.0001",
+            "priority": "1",
+            "solref": "0.004 1"
+          },
+          "current": {
+            "name": "research_table",
+            "type": "box",
+            "pos": "0.57 0 0.34",
+            "size": "0.13 0.08 0.01",
+            "rgba": "0.65 0.65 0.65 1",
+            "friction": "0.1 0.005 0.0001",
+            "priority": "1",
+            "solref": "0.004 1"
+          }
+        },
+        {
+          "tag": "flexcomp",
+          "baseline": {
+            "name": "block",
+            "type": "grid",
+            "dim": "3",
+            "count": "4 4 4",
+            "spacing": "0.015 0.015 0.015",
+            "pos": "0.47 0.0014 0.373",
+            "mass": "0.08",
+            "radius": "0.0003",
+            "rgba": "0.2 0.65 0.8 0.9"
+          },
+          "current": {
+            "name": "block",
+            "type": "grid",
+            "dim": "3",
+            "count": "4 4 4",
+            "spacing": "0.015 0.015 0.015",
+            "pos": "0.47 0.0014 0.373",
+            "mass": "0.01",
+            "radius": "0.0003",
+            "rgba": "0.2 0.65 0.8 0.9"
+          }
+        },
+        {
+          "tag": "elasticity",
+          "baseline": {
+            "young": "13780.4199",
+            "poisson": "0.2",
+            "damping": "0.01"
+          },
+          "current": {
+            "young": "10144.164",
+            "poisson": "0.2",
+            "damping": "0.01"
+          }
+        }
+      ],
+      "ee_net_displacement_mm": [
+        0.2102137594359732,
+        -0.017127145402650666,
+        63.00276777551961
+      ],
+      "object_net_displacement_mm": [
+        0.2372259288236922,
+        0.6022759785187888,
+        52.34018829289694
+      ],
+      "recorded_frames": 1244,
+      "replay_files_present": true
+    },
+    "P02": {
+      "task": "lift",
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "score_valid": true,
+      "numerically_valid": true,
+      "evaluation_complete": true,
+      "error": null,
+      "traceback": null,
+      "failure_reason": "bilateral_contact_lost_rise",
+      "termination_phase": "done",
+      "simulated_seconds": 13.744000000005306,
+      "max_applied_penetration_m": 0.000297713445534703,
+      "min_observed_volume_ratio": 0.9522372125317781,
+      "applied_properties": {
+        "mass_kg": 0.2,
+        "keff_N_mm": 1.0,
+        "mu_table": 1.0
+      },
+      "calibrated_keff_N_mm": 1.0230880605531063,
+      "young_xml_pa": 25312.5369,
+      "action": {
+        "grip_force_N": 2.0,
+        "height_ratio": 0.55,
+        "acceleration_m_s2": 0.1
+      },
+      "input_checks": {
+        "mass": true,
+        "mass_xml": true,
+        "young": true,
+        "mu_table": true,
+        "mu_grip": true,
+        "action": true,
+        "dt": true,
+        "config_hash": true
+      },
+      "baseline_scene_differences": [
+        {
+          "tag": "flexcomp",
+          "baseline": {
+            "name": "block",
+            "type": "grid",
+            "dim": "3",
+            "count": "4 4 4",
+            "spacing": "0.015 0.015 0.015",
+            "pos": "0.47 0.0014 0.373",
+            "mass": "0.08",
+            "radius": "0.0003",
+            "rgba": "0.2 0.65 0.8 0.9"
+          },
+          "current": {
+            "name": "block",
+            "type": "grid",
+            "dim": "3",
+            "count": "4 4 4",
+            "spacing": "0.015 0.015 0.015",
+            "pos": "0.47 0.0014 0.373",
+            "mass": "0.2",
+            "radius": "0.0003",
+            "rgba": "0.2 0.65 0.8 0.9"
+          }
+        },
+        {
+          "tag": "elasticity",
+          "baseline": {
+            "young": "13780.4199",
+            "poisson": "0.2",
+            "damping": "0.01"
+          },
+          "current": {
+            "young": "25312.5369",
+            "poisson": "0.2",
+            "damping": "0.01"
+          }
+        }
+      ],
+      "ee_net_displacement_mm": [
+        0.9665984165019292,
+        -0.3120329586786342,
+        40.195992226161216
+      ],
+      "object_net_displacement_mm": [
+        0.09309861142303699,
+        -0.015118324431829871,
+        -0.7107370778862143
+      ],
+      "recorded_frames": 1381,
+      "replay_files_present": true
+    },
+    "P03": {
+      "task": "lift",
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "score_valid": true,
+      "numerically_valid": true,
+      "evaluation_complete": true,
+      "error": null,
+      "traceback": null,
+      "failure_reason": "bilateral_contact_lost_rise",
+      "termination_phase": "done",
+      "simulated_seconds": 14.250500000005925,
+      "max_applied_penetration_m": 0.00021686535859565727,
+      "min_observed_volume_ratio": 0.881192844969491,
+      "applied_properties": {
+        "mass_kg": 0.2,
+        "keff_N_mm": 0.4,
+        "mu_table": 1.0
+      },
+      "calibrated_keff_N_mm": 0.40877550748122754,
+      "young_xml_pa": 9894.75963,
+      "action": {
+        "grip_force_N": 2.0,
+        "height_ratio": 0.55,
+        "acceleration_m_s2": 0.1
+      },
+      "input_checks": {
+        "mass": true,
+        "mass_xml": true,
+        "young": true,
+        "mu_table": true,
+        "mu_grip": true,
+        "action": true,
+        "dt": true,
+        "config_hash": true
+      },
+      "baseline_scene_differences": [
+        {
+          "tag": "flexcomp",
+          "baseline": {
+            "name": "block",
+            "type": "grid",
+            "dim": "3",
+            "count": "4 4 4",
+            "spacing": "0.015 0.015 0.015",
+            "pos": "0.47 0.0014 0.373",
+            "mass": "0.08",
+            "radius": "0.0003",
+            "rgba": "0.2 0.65 0.8 0.9"
+          },
+          "current": {
+            "name": "block",
+            "type": "grid",
+            "dim": "3",
+            "count": "4 4 4",
+            "spacing": "0.015 0.015 0.015",
+            "pos": "0.47 0.0014 0.373",
+            "mass": "0.2",
+            "radius": "0.0003",
+            "rgba": "0.2 0.65 0.8 0.9"
+          }
+        },
+        {
+          "tag": "elasticity",
+          "baseline": {
+            "young": "13780.4199",
+            "poisson": "0.2",
+            "damping": "0.01"
+          },
+          "current": {
+            "young": "9894.75963",
+            "poisson": "0.2",
+            "damping": "0.01"
+          }
+        }
+      ],
+      "ee_net_displacement_mm": [
+        0.729352241638781,
+        -0.19851039393489625,
+        38.81585950968319
+      ],
+      "object_net_displacement_mm": [
+        0.0397936513731878,
+        -0.0465141308160391,
+        -1.5243062375805416
+      ],
+      "recorded_frames": 1432,
+      "replay_files_present": true
+    },
+    "P04": {
+      "task": "push",
+      "status": "completed",
+      "J": 0.8779631107759286,
+      "score_valid": true,
+      "numerically_valid": true,
+      "evaluation_complete": true,
+      "error": null,
+      "traceback": null,
+      "failure_reason": null,
+      "termination_phase": "done",
+      "simulated_seconds": 5.543499999999647,
+      "max_applied_penetration_m": 0.0001315591027997581,
+      "min_observed_volume_ratio": 0.998858718588337,
+      "applied_properties": {
+        "mass_kg": 0.01,
+        "keff_N_mm": 1.0,
+        "mu_table": 0.1
+      },
+      "calibrated_keff_N_mm": 1.0128588193494772,
+      "young_xml_pa": 27611.7815,
+      "action": {
+        "speed_m_s": 0.02,
+        "height_ratio": 0.55,
+        "lateral_offset_ratio": 0.1
+      },
+      "input_checks": {
+        "mass": true,
+        "mass_xml": true,
+        "young": true,
+        "mu_table": true,
+        "mu_grip": true,
+        "action": true,
+        "dt": true,
+        "config_hash": true
+      },
+      "baseline_scene_differences": [
+        {
+          "tag": "geom",
+          "baseline": {
+            "name": "research_table",
+            "type": "box",
+            "pos": "0.57 0 0.34",
+            "size": "0.13 0.08 0.01",
+            "rgba": "0.65 0.65 0.65 1",
+            "friction": "1.0 0.005 0.0001",
+            "priority": "1",
+            "solref": "0.004 1"
+          },
+          "current": {
+            "name": "research_table",
+            "type": "box",
+            "pos": "0.57 0 0.34",
+            "size": "0.13 0.08 0.01",
+            "rgba": "0.65 0.65 0.65 1",
+            "friction": "0.1 0.005 0.0001",
+            "priority": "1",
+            "solref": "0.004 1"
+          }
+        },
+        {
+          "tag": "flexcomp",
+          "baseline": {
+            "name": "block",
+            "type": "grid",
+            "dim": "3",
+            "count": "4 4 4",
+            "spacing": "0.015 0.015 0.015",
+            "pos": "0.47 0.0014 0.373",
+            "mass": "0.13275",
+            "radius": "0.0003",
+            "rgba": "0.2 0.65 0.8 0.9"
+          },
+          "current": {
+            "name": "block",
+            "type": "grid",
+            "dim": "3",
+            "count": "4 4 4",
+            "spacing": "0.015 0.015 0.015",
+            "pos": "0.47 0.0014 0.373",
+            "mass": "0.01",
+            "radius": "0.0003",
+            "rgba": "0.2 0.65 0.8 0.9"
+          }
+        },
+        {
+          "tag": "elasticity",
+          "baseline": {
+            "young": "13702.7241",
+            "poisson": "0.2",
+            "damping": "0.01"
+          },
+          "current": {
+            "young": "27611.7815",
+            "poisson": "0.2",
+            "damping": "0.01"
+          }
+        }
+      ],
+      "ee_net_displacement_mm": [
+        79.46153476123075,
+        2.810384745299831,
+        -0.11871186910483722
+      ],
+      "object_net_displacement_mm": [
+        67.97548939730818,
+        -0.4817694425799763,
+        -0.2555111891962558
+      ],
+      "recorded_frames": 560,
+      "replay_files_present": true
+    },
+    "P05": {
+      "task": "push",
+      "status": "completed",
+      "J": 8.303195828255288e-15,
+      "score_valid": true,
+      "numerically_valid": true,
+      "evaluation_complete": true,
+      "error": null,
+      "traceback": null,
+      "failure_reason": null,
+      "termination_phase": "done",
+      "simulated_seconds": 2.095499999999867,
+      "max_applied_penetration_m": 0.00013681754427152373,
+      "min_observed_volume_ratio": 0.9249881668493872,
+      "applied_properties": {
+        "mass_kg": 0.2,
+        "keff_N_mm": 0.4,
+        "mu_table": 0.1
+      },
+      "calibrated_keff_N_mm": 0.40877550748122754,
+      "young_xml_pa": 9894.75963,
+      "action": {
+        "speed_m_s": 0.02,
+        "height_ratio": 0.55,
+        "lateral_offset_ratio": 0.1
+      },
+      "input_checks": {
+        "mass": true,
+        "mass_xml": true,
+        "young": true,
+        "mu_table": true,
+        "mu_grip": true,
+        "action": true,
+        "dt": true,
+        "config_hash": true
+      },
+      "baseline_scene_differences": [
+        {
+          "tag": "geom",
+          "baseline": {
+            "name": "research_table",
+            "type": "box",
+            "pos": "0.57 0 0.34",
+            "size": "0.13 0.08 0.01",
+            "rgba": "0.65 0.65 0.65 1",
+            "friction": "1.0 0.005 0.0001",
+            "priority": "1",
+            "solref": "0.004 1"
+          },
+          "current": {
+            "name": "research_table",
+            "type": "box",
+            "pos": "0.57 0 0.34",
+            "size": "0.13 0.08 0.01",
+            "rgba": "0.65 0.65 0.65 1",
+            "friction": "0.1 0.005 0.0001",
+            "priority": "1",
+            "solref": "0.004 1"
+          }
+        },
+        {
+          "tag": "flexcomp",
+          "baseline": {
+            "name": "block",
+            "type": "grid",
+            "dim": "3",
+            "count": "4 4 4",
+            "spacing": "0.015 0.015 0.015",
+            "pos": "0.47 0.0014 0.373",
+            "mass": "0.13275",
+            "radius": "0.0003",
+            "rgba": "0.2 0.65 0.8 0.9"
+          },
+          "current": {
+            "name": "block",
+            "type": "grid",
+            "dim": "3",
+            "count": "4 4 4",
+            "spacing": "0.015 0.015 0.015",
+            "pos": "0.47 0.0014 0.373",
+            "mass": "0.2",
+            "radius": "0.0003",
+            "rgba": "0.2 0.65 0.8 0.9"
+          }
+        },
+        {
+          "tag": "elasticity",
+          "baseline": {
+            "young": "13702.7241",
+            "poisson": "0.2",
+            "damping": "0.01"
+          },
+          "current": {
+            "young": "9894.75963",
+            "poisson": "0.2",
+            "damping": "0.01"
+          }
+        }
+      ],
+      "ee_net_displacement_mm": [
+        11.366049280544244,
+        2.5549091789776774,
+        -0.790711658167853
+      ],
+      "object_net_displacement_mm": [
+        -0.0035906742656965918,
+        -0.043443879247858544,
+        -1.5270383322997239
+      ],
+      "recorded_frames": 215,
+      "replay_files_present": true
+    },
+    "P06": {
+      "task": "insertion",
+      "status": "execution_error",
+      "J": null,
+      "score_valid": false,
+      "numerically_valid": null,
+      "evaluation_complete": false,
+      "error": "RuntimeError('IK target not reached: [0.3843881722779713, 0.0007296295794103147, 0.4270623652577837] err=0.00011307484871234907')",
+      "traceback": "Traceback (most recent call last):\n  File \"/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py\", line 371, in run\n    move(p+[shift[0],shift[1],0],Rgrasp,'transport',.02,True)\n  File \"/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py\", line 250, in move\n    else pose_segment(m,d.qpos[:6],p,R,np.asarray(target),Rtarget,gap,name))\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/rllab/selective_probing_minimal_sim/minimal_scene/grasp_insertion_geometry.py\", line 64, in pose_segment\n    q=solve_pose(m,q,p,R);items.append({'q':q.tolist(),'p':p.tolist(),'R':R.tolist(),'gap_m':gap})\n      ^^^^^^^^^^^^^^^^^^^\n  File \"/home/rllab/selective_probing_minimal_sim/minimal_scene/grasp_insertion_geometry.py\", line 55, in solve_pose\n    raise RuntimeError(f'IK target not reached: {target.tolist()} err={np.linalg.norm(err)}')\nRuntimeError: IK target not reached: [0.3843881722779713, 0.0007296295794103147, 0.4270623652577837] err=0.00011307484871234907\n",
+      "failure_reason": null,
+      "termination_phase": "lift",
+      "simulated_seconds": 9.96974999999944,
+      "max_applied_penetration_m": 0.0008768763383572242,
+      "min_observed_volume_ratio": 0.9183340477117072,
+      "applied_properties": {
+        "mass_kg": 0.01,
+        "keff_N_mm": 0.4,
+        "mu_table": 1.0
+      },
+      "calibrated_keff_N_mm": 0.40066365520993996,
+      "young_xml_pa": 10144.164,
+      "action": {
+        "grip_force_N": 3.0,
+        "height_ratio": 0.8,
+        "tilt_deg": 5.0
+      },
+      "input_checks": {
+        "mass": true,
+        "mass_xml": true,
+        "young": true,
+        "mu_table": true,
+        "mu_grip": true,
+        "action": true,
+        "dt": true,
+        "config_hash": true
+      },
+      "baseline_scene_differences": [
+        {
+          "tag": "flexcomp",
+          "baseline": {
+            "name": "block",
+            "type": "grid",
+            "dim": "3",
+            "count": "4 4 4",
+            "spacing": "0.015 0.015 0.015",
+            "pos": "0.47 0.0014 0.373",
+            "mass": "0.08",
+            "radius": "0.0003",
+            "rgba": "0.2 0.65 0.8 0.9"
+          },
+          "current": {
+            "name": "block",
+            "type": "grid",
+            "dim": "3",
+            "count": "4 4 4",
+            "spacing": "0.015 0.015 0.015",
+            "pos": "0.47 0.0014 0.373",
+            "mass": "0.01",
+            "radius": "0.0003",
+            "rgba": "0.2 0.65 0.8 0.9"
+          }
+        },
+        {
+          "tag": "elasticity",
+          "baseline": {
+            "young": "13780.4199",
+            "poisson": "0.2",
+            "damping": "0.01"
+          },
+          "current": {
+            "young": "10144.164",
+            "poisson": "0.2",
+            "damping": "0.01"
+          }
+        }
+      ],
+      "ee_net_displacement_mm": [
+        -20.29589310116614,
+        -0.07558890009350637,
+        44.41132884137195
+      ],
+      "object_net_displacement_mm": [
+        0.4979302701910715,
+        0.6964286833759195,
+        43.41229622205533
+      ],
+      "recorded_frames": 1002,
+      "replay_files_present": true
+    },
+    "P07": {
+      "status": "not_run_due_to_P06_gate"
+    }
+  },
+  "collection_started": false,
+  "stage4_prepared": false,
+  "saltelli_design_hashes_unchanged": true,
+  "current_calibration_hash_differs_from_old_collection": true,
+  "changed_protected_files": [
+    "minimal_scene/material_calibration.py"
+  ]
+}

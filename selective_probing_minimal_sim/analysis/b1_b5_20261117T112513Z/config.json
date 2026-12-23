@@ -1,0 +1,29 @@
+{
+  "seed": 20261117,
+  "optimizer": {
+    "starts": 8,
+    "updates": 50,
+    "learning_rate": 0.03,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "epsilon": 1e-08
+  },
+  "grid_points": 10,
+  "endpoints_included": true,
+  "mock_estimates": {
+    "mass_kg": 0.08,
+    "keff_N_mm": 0.6,
+    "mu_table": 0.5
+  },
+  "mock_estimates_are_sensor_results": false,
+  "c2_defaults": {
+    "lift": "mass_kg",
+    "push": "mass_kg"
+  },
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "numpy": "2.5.3",
+  "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+  "artifacts_dir": "/home/rllab/selective_probing_minimal_sim/analysis/a1_a4_20261117T103914Z",
+  "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 /home/rllab/selective_probing_sim/.venv/bin/python -B /home/rllab/selective_probing_minimal_sim/analysis/b1_b5_20261117T112513Z/validate.py",
+  "action_selection_rule": "best visited point per start, then best start; exactly 50 updates; no early stopping"
+}

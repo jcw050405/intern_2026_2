@@ -1,0 +1,69 @@
+{
+  "status": "2026-11-03 approved B3-B5; execution settings are explicit engineering defaults, not extra research actions",
+  "object": "squishy",
+  "contact_model": {
+    "solref": [
+      0.004,
+      1.0
+    ]
+  },
+  "calibration": "/home/rllab/selective_probing_minimal_sim/data_collection/saltelli_preliminary_v3_20261104/calibrations/80ada0c98674b084a2757ea6bbec7c8daada2b11232becfbfdc3a0a58f41b048/calibration.json",
+  "properties": {
+    "mass_kg": 0.18566987606696786,
+    "keff_N_mm": 0.8375559924170375,
+    "mu_table": 0.9084058729931712
+  },
+  "actions": {
+    "lift": {
+      "grip_force_N": 1.8133287340402604,
+      "height_ratio": 0.6269729405641555,
+      "acceleration_m_s2": 0.08733227057382464
+    },
+    "push": {
+      "speed_m_s": 0.02,
+      "height_ratio": 0.55,
+      "lateral_offset_ratio": 0.1
+    },
+    "insertion": {
+      "grip_force_N": 1.5,
+      "height_ratio": 0.8,
+      "tilt_deg": 5.0
+    }
+  },
+  "execution": {
+    "timestep_s": 0.0005,
+    "force_definition": "sum",
+    "detail_period_s": 0.01,
+    "lift_speed_limit_m_s": 0.02,
+    "push_start_offset_m": -0.075,
+    "push_approach_limit_m": 0.09,
+    "push_command_distance_m": 0.07,
+    "insertion_lift_m": 0.04
+  },
+  "fixture": {
+    "mouth_world_m": [
+      0.51,
+      0.0014,
+      0.375
+    ],
+    "length_m": 0.028,
+    "wall_thickness_m": 0.005,
+    "cavity_depth_m": 0.02,
+    "friction": [
+      0.5,
+      0.005,
+      0.0001
+    ],
+    "solref": [
+      0.02,
+      1.0
+    ],
+    "solimp": [
+      0.9,
+      0.95,
+      0.001,
+      0.5,
+      2.0
+    ]
+  }
+}

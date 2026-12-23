@@ -1,0 +1,9 @@
+{
+  "all_six_finished": true,
+  "no_numerical_errors": false,
+  "no_system_errors": true,
+  "force_3_and_6_settled": true,
+  "penalty_observed": true,
+  "Q_shape_matches": true,
+  "J_matches": true
+}

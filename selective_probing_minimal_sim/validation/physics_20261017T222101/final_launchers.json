@@ -1,0 +1,44 @@
+[
+  {
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/validation/physics_20261017T222101/run_diagnostic.py",
+      "--task",
+      "compression",
+      "--source",
+      "working",
+      "--label",
+      "compression_final"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/validation/physics_20261017T222101/run_diagnostic.py",
+      "--task",
+      "grasp",
+      "--source",
+      "working",
+      "--label",
+      "grasp_final"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/validation/physics_20261017T222101/run_diagnostic.py",
+      "--task",
+      "push",
+      "--source",
+      "working",
+      "--label",
+      "push_final"
+    ],
+    "returncode": 0
+  }
+]

@@ -1,0 +1,71 @@
+{
+  "mujoco_version": "3.13.0",
+  "compiled_explicit_pair_count": 0,
+  "xml_contact_children": [
+    "exclude"
+  ],
+  "flex_priority": 0,
+  "rigid_table_and_all_four_finger_pad_priority": 1,
+  "condim": 3,
+  "table_friction": [
+    "per-row mu_table",
+    0.005,
+    0.0001
+  ],
+  "gripper_friction": [
+    0.5,
+    0.005,
+    0.0001
+  ],
+  "flex_friction": [
+    0.5,
+    0.005,
+    0.0001
+  ],
+  "actual_contact_friction_examples": [
+    {
+      "episode": "B006_005",
+      "table": [
+        0.9982288381363231,
+        0.9982288381363231,
+        0.005,
+        0.0001,
+        0.0001
+      ],
+      "gripper": [
+        0.5,
+        0.5,
+        0.005,
+        0.0001,
+        0.0001
+      ]
+    },
+    {
+      "episode": "B006_036",
+      "table": [
+        0.8357222003792578,
+        0.8357222003792578,
+        0.005,
+        0.0001,
+        0.0001
+      ],
+      "gripper": [
+        0.5,
+        0.5,
+        0.005,
+        0.0001,
+        0.0001
+      ]
+    }
+  ],
+  "evidence": "Existing scene.xml compiled without stepping; contacts.jsonl.gz read from prior B006_confirmation episodes",
+  "code_changed": false,
+  "source_files": [
+    "minimal_scene/research_tasks.py:52",
+    "minimal_scene/build_piper_scene.py:51",
+    "minimal_scene/build_piper_scene.py:62",
+    "minimal_scene/build_piper_scene.py:69",
+    "minimal_scene/collect_saltelli.py:151"
+  ],
+  "official_contact_mixing_reference": "https://mujoco.readthedocs.io/en/stable/modeling.html#contact-parameters"
+}

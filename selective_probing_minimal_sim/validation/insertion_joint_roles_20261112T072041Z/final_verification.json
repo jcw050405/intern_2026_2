@@ -1,0 +1,15 @@
+{
+  "requested_task_episodes": 1,
+  "completed_attempts": 1,
+  "extra_task_episodes": 0,
+  "original_records_size_mtime_unchanged": 114302,
+  "source_config_design_fingerprints_match": true,
+  "trajectory_frames": 2584,
+  "trajectory_crc_ok": true,
+  "command_fixed_joints_exact_zero": true,
+  "actual_joint1_peak_rad": 0.0006851254493677446,
+  "actual_joint4_peak_rad": 0.0002231215845305252,
+  "status": "geometry_blocked",
+  "J": null,
+  "IK_error": false
+}

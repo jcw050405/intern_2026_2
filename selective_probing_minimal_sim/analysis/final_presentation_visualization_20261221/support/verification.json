@@ -1,0 +1,157 @@
+{
+  "PNGs": [
+    {
+      "file": "/home/rllab/selective_probing_minimal_sim/analysis/final_presentation_visualization_20261221/insertion_linear_pca.png",
+      "size": [
+        2400,
+        1800
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "/home/rllab/selective_probing_minimal_sim/analysis/final_presentation_visualization_20261221/insertion_rbf_kernel_pca.png",
+      "size": [
+        3150,
+        1920
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "/home/rllab/selective_probing_minimal_sim/analysis/final_presentation_visualization_20261221/lift_linear_pca.png",
+      "size": [
+        2400,
+        1800
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "/home/rllab/selective_probing_minimal_sim/analysis/final_presentation_visualization_20261221/lift_rbf_kernel_pca.png",
+      "size": [
+        3150,
+        1920
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "/home/rllab/selective_probing_minimal_sim/analysis/final_presentation_visualization_20261221/push_linear_pca.png",
+      "size": [
+        2400,
+        1800
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    {
+      "file": "/home/rllab/selective_probing_minimal_sim/analysis/final_presentation_visualization_20261221/push_rbf_kernel_pca.png",
+      "size": [
+        3150,
+        1920
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    }
+  ],
+  "replay_frame_checks": [
+    {
+      "episode_id": "push_0617",
+      "sampled_frames": 5,
+      "max_flex_error_m": 0.0
+    },
+    {
+      "episode_id": "push_0971",
+      "sampled_frames": 5,
+      "max_flex_error_m": 0.0
+    },
+    {
+      "episode_id": "insertion_0016",
+      "sampled_frames": 5,
+      "max_flex_error_m": 0.0
+    },
+    {
+      "episode_id": "insertion_0988",
+      "sampled_frames": 5,
+      "max_flex_error_m": 0.0
+    },
+    {
+      "episode_id": "lift_0002",
+      "sampled_frames": 5,
+      "max_flex_error_m": 0.0
+    },
+    {
+      "episode_id": "insertion_0010",
+      "sampled_frames": 5,
+      "max_flex_error_m": 0.0
+    },
+    {
+      "episode_id": "insertion_0298",
+      "sampled_frames": 5,
+      "max_flex_error_m": 0.0
+    }
+  ],
+  "viewer_smokes": [
+    {
+      "episode_id": "push_0617",
+      "returncode": 0,
+      "updater_measurement": "Replay sync loop: 61.61 updates/s"
+    },
+    {
+      "episode_id": "push_0971",
+      "returncode": 0,
+      "updater_measurement": "Replay sync loop: 61.62 updates/s"
+    },
+    {
+      "episode_id": "insertion_0016",
+      "returncode": 0,
+      "updater_measurement": "Replay sync loop: 62.54 updates/s"
+    },
+    {
+      "episode_id": "insertion_0988",
+      "returncode": 0,
+      "updater_measurement": "Replay sync loop: 61.79 updates/s"
+    },
+    {
+      "episode_id": "lift_0002",
+      "returncode": 0,
+      "updater_measurement": "Replay sync loop: 62.55 updates/s"
+    },
+    {
+      "episode_id": "insertion_0010",
+      "returncode": 0,
+      "updater_measurement": "Replay sync loop: 61.70 updates/s"
+    },
+    {
+      "episode_id": "insertion_0298",
+      "returncode": 0,
+      "updater_measurement": "Replay sync loop: 61.52 updates/s"
+    }
+  ],
+  "original_source_hashes_verified": 3254,
+  "model_checkpoint_hashes_match_original_metadata": true,
+  "original_collections_not_modified": true,
+  "raw_J_null_preserved": true,
+  "requested_case_count": 8,
+  "available_case_count": 7,
+  "missing_case": "No physical_stop null in the final Lift1024 collection; all14 nulls are numerical_invalid.",
+  "new_episode_runs": 1,
+  "new_episode_scope": "Only Lift0002 missing-trajectory visualization recovery; exact frozen config/calibration/code; same original null/time/phase/error.",
+  "new_training": 0,
+  "model_inference": 0,
+  "Sobol_recalculation": 0,
+  "selector_modification": false
+}

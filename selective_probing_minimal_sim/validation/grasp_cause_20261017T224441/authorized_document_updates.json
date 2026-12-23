@@ -1,0 +1,8 @@
+{
+  "docs/SIMULATION_TECHNICAL_STATUS.md": {
+    "before_sha256": "a00711b548c2ab78d7422e8255acc0cd4bf061e6761164937896eaee1089e586",
+    "after_sha256": "45fa0d44d23b91a1828e125d0b8c2981130b3a8dff12ec6cab6b016795153199",
+    "backup": "documentation_before/SIMULATION_TECHNICAL_STATUS.md",
+    "authorization": "User explicitly requested project status update; appended verified facts only."
+  }
+}

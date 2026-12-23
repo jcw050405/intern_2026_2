@@ -1,0 +1,2306 @@
+{
+  "old_saltelli": {
+    "status_counts": {
+      "completed": 814,
+      "physical_stop": 122,
+      "numerical_invalid": 88
+    },
+    "numerical_count": 88,
+    "numerical_errors": {
+      "FloatingPointError('Observed tetrahedron inversion')": 88
+    },
+    "numerical_phases": {
+      "push": 87,
+      "release": 1
+    },
+    "null_count": 210,
+    "null_records": [
+      {
+        "sample": "push_0280",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0127",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0655",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0172",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "post_release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_0189",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "post_release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_0583",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0107",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0466",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0840",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "post_release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_0751",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0271",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0674",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0813",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0415",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0948",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0622",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0519",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0616",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "release",
+        "failure": null
+      },
+      {
+        "sample": "push_0386",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_1006",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0284",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0965",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0363",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0057",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_1015",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0336",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0488",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0599",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0086",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0041",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0089",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0327",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0844",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "post_release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_0973",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "post_release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_0046",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0338",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0231",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0950",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_1017",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0493",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_1000",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0845",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0761",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0492",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0619",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0485",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0864",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0720",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "post_release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_0362",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0269",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0040",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0206",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0168",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "post_release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_0167",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0283",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0339",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0944",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0841",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0337",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0837",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_1008",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0967",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0043",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0266",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0108",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0600",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0523",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0710",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0745",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "post_release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_0868",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_1016",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0748",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "post_release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_0606",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0609",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0531",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0975",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "post_release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_0359",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0458",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0661",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0385",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0895",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "post_release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_0357",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0042",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0148",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "post_release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_0936",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0887",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0971",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_1005",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0395",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "post_release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_0704",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0268",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0494",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0602",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0533",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0708",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0941",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0665",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0464",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "post_release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_1018",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0828",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0303",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0171",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "post_release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_1020",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0942",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0365",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0604",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0264",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0601",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0315",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0744",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "post_release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_0951",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "post_release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_0620",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_0945",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0181",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0286",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_1004",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0114",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0825",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0824",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0746",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "post_release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_0184",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0279",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "post_release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_0387",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0106",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0939",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0750",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "post_release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_0364",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0607",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0243",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0811",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0388",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0839",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_1009",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0707",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0866",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0959",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0829",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0725",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "post_release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_0618",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "post_release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_0946",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0747",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "post_release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_0287",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0603",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0786",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0814",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0366",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_1012",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0830",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "post_release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_0360",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_1022",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0594",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0267",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0867",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0623",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0735",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0870",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0562",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0282",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0077",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0843",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "post_release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_0459",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0295",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "post_release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_0726",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "post_release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_0763",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0079",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0938",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0044",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0047",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0367",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "post_release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_0810",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0045",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0865",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0011",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "post_release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_0053",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0831",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0722",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "post_release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_0123",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0468",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0225",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "post_release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_0705",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0940",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0281",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0561",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0846",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0456",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0104",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0826",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0706",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0762",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0462",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0765",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0146",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0964",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0285",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0105",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_1014",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "post_release",
+        "failure": "release_not_observed"
+      },
+      {
+        "sample": "push_0270",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0970",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0055",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0460",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0766",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0851",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0409",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0340",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0390",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0265",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0384",
+        "status": "physical_stop",
+        "error": null,
+        "phase": "push",
+        "failure": "robot_environment_contact"
+      },
+      {
+        "sample": "push_0621",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_1003",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_0188",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      }
+    ],
+    "numerical_records": [
+      {
+        "sample": "push_0127",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.0020326757232168266
+      },
+      {
+        "sample": "push_0655",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.0020103741469589646
+      },
+      {
+        "sample": "push_0583",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.015469855508757686
+      },
+      {
+        "sample": "push_0466",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.018441691155201983
+      },
+      {
+        "sample": "push_0751",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.03942989098370585
+      },
+      {
+        "sample": "push_0271",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.008192809905373105
+      },
+      {
+        "sample": "push_0674",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.01087399674505397
+      },
+      {
+        "sample": "push_0813",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.011706836008511036
+      },
+      {
+        "sample": "push_0622",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.0027680861348022873
+      },
+      {
+        "sample": "push_0519",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.0013725691339446563
+      },
+      {
+        "sample": "push_0616",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "release",
+        "min_volume_ratio": -0.00039649812318260904
+      },
+      {
+        "sample": "push_1006",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.007098790199491925
+      },
+      {
+        "sample": "push_0363",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.04792088055780234
+      },
+      {
+        "sample": "push_0057",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.024689533790414105
+      },
+      {
+        "sample": "push_0488",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.08338289712425045
+      },
+      {
+        "sample": "push_0599",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.005232959156520515
+      },
+      {
+        "sample": "push_0041",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.012117377359262091
+      },
+      {
+        "sample": "push_0089",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.00797700173023161
+      },
+      {
+        "sample": "push_0327",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.032124017497246665
+      },
+      {
+        "sample": "push_0046",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.00414560498034658
+      },
+      {
+        "sample": "push_0231",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.00916096035261177
+      },
+      {
+        "sample": "push_0493",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.01737332286513407
+      },
+      {
+        "sample": "push_1000",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.0025936832682027615
+      },
+      {
+        "sample": "push_0845",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.007166703598162432
+      },
+      {
+        "sample": "push_0761",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.035217842244368316
+      },
+      {
+        "sample": "push_0492",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.014854167236267531
+      },
+      {
+        "sample": "push_0619",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.0005091988046333916
+      },
+      {
+        "sample": "push_0362",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.05716591988703433
+      },
+      {
+        "sample": "push_0269",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.013658527065012634
+      },
+      {
+        "sample": "push_0040",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.0074988221145722836
+      },
+      {
+        "sample": "push_0206",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.004002837974433892
+      },
+      {
+        "sample": "push_0167",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.00020644810284109772
+      },
+      {
+        "sample": "push_0841",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.0012823841390610631
+      },
+      {
+        "sample": "push_1008",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.03407258351859974
+      },
+      {
+        "sample": "push_0043",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.006907988925338287
+      },
+      {
+        "sample": "push_0266",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.008432871688963702
+      },
+      {
+        "sample": "push_0523",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.019378592590157426
+      },
+      {
+        "sample": "push_0531",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.08560642494954522
+      },
+      {
+        "sample": "push_0042",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.00945238970011186
+      },
+      {
+        "sample": "push_0936",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.02505718124387629
+      },
+      {
+        "sample": "push_0971",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.005737542405311191
+      },
+      {
+        "sample": "push_1005",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.000523227376964704
+      },
+      {
+        "sample": "push_0268",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.008629840227342363
+      },
+      {
+        "sample": "push_0494",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.06543481592826808
+      },
+      {
+        "sample": "push_0941",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.022851874882603304
+      },
+      {
+        "sample": "push_0665",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.013354104805573185
+      },
+      {
+        "sample": "push_0828",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.028963876519276347
+      },
+      {
+        "sample": "push_0942",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.01746335980244626
+      },
+      {
+        "sample": "push_0365",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.003058403374079612
+      },
+      {
+        "sample": "push_0264",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.010702388146209904
+      },
+      {
+        "sample": "push_0315",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.0005117230251850792
+      },
+      {
+        "sample": "push_1004",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.0004896895116281669
+      },
+      {
+        "sample": "push_0114",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.005769236077850155
+      },
+      {
+        "sample": "push_0825",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.030046914508767016
+      },
+      {
+        "sample": "push_0824",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.029621357111493607
+      },
+      {
+        "sample": "push_0184",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.044743385363129544
+      },
+      {
+        "sample": "push_0939",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.021755669744750017
+      },
+      {
+        "sample": "push_0364",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.0604458981643064
+      },
+      {
+        "sample": "push_1009",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.005327416496535301
+      },
+      {
+        "sample": "push_0786",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.06454757837303773
+      },
+      {
+        "sample": "push_0814",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.016301111079080402
+      },
+      {
+        "sample": "push_0366",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.0023649866161639943
+      },
+      {
+        "sample": "push_1012",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.028011710479470087
+      },
+      {
+        "sample": "push_0360",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.005666497791350626
+      },
+      {
+        "sample": "push_0594",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.008024317488193733
+      },
+      {
+        "sample": "push_0267",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.007617065357536732
+      },
+      {
+        "sample": "push_0735",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.012723023028116008
+      },
+      {
+        "sample": "push_0562",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.0601163844371594
+      },
+      {
+        "sample": "push_0938",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.010248377224069766
+      },
+      {
+        "sample": "push_0044",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.022494133287469593
+      },
+      {
+        "sample": "push_0047",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.0009263590014227258
+      },
+      {
+        "sample": "push_0045",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.026319900972034797
+      },
+      {
+        "sample": "push_0123",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.00016053338099318899
+      },
+      {
+        "sample": "push_0468",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.0037692707920706976
+      },
+      {
+        "sample": "push_0940",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.0033101632494997283
+      },
+      {
+        "sample": "push_0561",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.016216490191469438
+      },
+      {
+        "sample": "push_0846",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.005086028338896407
+      },
+      {
+        "sample": "push_0826",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.013779190884503873
+      },
+      {
+        "sample": "push_0765",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.018130964905326136
+      },
+      {
+        "sample": "push_0146",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.0024460568115471154
+      },
+      {
+        "sample": "push_0270",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.02293477771000132
+      },
+      {
+        "sample": "push_0970",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.009283564972183767
+      },
+      {
+        "sample": "push_0851",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.005154437862746464
+      },
+      {
+        "sample": "push_0409",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.003560709547440437
+      },
+      {
+        "sample": "push_0265",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.006496150424001499
+      },
+      {
+        "sample": "push_0621",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.010368037673074978
+      },
+      {
+        "sample": "push_1003",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.0013243528862786796
+      },
+      {
+        "sample": "push_0188",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.09348964835505111
+      }
+    ],
+    "valid_scores_recomputed_from_frozen_helper": 814
+  },
+  "independent": {
+    "status_counts": {
+      "completed": 276,
+      "numerical_invalid": 18
+    },
+    "numerical_count": 18,
+    "numerical_errors": {
+      "FloatingPointError('Observed tetrahedron inversion')": 18
+    },
+    "numerical_phases": {
+      "push": 18
+    },
+    "null_count": 18,
+    "null_records": [
+      {
+        "sample": "push_S079_C0",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_S027_C2",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_S077_C2",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_S059_C1",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_S077_C0",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_S079_C1",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_S027_C1",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_S086_C2",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_S027_C0",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_S065_C1",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_S077_C1",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_S059_C2",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_S086_C0",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_S086_C1",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_S079_C2",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_S065_C0",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_S059_C0",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      },
+      {
+        "sample": "push_S065_C2",
+        "status": "numerical_invalid",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "failure": null
+      }
+    ],
+    "numerical_records": [
+      {
+        "sample": "push_S079_C0",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.07719097725614972
+      },
+      {
+        "sample": "push_S027_C2",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.055175187122197156
+      },
+      {
+        "sample": "push_S077_C2",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.054012185612364566
+      },
+      {
+        "sample": "push_S059_C1",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.03785762197932892
+      },
+      {
+        "sample": "push_S077_C0",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.041193135179871346
+      },
+      {
+        "sample": "push_S079_C1",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.0013631617366448013
+      },
+      {
+        "sample": "push_S027_C1",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.05418101081642729
+      },
+      {
+        "sample": "push_S086_C2",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.0739916580760899
+      },
+      {
+        "sample": "push_S027_C0",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.055580410081280486
+      },
+      {
+        "sample": "push_S065_C1",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.035250025116281176
+      },
+      {
+        "sample": "push_S077_C1",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.011291821122750156
+      },
+      {
+        "sample": "push_S059_C2",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.038855716346327354
+      },
+      {
+        "sample": "push_S086_C0",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.018198937115503945
+      },
+      {
+        "sample": "push_S086_C1",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.013096530415622277
+      },
+      {
+        "sample": "push_S079_C2",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.024271570734322963
+      },
+      {
+        "sample": "push_S065_C0",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.03692500553645188
+      },
+      {
+        "sample": "push_S059_C0",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.11281516768866333
+      },
+      {
+        "sample": "push_S065_C2",
+        "error": "FloatingPointError('Observed tetrahedron inversion')",
+        "phase": "push",
+        "min_volume_ratio": -0.034811961088475826
+      }
+    ],
+    "valid_scores_recomputed_from_frozen_helper": 276
+  },
+  "rank_pairs": {
+    "C1-C0": {
+      "n_valid": 92,
+      "rank_agree": 19,
+      "pred_advantage_actual_loss": 72,
+      "actual_mean_difference_valid": -0.020574456934159536
+    },
+    "C2-C0": {
+      "n_valid": 92,
+      "rank_agree": 45,
+      "pred_advantage_actual_loss": 27,
+      "actual_mean_difference_valid": 0.0005968265976066823
+    },
+    "C1-C2": {
+      "n_valid": 92,
+      "rank_agree": 17,
+      "pred_advantage_actual_loss": 74,
+      "actual_mean_difference_valid": -0.021171283531766224
+    }
+  },
+  "common_null_scenarios": [
+    "S027",
+    "S059",
+    "S065",
+    "S077",
+    "S079",
+    "S086"
+  ],
+  "push_main_held": true,
+  "reason": "Repeated observed tetrahedron inversions in both original collection and independent evaluation; not confined to MLP/optimizer; user explicitly requires hold for serious execution errors",
+  "no_Push_task_changes": true,
+  "no_new_Push_episodes": true
+}

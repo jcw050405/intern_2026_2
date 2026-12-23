@@ -1,0 +1,46 @@
+{
+  "status": "evidence_checks_passed",
+  "native_runs": 10,
+  "grasp_insertion_runs": 8,
+  "unchanged_lift_push_regressions": 2,
+  "fast_tests_passed": 56,
+  "grasp_run_outcomes": {
+    "completed": 1,
+    "physical_stop": 3,
+    "numerical_invalid": 4
+  },
+  "accepted_physically_valid_insertion_successes": 0,
+  "tracked_existing_files": 1010,
+  "existing_files_unchanged": 1009,
+  "only_authorized_existing_change": [
+    "docs/SIMULATION_TECHNICAL_STATUS.md"
+  ],
+  "original_status_backup_verified": true,
+  "robot_git_clean": true,
+  "mujoco": "3.13.0",
+  "source_versions_match_all_runs": true,
+  "current_runtime_sources_match_final_four_runs": true,
+  "postrun_command_annotations_crosschecked": true,
+  "default_config_has_original_contacts_no_diagnostic_override": true,
+  "analysis_checks": {
+    "final_5deg_dt05_repeat_exact_even_invalid": true,
+    "lift_regression_exact": true,
+    "push_regression_exact": true,
+    "compiled_original_physics_preserved_except_explicit_contact_diagnostics": true,
+    "saved_depth_and_force_time_integrity": true
+  },
+  "not_established": [
+    "valid15mm insertion in original physics",
+    "contact/mesh/timestep convergence",
+    "calibrated real PiPER pad/wall contact",
+    "final research score/ranges/fixture"
+  ],
+  "sha256": {
+    "REPORT.md": "072221a075f7005ddc4cc35fdad7eb51c5e5db46e0d7024e4be540a118719d47",
+    "analysis.json": "0e8a11b8852157d1c8a6f5d0fffbffc74d071b867c9fb31ef99ce238934e4059",
+    "all_executions.json": "5d751546f9c7eb85e30c8f000f3477ce0bbbf34488238083b3905ababd8872e1",
+    "tests_final.log": "569f0bd1f54d709b73a12f0cba36b793a80a485338345edcc6a7b0984444168c",
+    "run_inputs.json": "4641fe2b2266b5798563a8295a2f039a2e9a95e8d54aa5e63e76a1eee4742328",
+    "notion_sources.json": "b76419d697b70e885d8adec8e7418e9062fbc608f58992c3812225033b0a3134"
+  }
+}

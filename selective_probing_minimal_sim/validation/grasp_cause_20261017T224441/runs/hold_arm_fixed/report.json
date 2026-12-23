@@ -1,0 +1,159 @@
+{
+  "args": {
+    "label": "hold_arm_fixed",
+    "prepare": false,
+    "weld": "arm",
+    "variant": "base"
+  },
+  "version": "3.13.0",
+  "status": "completed",
+  "diagnostic_only": true,
+  "steps": 8000,
+  "max_applied_penetration_m": 0.0008290592000789346,
+  "phase_end": {
+    "hold": {
+      "time_state_s": 13.147500000004577,
+      "time_force_s": 13.147000000004576,
+      "phase": "hold",
+      "center_x": 0.4706052592603926,
+      "center_y": 0.0016433407836628493,
+      "center_z": 0.41233890099203624,
+      "bottom_m": 0.04652338405072598,
+      "pad_mid_z": 0.42016832003109533,
+      "wrist_z": 0.43293013780683287,
+      "rel_x": 0.0097895765804709,
+      "rel_y": -4.3315135624967685e-05,
+      "rel_z": -0.01791417433236154,
+      "inner_pad_gap_m": 0.028166496426766816,
+      "deformation_rms_m": 0.00047920663469463363,
+      "volume_ratio_min": 0.9650141269790766,
+      "inverted": 0,
+      "finger_support_z_N": 0.2963977680111381,
+      "normal_support_z_N": -0.014951816296567092,
+      "tangent_support_z_N": 0.31134958430770526,
+      "vertical_capacity_upper_N": 0.29890664811679385,
+      "normal_weighted_tangent_speed_m_s": 0.004845248818393701,
+      "normal_weight_saturated_fraction": 0.9804713893412861,
+      "friction_power_W": -0.0015194234323257913,
+      "contact_force_projection_error_N": 1.3906221369014425e-16,
+      "momentum_balance_error_N": 1.1694664730748538e-06,
+      "momentum_balance_z_N": 1.1429860508616052e-06,
+      "solver_iterations": 4,
+      "warnings": 0,
+      "max_penetration_m": 0.0008290592000789346,
+      "finger7_normal_N": 0.31810068672394176,
+      "finger7_contacts": 27,
+      "finger7_support_z_N": 0.14765481160806282,
+      "finger8_normal_N": 0.3147966759014201,
+      "finger8_contacts": 36,
+      "finger8_support_z_N": 0.14874295640307533,
+      "table_normal_N": 0.0,
+      "table_contacts": 0,
+      "table_support_z_N": 0.0,
+      "other_normal_N": 0.0,
+      "other_contacts": 0,
+      "other_support_z_N": 0.0,
+      "gripper_ctrl": 0.0135,
+      "gripper_actuator_force": -0.6151200675189052,
+      "gripper_length_error_m_or_rad": 0.0003077008800247572,
+      "gripper_velocity": -5.6338506122010054e-05,
+      "gripper_qpos_end": 0.013807676021547205,
+      "gripper_contact_joint_load": 0.3081438927183871
+    }
+  },
+  "model": {
+    "nq": 194,
+    "nv": 194,
+    "dt": 0.0005,
+    "solver": 2,
+    "iterations": 100,
+    "tolerance": 1e-08,
+    "noslip_iterations": 0,
+    "mass_kg": 0.03,
+    "actuator_names": [
+      "gripper"
+    ],
+    "ctrlrange": [
+      [
+        0.0,
+        0.035
+      ]
+    ],
+    "forcerange": [
+      [
+        -10.0,
+        10.0
+      ]
+    ],
+    "gainprm": [
+      [
+        2000.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "biasprm": [
+      [
+        0.0,
+        -2000.0,
+        -5.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "pad_solref": [
+      [
+        0.02,
+        1.0
+      ],
+      [
+        0.02,
+        1.0
+      ]
+    ],
+    "pad_solimp": [
+      [
+        0.9,
+        0.95,
+        0.001,
+        0.5,
+        2.0
+      ],
+      [
+        0.9,
+        0.95,
+        0.001,
+        0.5,
+        2.0
+      ]
+    ],
+    "pad_friction": [
+      [
+        0.5,
+        0.005,
+        0.0001
+      ],
+      [
+        0.5,
+        0.005,
+        0.0001
+      ]
+    ]
+  },
+  "warnings": [
+    0
+  ],
+  "wall_s": 21.59866720699938
+}

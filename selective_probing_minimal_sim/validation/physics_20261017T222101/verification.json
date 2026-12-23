@@ -1,0 +1,99 @@
+{
+  "status": "passed within stated diagnostic scope, physical validity unresolved",
+  "checked_at": "2026-10-17T22:39:40.095557+09:00",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "mujoco": "3.13.0",
+  "original_files_checked": 2475,
+  "changed_originals": [],
+  "robot_git_clean": true,
+  "baseline_compression_reproduces_original_csv_sha256": "730f3b2a2d79131a4203c1eef39e570ce0053ebc57e04a3caffabb989c9d74b2",
+  "same_initial_qpos_before_after": true,
+  "physical_parameters_unchanged_before_after": {
+    "compression": {
+      "body_mass": true,
+      "body_inertia": true,
+      "body_gravcomp": true,
+      "geom_size": true,
+      "geom_friction": true,
+      "geom_solref": true,
+      "geom_solimp": true,
+      "geom_priority": true,
+      "flex_radius": true,
+      "flex_stiffness": true,
+      "dof_damping": true,
+      "dof_frictionloss": true,
+      "actuator_gainprm": true,
+      "actuator_biasprm": true,
+      "actuator_forcerange": true
+    },
+    "grasp": {
+      "body_mass": true,
+      "body_inertia": true,
+      "body_gravcomp": true,
+      "geom_size": true,
+      "geom_friction": true,
+      "geom_solref": true,
+      "geom_solimp": true,
+      "geom_priority": true,
+      "flex_radius": true,
+      "flex_stiffness": true,
+      "dof_damping": true,
+      "dof_frictionloss": true,
+      "actuator_gainprm": true,
+      "actuator_biasprm": true,
+      "actuator_forcerange": true
+    },
+    "push": {
+      "body_mass": true,
+      "body_inertia": true,
+      "body_gravcomp": true,
+      "geom_size": true,
+      "geom_friction": true,
+      "geom_solref": true,
+      "geom_solimp": true,
+      "geom_priority": true,
+      "flex_radius": true,
+      "flex_stiffness": true,
+      "dof_damping": true,
+      "dof_frictionloss": true,
+      "actuator_gainprm": true,
+      "actuator_biasprm": true,
+      "actuator_forcerange": true
+    }
+  },
+  "existing_regression_tests": {
+    "passed": 8,
+    "log": "regression.log",
+    "note": "before final summary-only cleanup; final three episodes independently checked afterwards"
+  },
+  "measurement_tests": {
+    "passed": 3,
+    "log": "measurement_tests_final.log"
+  },
+  "final_endpoint_and_trajectory_checks": "analyze_results.py and analysis.json",
+  "working_helper_self_contained": true,
+  "source_hashes": {
+    "working/minimal_scene/build_piper_scene.py": "f95933c76f02efe2592955085e8a7748b6657c9d8e36d27f18ce38fdc38f43ae",
+    "working/minimal_scene/compression_probe.py": "05b7392cd76899d735b7cc0ddea55a4f4ce458bcb2ce36e87e4bfc6ef799c69b",
+    "working/minimal_scene/drag_development.py": "b68aaf540afb1851f6f68e7ff128b3bf1061b5bb5a1603147321a1f4f1646f29",
+    "working/minimal_scene/friction_contact_probe.py": "4f6b08f138e69054306a51ac19d374cf363b8dbada1374f63ceceb486b0fe96e",
+    "working/minimal_scene/grasp_development.py": "29be06591f47aa9b731239996f72004dfae4f4c89d7bc068da0ae7b7090cb035",
+    "working/minimal_scene/physics_measurements.py": "e7b8d4cb96e95655702faac587945207454101e69a0bfd13112d9e6f0d21fd86",
+    "working/minimal_scene/piper_integration_probe.py": "885795ea5f91d40df0bff043cc0098cbba6303be585675671bee697549f88232",
+    "working/minimal_scene/push_development.py": "2a439853ebc1092bc164834abe6c77c26b9f82f6b2400cac2433e6e650e21253",
+    "working/minimal_scene/smoke.py": "a13a61cc457a479dce473c57441deec059709d623e0cb914716c159022920509",
+    "working/minimal_scene/table_slide_probe.py": "90b6d55e5c223b002df55de236d4aaa08d743ef0097c4baa7bce0bef58496b4d",
+    "working/minimal_scene/test_drag_development.py": "801b0c68e5a3594db00f6d8c102bb34d85583007fbee8f1e733664b4370ce301",
+    "working/minimal_scene/test_grasp_development.py": "dc3ac2d87d5f8ac0884e8a1f07999f77d848ead77dd07067b86cb004bd08ce8f",
+    "working/minimal_scene/test_piper_integration.py": "2f21ce04418836cbefff09cf3047d5ee67059660d48c2370a942551ca787f0ab",
+    "working/minimal_scene/test_push_development.py": "98651ccda7a81a2080ab972052c4700b8775323afb31cbe6091d3d22195d69aa"
+  },
+  "exclusions": [
+    "Drag",
+    "GPU",
+    "full task implementation",
+    "Sobol",
+    "material/contact-compliance tuning",
+    "original environment mutation"
+  ]
+}

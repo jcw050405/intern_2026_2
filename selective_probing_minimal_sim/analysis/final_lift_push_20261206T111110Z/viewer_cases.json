@@ -1,0 +1,66 @@
+{
+  "lift": {
+    "cases": {
+      "J=1": {
+        "sample_id": "lift_S002_C1",
+        "J": 1.0,
+        "status": "completed",
+        "path": "validation/lift_hurdle_push_20261206T081004Z/lift/episodes/lift/lift_S002_C1",
+        "error": null
+      },
+      "J=0": {
+        "sample_id": "lift_S032_C1",
+        "J": 0.0,
+        "status": "completed_physical_failure",
+        "path": "validation/lift_hurdle_push_20261206T081004Z/lift/episodes/lift/lift_S032_C1",
+        "error": "grip_force_target_not_settled"
+      },
+      "0<J<1": {
+        "sample_id": "lift_S000_C0",
+        "J": 0.8954239799633302,
+        "status": "completed",
+        "path": "validation/lift_hurdle_push_20261206T081004Z/lift/episodes/lift/lift_S000_C0",
+        "error": null
+      },
+      "J=null": {
+        "sample_id": "lift_S036_C0",
+        "J": null,
+        "status": "numerical_invalid",
+        "path": "validation/ab_independent_20261124T115800Z/episodes/lift/lift_S036_C0",
+        "error": "FloatingPointError('Observed tetrahedron inversion')"
+      }
+    },
+    "category_counts_in_search": {
+      "J=1": 52,
+      "J=0": 22,
+      "0<J<1": 505,
+      "J=null": 3
+    }
+  },
+  "push": {
+    "cases": {
+      "J=1": null,
+      "J=0": null,
+      "0<J<1": {
+        "sample_id": "push_0003",
+        "J": 0.6262350897627353,
+        "status": "completed",
+        "path": "data_collection/push_saltelli_final_20261206T111110Z/episodes/push/push_0003",
+        "error": null
+      },
+      "J=null": {
+        "sample_id": "push_0000",
+        "J": null,
+        "status": "physical_stop",
+        "path": "data_collection/push_saltelli_final_20261206T111110Z/episodes/push/push_0000",
+        "error": "robot_environment_contact"
+      }
+    },
+    "category_counts_in_search": {
+      "J=1": 0,
+      "J=0": 0,
+      "0<J<1": 225,
+      "J=null": 799
+    }
+  }
+}

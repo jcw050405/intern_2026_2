@@ -1,0 +1,8 @@
+{
+  "status": "개발용 임시값 — 눈으로 볼 수 있는 변형을 위한 시연. 실제 시료의 물성이나 PiPER 구동력 아님",
+  "base": "development.json",
+  "young_pa": 10000,
+  "piper_scene_development_only": {
+    "gripper_position_kp_N_per_m": 2000
+  }
+}

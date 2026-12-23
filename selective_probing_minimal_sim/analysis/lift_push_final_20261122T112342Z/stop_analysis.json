@@ -1,0 +1,136 @@
+{
+  "finished": 712,
+  "pending": 312,
+  "complete_base_blocks": 89,
+  "pending_base_blocks": 39,
+  "zero_score_causes": {
+    "bilateral_contact_lost_rise": 250,
+    "grip_force_target_not_settled": 45
+  },
+  "numerical_phases": {
+    "hold": 2,
+    "failure_observation": 2,
+    "grasp_settle": 5
+  },
+  "cases": [
+    {
+      "sample_id": "lift_0002",
+      "base_index": 0,
+      "mass_kg": 0.09604698442853987,
+      "keff_N_mm": 0.44539117747917767,
+      "grip_force_N": 5.570611427910626,
+      "height_ratio": 0.8548210495617241,
+      "acceleration_m_s2": 0.17595706563442948,
+      "phase": "hold",
+      "min_volume_ratio": -0.07807769209006628,
+      "original_J": null,
+      "error": "FloatingPointError('Observed tetrahedron inversion')"
+    },
+    {
+      "sample_id": "lift_0564",
+      "base_index": 70,
+      "mass_kg": 0.16677692777477207,
+      "keff_N_mm": 0.3076224194839597,
+      "grip_force_N": 5.5955043017864226,
+      "height_ratio": 0.8456262161955237,
+      "acceleration_m_s2": 0.11306699570268394,
+      "phase": "failure_observation",
+      "min_volume_ratio": -0.019714431080529997,
+      "original_J": null,
+      "error": "FloatingPointError('Observed tetrahedron inversion')"
+    },
+    {
+      "sample_id": "lift_0661",
+      "base_index": 82,
+      "mass_kg": 0.14397874716669323,
+      "keff_N_mm": 0.36247941888868807,
+      "grip_force_N": 4.666262215096504,
+      "height_ratio": 0.805682174069807,
+      "acceleration_m_s2": 0.13947961577214302,
+      "phase": "hold",
+      "min_volume_ratio": -0.02438684103451249,
+      "original_J": null,
+      "error": "FloatingPointError('Observed tetrahedron inversion')"
+    },
+    {
+      "sample_id": "lift_0692",
+      "base_index": 86,
+      "mass_kg": 0.1629000701289624,
+      "keff_N_mm": 0.4995803056284785,
+      "grip_force_N": 4.907848257478326,
+      "height_ratio": 0.9220407756511122,
+      "acceleration_m_s2": 0.1470253407023847,
+      "phase": "failure_observation",
+      "min_volume_ratio": -0.1521467452740271,
+      "original_J": null,
+      "error": "FloatingPointError('Observed tetrahedron inversion')"
+    },
+    {
+      "sample_id": "lift_0704",
+      "base_index": 88,
+      "mass_kg": 0.0797357412893325,
+      "keff_N_mm": 0.3328833578154444,
+      "grip_force_N": 5.292428707424551,
+      "height_ratio": 0.972454725112766,
+      "acceleration_m_s2": 0.0727261811029166,
+      "phase": "grasp_settle",
+      "min_volume_ratio": -0.09822730551658365,
+      "original_J": null,
+      "error": "FloatingPointError('Observed tetrahedron inversion')"
+    },
+    {
+      "sample_id": "lift_0705",
+      "base_index": 88,
+      "mass_kg": 0.1686297192517668,
+      "keff_N_mm": 0.3328833578154444,
+      "grip_force_N": 5.292428707424551,
+      "height_ratio": 0.972454725112766,
+      "acceleration_m_s2": 0.0727261811029166,
+      "phase": "grasp_settle",
+      "min_volume_ratio": -0.038689471156754134,
+      "original_J": null,
+      "error": "FloatingPointError('Observed tetrahedron inversion')"
+    },
+    {
+      "sample_id": "lift_0707",
+      "base_index": 88,
+      "mass_kg": 0.0797357412893325,
+      "keff_N_mm": 0.3328833578154444,
+      "grip_force_N": 5.292428707424551,
+      "height_ratio": 0.972454725112766,
+      "acceleration_m_s2": 0.0727261811029166,
+      "phase": "grasp_settle",
+      "min_volume_ratio": -0.10050923821868726,
+      "original_J": null,
+      "error": "FloatingPointError('Observed tetrahedron inversion')"
+    },
+    {
+      "sample_id": "lift_0708",
+      "base_index": 88,
+      "mass_kg": 0.0797357412893325,
+      "keff_N_mm": 0.3328833578154444,
+      "grip_force_N": 5.673511716909706,
+      "height_ratio": 0.972454725112766,
+      "acceleration_m_s2": 0.0727261811029166,
+      "phase": "grasp_settle",
+      "min_volume_ratio": -0.08490088449184217,
+      "original_J": null,
+      "error": "FloatingPointError('Observed tetrahedron inversion')"
+    },
+    {
+      "sample_id": "lift_0710",
+      "base_index": 88,
+      "mass_kg": 0.0797357412893325,
+      "keff_N_mm": 0.3328833578154444,
+      "grip_force_N": 5.292428707424551,
+      "height_ratio": 0.972454725112766,
+      "acceleration_m_s2": 0.09049848644062877,
+      "phase": "grasp_settle",
+      "min_volume_ratio": -0.09822730551658365,
+      "original_J": null,
+      "error": "FloatingPointError('Observed tetrahedron inversion')"
+    }
+  ],
+  "stop_rule": "engineering execution guard: 3 numerical completions in last8; not a new physical score threshold",
+  "full_Sobol_not_computed": true
+}

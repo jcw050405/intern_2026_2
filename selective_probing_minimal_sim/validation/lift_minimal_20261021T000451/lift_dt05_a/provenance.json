@@ -1,0 +1,22 @@
+{
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "executable": "/home/rllab/selective_probing_sim/.venv/bin/python",
+  "host": "rllab-pc",
+  "mujoco": "3.13.0",
+  "randomness": "none",
+  "action_source": "/home/rllab/selective_probing_minimal_sim/minimal_scene/config/lift_development.json",
+  "action_source_sha256": "95d0c3035d098a6a839cfc7557ab2b599078b1ab51b9eb166ed59edc14b7a490",
+  "sources": {
+    "lift_task.py": "86c1a7ef2fd7df89d5822216197f19e58f339d2a2186f2268f01a7781315b0d1",
+    "sim_observation.py": "f7971b2727a1bda2d94304d37106c1f2af6c26bbdce31a0495c4617b923341db",
+    "episode_log.py": "15b5373bb136c30c0ba0c524ac975087639ffef4d77fd8f5811edaf13e801f01",
+    "grasp_development.py": "4809a6f6fc19bf00a13a081401b72eb4f5b83e15fbba61b9d8504544ff7aa681",
+    "build_piper_scene.py": "f95933c76f02efe2592955085e8a7748b6657c9d8e36d27f18ce38fdc38f43ae"
+  },
+  "robot_source_sha256": "a7b5b5d3b2a68d5c553b2ee9665d54a422bd8bf1fa6f3251bc11834993d37098",
+  "coordinate_conventions": {
+    "state": "current post-step geometry",
+    "forces": "applied pre-step geometry",
+    "object_orientation": "material-correspondence rigid fit, with residual"
+  }
+}

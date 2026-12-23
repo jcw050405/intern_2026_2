@@ -1,0 +1,13 @@
+{
+  "collection_files_unchanged": 91191,
+  "collection_metadata_unchanged": true,
+  "finished_rows_input_summary_receipt_validated": 2722,
+  "all_3072_design_rows_verified": true,
+  "lift_scores": 1024,
+  "viewer_selected": 24,
+  "viewer_skipped": [],
+  "no_mujoco_import_or_simulation": true,
+  "source_and_config_fingerprints_match": true,
+  "bootstrap_seed": 20261116,
+  "finished_at_unix": 1794804656.290564
+}

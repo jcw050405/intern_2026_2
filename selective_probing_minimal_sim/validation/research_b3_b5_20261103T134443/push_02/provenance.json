@@ -1,0 +1,40 @@
+{
+  "mujoco": "3.13.0",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "executable": "/home/rllab/selective_probing_sim/.venv/bin/python",
+  "host": "rllab-pc",
+  "configuration_source": "/home/rllab/selective_probing_minimal_sim/minimal_scene/config/research_b3_b5.json",
+  "configuration_sha256": "9ff25e1b183c9d277f5f5efa232b4f62c4c0d604409cd8bebb8b06dd195cffd2",
+  "calibration_source": "/home/rllab/selective_probing_minimal_sim/validation/research_b3_b5_20261103T134443/calibration_squishy_band/calibration.json",
+  "calibration_sha256": "b1d0437ccadc59025b5ab94ab839ce14b9731c55fe9fb8bb3ed7e8ce50127c6c",
+  "sources": {
+    "research_tasks.py": "8ee8912c2a6659a83ca8f4b7be4684961dc640e2cf4336b8ebf792e45da197ec",
+    "research_spec.py": "f82346373f72c48aa70a9671f530b53b491c6103169bbfdb5a6c570bb7a78b15",
+    "build_piper_scene.py": "f95933c76f02efe2592955085e8a7748b6657c9d8e36d27f18ce38fdc38f43ae",
+    "episode_log.py": "15b5373bb136c30c0ba0c524ac975087639ffef4d77fd8f5811edaf13e801f01",
+    "sim_observation.py": "f7971b2727a1bda2d94304d37106c1f2af6c26bbdce31a0495c4617b923341db",
+    "push_observation.py": "cf980ea0a3a3c9d865e92fa213475fe6932920bc42dbecc217fee2fa175dea6b",
+    "insertion_observation.py": "a5042b75002d55463349c66c0c8a086ced0ce6bd4f2cb09a4f0fa673c4157cf8",
+    "grasp_insertion_geometry.py": "6d6b258bac4b7f1d1dacdc3ccb1212c206eed40dfb6f8b1efb2498e4cadbc418"
+  },
+  "robot_sha256": "a7b5b5d3b2a68d5c553b2ee9665d54a422bd8bf1fa6f3251bc11834993d37098",
+  "coordinates": {
+    "state": "t after step",
+    "force": "t-dt applied normals",
+    "W": "initial world y closing width",
+    "H": "initial world z height",
+    "EE": "link6 wrist; pad transform from actual robot model",
+    "shape": "max positive whole-object closing-axis width reduction / W",
+    "depth": "mouth minus minimum node z inside finite aperture, not volume fraction"
+  },
+  "real_sensor_data": "not collected; simulator truth initial alignment; D435i integration outside B3\u2013B5",
+  "command": [
+    "minimal_scene/research_tasks.py",
+    "--task",
+    "push",
+    "--calibration",
+    "validation/research_b3_b5_20261103T134443/calibration_squishy_band/calibration.json",
+    "--output",
+    "validation/research_b3_b5_20261103T134443/push_02"
+  ]
+}

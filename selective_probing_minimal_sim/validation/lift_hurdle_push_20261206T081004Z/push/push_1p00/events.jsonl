@@ -1,0 +1,29 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "settle", "time_s": 0.0}
+{"type": "phase_enter", "phase": "preapproach_raise", "time_s": 0.5000000000000003}
+{"type": "motion_settle", "phase": "preapproach_raise", "time_s": 3.0015000000001697, "velocity_max_rad_s": 0.018008181994259295, "settled": true}
+{"type": "phase_enter", "phase": "contact_height_align", "time_s": 3.0015000000001697}
+{"type": "motion_settle", "phase": "contact_height_align", "time_s": 3.916000000000475, "velocity_max_rad_s": 0.018004910981547245, "settled": true}
+{"type": "phase_enter", "phase": "push_preapproach", "time_s": 3.916000000000475}
+{"type": "motion_settle", "phase": "push_preapproach", "time_s": 7.333499999998655, "velocity_max_rad_s": 0.018009112807785558, "settled": true}
+{"type": "phase_enter", "phase": "lateral_align", "time_s": 7.333499999998655}
+{"type": "motion_settle", "phase": "lateral_align", "time_s": 8.596999999999015, "velocity_max_rad_s": 0.017830673971827395, "settled": true}
+{"type": "phase_enter", "phase": "approach", "time_s": 8.596999999999015}
+{"type": "first_contact", "time_s": 8.925499999999417}
+{"type": "phase_enter", "phase": "push", "time_s": 8.925499999999417}
+{"type": "phase_enter", "phase": "release", "time_s": 8.995499999999502}
+{"type": "phase_enter", "phase": "post_release", "time_s": 9.28049999999985}
+{"type": "recontact_before_evaluation", "time_s": 9.281499999999852}
+{"type": "phase_enter", "phase": "release", "time_s": 9.281499999999852}
+{"type": "phase_enter", "phase": "post_release", "time_s": 9.283499999999854}
+{"type": "recontact_before_evaluation", "time_s": 9.285499999999857}
+{"type": "phase_enter", "phase": "release", "time_s": 9.285499999999857}
+{"type": "phase_enter", "phase": "post_release", "time_s": 9.285999999999857}
+{"type": "recontact_before_evaluation", "time_s": 9.286499999999858}
+{"type": "phase_enter", "phase": "release", "time_s": 9.286499999999858}
+{"type": "phase_enter", "phase": "post_release", "time_s": 9.286999999999859}
+{"type": "recontact_before_evaluation", "time_s": 9.28749999999986}
+{"type": "phase_enter", "phase": "release", "time_s": 9.28749999999986}
+{"type": "phase_enter", "phase": "post_release", "time_s": 9.28799999999986}
+{"type": "actual_release", "time_s": 9.28799999999986, "confirmed_at_s": 9.588000000000227}
+{"type": "phase_enter", "phase": "done", "time_s": 9.588000000000227}

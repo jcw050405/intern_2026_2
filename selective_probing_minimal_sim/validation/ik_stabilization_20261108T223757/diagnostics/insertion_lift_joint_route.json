@@ -1,0 +1,15 @@
+{
+  "max_rotation_deviation_deg": 0.2607768663140939,
+  "min_z_from_start_m": 0.0,
+  "max_xy_excursion_m": 0.0013519204579198643,
+  "gate": {
+    "pass": true,
+    "max_ik_position_error_m": 0.0,
+    "max_ik_rotation_error_rad": 8.429369702178808e-08,
+    "min_robot_fixture_distance_m": 0.010853487858916641,
+    "min_robot_table_distance_m": 0.021128757438160145,
+    "first_fixture_collision": null,
+    "first_self_collision": null,
+    "scope": "<=1mm/1deg sampled collision geometry, nominal ideal carried object only; actual physics still required"
+  }
+}

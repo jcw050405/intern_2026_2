@@ -1,0 +1,23 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "settle", "time_s": 0.0}
+{"type": "phase_enter", "phase": "preapproach_raise", "time_s": 0.5000000000000003}
+{"type": "motion_settle", "phase": "preapproach_raise", "time_s": 3.0015000000001697, "velocity_max_rad_s": 0.018008153255849535, "settled": true}
+{"type": "phase_enter", "phase": "close", "time_s": 3.0015000000001697}
+{"type": "phase_enter", "phase": "contact_height_align", "time_s": 10.001500000000732}
+{"type": "motion_settle", "phase": "contact_height_align", "time_s": 10.102000000000855, "velocity_max_rad_s": 1.3524777117610823e-05, "settled": true}
+{"type": "phase_enter", "phase": "push_preapproach", "time_s": 10.102000000000855}
+{"type": "motion_settle", "phase": "push_preapproach", "time_s": 12.035500000003218, "velocity_max_rad_s": 0.018005791435814236, "settled": true}
+{"type": "phase_enter", "phase": "lateral_align", "time_s": 12.035500000003218}
+{"type": "motion_settle", "phase": "lateral_align", "time_s": 14.00150000000562, "velocity_max_rad_s": 0.017833770778798462, "settled": true}
+{"type": "phase_enter", "phase": "approach", "time_s": 14.00150000000562}
+{"type": "first_contact", "time_s": 14.335500000006029}
+{"type": "phase_enter", "phase": "push", "time_s": 14.335500000006029}
+{"type": "recontact_during_push", "time_s": 14.600500000006353}
+{"type": "recontact_during_push", "time_s": 14.608000000006362}
+{"type": "recontact_during_push", "time_s": 14.613500000006368}
+{"type": "recontact_during_push", "time_s": 14.618000000006374}
+{"type": "recontact_during_push", "time_s": 14.628500000006387}
+{"type": "recontact_during_push", "time_s": 14.632000000006391}
+{"type": "recontact_during_push", "time_s": 14.637500000006398}
+{"type": "recontact_during_push", "time_s": 14.641500000006403}
+{"type": "execution_error", "phase": "push", "error": "IKError('Push IK failed for dx=0.0070, dz=0.0000: IK target not reached: [0.08859868738698894, 0.005916102482378815, 0.24235725331518665] err=0.0008031059805042653')", "time_s": 14.684000000006455}

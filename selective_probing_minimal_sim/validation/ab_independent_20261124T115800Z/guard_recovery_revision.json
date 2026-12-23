@@ -1,0 +1,5 @@
+{
+  "prior_source_preserved": "evaluation_source_frozen_pre_execution_v2",
+  "episodes_before_revision": 0,
+  "change": "Durable guard-accounted sample IDs, latched halt, refuse receipt recovery if accounting uncertain"
+}

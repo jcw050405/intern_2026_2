@@ -1,0 +1,10 @@
+{
+  "only_requested_two_force_bounds_changed": true,
+  "source_config_design_fingerprints_match": true,
+  "finished": 15,
+  "all15_trajectories_replayable": true,
+  "unique_workers": 6,
+  "max_concurrent_task_children": 6,
+  "previous20_and_prepared_production_hashes_unchanged": true,
+  "production_started": false
+}

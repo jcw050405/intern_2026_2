@@ -1,0 +1,61 @@
+{
+  "N": 128,
+  "D": 6,
+  "calc_second_order": false,
+  "task": "push",
+  "rows": 1024,
+  "seed": 2026112204,
+  "order": "A, AB_0..AB_5, B",
+  "distribution": "independent uniform",
+  "domain": "push_20261206_v2",
+  "domain_sha256": "cd77260bf1c8b9df5bf65bce9b4b54823545b938fcc77443b4477762d3da1b6e",
+  "samples_sha256": "3fb29add9cb896f94470153cb97b8117cf43cf26edeaa5cf4b7589c7787a0bf1",
+  "npz_sha256": "cd2174eb61c7ae1df62bfc932216b55123d06abc9d242c99c47665659229cee6",
+  "original_design": "/home/rllab/selective_probing_minimal_sim/analysis/lift_push_final_20261122T112342Z/push_main/design",
+  "original_fingerprints": {
+    "push.npz": "95fbcf282f4dd9cb75bf434542512791c9a987f1b9268cb17990718fd94e5e5b",
+    "samples.jsonl": "77ebb419002cf5d165069804e264c38e27c8a3977181f8723bbb675e34696f55",
+    "manifest.json": "e8e3f6494c868b64ad52d21f4f553990b142c7ed04c9a7433aef8ccc94f6336b"
+  },
+  "original_and_new_a_b_ab_exact": true,
+  "non_speed_physical_values_exact": true,
+  "push": {
+    "seed": 2026112204,
+    "rows": 1024,
+    "bounds": [
+      [
+        0.01,
+        0.2
+      ],
+      [
+        0.3,
+        1.0
+      ],
+      [
+        0.1,
+        1.0
+      ],
+      [
+        0.05,
+        2.0
+      ],
+      [
+        0.55,
+        0.9
+      ],
+      [
+        -0.15,
+        0.15
+      ]
+    ],
+    "columns": [
+      "mass_kg",
+      "keff_N_mm",
+      "mu_table",
+      "speed_m_s",
+      "height_ratio",
+      "lateral_offset_ratio"
+    ],
+    "npz_sha256": "cd2174eb61c7ae1df62bfc932216b55123d06abc9d242c99c47665659229cee6"
+  }
+}

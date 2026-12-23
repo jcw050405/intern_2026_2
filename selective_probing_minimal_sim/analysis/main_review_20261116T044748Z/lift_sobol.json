@@ -1,0 +1,115 @@
+{
+  "collection": "/home/rllab/selective_probing_minimal_sim/data_collection/saltelli_main_20261115T052708Z",
+  "D": 6,
+  "N": 128,
+  "calc_second_order": false,
+  "valid_scores": 1024,
+  "bootstrap_seed": 20261116,
+  "bootstrap_resamples": 20000,
+  "design_seed": 20261103,
+  "estimator_S1": "Saltelli: mean(Y_B*(Y_AB_i-Y_A))/var(concat(Y_A,Y_B),ddof=0)",
+  "estimator_ST": "Jansen: mean((Y_A-Y_AB_i)^2)/(2*var(concat(Y_A,Y_B),ddof=0))",
+  "centering": "All 1024 scores centered by their observed mean once before both estimation and resampling; shared scaling cancels.",
+  "CI_method": "Pointwise percentile 95% bootstrap of 128 complete A/AB_0..AB_5/B blocks, 20000 draws; no index clipping.",
+  "uncertainty_note": "Finite-design bootstrap approximation, not simultaneous coverage or real-world validity; negative S1 estimates allowed.",
+  "estimates": [
+    {
+      "variable": "mass_kg",
+      "S1": 0.635302503970401,
+      "S1_CI95": [
+        0.4223853861351851,
+        0.8529803107712995
+      ],
+      "ST": 0.8776292848988781,
+      "ST_CI95": [
+        0.6965331906081419,
+        1.073136608916035
+      ]
+    },
+    {
+      "variable": "keff_N_mm",
+      "S1": -0.046471977447509506,
+      "S1_CI95": [
+        -0.11066794134186805,
+        0.00028757020259922804
+      ],
+      "ST": 0.0538940034920033,
+      "ST_CI95": [
+        6.978220166911729e-06,
+        0.1241736019304561
+      ]
+    },
+    {
+      "variable": "mu_table",
+      "S1": -9.080791221219097e-06,
+      "S1_CI95": [
+        -2.8425513038015933e-05,
+        0.0
+      ],
+      "ST": 2.525951185041385e-09,
+      "ST_CI95": [
+        0.0,
+        7.90696059347858e-09
+      ]
+    },
+    {
+      "variable": "grip_force_N",
+      "S1": 0.2157264233506074,
+      "S1_CI95": [
+        0.041599148350197984,
+        0.40250022980943023
+      ],
+      "ST": 0.46567932007839674,
+      "ST_CI95": [
+        0.3179598131061794,
+        0.6305613694038423
+      ]
+    },
+    {
+      "variable": "height_ratio",
+      "S1": -0.010517532974061102,
+      "S1_CI95": [
+        -0.08078297169747627,
+        0.06274334992798337
+      ],
+      "ST": 0.10777826158367354,
+      "ST_CI95": [
+        0.03435457751164346,
+        0.20456083924979518
+      ]
+    },
+    {
+      "variable": "acceleration_m_s2",
+      "S1": 0.0009678421722445979,
+      "S1_CI95": [
+        9.013971476088125e-05,
+        0.0022155882120859353
+      ],
+      "ST": 2.0770335271832398e-05,
+      "ST_CI95": [
+        2.507364322833331e-07,
+        5.2901565982772924e-05
+      ]
+    }
+  ],
+  "property_ST_rank": [
+    "mass_kg",
+    "keff_N_mm",
+    "mu_table"
+  ],
+  "C2_property": "mass_kg",
+  "property_top1_bootstrap_fraction": {
+    "mass_kg": 1.0,
+    "keff_N_mm": 0.0,
+    "mu_table": 0.0
+  },
+  "score_counts": {
+    "one": 321,
+    "zero": 690,
+    "partial": 13
+  },
+  "software": {
+    "python": "3.12.3",
+    "numpy": "2.5.3"
+  }
+}

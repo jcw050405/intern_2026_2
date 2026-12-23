@@ -1,0 +1,38 @@
+{
+  "push_C2": {
+    "consecutive_null": 0,
+    "finished": 98,
+    "null": 6,
+    "last_id": "push_S097_C2"
+  },
+  "push_C0": {
+    "consecutive_null": 0,
+    "finished": 98,
+    "null": 6,
+    "last_id": "push_S097_C0"
+  },
+  "push_C1": {
+    "consecutive_null": 0,
+    "finished": 98,
+    "null": 6,
+    "last_id": "push_S097_C1"
+  },
+  "lift_C2": {
+    "consecutive_null": 0,
+    "finished": 98,
+    "null": 2,
+    "last_id": "lift_S097_C2"
+  },
+  "lift_C1": {
+    "consecutive_null": 0,
+    "finished": 98,
+    "null": 2,
+    "last_id": "lift_S097_C1"
+  },
+  "lift_C0": {
+    "consecutive_null": 0,
+    "finished": 98,
+    "null": 2,
+    "last_id": "lift_S097_C0"
+  }
+}

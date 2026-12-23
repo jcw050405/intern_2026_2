@@ -1,0 +1,12 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "settle", "time_s": 0.0}
+{"type": "phase_enter", "phase": "preapproach_raise", "time_s": 0.5000000000000003}
+{"type": "motion_settle", "phase": "preapproach_raise", "time_s": 3.0015000000001697, "velocity_max_rad_s": 0.01800810068555745, "settled": true}
+{"type": "phase_enter", "phase": "approach", "time_s": 3.0015000000001697}
+{"type": "phase_enter", "phase": "close", "time_s": 5.640999999999593}
+{"type": "phase_enter", "phase": "grasp_settle", "time_s": 8.066499999998367}
+{"type": "phase_enter", "phase": "rise", "time_s": 11.017000000001973}
+{"type": "phase_enter", "phase": "rise_settle", "time_s": 13.69050000000524}
+{"type": "target_height_reached", "time_s": 14.096500000005737}
+{"type": "phase_enter", "phase": "hold", "time_s": 14.096500000005737}
+{"type": "numerical_invalid", "phase": "hold", "error": "FloatingPointError('Observed tetrahedron inversion')", "time_s": 15.970000000008026}

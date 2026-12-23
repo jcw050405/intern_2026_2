@@ -1,0 +1,21 @@
+sample_id,task,state,status,J,valid_score_row,wall_seconds,worker_pid,ended_at_unix,error
+I01,insertion,finished,geometry_blocked,,False,355.57308261003345,803304,1794473477.9273598,
+I02,insertion,finished,geometry_blocked,,False,347.20631677587517,803307,1794473469.571226,
+I03,insertion,finished,numerical_invalid,,False,192.58678219700232,803308,1794473314.9614437,FloatingPointError('Observed tetrahedron inversion')
+I04,insertion,finished,numerical_invalid,,False,195.61016259202734,803309,1794473317.994212,FloatingPointError('Observed tetrahedron inversion')
+I05,insertion,finished,geometry_blocked,,False,392.8304746809881,803310,1794473515.2243826,
+I06,insertion,finished,geometry_blocked,,False,395.76701837289147,803311,1794473518.1710644,
+I07,insertion,finished,physical_stop,,False,482.77110549993813,803308,1794473797.79033,
+I08,insertion,finished,physical_stop,,False,480.5768901400734,803309,1794473798.6282754,
+I09,insertion,finished,numerical_invalid,,False,244.60322091798298,803307,1794473714.1914577,FloatingPointError('Observed tetrahedron inversion')
+I10,insertion,finished,numerical_invalid,,False,235.2434268319048,803304,1794473713.1881633,FloatingPointError('Observed tetrahedron inversion')
+I11,insertion,finished,geometry_blocked,,False,331.06649856991135,803310,1794473846.3093452,
+I12,insertion,finished,geometry_blocked,,False,335.8544971658848,803311,1794473854.042956,
+I13,insertion,finished,geometry_blocked,,False,453.07171884411946,803304,1794474166.3180664,
+I14,insertion,finished,geometry_blocked,,False,451.98842139402404,803307,1794474166.2385128,
+I15,insertion,finished,geometry_blocked,,False,340.5011458909139,803308,1794474138.4136655,
+I16,insertion,finished,geometry_blocked,,False,338.44959138403647,803309,1794474137.2016025,
+I17,insertion,finished,geometry_blocked,,False,372.4853640149813,803310,1794474218.8123755,
+I18,insertion,finished,geometry_blocked,,False,368.847136747092,803311,1794474222.9072928,
+I19,insertion,finished,completed,0.0,True,353.4983242698945,803309,1794474490.7200856,
+I20,insertion,finished,numerical_invalid,,False,284.5213026830461,803308,1794474422.9531367,FloatingPointError('Observed tetrahedron inversion')

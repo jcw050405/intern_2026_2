@@ -1,0 +1,206 @@
+{
+  "lift": {
+    "status": "numerical_invalid",
+    "J": null,
+    "reason": "FloatingPointError('Observed tetrahedron inversion')",
+    "time_s": 0.07000000000000005,
+    "phase": "settle",
+    "target_keff_N_mm": 0.01,
+    "calibrated_keff_N_mm": 0.010388769173875316,
+    "young_pa": 245.8189119352165,
+    "mass_kg": 0.08,
+    "timestep_s": 0.0005,
+    "mu_geom": {
+      "research_table": [
+        1.0,
+        0.005,
+        0.0001
+      ],
+      "link7_collision_0": [
+        0.5,
+        0.005,
+        0.0001
+      ],
+      "link7_collision_1": [
+        0.5,
+        0.005,
+        0.0001
+      ],
+      "link8_collision_0": [
+        0.5,
+        0.005,
+        0.0001
+      ],
+      "link8_collision_1": [
+        0.5,
+        0.005,
+        0.0001
+      ]
+    },
+    "observed_contact_mu": {
+      "research_table": [
+        1.0
+      ],
+      "link7_collision_0": [],
+      "link7_collision_1": [],
+      "link8_collision_0": [],
+      "link8_collision_1": []
+    },
+    "initial_state_identical": {
+      "qpos": true,
+      "qvel": true,
+      "ctrl": true
+    },
+    "actuator_gain_identical": true,
+    "actuator_limits_identical": true,
+    "geometry_sizes_identical": true,
+    "min_volume_ratio": -0.0311357326718285,
+    "max_penetration_m": 0.0007767031916103203,
+    "inverted_tetrahedra_last": "16",
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "push": {
+    "status": "numerical_invalid",
+    "J": null,
+    "reason": "FloatingPointError('Observed tetrahedron inversion')",
+    "time_s": 0.07000000000000005,
+    "phase": "settle",
+    "target_keff_N_mm": 0.01,
+    "calibrated_keff_N_mm": 0.01016817115881783,
+    "young_pa": 239.88431169882068,
+    "mass_kg": 0.13275,
+    "timestep_s": 0.0005,
+    "mu_geom": {
+      "research_table": [
+        1.0,
+        0.005,
+        0.0001
+      ],
+      "link7_collision_0": [
+        0.5,
+        0.005,
+        0.0001
+      ],
+      "link7_collision_1": [
+        0.5,
+        0.005,
+        0.0001
+      ],
+      "link8_collision_0": [
+        0.5,
+        0.005,
+        0.0001
+      ],
+      "link8_collision_1": [
+        0.5,
+        0.005,
+        0.0001
+      ]
+    },
+    "observed_contact_mu": {
+      "research_table": [
+        1.0
+      ],
+      "link7_collision_0": [],
+      "link7_collision_1": [],
+      "link8_collision_0": [],
+      "link8_collision_1": []
+    },
+    "initial_state_identical": {
+      "qpos": true,
+      "qvel": true,
+      "ctrl": true
+    },
+    "actuator_gain_identical": true,
+    "actuator_limits_identical": true,
+    "geometry_sizes_identical": true,
+    "min_volume_ratio": -0.06047507279340219,
+    "max_penetration_m": 0.0008119271908306589,
+    "inverted_tetrahedra_last": "36",
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "insertion": {
+    "status": "numerical_invalid",
+    "J": null,
+    "reason": "FloatingPointError('Observed tetrahedron inversion')",
+    "time_s": 0.07000000000000005,
+    "phase": "settle",
+    "target_keff_N_mm": 0.01,
+    "calibrated_keff_N_mm": 0.010388769173875316,
+    "young_pa": 245.8189119352165,
+    "mass_kg": 0.08,
+    "timestep_s": 0.00025,
+    "mu_geom": {
+      "research_table": [
+        1.0,
+        0.005,
+        0.0001
+      ],
+      "link7_collision_0": [
+        0.5,
+        0.005,
+        0.0001
+      ],
+      "link7_collision_1": [
+        0.5,
+        0.005,
+        0.0001
+      ],
+      "link8_collision_0": [
+        0.5,
+        0.005,
+        0.0001
+      ],
+      "link8_collision_1": [
+        0.5,
+        0.005,
+        0.0001
+      ]
+    },
+    "observed_contact_mu": {
+      "research_table": [
+        1.0
+      ],
+      "link7_collision_0": [],
+      "link7_collision_1": [],
+      "link8_collision_0": [],
+      "link8_collision_1": []
+    },
+    "initial_state_identical": {
+      "qpos": true,
+      "qvel": true,
+      "ctrl": true
+    },
+    "actuator_gain_identical": true,
+    "actuator_limits_identical": true,
+    "geometry_sizes_identical": true,
+    "min_volume_ratio": -0.025703577772714318,
+    "max_penetration_m": 0.0007082247426660512,
+    "inverted_tetrahedra_last": "13",
+    "warning_counters": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

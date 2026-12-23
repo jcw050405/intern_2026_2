@@ -1,0 +1,122 @@
+"""Approved B3–B5 units, domains and scores. No engine side effects."""
+import math
+import numpy as np
+
+INSERTION_SLOT_WIDTH_RATIO=.95
+
+def insertion_slot_width(object_width):
+    if not math.isfinite(object_width) or object_width<=0:raise ValueError('Positive object width required')
+    return INSERTION_SLOT_WIDTH_RATIO*object_width
+
+def mass_matches(actual_mass, requested_mass):
+    """Allow nine-significant-digit XML serialization, not unit/application errors."""
+    return (math.isfinite(actual_mass) and math.isfinite(requested_mass)
+            and actual_mass > 0 and requested_mass > 0
+            and abs(actual_mass-requested_mass) <= 1e-12+1e-8*abs(requested_mass))
+
+def mass_verification(requested_mass, xml_mass, compiled_mass):
+    return dict(requested_kg=requested_mass, xml_kg=xml_mass, compiled_flex_kg=compiled_mass,
+                xml_error_kg=xml_mass-requested_mass, compiled_error_kg=compiled_mass-requested_mass,
+                tolerance_kg=1e-12+1e-8*abs(requested_mass),
+                passed=bool(mass_matches(xml_mass,requested_mass) and mass_matches(compiled_mass,requested_mass)))
+
+PROFILES={
+ 'squishy':dict(dimensions_xyz_m=[.045,.045,.045],mass_kg=.13275,box_approximation=False,role='core'),
+ 'silicone_doll':dict(dimensions_xyz_m=[.050,.060,.050],mass_kg=.035,box_approximation=True,role='core'),
+ 'wood':dict(dimensions_xyz_m=[.050,.050,.050],mass_kg=.07782,box_approximation=False,role='robustness_only'),
+}
+PROPERTY_BOUNDS=np.array([[.010,.200],[.4,1.],[.1,1.]])  # uniform kg, N/mm, dimensionless
+ACTION_BOUNDS={
+ 'lift':{'grip_force_N':(.3,2.),'height_ratio':(.3,.7),'acceleration_m_s2':(.05,.20)},
+ 'push':{'speed_m_s':(.01,.05),'height_ratio':(.2,.8),'lateral_offset_ratio':(-.15,.15)},
+ 'insertion':{'grip_force_N':(.3,3.),'height_ratio':(.50,.90),'tilt_deg':(-10.,10.)},
+}
+
+def object_profile(name):
+    p=PROFILES[name]
+    return {**p,'dimensions_xyz_m':list(p['dimensions_xyz_m']),'name':name,
+            'axes':'world x=fore-aft, y=closing width W, z=initial height H',
+            'geometry_note':'rectangular bounding-box approximation; real doll mesh unavailable' if p['box_approximation'] else 'nominal rectangular specimen'}
+
+def sample_properties(count,seed):
+    """Uniform property coordinates only; NOT a Saltelli experiment dataset."""
+    return np.random.default_rng(seed).uniform(PROPERTY_BOUNDS[:,0],PROPERTY_BOUNDS[:,1],(count,3))
+
+def validate_action(task,action):
+    bounds=ACTION_BOUNDS[task]
+    if set(action)!=set(bounds):raise ValueError('Exactly the approved three research actions are required')
+    for k,(low,high) in bounds.items():
+        if not math.isfinite(action[k]) or not low<=action[k]<=high:raise ValueError(f'{k} outside [{low},{high}]')
+
+def shape_score(compression):
+    delta=max(0.,compression-.10)
+    return min(1.,(1+math.exp(-.08/.03))/(1+math.exp(min(700.,(delta-.08)/.03))))
+
+def lift_score(hold_fraction,max_compression):return float(np.clip(hold_fraction,0,1))*shape_score(max_compression)
+def push_score(error_m,fallen=False):
+    return 0. if fallen else (1+math.exp(-5/2))/(1+math.exp(min(700.,(error_m*1000-5)/2)))
+def insertion_score(depth_m,max_compression,fully_out=False):
+    return 0. if fully_out else float(np.clip(depth_m/.015,0,1))*shape_score(max_compression)
+
+def force_measure(normals,definition):
+    if definition=='per_finger':return float(np.mean(normals))
+    if definition=='sum':return float(np.sum(normals))
+    raise ValueError('Force definition must explicitly be per_finger or sum')
+
+def grip_target_reached(target,normals,relative_tolerance=.05):
+    """Development controller settling check, not a research success criterion."""
+    return min(normals)>0 and abs(force_measure(normals,'sum')-target)<=relative_tolerance*target
+
+class NormalForceServo:
+    """Contact-normal feedback -> bounded jaw-gap velocity -> existing position servos.
+
+    This is simulated contact-force feedback, not actuator_force-as-normal-force
+    and not a claim about a real PiPER driver. Gain units: m/(N s).
+    """
+    def __init__(self,target,definition,speed_limit=.01,gain=.004):
+        force_measure([0.,0.],definition)
+        self.target=target;self.definition=definition;self.speed_limit=speed_limit;self.gain=gain
+    def update(self,gap,normals,dt):
+        velocity=np.clip(self.gain*(force_measure(normals,self.definition)-self.target),-self.speed_limit,self.speed_limit)
+        return float(np.clip(gap+dt*velocity,.001,.07))
+
+class LiftHeightTracker:
+    """Bounded upward reference correction from measured payload surface height.
+
+    No change to grip action or gains. Contact loss must still stop the task.
+    """
+    def __init__(self,reference,speed_limit,acceleration):
+        self.reference=float(reference);self.speed_limit=speed_limit;self.acceleration=acceleration;self.velocity=0.
+    def update(self,height_deficit,dt):
+        desired=float(np.clip(height_deficit/.1,0.,self.speed_limit))
+        self.velocity+=float(np.clip(desired-self.velocity,-self.acceleration*dt,self.acceleration*dt))
+        self.reference+=self.velocity*dt
+        return self.reference
+
+class ContactReleaseTracker:
+    """Actual release starts a new observation interval after every recontact."""
+    def __init__(self,duration):
+        self.duration=duration;self.time=None;self.center=None;self.recontacts=0
+    def observe(self,time,contact,center):
+        if contact:
+            if self.time is not None:self.recontacts+=1
+            self.time=None;self.center=None
+        elif self.time is None:
+            self.time=float(time);self.center=np.asarray(center).copy()
+        return self.time is not None and time-self.time>=self.duration-1e-12
+
+def vertical_profile(distance,acceleration,speed_limit,dt):
+    """Symmetric trapezoid (or triangle): acceleration is the research action.
+
+    speed_limit is a common execution setting, not a fourth research action.
+    """
+    ta=min(speed_limit/acceleration,math.sqrt(distance/acceleration));vp=acceleration*ta
+    cruise=max(0.,distance/vp-ta);duration=2*ta+cruise
+    t=np.r_[np.arange(0,duration,dt),duration];z=np.empty_like(t);v=np.empty_like(t);a=np.empty_like(t)
+    for i,x in enumerate(t):
+        if x<ta:z[i]=.5*acceleration*x*x;v[i]=acceleration*x;a[i]=acceleration
+        elif x<ta+cruise:z[i]=.5*acceleration*ta*ta+vp*(x-ta);v[i]=vp;a[i]=0.
+        else:
+            left=duration-x;z[i]=distance-.5*acceleration*left*left;v[i]=acceleration*left;a[i]=-acceleration
+    z[0]=0.;z[-1]=distance;v[-1]=0.;a[-1]=0.
+    return t,z,v,a

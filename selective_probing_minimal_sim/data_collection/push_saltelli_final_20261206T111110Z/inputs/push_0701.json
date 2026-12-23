@@ -1,0 +1,95 @@
+{
+  "status": "2026-12-06 approved Push speed domain; execution pending",
+  "object": "squishy",
+  "initial_pose": {
+    "arm_qpos_rad": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "approval": "user-confirmed default Viewer zero-arm pose"
+  },
+  "initial_layout": {
+    "mode": "home_contact_frames",
+    "front_clearance_m": 0.005,
+    "push_working_clearance_m": 0.04,
+    "working_clearance_m": 0.04,
+    "insertion_working_clearance_m": 0.08,
+    "reference_height_ratio": {
+      "lift": 0.55,
+      "push": 0.55,
+      "insertion": 0.8
+    }
+  },
+  "contact_model": {
+    "solref": [
+      0.004,
+      1.0
+    ]
+  },
+  "calibration": "/home/rllab/selective_probing_minimal_sim/data_collection/push_saltelli_final_20261206T111110Z/calibrations/c0c2e6d8a1335361fcd4ca82b50269f2feec140d8878d9548e5c1e3ad4351740/calibration.json",
+  "properties": {
+    "mass_kg": 0.11767247398383915,
+    "keff_N_mm": 0.9645322329364716,
+    "mu_table": 0.8130725035443902
+  },
+  "actions": {
+    "lift": {
+      "grip_force_N": 4.5,
+      "height_ratio": 0.55,
+      "acceleration_m_s2": 0.1
+    },
+    "push": {
+      "speed_m_s": 0.6110992356203496,
+      "height_ratio": 0.8069562159478665,
+      "lateral_offset_ratio": 0.10794339710846543
+    },
+    "insertion": {
+      "grip_force_N": 3.0,
+      "height_ratio": 0.8,
+      "tilt_deg": 5.0
+    }
+  },
+  "execution": {
+    "timestep_s": 0.0005,
+    "force_definition": "sum",
+    "detail_period_s": 0.01,
+    "lift_speed_limit_m_s": 0.02,
+    "push_start_offset_m": -0.075,
+    "push_approach_limit_m": 0.09,
+    "push_command_distance_m": 0.07,
+    "insertion_lift_m": 0.078,
+    "insertion_descent_scale": 0.6
+  },
+  "fixture": {
+    "width_ratio": 0.95,
+    "mouth_world_m": [
+      0.51,
+      0.0014,
+      0.375
+    ],
+    "length_m": 0.028,
+    "wall_thickness_m": 0.005,
+    "cavity_depth_m": 0.02,
+    "friction": [
+      0.5,
+      0.005,
+      0.0001
+    ],
+    "solref": [
+      0.02,
+      1.0
+    ],
+    "solimp": [
+      0.9,
+      0.95,
+      0.001,
+      0.5,
+      2.0
+    ]
+  },
+  "push_action_domain_id": "push_20261206_v2"
+}

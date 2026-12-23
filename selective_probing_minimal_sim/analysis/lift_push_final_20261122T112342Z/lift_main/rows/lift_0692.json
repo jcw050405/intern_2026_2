@@ -1,0 +1,110 @@
+{
+  "sample": {
+    "task": "lift",
+    "sample_id": "lift_0692",
+    "row_index": 692,
+    "base_index": 86,
+    "matrix": "AB",
+    "swap_index": 3,
+    "swap_variable": "grip_force_N",
+    "seed": 2026112203,
+    "columns": [
+      "mass_kg",
+      "keff_N_mm",
+      "mu_table",
+      "grip_force_N",
+      "height_ratio",
+      "acceleration_m_s2"
+    ],
+    "values": [
+      0.1629000701289624,
+      0.4995803056284785,
+      0.8987930756062269,
+      4.907848257478326,
+      0.9220407756511122,
+      0.1470253407023847
+    ],
+    "normalized": [
+      0.8047372112050653,
+      0.2851147223263979,
+      0.8875478617846966,
+      0.8083944311365485,
+      0.8267572792246938,
+      0.6468356046825647
+    ]
+  },
+  "state": "finished",
+  "valid_score_row": false,
+  "submitted_at_unix": 1795361090.6062694,
+  "coordinator_pid": 1449222,
+  "result": {
+    "stage": "episode",
+    "config_path": "/home/rllab/selective_probing_minimal_sim/analysis/lift_push_final_20261122T112342Z/lift_main/inputs/lift_0692.json",
+    "calibration_path": "/home/rllab/selective_probing_minimal_sim/analysis/lift_push_final_20261122T112342Z/lift_main/calibrations/410efd3b276b2b087c74995a555cb24671fc946e13df542286aceda29bc887fe/calibration.json",
+    "calibration_key": "410efd3b276b2b087c74995a555cb24671fc946e13df542286aceda29bc887fe",
+    "task_executed": true,
+    "calibrated_keff_N_mm": 0.5158370021273279,
+    "young_pa": 12521.866314255993,
+    "episode_path": "/home/rllab/selective_probing_minimal_sim/analysis/lift_push_final_20261122T112342Z/lift_main/episodes/lift/lift_0692",
+    "returncode": 1,
+    "status": "numerical_invalid",
+    "J": null,
+    "numerically_valid": false,
+    "score_valid": false,
+    "evaluation_complete": false,
+    "error": "FloatingPointError('Observed tetrahedron inversion')",
+    "error_kind": "numerical",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py\", line 500, in _run\n    if reached is not None and i%period==0:track_height()\n                                           ^^^^^^^^^^^^^^\n  File \"/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py\", line 486, in track_height\n    if tracker.reference-tracking_origin[2]>.02:raise PhysicalStop('height_tracking_travel_limit')\n                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nPhysicalStop: height_tracking_travel_limit\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py\", line 548, in _run\n    try:observe_physical_failure(reason)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py\", line 274, in observe_physical_failure\n    state=advance(q)\n          ^^^^^^^^^^\n  File \"/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py\", line 225, in advance\n    if steps%stride==0:record(state)\n                       ^^^^^^^^^^^^^\n  File \"/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py\", line 202, in record\n    if row['inverted_tetrahedra']:raise FloatingPointError('Observed tetrahedron inversion')\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFloatingPointError: Observed tetrahedron inversion\n",
+    "failure_reason": "height_tracking_travel_limit",
+    "simulated_seconds": 15.620000000007598,
+    "termination_phase": "failure_observation",
+    "input_verified": true,
+    "mass_verification": {
+      "requested_kg": 0.1629000701289624,
+      "xml_kg": 0.16290007,
+      "compiled_flex_kg": 0.16290007000000004,
+      "xml_error_kg": -1.2896239631743356e-10,
+      "compiled_error_kg": -1.2896236856185794e-10,
+      "tolerance_kg": 1.6300007012896242e-09,
+      "passed": true
+    },
+    "actual_mass_kg": 0.16290007000000004,
+    "actual_mu_table": 0.8987930756062269,
+    "actual_mu_grip": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "actual_young_xml_pa": 12521.8663,
+    "dt": 0.0005,
+    "calibration_spec": {
+      "object": "squishy",
+      "dimensions": [
+        0.045,
+        0.045,
+        0.045
+      ],
+      "mass_kg": 0.1629000701289624,
+      "keff_N_mm": 0.4995803056284785,
+      "calibration_source": "59f77f50e0db61db1572e97fe176021944c1c1b31095f3e062457ae7b34b360e",
+      "mujoco": "3.13.0"
+    },
+    "ended_at_unix": 1795361180.5325632,
+    "wall_seconds": 89.92456439509988,
+    "worker_pid": 1449234,
+    "cache_hit": true,
+    "calibration_wall_seconds": 0.0,
+    "worker_peak_rss_kib": 789224,
+    "children_peak_rss_kib": 789224,
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    },
+    "episode_complete": "episodes/lift/lift_0692/episode_complete.json",
+    "episode_J": null
+  },
+  "ended_at_unix": 1795361180.5325632
+}

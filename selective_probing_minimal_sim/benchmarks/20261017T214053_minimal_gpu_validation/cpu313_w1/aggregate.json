@@ -1,0 +1,433 @@
+{
+  "label": "cpu313_w1",
+  "workers": 1,
+  "episodes": 12,
+  "total_wall_s": 52.63684377000027,
+  "aggregate_steps": 42000,
+  "steps_per_s": 797.9201827435062,
+  "episodes_per_s": 0.2279771950695732,
+  "sim_time_per_wall": 0.7979201827435062,
+  "process_cpu_s": 56.437989,
+  "results": [
+    {
+      "index": 0,
+      "mujoco": "3.13.0",
+      "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+      "copy_s": 0.002174729001126252,
+      "episode_total_s": 4.3377428889943985,
+      "generation_s": 0.0014869419974274933,
+      "pre_loop_s": 0.24076105900167022,
+      "process_cpu_s": 4.826734,
+      "maxrss_kib": 462764,
+      "summary": {
+        "scene": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_000/minimal_scene/model/generated_piper_visual_demo.xml",
+        "config": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_000/minimal_scene/config/piper_visual_demo.json",
+        "csv": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_000/minimal_scene/results/trace.csv",
+        "young_pa": 10000,
+        "gripper_kp_N_per_m": 2000.0,
+        "simulated_seconds": 3.4999999999997256,
+        "wall_seconds": 4.096981829992728,
+        "peak_finger_flex_contacts": 78,
+        "peak_robot_table_contacts": 0,
+        "max_penetration_m": 0.001058252472046035,
+        "final_block_center_m": [
+          0.4700647224525024,
+          0.0014728229937337582,
+          0.36445620843627924
+        ],
+        "final_block_widths_m": [
+          0.030185876888468632,
+          0.030196221077151822,
+          0.029615012804128982
+        ]
+      },
+      "csv_bytes": 100499,
+      "traced": false
+    },
+    {
+      "index": 1,
+      "mujoco": "3.13.0",
+      "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+      "copy_s": 0.002173706001485698,
+      "episode_total_s": 4.153033023001626,
+      "generation_s": 0.0014979949919506907,
+      "pre_loop_s": 0.23938205200829543,
+      "process_cpu_s": 4.640338999999999,
+      "maxrss_kib": 462224,
+      "summary": {
+        "scene": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_001/minimal_scene/model/generated_piper_visual_demo.xml",
+        "config": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_001/minimal_scene/config/piper_visual_demo.json",
+        "csv": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_001/minimal_scene/results/trace.csv",
+        "young_pa": 10000,
+        "gripper_kp_N_per_m": 2000.0,
+        "simulated_seconds": 3.4999999999997256,
+        "wall_seconds": 3.9136509709933307,
+        "peak_finger_flex_contacts": 78,
+        "peak_robot_table_contacts": 0,
+        "max_penetration_m": 0.001058252472046035,
+        "final_block_center_m": [
+          0.4700647224525024,
+          0.0014728229937337582,
+          0.36445620843627924
+        ],
+        "final_block_widths_m": [
+          0.030185876888468632,
+          0.030196221077151822,
+          0.029615012804128982
+        ]
+      },
+      "csv_bytes": 100499,
+      "traced": false
+    },
+    {
+      "index": 2,
+      "mujoco": "3.13.0",
+      "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+      "copy_s": 0.0023739390016999096,
+      "episode_total_s": 4.385589541008812,
+      "generation_s": 0.00157476999447681,
+      "pre_loop_s": 0.24296007299562916,
+      "process_cpu_s": 4.8809439999999995,
+      "maxrss_kib": 461188,
+      "summary": {
+        "scene": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_002/minimal_scene/model/generated_piper_visual_demo.xml",
+        "config": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_002/minimal_scene/config/piper_visual_demo.json",
+        "csv": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_002/minimal_scene/results/trace.csv",
+        "young_pa": 10000,
+        "gripper_kp_N_per_m": 2000.0,
+        "simulated_seconds": 3.4999999999997256,
+        "wall_seconds": 4.142629468013183,
+        "peak_finger_flex_contacts": 78,
+        "peak_robot_table_contacts": 0,
+        "max_penetration_m": 0.001058252472046035,
+        "final_block_center_m": [
+          0.4700647224525024,
+          0.0014728229937337582,
+          0.36445620843627924
+        ],
+        "final_block_widths_m": [
+          0.030185876888468632,
+          0.030196221077151822,
+          0.029615012804128982
+        ]
+      },
+      "csv_bytes": 100499,
+      "traced": false
+    },
+    {
+      "index": 3,
+      "mujoco": "3.13.0",
+      "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+      "copy_s": 0.0024467769981129095,
+      "episode_total_s": 4.33143605600344,
+      "generation_s": 0.0017522159905638546,
+      "pre_loop_s": 0.24153624499740545,
+      "process_cpu_s": 4.8206620000000004,
+      "maxrss_kib": 461892,
+      "summary": {
+        "scene": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_003/minimal_scene/model/generated_piper_visual_demo.xml",
+        "config": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_003/minimal_scene/config/piper_visual_demo.json",
+        "csv": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_003/minimal_scene/results/trace.csv",
+        "young_pa": 10000,
+        "gripper_kp_N_per_m": 2000.0,
+        "simulated_seconds": 3.4999999999997256,
+        "wall_seconds": 4.089899811006035,
+        "peak_finger_flex_contacts": 78,
+        "peak_robot_table_contacts": 0,
+        "max_penetration_m": 0.001058252472046035,
+        "final_block_center_m": [
+          0.4700647224525024,
+          0.0014728229937337582,
+          0.36445620843627924
+        ],
+        "final_block_widths_m": [
+          0.030185876888468632,
+          0.030196221077151822,
+          0.029615012804128982
+        ]
+      },
+      "csv_bytes": 100499,
+      "traced": false
+    },
+    {
+      "index": 4,
+      "mujoco": "3.13.0",
+      "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+      "copy_s": 0.002100079000229016,
+      "episode_total_s": 4.183097561006434,
+      "generation_s": 0.0015631010028300807,
+      "pre_loop_s": 0.250098333999631,
+      "process_cpu_s": 4.686254,
+      "maxrss_kib": 461860,
+      "summary": {
+        "scene": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_004/minimal_scene/model/generated_piper_visual_demo.xml",
+        "config": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_004/minimal_scene/config/piper_visual_demo.json",
+        "csv": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_004/minimal_scene/results/trace.csv",
+        "young_pa": 10000,
+        "gripper_kp_N_per_m": 2000.0,
+        "simulated_seconds": 3.4999999999997256,
+        "wall_seconds": 3.9329992270068033,
+        "peak_finger_flex_contacts": 78,
+        "peak_robot_table_contacts": 0,
+        "max_penetration_m": 0.001058252472046035,
+        "final_block_center_m": [
+          0.4700647224525024,
+          0.0014728229937337582,
+          0.36445620843627924
+        ],
+        "final_block_widths_m": [
+          0.030185876888468632,
+          0.030196221077151822,
+          0.029615012804128982
+        ]
+      },
+      "csv_bytes": 100499,
+      "traced": false
+    },
+    {
+      "index": 5,
+      "mujoco": "3.13.0",
+      "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+      "copy_s": 0.0020865059923380613,
+      "episode_total_s": 4.192982691994985,
+      "generation_s": 0.0014830029977019876,
+      "pre_loop_s": 0.2419706279906677,
+      "process_cpu_s": 4.6828199999999995,
+      "maxrss_kib": 461672,
+      "summary": {
+        "scene": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_005/minimal_scene/model/generated_piper_visual_demo.xml",
+        "config": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_005/minimal_scene/config/piper_visual_demo.json",
+        "csv": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_005/minimal_scene/results/trace.csv",
+        "young_pa": 10000,
+        "gripper_kp_N_per_m": 2000.0,
+        "simulated_seconds": 3.4999999999997256,
+        "wall_seconds": 3.951012064004317,
+        "peak_finger_flex_contacts": 78,
+        "peak_robot_table_contacts": 0,
+        "max_penetration_m": 0.001058252472046035,
+        "final_block_center_m": [
+          0.4700647224525024,
+          0.0014728229937337582,
+          0.36445620843627924
+        ],
+        "final_block_widths_m": [
+          0.030185876888468632,
+          0.030196221077151822,
+          0.029615012804128982
+        ]
+      },
+      "csv_bytes": 100499,
+      "traced": false
+    },
+    {
+      "index": 6,
+      "mujoco": "3.13.0",
+      "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+      "copy_s": 0.00221262700506486,
+      "episode_total_s": 4.139337486005388,
+      "generation_s": 0.001523951010312885,
+      "pre_loop_s": 0.23925133899319917,
+      "process_cpu_s": 4.631383,
+      "maxrss_kib": 462128,
+      "summary": {
+        "scene": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_006/minimal_scene/model/generated_piper_visual_demo.xml",
+        "config": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_006/minimal_scene/config/piper_visual_demo.json",
+        "csv": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_006/minimal_scene/results/trace.csv",
+        "young_pa": 10000,
+        "gripper_kp_N_per_m": 2000.0,
+        "simulated_seconds": 3.4999999999997256,
+        "wall_seconds": 3.900086147012189,
+        "peak_finger_flex_contacts": 78,
+        "peak_robot_table_contacts": 0,
+        "max_penetration_m": 0.001058252472046035,
+        "final_block_center_m": [
+          0.4700647224525024,
+          0.0014728229937337582,
+          0.36445620843627924
+        ],
+        "final_block_widths_m": [
+          0.030185876888468632,
+          0.030196221077151822,
+          0.029615012804128982
+        ]
+      },
+      "csv_bytes": 100499,
+      "traced": false
+    },
+    {
+      "index": 7,
+      "mujoco": "3.13.0",
+      "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+      "copy_s": 0.002176208989112638,
+      "episode_total_s": 4.1301382039964665,
+      "generation_s": 0.0015501619927817956,
+      "pre_loop_s": 0.23759156800224446,
+      "process_cpu_s": 4.6157829999999995,
+      "maxrss_kib": 462016,
+      "summary": {
+        "scene": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_007/minimal_scene/model/generated_piper_visual_demo.xml",
+        "config": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_007/minimal_scene/config/piper_visual_demo.json",
+        "csv": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_007/minimal_scene/results/trace.csv",
+        "young_pa": 10000,
+        "gripper_kp_N_per_m": 2000.0,
+        "simulated_seconds": 3.4999999999997256,
+        "wall_seconds": 3.892546635994222,
+        "peak_finger_flex_contacts": 78,
+        "peak_robot_table_contacts": 0,
+        "max_penetration_m": 0.001058252472046035,
+        "final_block_center_m": [
+          0.4700647224525024,
+          0.0014728229937337582,
+          0.36445620843627924
+        ],
+        "final_block_widths_m": [
+          0.030185876888468632,
+          0.030196221077151822,
+          0.029615012804128982
+        ]
+      },
+      "csv_bytes": 100499,
+      "traced": false
+    },
+    {
+      "index": 8,
+      "mujoco": "3.13.0",
+      "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+      "copy_s": 0.00213838298805058,
+      "episode_total_s": 4.135247636993881,
+      "generation_s": 0.0014627219934482127,
+      "pre_loop_s": 0.23979431198677048,
+      "process_cpu_s": 4.624979,
+      "maxrss_kib": 461580,
+      "summary": {
+        "scene": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_008/minimal_scene/model/generated_piper_visual_demo.xml",
+        "config": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_008/minimal_scene/config/piper_visual_demo.json",
+        "csv": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_008/minimal_scene/results/trace.csv",
+        "young_pa": 10000,
+        "gripper_kp_N_per_m": 2000.0,
+        "simulated_seconds": 3.4999999999997256,
+        "wall_seconds": 3.895453325007111,
+        "peak_finger_flex_contacts": 78,
+        "peak_robot_table_contacts": 0,
+        "max_penetration_m": 0.001058252472046035,
+        "final_block_center_m": [
+          0.4700647224525024,
+          0.0014728229937337582,
+          0.36445620843627924
+        ],
+        "final_block_widths_m": [
+          0.030185876888468632,
+          0.030196221077151822,
+          0.029615012804128982
+        ]
+      },
+      "csv_bytes": 100499,
+      "traced": false
+    },
+    {
+      "index": 9,
+      "mujoco": "3.13.0",
+      "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+      "copy_s": 0.0021502739982679486,
+      "episode_total_s": 4.202766610993422,
+      "generation_s": 0.0015099079901119694,
+      "pre_loop_s": 0.24091984098777175,
+      "process_cpu_s": 4.697221000000001,
+      "maxrss_kib": 462104,
+      "summary": {
+        "scene": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_009/minimal_scene/model/generated_piper_visual_demo.xml",
+        "config": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_009/minimal_scene/config/piper_visual_demo.json",
+        "csv": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_009/minimal_scene/results/trace.csv",
+        "young_pa": 10000,
+        "gripper_kp_N_per_m": 2000.0,
+        "simulated_seconds": 3.4999999999997256,
+        "wall_seconds": 3.96184677000565,
+        "peak_finger_flex_contacts": 78,
+        "peak_robot_table_contacts": 0,
+        "max_penetration_m": 0.001058252472046035,
+        "final_block_center_m": [
+          0.4700647224525024,
+          0.0014728229937337582,
+          0.36445620843627924
+        ],
+        "final_block_widths_m": [
+          0.030185876888468632,
+          0.030196221077151822,
+          0.029615012804128982
+        ]
+      },
+      "csv_bytes": 100499,
+      "traced": false
+    },
+    {
+      "index": 10,
+      "mujoco": "3.13.0",
+      "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+      "copy_s": 0.0022420819877879694,
+      "episode_total_s": 4.194619055007934,
+      "generation_s": 0.001530952999019064,
+      "pre_loop_s": 0.2389214660070138,
+      "process_cpu_s": 4.685093,
+      "maxrss_kib": 461928,
+      "summary": {
+        "scene": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_010/minimal_scene/model/generated_piper_visual_demo.xml",
+        "config": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_010/minimal_scene/config/piper_visual_demo.json",
+        "csv": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_010/minimal_scene/results/trace.csv",
+        "young_pa": 10000,
+        "gripper_kp_N_per_m": 2000.0,
+        "simulated_seconds": 3.4999999999997256,
+        "wall_seconds": 3.95569758900092,
+        "peak_finger_flex_contacts": 78,
+        "peak_robot_table_contacts": 0,
+        "max_penetration_m": 0.001058252472046035,
+        "final_block_center_m": [
+          0.4700647224525024,
+          0.0014728229937337582,
+          0.36445620843627924
+        ],
+        "final_block_widths_m": [
+          0.030185876888468632,
+          0.030196221077151822,
+          0.029615012804128982
+        ]
+      },
+      "csv_bytes": 100499,
+      "traced": false
+    },
+    {
+      "index": 11,
+      "mujoco": "3.13.0",
+      "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+      "copy_s": 0.002249017998110503,
+      "episode_total_s": 4.153230043986696,
+      "generation_s": 0.001634905012906529,
+      "pre_loop_s": 0.24525399898993783,
+      "process_cpu_s": 4.645777,
+      "maxrss_kib": 461996,
+      "summary": {
+        "scene": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_011/minimal_scene/model/generated_piper_visual_demo.xml",
+        "config": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_011/minimal_scene/config/piper_visual_demo.json",
+        "csv": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_w1/episode_011/minimal_scene/results/trace.csv",
+        "young_pa": 10000,
+        "gripper_kp_N_per_m": 2000.0,
+        "simulated_seconds": 3.4999999999997256,
+        "wall_seconds": 3.907976044996758,
+        "peak_finger_flex_contacts": 78,
+        "peak_robot_table_contacts": 0,
+        "max_penetration_m": 0.001058252472046035,
+        "final_block_center_m": [
+          0.4700647224525024,
+          0.0014728229937337582,
+          0.36445620843627924
+        ],
+        "final_block_widths_m": [
+          0.030185876888468632,
+          0.030196221077151822,
+          0.029615012804128982
+        ]
+      },
+      "csv_bytes": 100499,
+      "traced": false
+    }
+  ]
+}

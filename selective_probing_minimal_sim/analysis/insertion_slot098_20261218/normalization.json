@@ -1,0 +1,48 @@
+{
+  "columns": [
+    "mass_kg",
+    "keff_N_mm",
+    "mu_table",
+    "grip_force_N",
+    "height_ratio",
+    "tilt_deg"
+  ],
+  "units": [
+    "kg",
+    "N/mm",
+    "dimensionless",
+    "N (bilateral sum)",
+    "H ratio",
+    "degree"
+  ],
+  "bounds": [
+    [
+      0.01,
+      0.2
+    ],
+    [
+      0.3,
+      1.0
+    ],
+    [
+      0.1,
+      1.0
+    ],
+    [
+      3.0,
+      6.0
+    ],
+    [
+      0.5,
+      0.9
+    ],
+    [
+      -15.0,
+      15.0
+    ]
+  ],
+  "formula": "(physical_input-low)/(high-low)",
+  "data_score_version": "fixed_initial_end_edges_min_depth_v1",
+  "score_policy": "Only approved raw failures are derived zeros.",
+  "slot_width_ratio": 0.98
+}

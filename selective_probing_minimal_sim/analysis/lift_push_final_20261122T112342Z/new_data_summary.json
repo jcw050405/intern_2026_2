@@ -1,0 +1,34 @@
+{
+  "lift": {
+    "finished": 712,
+    "valid": 703,
+    "raw_J0": 295,
+    "raw_J1": 35,
+    "raw_partial": 373,
+    "raw_null": 9,
+    "derived_J0": 304,
+    "derived_nonmissing": 712,
+    "null_causes": {
+      "numerical_invalid:None:FloatingPointError('Observed tetrahedron inversion')": 7,
+      "numerical_invalid:grip_force_target_not_settled:FloatingPointError('Observed tetrahedron inversion')": 1,
+      "numerical_invalid:height_tracking_travel_limit:FloatingPointError('Observed tetrahedron inversion')": 1
+    },
+    "valid_Q_below1": 492,
+    "planned": 1024,
+    "Sobol": "not computed; incomplete structured dataset or unapproved null; rows not dropped"
+  },
+  "push": {
+    "finished": 0,
+    "valid": 0,
+    "raw_J0": 0,
+    "raw_J1": 0,
+    "raw_partial": 0,
+    "raw_null": 0,
+    "derived_J0": 0,
+    "derived_nonmissing": 0,
+    "null_causes": {},
+    "valid_Q_below1": 0,
+    "planned": 1024,
+    "Sobol": "not computed; incomplete structured dataset or unapproved null; rows not dropped"
+  }
+}

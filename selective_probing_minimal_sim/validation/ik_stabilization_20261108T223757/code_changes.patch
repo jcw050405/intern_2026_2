@@ -1,0 +1,315 @@
+--- before/minimal_scene/grasp_insertion_geometry.py
++++ after/minimal_scene/grasp_insertion_geometry.py
+@@ -43,18 +43,50 @@
+ 
+ 
+ def solve_pose(m,seed,target,R,position_tolerance=2e-5,rotation_tolerance=1e-5):
+-    d=mujoco.MjData(m);bid=mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_BODY,'link6');q=np.asarray(seed).copy()
+-    for _ in range(400):
+-        d.qpos[:6]=q;mujoco.mj_fwdPosition(m,d)
+-        err=np.r_[target-d.xpos[bid],rotation_vector(R@d.xmat[bid].reshape(3,3).T)]
+-        # A near-zero wrist joint makes the exact manufactured lateral offset
+-        # ill-conditioned. Separate, explicit numerical pose tolerances.
+-        if np.linalg.norm(err[:3])<position_tolerance and np.linalg.norm(err[3:])<rotation_tolerance:return q
+-        jp=np.zeros((3,m.nv));jr=jp.copy();mujoco.mj_jacBody(m,d,jp,jr,bid);J=np.vstack([jp[:,:6],jr[:,:6]])
+-        dq=J.T@np.linalg.solve(J@J.T+1e-6*np.eye(6),err)
+-        q=np.clip(q+np.clip(dq,-.08,.08),m.jnt_range[:6,0]+1e-6,m.jnt_range[:6,1]-1e-6)
+-    raise IKError(f'IK target not reached: {target.tolist()} err={np.linalg.norm(err)}')
+-
++ """Bounded DLS with accepted descent steps and deterministic wrist branches.
++
++ Joint limits and pose tolerances are unchanged. Alternate seeds find a
++ configuration, never command a discontinuous live robot state.
++ """
++ tolp=position_tolerance;tolr=rotation_tolerance
++ d=mujoco.MjData(m);bid=mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_BODY,'link6');low=m.jnt_range[:6,0]+1e-6;high=m.jnt_range[:6,1]-1e-6
++ def err(q):
++  d.qpos[:6]=q;mujoco.mj_fwdPosition(m,d);return np.r_[target-d.xpos[bid],rotation_vector(R@d.xmat[bid].reshape(3,3).T)]
++ # Preserve the historical local DLS branch on already working paths.
++ q=np.clip(np.asarray(seed).copy(),low,high)
++ for _ in range(400):
++  e=err(q)
++  if np.linalg.norm(e[:3])<tolp and np.linalg.norm(e[3:])<tolr:return q
++  jp=np.zeros((3,m.nv));jr=jp.copy();mujoco.mj_jacBody(m,d,jp,jr,bid);J=np.vstack([jp[:,:6],jr[:,:6]])
++  dq=J.T@np.linalg.solve(J@J.T+1e-6*np.eye(6),e)
++  q=np.clip(q+np.clip(dq,-.08,.08),low,high)
++ candidates=[np.asarray(seed).copy(),q.copy()]
++ for sign in [-1,1]:
++  for bend in [-.3,.3]:
++   q=np.asarray(seed).copy();q[1:3]=[max(q[1],.15),min(q[2],-.2)];q[3:]=[sign*1.4,bend,-sign*1.4];candidates.append(q)
++ logs=[]
++ for seed2 in candidates:
++  q=np.clip(seed2,low,high);lam=1e-6;hist=[]
++  for it in range(250):
++   e=err(q);cost=e@e;hist.append([float(np.linalg.norm(e[:3])),float(np.linalg.norm(e[3:]))])
++   if hist[-1][0]<tolp and hist[-1][1]<tolr:return q
++   jp=np.zeros((3,m.nv));jr=jp.copy();mujoco.mj_jacBody(m,d,jp,jr,bid);J=np.vstack([jp[:,:6],jr[:,:6]])
++   active=np.ones(6,bool);dq=np.zeros(6)
++   for z in range(7):
++    A=J[:,active];dq[:]=0;dq[active]=A.T@np.linalg.solve(A@A.T+lam*np.eye(6),e)
++    outward=((q<=low+1e-7)&(dq<0))|((q>=high-1e-7)&(dq>0))
++    if not np.any(outward&active):break
++    active[outward]=False
++   scale=min(1.,.15/max(np.max(np.abs(dq)),1e-30));dq*=scale
++   accepted=False
++   for ls in range(10):
++    qnext=np.clip(q+dq*(.5**ls),low,high);en=err(qnext)
++    if en@en<cost-1e-16:q=qnext;lam=max(1e-10,lam*.5);accepted=True;break
++   if not accepted:
++    lam=min(.1,lam*10)
++    if lam>=.1:break
++  logs.append(hist[-1])
++ raise IKError(f'IK target not reached: {np.asarray(target).tolist()} residuals(position_m,rotation_rad)={logs}')
+ 
+ def pose_segment(m,seed,p0,R0,p1,R1,gap,phase,resolution=.001):
+     rot=rotation_vector(R1@R0.T);angle=np.linalg.norm(rot)
+@@ -62,7 +94,10 @@
+     q=seed;items=[]
+     for i in range(n+1):
+         f=i/n;R=axis_rotation(rot,angle*f)@R0 if angle>1e-10 else R0.copy();p=p0+(p1-p0)*f
+-        q=solve_pose(m,q,p,R);items.append({'q':q.tolist(),'p':p.tolist(),'R':R.tolist(),'gap_m':gap})
++        previous=np.asarray(q).copy()
++        q=solve_pose(m,q,p,R)
++        if i and np.max(np.abs(q-previous))>.25:raise IKError('Cartesian path requires a discontinuous wrist branch')
++        items.append({'q':q.tolist(),'p':p.tolist(),'R':R.tolist(),'gap_m':gap})
+     return {'phase':phase,'distance_m':float(np.linalg.norm(p1-p0)),'angle_rad':float(angle),'items':items}
+ 
+ 
+@@ -74,6 +109,36 @@
+     R=np.array([[0.,0.,1.],[0.,1.,0.],[-1.,0.,0.]])
+     pad=np.array([object_center[0],object_center[1],bottom+h*height_m])
+     return pad-R@local,R
++
++
++def clear_proximal_grasp_target(m,d,target,R,gap,object_center,object_length,clearance=.001):
++    """Keep low proximal pads off the table while distal pads still grasp the object.
++
++    Only fore-aft contact location changes. Height, orientation, object and
++    table are unchanged. The returned path still requires collision_gate.
++    """
++    target=np.asarray(target).copy();q=solve_pose(m,d.qpos[:6],target,R)
++    s=mujoco.MjData(m);s.qpos[:6]=q;s.qpos[6:8]=[gap/2,-gap/2];mujoco.mj_fwdPosition(m,s)
++    table=mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_GEOM,'research_table')
++    top=s.geom_xpos[table,2]+m.geom_size[table,2];front=s.geom_xpos[table,0]-m.geom_size[table,0];shift=0.
++    for link in [7,8]:
++        g=mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_GEOM,f'link{link}_collision_1');rot=s.geom_xmat[g].reshape(3,3);extent=np.abs(rot)@m.geom_size[g]
++        if s.geom_xpos[g,2]-extent[2]<top+clearance:
++            shift=min(shift,front-clearance-(s.geom_xpos[g,0]+extent[0]))
++    if shift:
++        original=target.copy()
++        for _ in range(20):
++            candidate=original+[shift,0,0];q=solve_pose(m,q,candidate,R)
++            s.qpos[:6]=q;mujoco.mj_fwdPosition(m,s)
++            distal=mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_GEOM,'link7_collision_0')
++            extent=np.abs(s.geom_xmat[distal].reshape(3,3))@m.geom_size[distal]
++            overlap=min(s.geom_xpos[distal,0]+extent[0],object_center[0]+object_length/2)-max(s.geom_xpos[distal,0]-extent[0],object_center[0]-object_length/2)
++            if overlap<.005:raise IKError('No table-clear grasp with at least 5mm distal object overlap')
++            pads=[mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_GEOM,f'link{i}_collision_{j}') for i in [7,8] for j in [0,1]]
++            if min(float(mujoco.mj_geomDistance(m,s,g,table,.2,None)) for g in pads)>=clearance:return candidate
++            shift-=.002
++        raise IKError('No collision-clear low grasp target')
++    return target
+ 
+ 
+ def joint_tilt_segment(m,seed,target,rotation,gap,phase):
+@@ -97,16 +162,24 @@
+ def task_pose_segment(m,seed,p0,R0,target,Rtarget,gap,phase):
+     # Reuse the proven bounded joint route when Cartesian intermediate poses
+     # cross the wrist singularity. End pose and collision checks are unchanged.
+-    if phase in ['tilt','transport','push_preapproach']:
++    try:
++        return pose_segment(m,seed,p0,R0,target,Rtarget,gap,phase)
++    except IKError:
++        if phase not in ['lift','tilt','transport','push_preapproach','align','approach','insert']:raise
+         segment=joint_tilt_segment(m,seed,target,Rtarget,gap,phase)
+         segment['max_orientation_deviation_rad']=max(float(np.linalg.norm(rotation_vector(np.asarray(i['R'])@Rtarget.T))) for i in segment['items'])
++        if phase=='insert':
++            points=np.asarray([i['p'] for i in segment['items']])
++            lateral=float(np.linalg.norm(points[:,:2]-np.asarray(p0)[:2],axis=1).max())
++            if lateral>.002 or np.any(np.diff(points[:,2])>1e-8) or segment['max_orientation_deviation_rad']>math.radians(3):
++                raise IKError('No bounded monotone insertion route with unchanged endpoint')
++            segment['bounded_insertion_route']=dict(max_lateral_m=lateral,lateral_limit_m=.002,orientation_limit_rad=math.radians(3),monotone_down=True)
+         return segment
+-    return pose_segment(m,seed,p0,R0,target,Rtarget,gap,phase)
+ 
+ 
+ def collision_gate(m,initial,segments):
+     d=mujoco.MjData(m);mujoco.mj_copyData(d,m,initial)
+-    fixtures=[mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_GEOM,n) for n in FIXTURE_NAMES]
++    fixtures=[i for n in FIXTURE_NAMES if (i:=mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_GEOM,n))>=0]
+     table=mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_GEOM,'research_table')
+     robots=[g for g in range(m.ngeom) if contact_group(m,g) in ['tool','other_robot'] and (m.geom_contype[g] or m.geom_conaffinity[g])]
+     minfix=1.;mintable=1.;first=None;self_first=None;position_error=0.;rotation_error=0.
+@@ -124,7 +197,7 @@
+             for con in d.contact:
+                 if con.dist>=0 or con.exclude or np.any(con.flex>=0):continue
+                 if all(int(g) in robots for g in con.geom) and self_first is None:self_first={'phase':seg['phase'],'geom_ids':con.geom.tolist(),'dist_m':float(con.dist)}
+-    return {'pass':minfix>=0 and mintable>=0 and self_first is None and position_error<2e-5 and rotation_error<1e-5,'max_ik_position_error_m':position_error,'max_ik_rotation_error_rad':rotation_error,'min_robot_fixture_distance_m':minfix,'min_robot_table_distance_m':mintable,'first_fixture_collision':first,'first_self_collision':self_first,'scope':'<=1mm/1deg sampled collision geometry, nominal ideal carried object only; actual physics still required'}
++    return {'pass':minfix>=0 and mintable>=0 and self_first is None and position_error<2e-5 and rotation_error<1e-5,'max_ik_position_error_m':position_error,'max_ik_rotation_error_rad':rotation_error,'min_robot_fixture_distance_m':minfix,'min_robot_table_distance_m':mintable,'first_fixture_collision':first,'first_self_collision':self_first,'scope':'<=1mm/1deg sampled collision geometry, robot geometry only; actual Flex contact and deformation require physics audit'}
+ 
+ 
+ def nominal_path(m,d,c):
+--- before/minimal_scene/collect_preliminary.py
++++ after/minimal_scene/collect_preliminary.py
+@@ -29,7 +29,7 @@
+ 
+ 
+ def is_ik(result):
+-    return result.get('status') == 'execution_error' and bool(re.search(r'\bIK\b', result.get('error') or ''))
++    return result.get('status') == 'execution_error' and (result.get('error_kind') == 'ik' or bool(re.search(r'\bIK\b', result.get('error') or '')))
+ 
+ 
+ def validate_result(result):
+--- before/minimal_scene/initial_layout.py
++++ after/minimal_scene/initial_layout.py
+@@ -52,7 +52,7 @@
+                 jacobian_singular_values=sv.tolist(),jacobian_condition=float(sv[0]/sv[-1]))
+ 
+ 
+-def apply_home_contact_layout(material,fixture,dimensions,clearance,robot,task,height_ratio,push_working_clearance_m=0.):
++def apply_home_contact_layout(material,fixture,dimensions,clearance,robot,task,height_ratio,push_working_clearance_m=0.,working_clearance_m=0.):
+     """Translate the environment to the home grasp/contact frame, not past the fingertips."""
+     layout=apply_home_gripper_layout(copy.deepcopy(material),copy.deepcopy(fixture),dimensions,clearance,robot)
+     wrist=np.asarray(layout['wrist_world_m']);Rhome=np.asarray(layout['wrist_R_world'])
+@@ -72,8 +72,9 @@
+     if task=='insertion':top-=layout['flex_collision_radius_m']  # grasp_target uses the actual material-node bottom.
+     center=pad_target.copy();center[2]=top+dimensions[2]/2+.0005
+     if task=='push':center[:2]=layout['object_center_world_m'][:2]
+-    if task=='push' and push_working_clearance_m:
+-        if push_working_clearance_m<0:raise ValueError('Positive working clearance required')
++    working=push_working_clearance_m if task=='push' else working_clearance_m
++    if working:
++        if working<0:raise ValueError('Positive working clearance required')
+         # Raise the work surface for a nonsingular contact pose. Translate it
+         # forward enough that its front edge stays beyond the HOME fingertips.
+         forward=np.asarray(layout['forward_horizontal_world']);dev=material['piper_scene_development_only']
+@@ -81,12 +82,13 @@
+         edge=float(shifted_table@forward-np.abs(forward)@np.asarray(dev['table_halfsize_m']))
+         ready_distance=max(dimensions[0]+clearance,push_working_clearance_m/2)
+         forward_shift=max(0.,layout['pad_front_projection_m']+clearance-edge,ready_distance)
+-        center+=forward*forward_shift;center[2]+=push_working_clearance_m
++        center+=forward*forward_shift;center[2]+=working
+     delta=center-old_center;dev=material['piper_scene_development_only']
+     dev['block_center_m']=center.tolist();dev['table_center_m']=(np.asarray(dev['table_center_m'])+delta).tolist()
+     fixture['mouth_world_m']=(np.asarray(fixture['mouth_world_m'])+delta).tolist()
+     forward=np.asarray(layout['forward_horizontal_world'])
+     layout.update(mode='home_contact_frames',task=task,placement_height_ratio=height_ratio,
++                  working_clearance_m=working,
+                   push_working_clearance_m=push_working_clearance_m if task=='push' else 0.,
+                   push_preapproach_m=max(dimensions[0]+clearance,push_working_clearance_m/2) if task=='push' and push_working_clearance_m else 0.,
+                   contact_reference_world_m=pad_target.tolist(),required_grasp_R_world=Rtarget.tolist(),
+--- before/minimal_scene/research_tasks.py
++++ after/minimal_scene/research_tasks.py
+@@ -22,7 +22,7 @@
+ from research_spec import mass_matches, mass_verification
+ from initial_layout import apply_home_gripper_layout,apply_home_contact_layout
+ from research_spec import insertion_slot_width,INSERTION_SLOT_WIDTH_RATIO
+-from grasp_insertion_geometry import task_pose_segment
++from grasp_insertion_geometry import task_pose_segment,clear_proximal_grasp_target
+ 
+ DEFAULT_CONFIG=ROOT/'config/research_b3_b5.json'
+ 
+@@ -90,7 +90,8 @@
+         layout=apply_home_contact_layout(material,fixture,profile['dimensions_xyz_m'],
+                                         c['initial_layout']['front_clearance_m'],DEFAULT_ROBOT,task,
+                                         c['initial_layout']['reference_height_ratio'][task],
+-                                        c['initial_layout'].get('push_working_clearance_m',0.))
++                                        c['initial_layout'].get('push_working_clearance_m',0.),
++                                        c['initial_layout'].get('insertion_working_clearance_m',c['initial_layout'].get('working_clearance_m',0.)) if task=='insertion' else c['initial_layout'].get('working_clearance_m',0.))
+     log=EpisodeLog(output);start=time.monotonic();phase='setup';steps=0;obs=None;m=d=None;viewer=None
+     summary=dict(task=task,status='started',J=None,raw_score=None,research_success=None,eligible_for_dataset=False,
+                  evaluation_complete=False,numerically_valid=None,score_valid=False)
+@@ -195,6 +196,8 @@
+             if reached is not None and d.time<=reached+4.+dt*.1:
+                 hold_elapsed+=dt;hold_good+=dt*int(state['envelope_height_m']>=.05)
+             if steps%stride==0:record(state)
++            if task=='insertion' and phase=='transport' and (state.get('insertion_wall_left_contacts',0) or state.get('insertion_wall_right_contacts',0)):
++                record(state);raise PhysicalStop('early_fixture_contact_transport')
+             if state['robot_table_contacts'] or state.get('robot_fixture_contacts',0):
+                 record(state);raise PhysicalStop('robot_environment_contact')
+             if viewer and steps%20==0:
+@@ -274,9 +277,12 @@
+             nonlocal q
+             p=obs.s.xpos[wrist].copy();R=obs.s.xmat[wrist].reshape(3,3).copy()
+             seg=task_pose_segment(m,d.qpos[:6],p,R,np.asarray(target),Rtarget,gap,name)
+-            if task=='insertion':
++            if task in ['lift','push','insertion']:
+                 gate=collision_gate(m,d,[seg]);log.write_json('path_'+name+'.json',dict(segment=seg,gate=gate))
+                 if not gate['pass']:raise PhysicalStop('geometry_blocked_'+name)
++                if task=='lift' and name=='approach' and gate['min_robot_table_distance_m']<.01:
++                    speed=min(speed,.005)
++                    log.write_json('approach_speed.json',dict(speed_m_s=speed,reason='planned table clearance below 10mm; preserve existing servo'))
+             joint_travel=sum(float(np.max(np.abs(np.asarray(b['q'])-a['q']))) for a,b in zip(seg['items'],seg['items'][1:]))
+             transition(name);n=max(1,round(max(seg['distance_m']/speed,seg['angle_rad']/math.radians(10),joint_travel*.7)/dt));items=seg['items']
+             for i in range(n):
+@@ -284,7 +290,7 @@
+                 q=np.array(items[j]['q'])*(1-w)+np.array(items[j+1]['q'])*w
+                 state=advance(q,np.array(items[j]['p'])*(1-w)+np.array(items[j+1]['p'])*w)
+                 if grasp_required and not all(state['counts']):record(state);raise PhysicalStop('bilateral_contact_lost_'+name)
+-            if (grasp_required and name in ['lift','transport','tilt','align']) or (task=='push' and name in ['preapproach_raise','contact_height_align','push_preapproach','lateral_align']):
++            if (grasp_required and name in ['lift','transport','tilt','align']) or (task=='push' and name in ['preapproach_raise','contact_height_align','push_preapproach','lateral_align']) or (task in ['lift','insertion'] and name=='preapproach_raise'):
+                 stable=0.
+                 for _ in range(round(2./dt)):
+                     state=advance(q,np.asarray(items[-1]['p']))
+@@ -357,10 +363,13 @@
+                 post_release_displacement_m=(state['center']-release_center).tolist(),fallen=fallen,engineering_result='evaluated')
+         else:
+             if task=='insertion':
+-                p=obs.s.xpos[wrist].copy();R=obs.s.xmat[wrist].reshape(3,3).copy();move(p+[0,0,.02],R,'preapproach_raise',.02)
++                p=obs.s.xpos[wrist].copy();R=obs.s.xmat[wrist].reshape(3,3).copy();move(p+[0,0,max(.02,layout.get('working_clearance_m',0.) if layout else 0.)],R,'preapproach_raise',.02)
+                 state=obs.state(d);target,Rgrasp=grasp_target(m,d,state['center'],state['height_m']+top,a['height_ratio'],W,H)
+-                move(target,Rgrasp,'approach',.02)
++                move(target,Rgrasp,'approach',.01)
+             else:
++                if layout and layout.get('working_clearance_m'):
++                    p=obs.s.xpos[wrist].copy();R=obs.s.xmat[wrist].reshape(3,3).copy()
++                    move(p+[0,0,layout['working_clearance_m']],R,'preapproach_raise',.02)
+                 p=obs.s.xpos[wrist].copy();Rgrasp=obs.s.xmat[wrist].reshape(3,3).copy();pad=obs.pads[0]
+                 dz=top+a['height_ratio']*H-obs.s.geom_xpos[pad,2];target=p+[0,0,dz]
+                 if layout:
+@@ -368,7 +377,18 @@
+                     # The calibrated initial placement defines the grasp target;
+                     # do not chase micrometre table-settling drift at a singular home.
+                     target[:2]+=np.asarray(material['piper_scene_development_only']['block_center_m'])[:2]-pad_center[:2]
+-                move(target,Rgrasp,'approach',.02)
++                if layout and layout.get('working_clearance_m'):
++                    current_R=obs.s.xmat[wrist].reshape(3,3)
++                    local=(obs.s.geom_xpos[[obs.pads[0],obs.pads[2]]].mean(axis=0)-p)@current_R
++                    Rgrasp=np.asarray(layout['wrist_R_world'])
++                    pad_goal=np.asarray(material['piper_scene_development_only']['block_center_m']).copy()
++                    pad_goal[2]=top+a['height_ratio']*H
++                    target=pad_goal-Rgrasp@local
++                nominal_target=target.copy()
++                target=clear_proximal_grasp_target(m,d,target,Rgrasp,gap,state['center'],x,.0015)
++                log.write_json('grasp_target.json',dict(target_m=target.tolist(),R=Rgrasp.tolist(),
++                    fore_aft_clearance_adjustment_m=float(target[0]-nominal_target[0]),contact_height_ratio=a['height_ratio']))
++                move(target,Rgrasp,'approach',.005 if abs(target[0]-nominal_target[0])>1e-6 else .02)
+             transition('close');force_active=False
+             for _ in range(round(.07/.01/dt)):
+                 gap=max(.001,gap-.01*dt);state=advance(q)
+@@ -442,7 +462,13 @@
+                 axis=obs.s.xaxis[obs.joint7].copy();axis*=1 if axis[1]>=0 else -1
+                 state=obs.state(d);p=obs.s.xpos[wrist].copy();R=obs.s.xmat[wrist].reshape(3,3).copy()
+                 target,Rtilt=tilt_target(Rgrasp,R,axis,a['tilt_deg'],p,state['center']);move(target,Rtilt,'tilt',.02,True)
+-                state=obs.state(d);shift=np.asarray(fixture['mouth_world_m'])[:2]-state['center'][:2]
++                state=obs.state(d)
++                vertices=obs.s.flexvert_xpos.copy()
++                leading=vertices[vertices[:,2]<=vertices[:,2].min()+.015]
++                footprint=(leading[:,:2].min(axis=0)+leading[:,:2].max(axis=0))/2
++                shift=np.asarray(fixture['mouth_world_m'])[:2]-footprint
++                log.write_json('alignment_target.json',dict(reference='actual lower 15mm vertex footprint center',
++                    selected_vertices=len(leading),footprint_center_xy_m=footprint.tolist(),shift_xy_m=shift.tolist()))
+                 move(obs.s.xpos[wrist]+[shift[0],shift[1],0],Rtilt,'align',.02,True)
+                 state=obs.state(d);depth=state['inside_leading_depth_m']
+                 if depth is None:raise PhysicalStop('outside_aperture_before_insert')
+--- before/minimal_scene/config/research_b3_b5.json
++++ after/minimal_scene/config/research_b3_b5.json
+@@ -4,6 +4,8 @@
+   "initial_pose": {"arm_qpos_rad": [0, 0, 0, 0, 0, 0], "approval": "user-confirmed default Viewer zero-arm pose"},
+   "initial_layout": {"mode": "home_contact_frames", "front_clearance_m": 0.005,
+     "push_working_clearance_m": 0.04,
++    "working_clearance_m": 0.04,
++    "insertion_working_clearance_m": 0.08,
+     "reference_height_ratio": {"lift": 0.55, "push": 0.55, "insertion": 0.8}},
+   "contact_model": {"solref": [0.004, 1.0]},
+   "calibration": null,

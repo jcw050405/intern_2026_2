@@ -1,0 +1,47 @@
+{
+  "args": {
+    "backend": "cpu",
+    "device": "cuda:0",
+    "batch": 1,
+    "label": "cpu316_replay",
+    "parity": false
+  },
+  "mujoco": "3.16.0",
+  "timings": {
+    "start_unix": 1792241148.9099123,
+    "xml_compile_s": 0.23230509800487198,
+    "cpu_initialization_s": 0.0013199130044085905,
+    "physics_with_observation_s": 3.3178892260038992,
+    "save_npz_s": 0.0017434379988117144,
+    "end_unix": 1792241152.464044
+  },
+  "status": "completed",
+  "trace_origin": "/home/rllab/selective_probing_minimal_sim/benchmarks/20261017T214053_minimal_gpu_validation/cpu313_reference/episode_000",
+  "model": {
+    "nv": 200,
+    "nflex": 1,
+    "nflexvert": 64,
+    "nflexelem": 162,
+    "dt": 0.001,
+    "integrator": 4,
+    "solver": 2,
+    "damping": [
+      0.01
+    ],
+    "nsteps": 3500
+  },
+  "warnings": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "aggregate_steps": 3500,
+  "steps_per_s": 1054.8875389114291,
+  "episodes_per_s": 0.3013964396889798,
+  "sim_time_per_wall": 1.0548875389114292,
+  "maxrss_kib": 461132
+}

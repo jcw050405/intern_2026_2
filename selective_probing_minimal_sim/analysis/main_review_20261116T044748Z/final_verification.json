@@ -1,0 +1,15 @@
+{
+  "verified_at_unix": 1794804976.4897227,
+  "raw_collection_files_unchanged": 91191,
+  "raw_collection_size_mtime_unchanged": true,
+  "consumed_raw_hashes_verified": true,
+  "production_source_and_config_fingerprints_unchanged": true,
+  "collector_stopped": true,
+  "active_collector_and_task_processes": [],
+  "locks_unoccupied": true,
+  "viewer_commands_resolve_to_verified_24_episodes": true,
+  "scalar_S1_ST_and_seed_checked": true,
+  "old_document_bodies_preserved": true,
+  "new_markdown_only": "docs/CHAT_HANDOFF_20261116.md",
+  "no_simulations_or_viewer_windows_started": true
+}

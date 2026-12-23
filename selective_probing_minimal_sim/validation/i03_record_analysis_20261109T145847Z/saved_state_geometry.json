@@ -1,0 +1,23 @@
+{
+  "method": "mj_setState + mj_fwdPosition on saved final state; no mj_step/time integration",
+  "time_s": 29.13700000004811,
+  "robot_fixture_contacts": [
+    {
+      "geoms": [
+        "insertion_wall_left",
+        "link7_collision_0"
+      ],
+      "dist_m": -1.8242149692916638e-06,
+      "position_world_m": [
+        0.27910390063776963,
+        -0.021543985062702196,
+        0.27211000889251535
+      ],
+      "exclude": 0,
+      "flex": [
+        -1,
+        -1
+      ]
+    }
+  ]
+}

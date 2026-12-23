@@ -1,0 +1,25 @@
+{
+  "process_id": 348755,
+  "concurrent_collection_lock_blocked": true,
+  "first_row_status": "execution_error",
+  "first_row_J": null,
+  "first_row_traceback_preserved": true,
+  "next_row_exists": true,
+  "next_row_state": "finished",
+  "changed_original_files": [],
+  "free_bytes": 331540992000,
+  "progress_snapshot": {
+    "planned": 3072,
+    "finished_rows": 3,
+    "task_runs": 3,
+    "valid": 0,
+    "zero_J": 0,
+    "ik_errors": 3,
+    "numerical_invalid": 0,
+    "other_errors": 0,
+    "other_execution_errors": 0,
+    "calibration_failures": 0,
+    "remaining": 3069
+  },
+  "finished": false
+}

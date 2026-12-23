@@ -1,0 +1,10 @@
+action,bin,lower,upper,n,valid,null,positive
+grip_force_N,low,3.0,4.0,344,318,26,2
+grip_force_N,middle,4.0,5.0,344,304,40,10
+grip_force_N,high,5.0,6.0,336,274,62,16
+height_ratio,low,0.5,0.6333333333333333,344,322,22,28
+height_ratio,middle,0.6333333333333333,0.7666666666666666,336,316,20,0
+height_ratio,high,0.7666666666666666,0.9,344,258,86,0
+tilt_deg,low,-15.0,-5.0,336,294,42,20
+tilt_deg,middle,-5.0,5.0,344,301,43,8
+tilt_deg,high,5.0,15.0,344,301,43,0

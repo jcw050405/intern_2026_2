@@ -1,0 +1,1383 @@
+{
+  "seed": 2026112401,
+  "shared_across_tasks": true,
+  "pilot_ids": [
+    "S011",
+    "S041",
+    "S029"
+  ],
+  "scenarios": [
+    {
+      "scenario_id": "S000",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.4837559272332954,
+        0.12297534213015837,
+        0.7334023692723263
+      ],
+      "properties": {
+        "mass_kg": 0.10191362617432613,
+        "keff_N_mm": 0.3860827394911108,
+        "mu_table": 0.7600621323450937
+      }
+    },
+    {
+      "scenario_id": "S001",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.1346311325387255,
+        0.15566519614233776,
+        0.2854379920598179
+      ],
+      "properties": {
+        "mass_kg": 0.03557991518235785,
+        "keff_N_mm": 0.4089656372996364,
+        "mu_table": 0.35689419285383617
+      }
+    },
+    {
+      "scenario_id": "S002",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.041878803196379155,
+        0.3262914533467326,
+        0.02943412185595562
+      ],
+      "properties": {
+        "mass_kg": 0.01795697260731204,
+        "keff_N_mm": 0.5284040173427128,
+        "mu_table": 0.12649070967036005
+      }
+    },
+    {
+      "scenario_id": "S003",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.4169008230948924,
+        0.1876138535191264,
+        0.29464637911691793
+      ],
+      "properties": {
+        "mass_kg": 0.08921115638802955,
+        "keff_N_mm": 0.43132969746338845,
+        "mu_table": 0.3651817412052262
+      }
+    },
+    {
+      "scenario_id": "S004",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.9555190480386301,
+        0.6342019986127923,
+        0.4203850509214211
+      ],
+      "properties": {
+        "mass_kg": 0.19154861912733973,
+        "keff_N_mm": 0.7439413990289545,
+        "mu_table": 0.47834654582927905
+      }
+    },
+    {
+      "scenario_id": "S005",
+      "stratum": "boundary",
+      "unit_properties": [
+        1.0,
+        1.0,
+        0.0
+      ],
+      "properties": {
+        "mass_kg": 0.2,
+        "keff_N_mm": 1.0,
+        "mu_table": 0.1
+      }
+    },
+    {
+      "scenario_id": "S006",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.6970321089835814,
+        0.6739925096695127,
+        0.03125913235190203
+      ],
+      "properties": {
+        "mass_kg": 0.14243610070688048,
+        "keff_N_mm": 0.7717947567686589,
+        "mu_table": 0.12813321911671183
+      }
+    },
+    {
+      "scenario_id": "S007",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.45801927294164047,
+        0.1624424769634487,
+        0.5683618873455449
+      ],
+      "properties": {
+        "mass_kg": 0.09702366185891169,
+        "keff_N_mm": 0.41370973387441407,
+        "mu_table": 0.6115256986109905
+      }
+    },
+    {
+      "scenario_id": "S008",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.24548630383383163,
+        0.8922146400476808,
+        0.326278288958734
+      ],
+      "properties": {
+        "mass_kg": 0.05664239772842801,
+        "keff_N_mm": 0.9245502480333765,
+        "mu_table": 0.39365046006286064
+      }
+    },
+    {
+      "scenario_id": "S009",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.40567650827006996,
+        0.9378122777091835,
+        0.9934536788869406
+      ],
+      "properties": {
+        "mass_kg": 0.08707853657131329,
+        "keff_N_mm": 0.9564685943964284,
+        "mu_table": 0.9941083109982465
+      }
+    },
+    {
+      "scenario_id": "S010",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.36583276454685365,
+        0.1745204468471494,
+        0.7301836039147249
+      ],
+      "properties": {
+        "mass_kg": 0.0795082252639022,
+        "keff_N_mm": 0.4221643127930046,
+        "mu_table": 0.7571652435232524
+      }
+    },
+    {
+      "scenario_id": "S011",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.1413225227200895,
+        0.23212872403307772,
+        0.5955410300242232
+      ],
+      "properties": {
+        "mass_kg": 0.036851279316817004,
+        "keff_N_mm": 0.4624901068231544,
+        "mu_table": 0.6359869270218009
+      }
+    },
+    {
+      "scenario_id": "S012",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.17969873435890216,
+        0.7017268200523363,
+        0.7487928146299485
+      ],
+      "properties": {
+        "mass_kg": 0.04414275952819141,
+        "keff_N_mm": 0.7912087740366354,
+        "mu_table": 0.7739135331669537
+      }
+    },
+    {
+      "scenario_id": "S013",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.5472130044821059,
+        0.24102845781616822,
+        0.18491890661096166
+      ],
+      "properties": {
+        "mass_kg": 0.11397047085160011,
+        "keff_N_mm": 0.4687199204713177,
+        "mu_table": 0.2664270159498655
+      }
+    },
+    {
+      "scenario_id": "S014",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.4333346448606864,
+        0.4159308644108276,
+        0.434116469832162
+      ],
+      "properties": {
+        "mass_kg": 0.09233358252353041,
+        "keff_N_mm": 0.5911516050875794,
+        "mu_table": 0.4907048228489458
+      }
+    },
+    {
+      "scenario_id": "S015",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.5466918971783727,
+        0.9906958312368066,
+        0.16689594962821097
+      ],
+      "properties": {
+        "mass_kg": 0.11387146046389082,
+        "keff_N_mm": 0.9934870818657646,
+        "mu_table": 0.2502063546653899
+      }
+    },
+    {
+      "scenario_id": "S016",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.7607600449685598,
+        0.1727254141832617,
+        0.19140313758334648
+      ],
+      "properties": {
+        "mass_kg": 0.15454440854402637,
+        "keff_N_mm": 0.42090778992828315,
+        "mu_table": 0.2722628238250119
+      }
+    },
+    {
+      "scenario_id": "S017",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.43955573966110806,
+        0.29629525988090966,
+        0.35375046731716453
+      ],
+      "properties": {
+        "mass_kg": 0.09351559053561052,
+        "keff_N_mm": 0.5074066819166367,
+        "mu_table": 0.4183754205854481
+      }
+    },
+    {
+      "scenario_id": "S018",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.8514481959163438,
+        0.47317911760471987,
+        0.44720234522557456
+      ],
+      "properties": {
+        "mass_kg": 0.17177515722410533,
+        "keff_N_mm": 0.6312253823233038,
+        "mu_table": 0.5024821107030171
+      }
+    },
+    {
+      "scenario_id": "S019",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.4500141677920362,
+        0.7697231397531943,
+        0.7325759544575317
+      ],
+      "properties": {
+        "mass_kg": 0.09550269188048686,
+        "keff_N_mm": 0.8388061978272359,
+        "mu_table": 0.7593183590117785
+      }
+    },
+    {
+      "scenario_id": "S020",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.46668057786088346,
+        0.7426896338009384,
+        0.0039623646506977694
+      ],
+      "properties": {
+        "mass_kg": 0.09866930979356785,
+        "keff_N_mm": 0.8198827436606568,
+        "mu_table": 0.10356612818562799
+      }
+    },
+    {
+      "scenario_id": "S021",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.45882022778050835,
+        0.13625866232452555,
+        0.8472566686756602
+      ],
+      "properties": {
+        "mass_kg": 0.09717584327829658,
+        "keff_N_mm": 0.39538106362716785,
+        "mu_table": 0.8625310018080942
+      }
+    },
+    {
+      "scenario_id": "S022",
+      "stratum": "boundary",
+      "unit_properties": [
+        0.5,
+        0.5,
+        0.0
+      ],
+      "properties": {
+        "mass_kg": 0.105,
+        "keff_N_mm": 0.6499999999999999,
+        "mu_table": 0.1
+      }
+    },
+    {
+      "scenario_id": "S023",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.062444663791443866,
+        0.3893693124876454,
+        0.1575454329900945
+      ],
+      "properties": {
+        "mass_kg": 0.021864486120374334,
+        "keff_N_mm": 0.5725585187413518,
+        "mu_table": 0.24179088969108506
+      }
+    },
+    {
+      "scenario_id": "S024",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.3394004206628639,
+        0.46919312941864244,
+        0.4714907294246643
+      ],
+      "properties": {
+        "mass_kg": 0.07448607992594414,
+        "keff_N_mm": 0.6284351905930496,
+        "mu_table": 0.5243416564821979
+      }
+    },
+    {
+      "scenario_id": "S025",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.16472488048607714,
+        0.3391972046603835,
+        0.9360226552681811
+      ],
+      "properties": {
+        "mass_kg": 0.04129772729235466,
+        "keff_N_mm": 0.5374380432622684,
+        "mu_table": 0.942420389741363
+      }
+    },
+    {
+      "scenario_id": "S026",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.8718026784439235,
+        0.36034642011719764,
+        0.9658412309110123
+      ],
+      "properties": {
+        "mass_kg": 0.17564250890434546,
+        "keff_N_mm": 0.5522424940820383,
+        "mu_table": 0.969257107819911
+      }
+    },
+    {
+      "scenario_id": "S027",
+      "stratum": "boundary",
+      "unit_properties": [
+        0.0,
+        1.0,
+        1.0
+      ],
+      "properties": {
+        "mass_kg": 0.01,
+        "keff_N_mm": 1.0,
+        "mu_table": 1.0
+      }
+    },
+    {
+      "scenario_id": "S028",
+      "stratum": "boundary",
+      "unit_properties": [
+        0.0,
+        0.5,
+        0.5
+      ],
+      "properties": {
+        "mass_kg": 0.01,
+        "keff_N_mm": 0.6499999999999999,
+        "mu_table": 0.55
+      }
+    },
+    {
+      "scenario_id": "S029",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.8119265223585763,
+        0.8844265432977958,
+        0.3774309843524356
+      ],
+      "properties": {
+        "mass_kg": 0.16426603924812952,
+        "keff_N_mm": 0.919098580308457,
+        "mu_table": 0.4396878859171921
+      }
+    },
+    {
+      "scenario_id": "S030",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.9656618812694889,
+        0.9994778118561864,
+        0.5745694981161223
+      ],
+      "properties": {
+        "mass_kg": 0.1934757574412029,
+        "keff_N_mm": 0.9996344682993306,
+        "mu_table": 0.6171125483045101
+      }
+    },
+    {
+      "scenario_id": "S031",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.39896909745856646,
+        0.2726916082602381,
+        0.6574359601780808
+      ],
+      "properties": {
+        "mass_kg": 0.08580412851712763,
+        "keff_N_mm": 0.49088412578216667,
+        "mu_table": 0.6916923641602727
+      }
+    },
+    {
+      "scenario_id": "S032",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.8501408626258689,
+        0.04542619830266259,
+        0.07030217798706129
+      ],
+      "properties": {
+        "mass_kg": 0.17152676389891508,
+        "keff_N_mm": 0.3317983388118638,
+        "mu_table": 0.16327196018835516
+      }
+    },
+    {
+      "scenario_id": "S033",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.8525684179594759,
+        0.9991077909848121,
+        0.8744032718613395
+      ],
+      "properties": {
+        "mass_kg": 0.17198799941230045,
+        "keff_N_mm": 0.9993754536893684,
+        "mu_table": 0.8869629446752055
+      }
+    },
+    {
+      "scenario_id": "S034",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.5655515413299526,
+        0.7148370281383001,
+        0.08946173160374693
+      ],
+      "properties": {
+        "mass_kg": 0.11745479285269098,
+        "keff_N_mm": 0.8003859196968099,
+        "mu_table": 0.18051555844337225
+      }
+    },
+    {
+      "scenario_id": "S035",
+      "stratum": "boundary",
+      "unit_properties": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "properties": {
+        "mass_kg": 0.01,
+        "keff_N_mm": 0.3,
+        "mu_table": 0.1
+      }
+    },
+    {
+      "scenario_id": "S036",
+      "stratum": "boundary",
+      "unit_properties": [
+        1.0,
+        0.0,
+        1.0
+      ],
+      "properties": {
+        "mass_kg": 0.2,
+        "keff_N_mm": 0.3,
+        "mu_table": 1.0
+      }
+    },
+    {
+      "scenario_id": "S037",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.612022740424827,
+        0.6464235899825128,
+        0.6823828925247017
+      ],
+      "properties": {
+        "mass_kg": 0.12628432068071713,
+        "keff_N_mm": 0.752496512987759,
+        "mu_table": 0.7141446032722316
+      }
+    },
+    {
+      "scenario_id": "S038",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.6206066057662064,
+        0.964112846053482,
+        0.046406926929797976
+      ],
+      "properties": {
+        "mass_kg": 0.12791525509557922,
+        "keff_N_mm": 0.9748789922374375,
+        "mu_table": 0.1417662342368182
+      }
+    },
+    {
+      "scenario_id": "S039",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.5139774855752519,
+        0.4350634744525057,
+        0.7964588857056094
+      ],
+      "properties": {
+        "mass_kg": 0.10765572225929786,
+        "keff_N_mm": 0.6045444321167539,
+        "mu_table": 0.8168129971350485
+      }
+    },
+    {
+      "scenario_id": "S040",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.7470576217654276,
+        0.7543967760245661,
+        0.282283796370948
+      ],
+      "properties": {
+        "mass_kg": 0.15194094813543124,
+        "keff_N_mm": 0.8280777432171962,
+        "mu_table": 0.3540554167338532
+      }
+    },
+    {
+      "scenario_id": "S041",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.56568312717331,
+        0.42602746015805704,
+        0.508271138979431
+      ],
+      "properties": {
+        "mass_kg": 0.1174797941629289,
+        "keff_N_mm": 0.5982192221106399,
+        "mu_table": 0.5574440250814879
+      }
+    },
+    {
+      "scenario_id": "S042",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.9423559388535356,
+        0.8682757081129547,
+        0.3160206413075104
+      ],
+      "properties": {
+        "mass_kg": 0.1890476283821718,
+        "keff_N_mm": 0.9077929956790682,
+        "mu_table": 0.3844185771767594
+      }
+    },
+    {
+      "scenario_id": "S043",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.5983254388248214,
+        0.8765050774381618,
+        0.4290687636204229
+      ],
+      "properties": {
+        "mass_kg": 0.12368183337671605,
+        "keff_N_mm": 0.9135535542067132,
+        "mu_table": 0.4861618872583806
+      }
+    },
+    {
+      "scenario_id": "S044",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.37011342303774863,
+        0.8621430521742645,
+        0.7426491381161123
+      ],
+      "properties": {
+        "mass_kg": 0.08032155037717223,
+        "keff_N_mm": 0.903500136521985,
+        "mu_table": 0.768384224304501
+      }
+    },
+    {
+      "scenario_id": "S045",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.27976139885516704,
+        0.6914047067948926,
+        0.22303157476498847
+      ],
+      "properties": {
+        "mass_kg": 0.06315466578248173,
+        "keff_N_mm": 0.7839832947564248,
+        "mu_table": 0.30072841728848965
+      }
+    },
+    {
+      "scenario_id": "S046",
+      "stratum": "boundary",
+      "unit_properties": [
+        0.5,
+        0.0,
+        0.5
+      ],
+      "properties": {
+        "mass_kg": 0.105,
+        "keff_N_mm": 0.3,
+        "mu_table": 0.55
+      }
+    },
+    {
+      "scenario_id": "S047",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.7005999785857558,
+        0.7352744515344486,
+        0.5261824764548559
+      ],
+      "properties": {
+        "mass_kg": 0.14311399593129362,
+        "keff_N_mm": 0.8146921160741141,
+        "mu_table": 0.5735642288093704
+      }
+    },
+    {
+      "scenario_id": "S048",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.18935557068350672,
+        0.2570023396657971,
+        0.3741039025145453
+      ],
+      "properties": {
+        "mass_kg": 0.04597755842986628,
+        "keff_N_mm": 0.479901637766058,
+        "mu_table": 0.4366935122630907
+      }
+    },
+    {
+      "scenario_id": "S049",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.47516652034872786,
+        0.6248098736668691,
+        0.5392631299767705
+      ],
+      "properties": {
+        "mass_kg": 0.1002816388662583,
+        "keff_N_mm": 0.7373669115668083,
+        "mu_table": 0.5853368169790935
+      }
+    },
+    {
+      "scenario_id": "S050",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.8439909212383409,
+        0.8435516153294595,
+        0.11927599923184662
+      ],
+      "properties": {
+        "mass_kg": 0.17035827503528478,
+        "keff_N_mm": 0.8904861307306216,
+        "mu_table": 0.20734839930866195
+      }
+    },
+    {
+      "scenario_id": "S051",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.4408289974298285,
+        0.19219127499824418,
+        0.04627229334436955
+      ],
+      "properties": {
+        "mass_kg": 0.0937575095116674,
+        "keff_N_mm": 0.4345338924987709,
+        "mu_table": 0.1416450640099326
+      }
+    },
+    {
+      "scenario_id": "S052",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.7974968793767948,
+        0.5423317292783545,
+        0.16062057426240806
+      ],
+      "properties": {
+        "mass_kg": 0.16152440708159102,
+        "keff_N_mm": 0.6796322104948481,
+        "mu_table": 0.24455851683616725
+      }
+    },
+    {
+      "scenario_id": "S053",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.8106012668298451,
+        0.2124862867753602,
+        0.8536694358754157
+      ],
+      "properties": {
+        "mass_kg": 0.1640142406976706,
+        "keff_N_mm": 0.4487404007427521,
+        "mu_table": 0.868302492287874
+      }
+    },
+    {
+      "scenario_id": "S054",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.5488463524843068,
+        0.8277907617805809,
+        0.1866502245645697
+      ],
+      "properties": {
+        "mass_kg": 0.11428080697201828,
+        "keff_N_mm": 0.8794535332464066,
+        "mu_table": 0.2679852021081127
+      }
+    },
+    {
+      "scenario_id": "S055",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.1456957184097747,
+        0.4163361852599189,
+        0.08998996049272745
+      ],
+      "properties": {
+        "mass_kg": 0.03768218649785719,
+        "keff_N_mm": 0.5914353296819432,
+        "mu_table": 0.1809909644434547
+      }
+    },
+    {
+      "scenario_id": "S056",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.23940729188500776,
+        0.34051134917822046,
+        0.7935132536731836
+      ],
+      "properties": {
+        "mass_kg": 0.055487385458151475,
+        "keff_N_mm": 0.5383579444247543,
+        "mu_table": 0.8141619283058652
+      }
+    },
+    {
+      "scenario_id": "S057",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.5612297161629773,
+        0.706918099229776,
+        0.5904007700937662
+      ],
+      "properties": {
+        "mass_kg": 0.11663364607096569,
+        "keff_N_mm": 0.7948426694608431,
+        "mu_table": 0.6313606930843896
+      }
+    },
+    {
+      "scenario_id": "S058",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.5287204533441591,
+        0.5210184411028785,
+        0.972342434089905
+      ],
+      "properties": {
+        "mass_kg": 0.11045688613539022,
+        "keff_N_mm": 0.6647129087720149,
+        "mu_table": 0.9751081906809145
+      }
+    },
+    {
+      "scenario_id": "S059",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.5176193272214658,
+        0.7906683246328735,
+        0.2740722217028694
+      ],
+      "properties": {
+        "mass_kg": 0.10834767217207848,
+        "keff_N_mm": 0.8534678272430114,
+        "mu_table": 0.34666499953258245
+      }
+    },
+    {
+      "scenario_id": "S060",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.5712365620974976,
+        0.13271597916175393,
+        0.8312190222884734
+      ],
+      "properties": {
+        "mass_kg": 0.11853494679852454,
+        "keff_N_mm": 0.3929011854132277,
+        "mu_table": 0.8480971200596261
+      }
+    },
+    {
+      "scenario_id": "S061",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.6504189364898936,
+        0.5430251208393324,
+        0.2414167816370627
+      ],
+      "properties": {
+        "mass_kg": 0.13357959793307977,
+        "keff_N_mm": 0.6801175845875327,
+        "mu_table": 0.3172751034733564
+      }
+    },
+    {
+      "scenario_id": "S062",
+      "stratum": "boundary",
+      "unit_properties": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "properties": {
+        "mass_kg": 0.2,
+        "keff_N_mm": 1.0,
+        "mu_table": 1.0
+      }
+    },
+    {
+      "scenario_id": "S063",
+      "stratum": "boundary",
+      "unit_properties": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "properties": {
+        "mass_kg": 0.2,
+        "keff_N_mm": 0.3,
+        "mu_table": 0.1
+      }
+    },
+    {
+      "scenario_id": "S064",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.5227195626114183,
+        0.38062825182057913,
+        0.9840416534239128
+      ],
+      "properties": {
+        "mass_kg": 0.10931671689616947,
+        "keff_N_mm": 0.5664397762744053,
+        "mu_table": 0.9856374880815215
+      }
+    },
+    {
+      "scenario_id": "S065",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.9404518767464463,
+        0.13914378433404562,
+        0.2479590209764766
+      ],
+      "properties": {
+        "mass_kg": 0.1886858565818248,
+        "keff_N_mm": 0.39740064903383193,
+        "mu_table": 0.323163118878829
+      }
+    },
+    {
+      "scenario_id": "S066",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.032002470981111086,
+        0.5886474858805415,
+        0.939300442856154
+      ],
+      "properties": {
+        "mass_kg": 0.016080469486411106,
+        "keff_N_mm": 0.712053240116379,
+        "mu_table": 0.9453703985705386
+      }
+    },
+    {
+      "scenario_id": "S067",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.7719955758697193,
+        0.29759492352827555,
+        0.8732963735107149
+      ],
+      "properties": {
+        "mass_kg": 0.15667915941524668,
+        "keff_N_mm": 0.5083164464697929,
+        "mu_table": 0.8859667361596434
+      }
+    },
+    {
+      "scenario_id": "S068",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.8499377537291442,
+        0.4300830637774148,
+        0.3763910371029975
+      ],
+      "properties": {
+        "mass_kg": 0.1714881732085374,
+        "keff_N_mm": 0.6010581446441903,
+        "mu_table": 0.4387519333926978
+      }
+    },
+    {
+      "scenario_id": "S069",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.14234119446905213,
+        0.9591259496915923,
+        0.812597340941887
+      ],
+      "properties": {
+        "mass_kg": 0.037044826949119904,
+        "keff_N_mm": 0.9713881647841145,
+        "mu_table": 0.8313376068476983
+      }
+    },
+    {
+      "scenario_id": "S070",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.998477390900674,
+        0.12520255078158726,
+        0.5092283645047094
+      ],
+      "properties": {
+        "mass_kg": 0.19971070427112808,
+        "keff_N_mm": 0.38764178554711104,
+        "mu_table": 0.5583055280542385
+      }
+    },
+    {
+      "scenario_id": "S071",
+      "stratum": "boundary",
+      "unit_properties": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "properties": {
+        "mass_kg": 0.01,
+        "keff_N_mm": 0.3,
+        "mu_table": 1.0
+      }
+    },
+    {
+      "scenario_id": "S072",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.029091409241246202,
+        0.5352687331311597,
+        0.6409109054414223
+      ],
+      "properties": {
+        "mass_kg": 0.015527367755836779,
+        "keff_N_mm": 0.6746881131918118,
+        "mu_table": 0.67681981489728
+      }
+    },
+    {
+      "scenario_id": "S073",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.8542114977640811,
+        0.7798250466513413,
+        0.7654928881046508
+      ],
+      "properties": {
+        "mass_kg": 0.17230018457517543,
+        "keff_N_mm": 0.8458775326559389,
+        "mu_table": 0.7889435992941857
+      }
+    },
+    {
+      "scenario_id": "S074",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.5529055750926009,
+        0.5074124211984211,
+        0.8452524524747168
+      ],
+      "properties": {
+        "mass_kg": 0.11505205926759415,
+        "keff_N_mm": 0.6551886948388947,
+        "mu_table": 0.8607272072272452
+      }
+    },
+    {
+      "scenario_id": "S075",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.2683746248896971,
+        0.4324322563984101,
+        0.20892625038439194
+      ],
+      "properties": {
+        "mass_kg": 0.06099117872904245,
+        "keff_N_mm": 0.6027025794788871,
+        "mu_table": 0.2880336253459528
+      }
+    },
+    {
+      "scenario_id": "S076",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.8168777314620619,
+        0.8114124788828356,
+        0.8950008945953372
+      ],
+      "properties": {
+        "mass_kg": 0.16520676897779177,
+        "keff_N_mm": 0.8679887352179849,
+        "mu_table": 0.9055008051358034
+      }
+    },
+    {
+      "scenario_id": "S077",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.9957104172757897,
+        0.09793682674506587,
+        0.9570604217680756
+      ],
+      "properties": {
+        "mass_kg": 0.19918497928240006,
+        "keff_N_mm": 0.3685557787215461,
+        "mu_table": 0.961354379591268
+      }
+    },
+    {
+      "scenario_id": "S078",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.27800846524327216,
+        0.5406671688585685,
+        0.6264879042208579
+      ],
+      "properties": {
+        "mass_kg": 0.06282160839622171,
+        "keff_N_mm": 0.678467018200998,
+        "mu_table": 0.663839113798772
+      }
+    },
+    {
+      "scenario_id": "S079",
+      "stratum": "boundary",
+      "unit_properties": [
+        0.5,
+        1.0,
+        0.5
+      ],
+      "properties": {
+        "mass_kg": 0.105,
+        "keff_N_mm": 1.0,
+        "mu_table": 0.55
+      }
+    },
+    {
+      "scenario_id": "S080",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.22807451053056949,
+        0.8290709898193893,
+        0.7652591231823579
+      ],
+      "properties": {
+        "mass_kg": 0.05333415700080821,
+        "keff_N_mm": 0.8803496928735726,
+        "mu_table": 0.7887332108641221
+      }
+    },
+    {
+      "scenario_id": "S081",
+      "stratum": "boundary",
+      "unit_properties": [
+        0.5,
+        0.5,
+        1.0
+      ],
+      "properties": {
+        "mass_kg": 0.105,
+        "keff_N_mm": 0.6499999999999999,
+        "mu_table": 1.0
+      }
+    },
+    {
+      "scenario_id": "S082",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.3275471454878096,
+        0.11730811580023037,
+        0.6369269865455586
+      ],
+      "properties": {
+        "mass_kg": 0.07223395764268382,
+        "keff_N_mm": 0.38211568106016125,
+        "mu_table": 0.6732342878910027
+      }
+    },
+    {
+      "scenario_id": "S083",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.7641281636767329,
+        0.4813493027853297,
+        0.4065363654280486
+      ],
+      "properties": {
+        "mass_kg": 0.15518435109857925,
+        "keff_N_mm": 0.6369445119497308,
+        "mu_table": 0.46588272888524374
+      }
+    },
+    {
+      "scenario_id": "S084",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.5318255592054584,
+        0.8624427446472029,
+        0.6300715380099061
+      ],
+      "properties": {
+        "mass_kg": 0.11104685624903708,
+        "keff_N_mm": 0.903709921253042,
+        "mu_table": 0.6670643842089155
+      }
+    },
+    {
+      "scenario_id": "S085",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.09361330343131469,
+        0.512176003458831,
+        0.004197712030273637
+      ],
+      "properties": {
+        "mass_kg": 0.02778652765194979,
+        "keff_N_mm": 0.6585232024211816,
+        "mu_table": 0.10377794082724628
+      }
+    },
+    {
+      "scenario_id": "S086",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.9198998770366166,
+        0.19266658785902957,
+        0.5965797819601302
+      ],
+      "properties": {
+        "mass_kg": 0.18478097663695717,
+        "keff_N_mm": 0.43486661150132067,
+        "mu_table": 0.6369218037641171
+      }
+    },
+    {
+      "scenario_id": "S087",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.3679798799396016,
+        0.702692917564298,
+        0.5223180279553346
+      ],
+      "properties": {
+        "mass_kg": 0.0799161771885243,
+        "keff_N_mm": 0.7918850422950086,
+        "mu_table": 0.5700862251598011
+      }
+    },
+    {
+      "scenario_id": "S088",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.5657754149967196,
+        0.9696051375517085,
+        0.548075743899387
+      ],
+      "properties": {
+        "mass_kg": 0.11749732884937672,
+        "keff_N_mm": 0.978723596286196,
+        "mu_table": 0.5932681695094483
+      }
+    },
+    {
+      "scenario_id": "S089",
+      "stratum": "boundary",
+      "unit_properties": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "properties": {
+        "mass_kg": 0.01,
+        "keff_N_mm": 1.0,
+        "mu_table": 0.1
+      }
+    },
+    {
+      "scenario_id": "S090",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.08054847682040134,
+        0.7698515171093274,
+        0.176018696103328
+      ],
+      "properties": {
+        "mass_kg": 0.025304210595876255,
+        "keff_N_mm": 0.8388960619765291,
+        "mu_table": 0.2584168264929952
+      }
+    },
+    {
+      "scenario_id": "S091",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.11208976038565577,
+        0.42403067895532986,
+        0.010793996128958594
+      ],
+      "properties": {
+        "mass_kg": 0.0312970544732746,
+        "keff_N_mm": 0.5968214752687309,
+        "mu_table": 0.10971459651606275
+      }
+    },
+    {
+      "scenario_id": "S092",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.8627603541744542,
+        0.9043370437479885,
+        0.17997990687884968
+      ],
+      "properties": {
+        "mass_kg": 0.1739244672931463,
+        "keff_N_mm": 0.9330359306235918,
+        "mu_table": 0.2619819161909647
+      }
+    },
+    {
+      "scenario_id": "S093",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.14212502303802055,
+        0.5867481576368982,
+        0.9909188839535393
+      ],
+      "properties": {
+        "mass_kg": 0.037003754377223905,
+        "keff_N_mm": 0.7107237103458288,
+        "mu_table": 0.9918269955581854
+      }
+    },
+    {
+      "scenario_id": "S094",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.07687311712745615,
+        0.96306595814623,
+        0.06952670935684824
+      ],
+      "properties": {
+        "mass_kg": 0.024605892254216666,
+        "keff_N_mm": 0.9741461707023609,
+        "mu_table": 0.1625740384211634
+      }
+    },
+    {
+      "scenario_id": "S095",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.5703029734409518,
+        0.671759689536053,
+        0.4373233253432752
+      ],
+      "properties": {
+        "mass_kg": 0.11835756495378084,
+        "keff_N_mm": 0.7702317826752371,
+        "mu_table": 0.4935909928089477
+      }
+    },
+    {
+      "scenario_id": "S096",
+      "stratum": "uniform",
+      "unit_properties": [
+        0.8438299141913367,
+        0.5934519377353766,
+        0.21523019813210897
+      ],
+      "properties": {
+        "mass_kg": 0.17032768369635398,
+        "keff_N_mm": 0.7154163564147635,
+        "mu_table": 0.2937071783188981
+      }
+    },
+    {
+      "scenario_id": "S097",
+      "stratum": "boundary",
+      "unit_properties": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "properties": {
+        "mass_kg": 0.2,
+        "keff_N_mm": 0.6499999999999999,
+        "mu_table": 0.55
+      }
+    }
+  ]
+}

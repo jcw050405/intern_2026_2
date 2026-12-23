@@ -1,0 +1,17 @@
+{
+  "requested_frequency_goal": "40 fresh independently uniform inputs; all-input J=1 and normal-path J=1 frequencies each in [0.4,0.6]. Null remains null and is separately counted. This is an operational observation frequency, not a claim that 50% of error-free physical evaluations succeed.",
+  "denominator": "All 40 confirmation inputs, including unresolved execution errors. Also report success among valid evaluations.",
+  "auxiliary_low_error_readiness": "The original search_runner final_summary.goal_found additionally requires null<=10%. user_goal_result.empirical_goal_met records the requested frequency criterion without that extra readiness constraint.",
+  "fixed_action": {
+    "grip_force_N": 6,
+    "height_ratio": 0.5,
+    "tilt_deg": -15,
+    "descent_scale": 0.6
+  },
+  "global_research_bounds_changed": false,
+  "goal_watch_sha256": "e40be307e764c519cff8a0bd2040fd09d64da1db673c616cb30cee4cbb0660a1",
+  "tests_passed": {
+    "search_runner_pure_controls": 6,
+    "goal_watch_acceptance": 2
+  }
+}

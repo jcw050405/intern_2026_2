@@ -1,0 +1,80 @@
+--- before/minimal_scene/research_spec.py
++++ after/minimal_scene/research_spec.py
+@@ -7,7 +7,7 @@
+  'silicone_doll':dict(dimensions_xyz_m=[.050,.060,.050],mass_kg=.035,box_approximation=True,role='core'),
+  'wood':dict(dimensions_xyz_m=[.050,.050,.050],mass_kg=.07782,box_approximation=False,role='robustness_only'),
+ }
+-PROPERTY_BOUNDS=np.array([[.010,.200],[.1,1.],[.1,1.]])  # kg, N/mm, dimensionless
++PROPERTY_BOUNDS=np.array([[.010,.200],[.01,1.],[.1,1.]])  # uniform kg, N/mm, dimensionless
+ ACTION_BOUNDS={
+  'lift':{'grip_force_N':(.3,2.),'height_ratio':(.3,.7),'acceleration_m_s2':(.05,.20)},
+  'push':{'speed_m_s':(.01,.05),'height_ratio':(.2,.8),'lateral_offset_ratio':(-.15,.15)},
+--- before/minimal_scene/material_calibration.py
++++ after/minimal_scene/material_calibration.py
+@@ -79,7 +79,7 @@
+ 
+ def calibrate(profile_name,target,output,max_trials=3,mass_kg=None):
+     if mujoco.__version__!='3.13.0':raise RuntimeError('Requires original MuJoCo 3.13.0')
+-    if not .1<=target<=1.:raise ValueError('Approved k_eff range is .1–1 N/mm')
++    if not .01<=target<=1.:raise ValueError('Approved k_eff range is .01–1 N/mm')
+     profile=object_profile(profile_name)
+     if mass_kg is not None:
+         if not .01<=mass_kg<=.2:raise ValueError('Approved mass .01–.2 kg')
+--- before/minimal_scene/test_research_spec.py
++++ after/minimal_scene/test_research_spec.py
+@@ -15,9 +15,26 @@
+     def test_uniform_material_sampling_respects_approved_bounds(self):
+         a=r.sample_properties(16,seed=42)
+         self.assertEqual(a.shape,(16,3))
+-        self.assertTrue(np.all(a >= [.01,.1,.1]))
++        self.assertTrue(np.all(a >= [.01,.01,.1]))
+         self.assertTrue(np.all(a <= [.2,1.,1.]))
+         np.testing.assert_array_equal(a,r.sample_properties(16,seed=42))
++
++    def test_uniform_stiffness_domain_includes_new_soft_range(self):
++        values=r.sample_properties(128,seed=42)
++        self.assertTrue(np.any(values[:,1]<.1))
++        self.assertTrue(np.all(values[:,1]>=.01))
++
++    def test_calibration_accepts_point_zero_one_without_task_physics(self):
++        from material_calibration import calibrate
++        from unittest.mock import patch
++        from pathlib import Path
++        import tempfile
++        # Synthetic fit checks the range gate only, not material validity.
++        with tempfile.TemporaryDirectory() as tmp,patch('material_calibration.compression_trial',return_value={
++                'young_pa':500.,'keff_N_mm':.01}) as trial:
++            result=calibrate('squishy',.01,Path(tmp)/'range_check',mass_kg=.08)
++            self.assertEqual(result['status'],'virtual_calibrated')
++            self.assertEqual(trial.call_count,1)
+ 
+     def test_scores_use_measured_shape_and_mm_position(self):
+         self.assertEqual(r.shape_score(.10),1.)
+--- before/docs/RESEARCH_DECISIONS.md
++++ after/docs/RESEARCH_DECISIONS.md
+@@ -137,3 +137,8 @@
+ User also approved D435i common front-face/EE alignment and the6D/Task Saltelli N128/1024Task/3072total pipeline,development441/independent882/4395initial budget,98 common scenarios/Task across C conditions,Task mini-batch MLP,0/3/1 information barrier,1000/1/100 property combinations,8-start Adam lr.03/max50 with[0,1] normalization and same action domains/settings. These pipeline/sensor parts are NOT implemented or executed by B3–B5. No unmeasured actual truth may enter action selection.
+ 
+ User explicitly confirmed on2026-11-03: the grip-force research action is the SUM of the two fingers' contact normal forces, in N. Lift.3–2N and Insertion.3–3N are bilateral totals, not per-finger values and not position-actuator outputs. Active research config/CLI now enforce sum. This resolves the earlier pending question. The virtual k_eff compression protocol separately records per-face compression force; it is not silently doubled by the task-action convention.
++
++
++## Explicit user decision 2026-11-03 — softer stiffness prior
++
++User-confirmed; supersedes the earlier0.1N/mm lower bound: independent uniform physical domains are mass10–200g, effective stiffness0.01–1.0N/mm, table friction0.1–1.0. Gripper friction remains the controlled value0.5. The representative material-change request targets k_eff0.01N/mm and table friction1.0 while preserving each saved task's mass, geometry, action, actual timestep and controller. k_eff is mapped through the existing virtual compression calibration, not assigned directly to Young's modulus. No change to action domains, scores or permission to collect Saltelli/training/evaluation datasets.
+--- before/docs/SIMULATION_TECHNICAL_STATUS.md
++++ after/docs/SIMULATION_TECHNICAL_STATUS.md
+@@ -150,3 +150,14 @@
+ - **Insertion failure is preserved:**20ms walls misleadingly allowed15.571mm evaluated depth with4.406mm penetration and recontact; this is NOT valid insertion. With4ms walls,insert-end depth was2.17043/2.16764mm at0.5/0.25ms; peak penetration0.48855/0.48910mm. Robot–fixture contacts remained0. At0.25ms the lower-half object width at insert end was45.5735mm, wider than40.5mm gap. Final confirmed-release+.3s depth was0.30264mm,J=.0201758,37 candidate-release recontacts recorded before the final contact-free interval. This minute depth is comparable to contact-radius/penetration scales and does NOT establish valid partial insertion. Target15mm failed. Min tetra volume ratio.8523 and zero warnings establish only numerical observations, not physical calibration. Post-release convergence is NOT claimed: the0.5ms run still used the old release controller; only pre-release insert-phase physics is directly comparable.
+ - **Checks:** final full isolated regression84 tests passed; research-config follow-up13 passed. Actual Viewer smoke opened/closed Lift,Push,Insertion. All1219/586/1533 representative frames were restored kinematically with0m flex-coordinate discrepancy, no physics rerun. Use existing `minimal_scene/replay_episode.py` with `lift_clearance`, `push_release`, `insertion_dt025` run directories, in that order.
+ - **Before data collection:** resolve actual specimen force/friction/contact calibration and feasibility under approved total-force bounds; establish acceptable penetration/shape accuracy; resolve slot-entry blockage without changing research intent; verify meaningful Insertion and identical final-release-controller timestep comparison. No new success tolerance or research-score formula was adopted. Full three-task physical validity remains UNRESOLVED.
++
++
++## 2026-11-03 softer-material representatives — exactly three attempts, numerical failures preserved
++
++User explicitly expanded the uniform k_eff domain to0.01–1.0N/mm (mass10–200g and table friction0.1–1.0 unchanged; controlled gripper friction0.5). Evidence: `validation/soft_material_20261103T190152/verification.json` and `reference_manifest.json`. The controller source matches the preceding final preserved source; no action, score, timestep, solver, gain or geometry changes were made. Initial qpos/qvel/ctrl match the corresponding references exactly. Actual timestep0.5/0.5/0.25ms and masses80/132.75/80g were preserved; the old Insertion config's0.5ms field was normalized to its actually executed0.25ms in the new copy.
++
++Existing gravity-free compression calibration, target0.01N/mm:80g fit0.010388769N/mm at Young245.818912Pa,R².998294;132.75g fit0.010168171N/mm at Young239.884312Pa,R².998162. Both satisfy the existing±5% criterion. Lift and Insertion share the same80g calibration. These are virtual protocol fits, NOT real specimen calibration. Table sliding friction1.0 was verified both in compiled model and actual contact records. All four pad sliding coefficients remain0.5; the episodes ended before any pad contact.
++
++Exactly one Lift,one Push,one Insertion were executed. All stopped at0.070s in initial `settle`, before task approach, with `numerical_invalid: Observed tetrahedron inversion`. J remains null/uncomputed, not a fabricated0 or success. Last inverted-element counts16/36/13; minimum volume ratios−.031136/−.060475/−.025704; maximum applied penetration0.7767/0.8119/0.7082mm respectively. No parameters were retuned and no task was repeated. No Saltelli dataset,MLP or independent evaluation. Valid task performance is not established for these very soft loaded scenes.
++
++New copies of configurations,calibration curves/fits,model XML,initial/final states,CSV/contact events,trajectory NPZ,provenance and errors are preserved under `validation/soft_material_20261103T190152/{lift,push,insertion}`. Original references remain untouched. Existing replay viewer opened all three new archives successfully; these show only the early deformation/failure, NOT the intended robot task motions. Range regression15 tests passed without additional task episodes.

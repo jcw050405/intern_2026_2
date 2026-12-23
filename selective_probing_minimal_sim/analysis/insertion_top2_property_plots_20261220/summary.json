@@ -1,0 +1,37 @@
+{
+  "data": "/home/rllab/selective_probing_minimal_sim/analysis/insertion_plots_20261220/plot_data.csv",
+  "source_collection": "data_collection/insertion_saltelli_slot098_20261217",
+  "top2_properties": [
+    {
+      "variable": "mass_kg",
+      "S1": "-0.011895381114652699",
+      "ST": "1.053325894358014",
+      "S1_CI95_low": "-0.15351577132292318",
+      "S1_CI95_high": "0.026809034602433446",
+      "ST_CI95_low": "0.29423324839133",
+      "ST_CI95_high": "3.850666026360994"
+    },
+    {
+      "variable": "keff_N_mm",
+      "S1": "-0.010225092176215212",
+      "ST": "0.2147312614173279",
+      "S1_CI95_low": "-0.05848733173923923",
+      "S1_CI95_high": "0.002184213815498639",
+      "ST_CI95_low": "0.0",
+      "ST_CI95_high": "1.19429544231648"
+    }
+  ],
+  "raw_score_counts": {
+    "total": 1024,
+    "valid": 896,
+    "null": 128,
+    "positive": 28
+  },
+  "score_policy": "Original valid J only; null gray crosses, never zero-imputed. Sobol ranking source used approved derived null zeros.",
+  "ranking_limit": "Mass and stiffness are point-estimate top two; stiffness ST .214731 vs friction .213680 does not imply statistically reliable second place.",
+  "plot_limit": "Zero first, positive last; Saltelli projections overlap. Other inputs vary; no causal inference.",
+  "files_sha256": {
+    "analysis/insertion_plots_20261220/plot_data.csv": "8a6b9a019f7a1313e2939c72b7c838407b356b366b8fbfdace2651f0e21a2875",
+    "analysis/insertion_slot098_20261218/sobol_indices.csv": "aea1baf674c58f75b08a36feca29fac178794face2211eff486fa3c73ceb301d"
+  }
+}

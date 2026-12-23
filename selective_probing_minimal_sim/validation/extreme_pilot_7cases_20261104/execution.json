@@ -1,0 +1,20 @@
+[
+  {
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/material_calibration.py",
+      "--object",
+      "squishy",
+      "--mass-kg",
+      "0.01",
+      "--keff",
+      "0.4",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/extreme_pilot_7cases_20261104/calibrations/m010g_k0.4"
+    ],
+    "returncode": 1,
+    "wall_seconds": 13.191347351996228,
+    "log": "/home/rllab/selective_probing_minimal_sim/validation/extreme_pilot_7cases_20261104/logs/m010g_k0.4.log"
+  }
+]

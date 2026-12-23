@@ -1,0 +1,21 @@
+{
+  "pilot_finished": 6,
+  "pilot_valid": 5,
+  "pilot_original_null": 1,
+  "pilot_zero": 1,
+  "pilot_one": 0,
+  "pilot_partial": 4,
+  "pilot_Q_below_one": 5,
+  "same_observations_old_formula_partial": 1,
+  "calibration_groups": 6,
+  "source_fingerprints_match_frozen": true,
+  "pilot_sealed_asset_hashes_verified": 6,
+  "original_AB_artifact_hashes_preserved": 48,
+  "main_episodes": 0,
+  "no_new_Push_episodes": true,
+  "no_Insertion_design_or_episodes": true,
+  "main_held": true,
+  "Sobol_not_computed_incomplete": true,
+  "unit_tests": "2 Lift revision + 4 gate + 15 existing research_spec passed",
+  "review_issue": "Pilot gate strengthened to require every ledger valid_score_row=True; executed version retained separately; no rerun"
+}

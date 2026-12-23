@@ -1,0 +1,56 @@
+{
+  "lift_push_swapped_in_checked_originals": false,
+  "checked_sources": [
+    [
+      "analysis/lift_mlp_comparison_20261206T075350Z/evaluation.json",
+      "analysis/lift_mlp_comparison_20261206T075350Z/predictions.npz"
+    ],
+    [
+      "analysis/unified_hurdle_20261208/artifacts/comparison.json",
+      "analysis/unified_hurdle_20261208/artifacts/predictions.npz"
+    ],
+    [
+      "analysis/insertion_slot098_20261218/final_training.json",
+      "analysis/insertion_slot098_20261218/heldout_predictions.npz"
+    ]
+  ],
+  "verification": [
+    {
+      "task": "lift",
+      "recomputed_from_saved_predictions": {
+        "R2": 0.9064761449017188,
+        "MAE": 0.06301471861827353,
+        "RMSE": 0.1427772246783967
+      },
+      "ranking_accuracy": 0.7454545454545455,
+      "mean_top1_regret": 0.0029397276595018217,
+      "matches_original": true,
+      "model_checkpoint_source": "validation/lift_hurdle_push_20261206T081004Z/lift/lift_hurdle_final.npz"
+    },
+    {
+      "task": "push",
+      "recomputed_from_saved_predictions": {
+        "R2": 0.40474921273108766,
+        "MAE": 0.10171370965161387,
+        "RMSE": 0.18593941551375376
+      },
+      "ranking_accuracy": 0.7768595041322314,
+      "mean_top1_regret": 0.036802632425539904,
+      "matches_original": true,
+      "model_checkpoint_source": "analysis/unified_hurdle_20261208/artifacts/push_hurdle_final.npz"
+    },
+    {
+      "task": "insertion",
+      "recomputed_from_saved_predictions": {
+        "R2": 0.8556410842886153,
+        "MAE": 0.011198948646813034,
+        "RMSE": 0.05819577978939894
+      },
+      "ranking_accuracy": 1.0,
+      "mean_top1_regret": 0.0,
+      "matches_original": true,
+      "model_checkpoint_source": "analysis/insertion_slot098_20261218/insertion_hurdle_final.npz"
+    }
+  ],
+  "scope": "Original JSON, saved predictions, and 2026-12-18 report table. No claim about unseen slides or user-authored documents."
+}

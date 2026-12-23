@@ -1,0 +1,10 @@
+{
+  "status": "개발용 임시값 — Drag 책상과 변형 블록, 실제 시료 보정 아님",
+  "base": "development.json",
+  "young_pa": 10000,
+  "piper_scene_development_only": {
+    "table_center_m": [0.57, 0.0, 0.34],
+    "table_halfsize_m": [0.13, 0.08, 0.01],
+    "gripper_position_kp_N_per_m": 2000
+  }
+}

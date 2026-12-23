@@ -1,0 +1,6 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "settle", "time_s": 0.0}
+{"type": "phase_enter", "phase": "preapproach_raise", "time_s": 0.5000000000000003}
+{"type": "motion_settle", "phase": "preapproach_raise", "time_s": 3.0015000000001697, "velocity_max_rad_s": 0.01800810068555745, "settled": true}
+{"type": "phase_enter", "phase": "approach", "time_s": 3.0015000000001697}
+{"type": "physical_stop", "reason": "robot_environment_contact", "phase": "approach", "time_s": 5.422999999999714}

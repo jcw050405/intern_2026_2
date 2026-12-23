@@ -1,0 +1,32 @@
+{
+  "status": "calibration_failed",
+  "error": "RuntimeError('Insufficient actual 2\u201310% compression; no calibration fabricated')",
+  "young_pa": 41666.66666666667,
+  "profile": {
+    "dimensions_xyz_m": [
+      0.05,
+      0.06,
+      0.05
+    ],
+    "mass_kg": 0.035,
+    "box_approximation": true,
+    "role": "core",
+    "name": "silicone_doll",
+    "axes": "world x=fore-aft, y=closing width W, z=initial height H",
+    "geometry_note": "rectangular bounding-box approximation; real doll mesh unavailable"
+  },
+  "last_sample": {
+    "time_state_s": 7.990499999998291,
+    "time_force_s": 7.989999999998291,
+    "young_pa": 41666.66666666667,
+    "command_gap_m": 0.045019,
+    "actual_width_m": 0.06301967529738406,
+    "full_envelope_width_m": 0.07048878706600661,
+    "compression_m": -0.0030196752973840613,
+    "normal_left_N": 0.0,
+    "normal_right_N": 0.7704902815008228,
+    "per_finger_normal_N": 0.3852451407504114,
+    "min_volume_ratio": 0.9988042262511772,
+    "penetration_m": 0.005089700422294373
+  }
+}

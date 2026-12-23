@@ -1,0 +1,128 @@
+[
+  {
+    "label": "push_sync_fixed",
+    "returncode": 0,
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "-u",
+      "validation/physics_20261017T222101/run_diagnostic.py",
+      "--label",
+      "push_sync_fixed",
+      "--task",
+      "push",
+      "--dt",
+      "0.001",
+      "--source",
+      "working"
+    ]
+  },
+  {
+    "label": "compression_dt05",
+    "returncode": 0,
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "-u",
+      "validation/physics_20261017T222101/run_diagnostic.py",
+      "--label",
+      "compression_dt05",
+      "--task",
+      "compression",
+      "--dt",
+      "0.0005",
+      "--source",
+      "baseline"
+    ]
+  },
+  {
+    "label": "compression_dt025",
+    "returncode": 0,
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "-u",
+      "validation/physics_20261017T222101/run_diagnostic.py",
+      "--label",
+      "compression_dt025",
+      "--task",
+      "compression",
+      "--dt",
+      "0.00025",
+      "--source",
+      "baseline"
+    ]
+  },
+  {
+    "label": "grasp_dt05",
+    "returncode": 0,
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "-u",
+      "validation/physics_20261017T222101/run_diagnostic.py",
+      "--label",
+      "grasp_dt05",
+      "--task",
+      "grasp",
+      "--dt",
+      "0.0005",
+      "--source",
+      "baseline"
+    ]
+  },
+  {
+    "label": "grasp_dt025",
+    "returncode": 0,
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "-u",
+      "validation/physics_20261017T222101/run_diagnostic.py",
+      "--label",
+      "grasp_dt025",
+      "--task",
+      "grasp",
+      "--dt",
+      "0.00025",
+      "--source",
+      "baseline"
+    ]
+  },
+  {
+    "label": "push_dt05",
+    "returncode": 0,
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "-u",
+      "validation/physics_20261017T222101/run_diagnostic.py",
+      "--label",
+      "push_dt05",
+      "--task",
+      "push",
+      "--dt",
+      "0.0005",
+      "--source",
+      "working"
+    ]
+  },
+  {
+    "label": "push_dt025",
+    "returncode": 0,
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "-u",
+      "validation/physics_20261017T222101/run_diagnostic.py",
+      "--label",
+      "push_dt025",
+      "--task",
+      "push",
+      "--dt",
+      "0.00025",
+      "--source",
+      "working"
+    ]
+  }
+]

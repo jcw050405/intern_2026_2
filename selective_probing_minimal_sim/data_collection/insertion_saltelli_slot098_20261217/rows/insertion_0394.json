@@ -1,0 +1,110 @@
+{
+  "sample": {
+    "task": "insertion",
+    "sample_id": "insertion_0394",
+    "row_index": 394,
+    "base_index": 49,
+    "matrix": "AB",
+    "swap_index": 1,
+    "swap_variable": "keff_N_mm",
+    "seed": 20261105,
+    "columns": [
+      "mass_kg",
+      "keff_N_mm",
+      "mu_table",
+      "grip_force_N",
+      "height_ratio",
+      "tilt_deg"
+    ],
+    "values": [
+      0.11128226092085242,
+      0.4776932097971439,
+      0.5409632396884263,
+      5.610026135109365,
+      0.8219716187566519,
+      4.144275169819593
+    ],
+    "normalized": [
+      0.5330645311623812,
+      0.2538474425673485,
+      0.4899591552093625,
+      0.8700087117031217,
+      0.8049290468916297,
+      0.6381425056606531
+    ]
+  },
+  "state": "finished",
+  "valid_score_row": false,
+  "submitted_at_unix": 1797540731.239875,
+  "coordinator_pid": 145447,
+  "result": {
+    "stage": "episode",
+    "config_path": "/home/rllab/selective_probing_minimal_sim/data_collection/insertion_saltelli_slot098_20261217/inputs/insertion_0394.json",
+    "calibration_path": "/home/rllab/selective_probing_minimal_sim/data_collection/insertion_saltelli_slot098_20261217/calibrations/b3aebf94006037e32097631091a0dbc0a96d1d4b48d0457b9d0bf244ede2003c/calibration.json",
+    "calibration_key": "b3aebf94006037e32097631091a0dbc0a96d1d4b48d0457b9d0bf244ede2003c",
+    "task_executed": true,
+    "calibrated_keff_N_mm": 0.4897022652394559,
+    "young_pa": 12056.143297251127,
+    "episode_path": "/home/rllab/selective_probing_minimal_sim/data_collection/insertion_saltelli_slot098_20261217/episodes/insertion/insertion_0394",
+    "returncode": 1,
+    "status": "numerical_invalid",
+    "J": null,
+    "numerically_valid": false,
+    "score_valid": false,
+    "evaluation_complete": false,
+    "error": "FloatingPointError('Observed tetrahedron inversion')",
+    "error_kind": "numerical",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/rllab/selective_probing_minimal_sim/data_collection/insertion_saltelli_slot098_20261217/source_frozen/minimal_scene/research_tasks.py\", line 514, in _run\n    move(transport_target,Rgrasp,'tilt',.02,tilt_rad=math.radians(a['tilt_deg']))\n  File \"/home/rllab/selective_probing_minimal_sim/data_collection/insertion_saltelli_slot098_20261217/source_frozen/minimal_scene/research_tasks.py\", line 329, in move\n    state=advance(q,np.array(items[j]['p'])*(1-w)+np.array(items[j+1]['p'])*w)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/rllab/selective_probing_minimal_sim/data_collection/insertion_saltelli_slot098_20261217/source_frozen/minimal_scene/research_tasks.py\", line 225, in advance\n    if steps%stride==0:record(state)\n                       ^^^^^^^^^^^^^\n  File \"/home/rllab/selective_probing_minimal_sim/data_collection/insertion_saltelli_slot098_20261217/source_frozen/minimal_scene/research_tasks.py\", line 202, in record\n    if row['inverted_tetrahedra']:raise FloatingPointError('Observed tetrahedron inversion')\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFloatingPointError: Observed tetrahedron inversion\n",
+    "failure_reason": null,
+    "simulated_seconds": 23.890000000023058,
+    "termination_phase": "tilt",
+    "input_verified": true,
+    "mass_verification": {
+      "requested_kg": 0.11128226092085242,
+      "xml_kg": 0.111282261,
+      "compiled_flex_kg": 0.11128226099999997,
+      "xml_error_kg": 7.914757738092248e-11,
+      "compiled_error_kg": 7.914754962534687e-11,
+      "tolerance_kg": 1.1138226092085243e-09,
+      "passed": true
+    },
+    "actual_mass_kg": 0.11128226099999997,
+    "actual_mu_table": 0.5409632396884263,
+    "actual_mu_grip": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "actual_young_xml_pa": 12056.1433,
+    "dt": 0.00025,
+    "calibration_spec": {
+      "object": "squishy",
+      "dimensions": [
+        0.045,
+        0.045,
+        0.045
+      ],
+      "mass_kg": 0.11128226092085242,
+      "keff_N_mm": 0.4776932097971439,
+      "calibration_source": "59f77f50e0db61db1572e97fe176021944c1c1b31095f3e062457ae7b34b360e",
+      "mujoco": "3.13.0"
+    },
+    "ended_at_unix": 1797541032.6722894,
+    "wall_seconds": 301.43115775001934,
+    "worker_pid": 145453,
+    "cache_hit": true,
+    "calibration_wall_seconds": 0.0,
+    "worker_peak_rss_kib": 868524,
+    "children_peak_rss_kib": 868524,
+    "thread_environment": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    },
+    "episode_complete": "episodes/insertion/insertion_0394/episode_complete.json",
+    "episode_J": null
+  },
+  "ended_at_unix": 1797541032.6722894
+}

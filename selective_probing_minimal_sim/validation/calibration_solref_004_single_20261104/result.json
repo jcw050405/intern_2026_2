@@ -1,0 +1,26 @@
+{
+  "status": "single_trial_fit_available",
+  "compression_trial_calls": 1,
+  "automatic_E_updates": 0,
+  "fit": {
+    "young_pa": 25000.000000000004,
+    "keff_N_mm": 0.928662160160513,
+    "intercept_N": 0.27881155250285966,
+    "r2": 0.9972163485091483,
+    "fit_points": 234,
+    "actual_compression_mm": [
+      0.9000147677237919,
+      4.495064472868682
+    ],
+    "max_penetration_m": 0.0016657599961199254,
+    "min_volume_ratio": 0.9308025129399193,
+    "simulated_seconds": 3.5405000000003497
+  },
+  "wall_seconds": 7.061768442974426,
+  "diagnostic_frames": 355,
+  "changed_protected_files": [
+    "minimal_scene/material_calibration.py"
+  ],
+  "only_authorized_source_changed": true,
+  "source_sha256_after_run": "46a38460e4b0366d33b35e681f6139844d64cfb4f654ae5e7e3880cc052f63db"
+}

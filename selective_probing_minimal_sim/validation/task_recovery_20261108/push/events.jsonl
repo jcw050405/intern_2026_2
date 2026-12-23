@@ -1,0 +1,8 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "settle", "time_s": 0.0}
+{"type": "phase_enter", "phase": "preapproach_raise", "time_s": 0.5000000000000003}
+{"type": "phase_enter", "phase": "close", "time_s": 2.500000000000002}
+{"type": "phase_enter", "phase": "contact_height_align", "time_s": 9.500000000000119}
+{"type": "phase_enter", "phase": "lateral_align", "time_s": 9.50050000000012}
+{"type": "phase_enter", "phase": "approach", "time_s": 10.31100000000111}
+{"type": "execution_error", "phase": "approach", "error": "IKError('Push IK failed for dx=0.0098, dz=0.0000')", "time_s": 10.80150000000171}

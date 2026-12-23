@@ -1,0 +1,22 @@
+{
+  "sample_id": "insertion_0016",
+  "task": "insertion",
+  "status": "completed",
+  "ended_at_unix": 1797514051.9550047,
+  "replayable": true,
+  "missing_files": [],
+  "files": {
+    "scene.xml": {
+      "sha256": "40640b6d5f34d23dafe6aeb93250c55f8421f0eb678003262d1e5323518080c2",
+      "size_bytes": 16605
+    },
+    "summary.json": {
+      "sha256": "b4353ec1654abb4f723a78d61714c50055fb394ad41577f6042a004ec6e822e9",
+      "size_bytes": 96026
+    },
+    "trajectory.npz": {
+      "sha256": "f727f8bf628a0a2fe5ea670f4078e3c26baf6474acedaf2ac23bafd4a474b705",
+      "size_bytes": 34961826
+    }
+  }
+}

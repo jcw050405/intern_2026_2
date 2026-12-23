@@ -1,0 +1,19 @@
+{
+  "protected_files": 11433,
+  "changed_original_records": [],
+  "prepared_collection": "data_collection/saltelli_closed_push_optimized_prepared_20261109T080341Z_v2",
+  "prepared_rows": 3072,
+  "collection_started": false,
+  "source_config_design_fingerprints_match": true,
+  "old_prepared_version_rejected": true,
+  "all_rows_pending": true,
+  "task_episode_count": 0,
+  "cache_count": 0,
+  "free_gib": 297.5343589782715,
+  "required_budget_gib": 202,
+  "tests": {
+    "count": 83,
+    "passed": true,
+    "log": "focused_tests.log"
+  }
+}

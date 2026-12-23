@@ -1,0 +1,2 @@
+sample_id,task,state,status,J,valid_score_row,wall_seconds,worker_pid,error
+push_0000,push,finished,completed,0.3607314021065028,True,80.49264620803297,570312,

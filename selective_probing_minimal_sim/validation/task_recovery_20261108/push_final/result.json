@@ -1,0 +1,14 @@
+{
+  "results": {
+    "push": {
+      "returncode": 1,
+      "status": "execution_error",
+      "J": null,
+      "valid": false,
+      "error": "IKError('Push IK failed for dx=0.0070, dz=0.0000: IK target not reached: [0.08859868738698894, 0.005916102482378815, 0.24235725331518665] err=0.0008031059805042653')",
+      "phase": "push",
+      "wall_seconds": 69.5731011792086
+    }
+  },
+  "collection_started": false
+}

@@ -1,0 +1,9 @@
+{
+  "push_original_valid_C1_C2_pairs": 92,
+  "push_original_valid_mean_actual_C1_minus_C2": -0.021171283531766224,
+  "push_original_valid_mean_point_prediction_C1_minus_C2": 0.04426588783055399,
+  "lift_joint_observed_score_ceiling_scenarios": 61,
+  "lift_joint_observed_score_floor_scenarios": 27,
+  "nulls_are_derived_scores_not_observed_physical_failures": true,
+  "small_action_large_score_0_1_examples_found": false
+}

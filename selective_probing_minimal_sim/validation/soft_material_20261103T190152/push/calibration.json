@@ -1,0 +1,86 @@
+{
+  "status": "virtual_calibrated",
+  "profile": {
+    "dimensions_xyz_m": [
+      0.045,
+      0.045,
+      0.045
+    ],
+    "mass_kg": 0.13275,
+    "box_approximation": false,
+    "role": "core",
+    "name": "squishy",
+    "axes": "world x=fore-aft, y=closing width W, z=initial height H",
+    "geometry_note": "nominal rectangular specimen"
+  },
+  "target_keff_N_mm": 0.01,
+  "young_pa": 239.88431169882068,
+  "keff_N_mm": 0.01016817115881783,
+  "intercept_N": 0.003299562754732443,
+  "r2": 0.9981623797137988,
+  "fit_points": 174,
+  "actual_compression_mm": [
+    0.9096530536377018,
+    4.4922801737508555
+  ],
+  "max_penetration_m": 0.00019038301346549198,
+  "min_volume_ratio": 0.9003603926761417,
+  "simulated_seconds": 2.5305000000000124,
+  "trials": [
+    {
+      "young_pa": 625.0,
+      "keff_N_mm": 0.026054225704626295,
+      "intercept_N": 0.008113505653922558,
+      "r2": 0.9985408661308803,
+      "fit_points": 179,
+      "actual_compression_mm": [
+        0.9185065866467029,
+        4.484579742962305
+      ],
+      "max_penetration_m": 0.00030930495751056806,
+      "min_volume_ratio": 0.9105790038309465,
+      "simulated_seconds": 2.610500000000039
+    },
+    {
+      "young_pa": 239.88431169882068,
+      "keff_N_mm": 0.01016817115881783,
+      "intercept_N": 0.003299562754732443,
+      "r2": 0.9981623797137988,
+      "fit_points": 174,
+      "actual_compression_mm": [
+        0.9096530536377018,
+        4.4922801737508555
+      ],
+      "max_penetration_m": 0.00019038301346549198,
+      "min_volume_ratio": 0.9003603926761417,
+      "simulated_seconds": 2.5305000000000124
+    }
+  ],
+  "mujoco": "3.13.0",
+  "protocol": {
+    "axis": "world y closing direction",
+    "force": "normal force per finger (mean of two)",
+    "displacement": "actual y width reduction of material nodes initially inside pad x/z face; not actuator travel or whole-object bulged envelope",
+    "gravity_m_s2": [
+      0,
+      0,
+      0
+    ],
+    "speed_m_s": 0.002,
+    "fit_strain": [
+      0.02,
+      0.1
+    ],
+    "pad_face_xz_m": [
+      0.03,
+      0.024
+    ],
+    "contact_solref_s": 0.02,
+    "mu_pad": 0.5,
+    "poisson": 0.2,
+    "damping_s": 0.01,
+    "meaning": "virtual standard compression; not real specimen calibration; not invariant to grasp height/contact"
+  },
+  "wall_seconds": 10.433544406085275,
+  "source_sha256": "07b1204e5ea179986e13f700b4b94e7a4a87558c18106caf0564bc9d5e88443e"
+}

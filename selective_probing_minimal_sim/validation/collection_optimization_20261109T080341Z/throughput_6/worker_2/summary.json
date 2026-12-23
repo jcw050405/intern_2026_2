@@ -1,0 +1,14 @@
+{
+  "status": "engineering_throughput_only",
+  "J": null,
+  "steps": 6000,
+  "not_a_research_task": true,
+  "storage": {
+    "contact_format": "gzip JSONL; lossless float64 JSON representation",
+    "contact_compression_level": 3,
+    "record_write_wall_seconds": 0.20765241188928485,
+    "close_wall_seconds": 0.07181761204265058,
+    "contact_bytes": 1251192,
+    "trajectory_bytes": 1472680
+  }
+}

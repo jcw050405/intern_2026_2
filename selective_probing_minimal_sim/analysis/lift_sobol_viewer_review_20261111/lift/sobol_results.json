@@ -1,0 +1,82 @@
+{
+  "collection": "/home/rllab/selective_probing_minimal_sim/data_collection/saltelli_main_20261109T151700Z",
+  "N": 128,
+  "D": 6,
+  "scores": 1024,
+  "valid": 1024,
+  "zero_count": 683,
+  "one_count": 328,
+  "intermediate_count": 13,
+  "score_mean": 0.33277880859375153,
+  "variance_A_B": 0.2203828223588479,
+  "design_seed": 20261103,
+  "bootstrap_seed": 20261111,
+  "bootstrap_resamples": 20000,
+  "estimator": "Jansen ST_i = mean((Y_A-Y_AB_i)^2)/(2*var(concat(Y_A,Y_B),ddof=0))",
+  "CI_method": "pointwise 95% percentile block bootstrap over 128 complete Saltelli base blocks; no clipping",
+  "notes": [
+    "Bootstrap intervals approximate finite-design uncertainty; not simultaneous intervals or proof of rank stability.",
+    "Stiffness input is requested keff; realized calibrated keff is archived, not substituted into Saltelli coordinates.",
+    "Finite-sample ST/CI may exceed 1. ST includes interactions; sums need not equal 1."
+  ],
+  "ST": [
+    {
+      "variable": "mass_kg",
+      "ST": 0.8837823731026041,
+      "CI95_percentile_low": 0.7038429389701861,
+      "CI95_percentile_high": 1.0754196188493288,
+      "normal95_halfwidth": 0.18644344129008855
+    },
+    {
+      "variable": "keff_N_mm",
+      "ST": 0.01773895580052927,
+      "CI95_percentile_low": 3.790357922934843e-07,
+      "CI95_percentile_high": 0.05660615858757114,
+      "normal95_halfwidth": 0.034484133749456344
+    },
+    {
+      "variable": "mu_table",
+      "ST": 4.431209699322762e-09,
+      "CI95_percentile_low": 0.0,
+      "CI95_percentile_high": 1.404943482012508e-08,
+      "normal95_halfwidth": 8.659758537763186e-09
+    },
+    {
+      "variable": "grip_force_N",
+      "ST": 0.47754902936086735,
+      "CI95_percentile_low": 0.32919673341090494,
+      "CI95_percentile_high": 0.6360609899774932,
+      "normal95_halfwidth": 0.15434143841168885
+    },
+    {
+      "variable": "height_ratio",
+      "ST": 0.08819338762517333,
+      "CI95_percentile_low": 0.017719815587061937,
+      "CI95_percentile_high": 0.17392577988024135,
+      "normal95_halfwidth": 0.07700357770181034
+    },
+    {
+      "variable": "acceleration_m_s2",
+      "ST": 1.9701435273557205e-05,
+      "CI95_percentile_low": 9.935194740718806e-08,
+      "CI95_percentile_high": 5.504045506707095e-05,
+      "normal95_halfwidth": 3.053792575227972e-05
+    }
+  ],
+  "property_rank": [
+    "mass_kg",
+    "keff_N_mm",
+    "mu_table"
+  ],
+  "C2_point_estimate_property": "mass_kg",
+  "property_top1_bootstrap_frequencies": {
+    "mass_kg": 1.0,
+    "keff_N_mm": 0.0,
+    "mu_table": 0.0
+  },
+  "checks": "All IDs/order/A/B/AB swaps/NPZ/normalized scaling/ledger/config/action/summary/receipt/J validity match.",
+  "software": {
+    "python": "3.12.3",
+    "numpy": "2.5.3"
+  }
+}

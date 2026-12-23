@@ -1,0 +1,55 @@
+{
+  "task": "insertion",
+  "action": {
+    "grip_force_N": 3.0,
+    "height_ratio": 0.9,
+    "tilt_deg": 10.0
+  },
+  "execution": {
+    "timestep_s": 0.00025,
+    "force_definition": "sum",
+    "detail_period_s": 0.01,
+    "lift_speed_limit_m_s": 0.02,
+    "push_start_offset_m": -0.075,
+    "push_approach_limit_m": 0.09,
+    "push_command_distance_m": 0.07,
+    "insertion_lift_m": 0.06
+  },
+  "force_definition": "sum",
+  "fixed_targets": {
+    "lift_bottom_m": 0.05,
+    "lift_hold_s": 4.0,
+    "push_translation_m": 0.07,
+    "post_release_s": 0.3,
+    "insertion_depth_m": 0.015,
+    "insertion_speed_m_s": 0.01
+  },
+  "fixture": {
+    "width_ratio": 0.95,
+    "mouth_world_m": [
+      0.2655179277106242,
+      0.001416349713018108,
+      0.27211092126615877
+    ],
+    "length_m": 0.028,
+    "wall_thickness_m": 0.005,
+    "cavity_depth_m": 0.02,
+    "friction": [
+      0.5,
+      0.005,
+      0.0001
+    ],
+    "solref": [
+      0.004,
+      1.0
+    ],
+    "solimp": [
+      0.9,
+      0.95,
+      0.001,
+      0.5,
+      2.0
+    ],
+    "gap_m": 0.042749999999999996
+  }
+}

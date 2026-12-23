@@ -1,0 +1,49 @@
+{
+  "tests_passed": 3,
+  "png_files": {
+    "lift_feature_vs_J.png": [
+      2880,
+      1620
+    ],
+    "lift_pca_2d.png": [
+      1440,
+      1080
+    ],
+    "push_feature_vs_J.png": [
+      2880,
+      1620
+    ],
+    "push_pca_2d.png": [
+      1440,
+      1080
+    ],
+    "insertion_feature_vs_J.png": [
+      2880,
+      1620
+    ],
+    "insertion_pca_2d.png": [
+      1440,
+      1080
+    ]
+  },
+  "tasks": {
+    "lift": {
+      "raw_rows": 1024,
+      "pca_rows": 1024,
+      "nulls_separate": true,
+      "PCs_orthonormal": true
+    },
+    "push": {
+      "raw_rows": 1024,
+      "pca_rows": 1024,
+      "nulls_separate": true,
+      "PCs_orthonormal": true
+    },
+    "insertion": {
+      "raw_rows": 674,
+      "pca_rows": 674,
+      "nulls_separate": true,
+      "PCs_orthonormal": true
+    }
+  }
+}

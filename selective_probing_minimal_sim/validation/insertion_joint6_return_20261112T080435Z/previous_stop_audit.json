@@ -1,0 +1,18 @@
+{
+  "episode": "/home/rllab/selective_probing_minimal_sim/validation/insertion_insert_precheck_off_20261112T074402Z/episodes/insertion/I01",
+  "status": "numerical_invalid",
+  "J": null,
+  "last_completed_phase": "align",
+  "last_completed_time_s": 25.750750000031942,
+  "stop_phase": "insert",
+  "stop_time_s": 32.51000000006422,
+  "error": "FloatingPointError('Observed tetrahedron inversion')",
+  "error_kind": "numerical",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py\", line 516, in _run\n    move(p+[0,0,descent],Rtilt,'insert',.01)\n  File \"/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py\", line 319, in move\n    state=advance(q,np.array(items[j]['p'])*(1-w)+np.array(items[j+1]['p'])*w)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py\", line 216, in advance\n    if steps%stride==0:record(state)\n                       ^^^^^^^^^^^^^\n  File \"/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py\", line 193, in record\n    if row['inverted_tetrahedra']:raise FloatingPointError('Observed tetrahedron inversion')\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFloatingPointError: Observed tetrahedron inversion\n",
+  "inverted_tetrahedra": 2,
+  "insert_entered": true,
+  "precheck_policy": "record prediction only; do not block tool-slot overlap",
+  "precheck_pass": true,
+  "confirmed": "record() raised on nonzero inverted_tetrahedra; not IK or contact safety stop",
+  "not_established": "physical cause of tetrahedron inversion not isolated by these records"
+}

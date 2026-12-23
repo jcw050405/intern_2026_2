@@ -1,0 +1,16 @@
+{
+  "no_physics_steps": true,
+  "ik_calls": 100,
+  "ik_wall_seconds": {
+    "before": 0.09087128192186356,
+    "after": 0.03994332393631339
+  },
+  "ik_speedup": 2.2750055069716018,
+  "state_calls": 1000,
+  "state_wall_seconds": {
+    "before": 0.5718672731891274,
+    "after": 0.489004589850083
+  },
+  "state_speedup": 1.1694517496542274,
+  "ik_exact_parity": true
+}

@@ -1,0 +1,2813 @@
+{
+  "events": [
+    {
+      "sample_id": "lift_0715",
+      "base_index": 89,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415257.9719665
+    },
+    {
+      "sample_id": "lift_0714",
+      "base_index": 89,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415258.1005018
+    },
+    {
+      "sample_id": "lift_0713",
+      "base_index": 89,
+      "status": "completed",
+      "J": 0.9946822672313186,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415258.271794
+    },
+    {
+      "sample_id": "lift_0716",
+      "base_index": 89,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415277.9709144
+    },
+    {
+      "sample_id": "lift_0717",
+      "base_index": 89,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415278.2450643
+    },
+    {
+      "sample_id": "lift_0712",
+      "base_index": 89,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415281.8444037
+    },
+    {
+      "sample_id": "lift_0719",
+      "base_index": 89,
+      "status": "completed",
+      "J": 0.9931288905617237,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415363.0797093
+    },
+    {
+      "sample_id": "lift_0718",
+      "base_index": 89,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415376.7377365
+    },
+    {
+      "sample_id": "lift_0720",
+      "base_index": 90,
+      "status": "completed",
+      "J": 0.9203201257085589,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415411.6575642
+    },
+    {
+      "sample_id": "lift_0723",
+      "base_index": 90,
+      "status": "completed",
+      "J": 0.9217548666971117,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415424.5424726
+    },
+    {
+      "sample_id": "lift_0722",
+      "base_index": 90,
+      "status": "completed",
+      "J": 0.9311178848698358,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415429.7229948
+    },
+    {
+      "sample_id": "lift_0721",
+      "base_index": 90,
+      "status": "completed",
+      "J": 0.9241757510499076,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415437.7937825
+    },
+    {
+      "sample_id": "lift_0725",
+      "base_index": 90,
+      "status": "completed",
+      "J": 0.9632960302724206,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415482.6998482
+    },
+    {
+      "sample_id": "lift_0724",
+      "base_index": 90,
+      "status": "completed",
+      "J": 0.95895880878588,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415520.735767
+    },
+    {
+      "sample_id": "lift_0727",
+      "base_index": 90,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415531.5242467
+    },
+    {
+      "sample_id": "lift_0728",
+      "base_index": 91,
+      "status": "completed",
+      "J": 0.9917918911261334,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415550.1527338
+    },
+    {
+      "sample_id": "lift_0726",
+      "base_index": 90,
+      "status": "completed",
+      "J": 0.9204052904386035,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415553.9095714
+    },
+    {
+      "sample_id": "lift_0729",
+      "base_index": 91,
+      "status": "completed",
+      "J": 0.9843458226291907,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415569.8429432
+    },
+    {
+      "sample_id": "lift_0730",
+      "base_index": 91,
+      "status": "completed",
+      "J": 0.9885831682409213,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415610.3734763
+    },
+    {
+      "sample_id": "lift_0731",
+      "base_index": 91,
+      "status": "completed",
+      "J": 0.991800227197236,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415633.431563
+    },
+    {
+      "sample_id": "lift_0732",
+      "base_index": 91,
+      "status": "completed",
+      "J": 0.9883045753748546,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415635.543945
+    },
+    {
+      "sample_id": "lift_0733",
+      "base_index": 91,
+      "status": "completed",
+      "J": 0.9963255615093887,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415651.5589187
+    },
+    {
+      "sample_id": "lift_0734",
+      "base_index": 91,
+      "status": "completed",
+      "J": 0.9917894432976292,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415657.2018952
+    },
+    {
+      "sample_id": "lift_0735",
+      "base_index": 91,
+      "status": "completed",
+      "J": 0.9865049717835634,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415704.5725427
+    },
+    {
+      "sample_id": "lift_0736",
+      "base_index": 92,
+      "status": "completed",
+      "J": 0.9930328353371257,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415726.7784383
+    },
+    {
+      "sample_id": "lift_0738",
+      "base_index": 92,
+      "status": "completed",
+      "J": 0.9954240762179595,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415745.8825476
+    },
+    {
+      "sample_id": "lift_0737",
+      "base_index": 92,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415747.2959313
+    },
+    {
+      "sample_id": "lift_0739",
+      "base_index": 92,
+      "status": "completed",
+      "J": 0.9928471813167054,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415756.2763202
+    },
+    {
+      "sample_id": "lift_0740",
+      "base_index": 92,
+      "status": "completed",
+      "J": 0.9974513806256172,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415765.385321
+    },
+    {
+      "sample_id": "lift_0742",
+      "base_index": 92,
+      "status": "completed",
+      "J": 0.9930465581063468,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415831.5780501
+    },
+    {
+      "sample_id": "lift_0741",
+      "base_index": 92,
+      "status": "completed",
+      "J": 0.9543763715217841,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415844.7058907
+    },
+    {
+      "sample_id": "lift_0745",
+      "base_index": 93,
+      "status": "completed",
+      "J": 0.9675982878856199,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415866.285045
+    },
+    {
+      "sample_id": "lift_0744",
+      "base_index": 93,
+      "status": "completed",
+      "J": 0.968580541529605,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415872.3310645
+    },
+    {
+      "sample_id": "lift_0746",
+      "base_index": 93,
+      "status": "completed",
+      "J": 0.9517058330417183,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415893.7396955
+    },
+    {
+      "sample_id": "lift_0743",
+      "base_index": 92,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415920.5828245
+    },
+    {
+      "sample_id": "lift_0748",
+      "base_index": 93,
+      "status": "completed",
+      "J": 0.9486820951788218,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415947.6129937
+    },
+    {
+      "sample_id": "lift_0747",
+      "base_index": 93,
+      "status": "completed",
+      "J": 0.968298059351396,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415949.338712
+    },
+    {
+      "sample_id": "lift_0749",
+      "base_index": 93,
+      "status": "completed",
+      "J": 0.9783813585488191,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415976.0632036
+    },
+    {
+      "sample_id": "lift_0750",
+      "base_index": 93,
+      "status": "completed",
+      "J": 0.9685463013988251,
+      "error": null,
+      "task_executed": true,
+      "time": 1795415986.035588
+    },
+    {
+      "sample_id": "lift_0751",
+      "base_index": 93,
+      "status": "completed",
+      "J": 0.9456030905649692,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416024.2213116
+    },
+    {
+      "sample_id": "lift_0752",
+      "base_index": 94,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416094.5134463
+    },
+    {
+      "sample_id": "lift_0756",
+      "base_index": 94,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416101.9781635
+    },
+    {
+      "sample_id": "lift_0753",
+      "base_index": 94,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416121.1904917
+    },
+    {
+      "sample_id": "lift_0755",
+      "base_index": 94,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416129.446179
+    },
+    {
+      "sample_id": "lift_0754",
+      "base_index": 94,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416129.9495468
+    },
+    {
+      "sample_id": "lift_0757",
+      "base_index": 94,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416156.2304394
+    },
+    {
+      "sample_id": "lift_0759",
+      "base_index": 94,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416201.0598512
+    },
+    {
+      "sample_id": "lift_0760",
+      "base_index": 95,
+      "status": "completed",
+      "J": 0.9927295428732278,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416235.5972283
+    },
+    {
+      "sample_id": "lift_0761",
+      "base_index": 95,
+      "status": "completed",
+      "J": 0.9939244814122223,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416236.3052793
+    },
+    {
+      "sample_id": "lift_0762",
+      "base_index": 95,
+      "status": "completed",
+      "J": 0.9924971011693487,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416245.8947427
+    },
+    {
+      "sample_id": "lift_0763",
+      "base_index": 95,
+      "status": "completed",
+      "J": 0.9926197785346864,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416259.680516
+    },
+    {
+      "sample_id": "lift_0758",
+      "base_index": 94,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416261.7163417
+    },
+    {
+      "sample_id": "lift_0764",
+      "base_index": 95,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416297.287366
+    },
+    {
+      "sample_id": "lift_0766",
+      "base_index": 95,
+      "status": "completed",
+      "J": 0.9927227771293181,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416339.856928
+    },
+    {
+      "sample_id": "lift_0765",
+      "base_index": 95,
+      "status": "completed",
+      "J": 0.9727353977199913,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416346.8350842
+    },
+    {
+      "sample_id": "lift_0767",
+      "base_index": 95,
+      "status": "completed",
+      "J": 0.9923772943959633,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416355.507928
+    },
+    {
+      "sample_id": "lift_0768",
+      "base_index": 96,
+      "status": "completed",
+      "J": 0.9445591613759872,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416409.0044775
+    },
+    {
+      "sample_id": "lift_0769",
+      "base_index": 96,
+      "status": "completed_physical_failure",
+      "J": 0.41573889276714066,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416430.5509665
+    },
+    {
+      "sample_id": "lift_0770",
+      "base_index": 96,
+      "status": "completed",
+      "J": 0.9633971362567105,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416443.841543
+    },
+    {
+      "sample_id": "lift_0773",
+      "base_index": 96,
+      "status": "completed",
+      "J": 0.9449657385483904,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416458.2581365
+    },
+    {
+      "sample_id": "lift_0771",
+      "base_index": 96,
+      "status": "completed",
+      "J": 0.9417806269324593,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416488.8708317
+    },
+    {
+      "sample_id": "lift_0772",
+      "base_index": 96,
+      "status": "completed",
+      "J": 0.9563654114503389,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416489.9747524
+    },
+    {
+      "sample_id": "lift_0774",
+      "base_index": 96,
+      "status": "completed",
+      "J": 0.9445202365202373,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416547.5435877
+    },
+    {
+      "sample_id": "lift_0775",
+      "base_index": 96,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416551.8098536
+    },
+    {
+      "sample_id": "lift_0776",
+      "base_index": 97,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416554.6016119
+    },
+    {
+      "sample_id": "lift_0777",
+      "base_index": 97,
+      "status": "completed",
+      "J": 0.9902791329328641,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416571.3178418
+    },
+    {
+      "sample_id": "lift_0779",
+      "base_index": 97,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416587.9130428
+    },
+    {
+      "sample_id": "lift_0778",
+      "base_index": 97,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416606.2320461
+    },
+    {
+      "sample_id": "lift_0780",
+      "base_index": 97,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416648.8547246
+    },
+    {
+      "sample_id": "lift_0781",
+      "base_index": 97,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416654.5960195
+    },
+    {
+      "sample_id": "lift_0782",
+      "base_index": 97,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416656.8996403
+    },
+    {
+      "sample_id": "lift_0784",
+      "base_index": 98,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416688.968477
+    },
+    {
+      "sample_id": "lift_0783",
+      "base_index": 97,
+      "status": "completed",
+      "J": 0.990587909132777,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416689.6499095
+    },
+    {
+      "sample_id": "lift_0785",
+      "base_index": 98,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416707.6460357
+    },
+    {
+      "sample_id": "lift_0787",
+      "base_index": 98,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416744.822445
+    },
+    {
+      "sample_id": "lift_0786",
+      "base_index": 98,
+      "status": "completed_physical_failure",
+      "J": 0.9252500000001008,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416762.325792
+    },
+    {
+      "sample_id": "lift_0790",
+      "base_index": 98,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416779.520499
+    },
+    {
+      "sample_id": "lift_0788",
+      "base_index": 98,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416781.3018935
+    },
+    {
+      "sample_id": "lift_0789",
+      "base_index": 98,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416785.3990602
+    },
+    {
+      "sample_id": "lift_0791",
+      "base_index": 98,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416850.3849835
+    },
+    {
+      "sample_id": "lift_0792",
+      "base_index": 99,
+      "status": "completed",
+      "J": 0.9952253445420373,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416864.7399466
+    },
+    {
+      "sample_id": "lift_0795",
+      "base_index": 99,
+      "status": "completed",
+      "J": 0.9950403431462523,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416877.3366144
+    },
+    {
+      "sample_id": "lift_0796",
+      "base_index": 99,
+      "status": "completed",
+      "J": 0.9771795601538373,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416891.7064137
+    },
+    {
+      "sample_id": "lift_0793",
+      "base_index": 99,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416891.9097326
+    },
+    {
+      "sample_id": "lift_0794",
+      "base_index": 99,
+      "status": "completed",
+      "J": 0.9927216761463414,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416899.6598728
+    },
+    {
+      "sample_id": "lift_0797",
+      "base_index": 99,
+      "status": "completed",
+      "J": 0.9951701067632982,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416957.2606971
+    },
+    {
+      "sample_id": "lift_0798",
+      "base_index": 99,
+      "status": "completed",
+      "J": 0.995292567391287,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416970.774767
+    },
+    {
+      "sample_id": "lift_0799",
+      "base_index": 99,
+      "status": "completed",
+      "J": 0.9563173262961363,
+      "error": null,
+      "task_executed": true,
+      "time": 1795416992.131606
+    },
+    {
+      "sample_id": "lift_0800",
+      "base_index": 100,
+      "status": "completed",
+      "J": 0.9917177965289908,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417006.2821324
+    },
+    {
+      "sample_id": "lift_0802",
+      "base_index": 100,
+      "status": "completed",
+      "J": 0.9957895129375097,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417012.7735445
+    },
+    {
+      "sample_id": "lift_0801",
+      "base_index": 100,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417034.4022062
+    },
+    {
+      "sample_id": "lift_0803",
+      "base_index": 100,
+      "status": "completed",
+      "J": 0.9917082650557485,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417058.1969504
+    },
+    {
+      "sample_id": "lift_0804",
+      "base_index": 100,
+      "status": "completed",
+      "J": 0.9511640657874594,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417073.2058349
+    },
+    {
+      "sample_id": "lift_0805",
+      "base_index": 100,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417078.086671
+    },
+    {
+      "sample_id": "lift_0806",
+      "base_index": 100,
+      "status": "completed",
+      "J": 0.9917254037675004,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417108.0688753
+    },
+    {
+      "sample_id": "lift_0807",
+      "base_index": 100,
+      "status": "completed_physical_failure",
+      "J": 0.26262499999998495,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417124.007586
+    },
+    {
+      "sample_id": "lift_0808",
+      "base_index": 101,
+      "status": "completed",
+      "J": 0.9847500000001207,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417143.8286395
+    },
+    {
+      "sample_id": "lift_0809",
+      "base_index": 101,
+      "status": "completed",
+      "J": 0.9997749821244633,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417166.320146
+    },
+    {
+      "sample_id": "lift_0811",
+      "base_index": 101,
+      "status": "completed",
+      "J": 0.9847500000001207,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417181.0856032
+    },
+    {
+      "sample_id": "lift_0810",
+      "base_index": 101,
+      "status": "completed",
+      "J": 0.9847500000001207,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417182.5949817
+    },
+    {
+      "sample_id": "lift_0812",
+      "base_index": 101,
+      "status": "completed",
+      "J": 0.9861250000001212,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417206.691926
+    },
+    {
+      "sample_id": "lift_0813",
+      "base_index": 101,
+      "status": "completed",
+      "J": 0.9748901473809422,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417238.7454917
+    },
+    {
+      "sample_id": "lift_0814",
+      "base_index": 101,
+      "status": "completed",
+      "J": 1.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417245.6308436
+    },
+    {
+      "sample_id": "lift_0815",
+      "base_index": 101,
+      "status": "completed",
+      "J": 0.9732002083294903,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417278.555029
+    },
+    {
+      "sample_id": "lift_0817",
+      "base_index": 102,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417298.0415301
+    },
+    {
+      "sample_id": "lift_0816",
+      "base_index": 102,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417298.6124856
+    },
+    {
+      "sample_id": "lift_0818",
+      "base_index": 102,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417319.7016888
+    },
+    {
+      "sample_id": "lift_0819",
+      "base_index": 102,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417352.1971443
+    },
+    {
+      "sample_id": "lift_0820",
+      "base_index": 102,
+      "status": "completed_physical_failure",
+      "J": 0.629742453523696,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417365.1783252
+    },
+    {
+      "sample_id": "lift_0822",
+      "base_index": 102,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417403.3478787
+    },
+    {
+      "sample_id": "lift_0821",
+      "base_index": 102,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417427.2831664
+    },
+    {
+      "sample_id": "lift_0823",
+      "base_index": 102,
+      "status": "completed",
+      "J": 0.922753067950532,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417465.4805243
+    },
+    {
+      "sample_id": "lift_0824",
+      "base_index": 103,
+      "status": "completed",
+      "J": 0.9696086308539488,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417467.6055748
+    },
+    {
+      "sample_id": "lift_0825",
+      "base_index": 103,
+      "status": "completed",
+      "J": 0.977685119286979,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417508.97482
+    },
+    {
+      "sample_id": "lift_0826",
+      "base_index": 103,
+      "status": "completed",
+      "J": 0.9180252939998922,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417518.0626113
+    },
+    {
+      "sample_id": "lift_0827",
+      "base_index": 103,
+      "status": "completed",
+      "J": 0.9696067639293653,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417541.0659873
+    },
+    {
+      "sample_id": "lift_0828",
+      "base_index": 103,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417566.0454476
+    },
+    {
+      "sample_id": "lift_0829",
+      "base_index": 103,
+      "status": "completed",
+      "J": 0.9830670697505675,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417576.141382
+    },
+    {
+      "sample_id": "lift_0830",
+      "base_index": 103,
+      "status": "completed",
+      "J": 0.9695947120743933,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417605.6782768
+    },
+    {
+      "sample_id": "lift_0831",
+      "base_index": 103,
+      "status": "completed",
+      "J": 0.9930520252711783,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417623.160552
+    },
+    {
+      "sample_id": "lift_0832",
+      "base_index": 104,
+      "status": "numerical_invalid",
+      "J": null,
+      "error": "FloatingPointError('Observed tetrahedron inversion')",
+      "task_executed": true,
+      "time": 1795417645.2857974
+    },
+    {
+      "sample_id": "lift_0833",
+      "base_index": 104,
+      "status": "numerical_invalid",
+      "J": null,
+      "error": "FloatingPointError('Observed tetrahedron inversion')",
+      "task_executed": true,
+      "time": 1795417658.5391946
+    },
+    {
+      "sample_id": "lift_0835",
+      "base_index": 104,
+      "status": "numerical_invalid",
+      "J": null,
+      "error": "FloatingPointError('Observed tetrahedron inversion')",
+      "task_executed": true,
+      "time": 1795417686.0710912
+    },
+    {
+      "sample_id": "lift_0834",
+      "base_index": 104,
+      "status": "completed",
+      "J": 0.9771711607215569,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417690.5699563
+    },
+    {
+      "sample_id": "lift_0836",
+      "base_index": 104,
+      "status": "completed",
+      "J": 0.9722019695248658,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417724.8090332
+    },
+    {
+      "sample_id": "lift_0837",
+      "base_index": 104,
+      "status": "completed",
+      "J": 0.9505739603453717,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417746.2869031
+    },
+    {
+      "sample_id": "lift_0838",
+      "base_index": 104,
+      "status": "numerical_invalid",
+      "J": null,
+      "error": "FloatingPointError('Observed tetrahedron inversion')",
+      "task_executed": true,
+      "time": 1795417761.662949
+    },
+    {
+      "sample_id": "lift_0839",
+      "base_index": 104,
+      "status": "completed",
+      "J": 0.9636920461442163,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417784.5856736
+    },
+    {
+      "sample_id": "lift_0841",
+      "base_index": 105,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417826.6136005
+    },
+    {
+      "sample_id": "lift_0840",
+      "base_index": 105,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417837.2626114
+    },
+    {
+      "sample_id": "lift_0842",
+      "base_index": 105,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417879.1683786
+    },
+    {
+      "sample_id": "lift_0843",
+      "base_index": 105,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417888.948
+    },
+    {
+      "sample_id": "lift_0844",
+      "base_index": 105,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417890.1137192
+    },
+    {
+      "sample_id": "lift_0846",
+      "base_index": 105,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417967.8361406
+    },
+    {
+      "sample_id": "lift_0845",
+      "base_index": 105,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795417978.6801844
+    },
+    {
+      "sample_id": "lift_0847",
+      "base_index": 105,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418008.0164375
+    },
+    {
+      "sample_id": "lift_0848",
+      "base_index": 106,
+      "status": "completed",
+      "J": 0.9449191405123601,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418008.5469172
+    },
+    {
+      "sample_id": "lift_0850",
+      "base_index": 106,
+      "status": "completed",
+      "J": 0.977696969291311,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418011.0594542
+    },
+    {
+      "sample_id": "lift_0849",
+      "base_index": 106,
+      "status": "completed_physical_failure",
+      "J": 0.6802417341638857,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418017.0456858
+    },
+    {
+      "sample_id": "lift_0852",
+      "base_index": 106,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418080.1572547
+    },
+    {
+      "sample_id": "lift_0851",
+      "base_index": 106,
+      "status": "completed",
+      "J": 0.9447555863508408,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418096.9913726
+    },
+    {
+      "sample_id": "lift_0856",
+      "base_index": 107,
+      "status": "completed",
+      "J": 0.9972523840513065,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418121.0574176
+    },
+    {
+      "sample_id": "lift_0853",
+      "base_index": 106,
+      "status": "completed",
+      "J": 0.9535095445256515,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418121.7400794
+    },
+    {
+      "sample_id": "lift_0854",
+      "base_index": 106,
+      "status": "completed",
+      "J": 0.9448553718851397,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418127.2145686
+    },
+    {
+      "sample_id": "lift_0855",
+      "base_index": 106,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418143.1471636
+    },
+    {
+      "sample_id": "lift_0857",
+      "base_index": 107,
+      "status": "completed",
+      "J": 0.9971123552120305,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418185.4013193
+    },
+    {
+      "sample_id": "lift_0858",
+      "base_index": 107,
+      "status": "completed",
+      "J": 0.9931695154553399,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418209.2960951
+    },
+    {
+      "sample_id": "lift_0859",
+      "base_index": 107,
+      "status": "completed",
+      "J": 0.9972513390070149,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418214.0519361
+    },
+    {
+      "sample_id": "lift_0860",
+      "base_index": 107,
+      "status": "completed",
+      "J": 0.994556139241372,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418215.2786155
+    },
+    {
+      "sample_id": "lift_0861",
+      "base_index": 107,
+      "status": "completed",
+      "J": 1.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418219.2198534
+    },
+    {
+      "sample_id": "lift_0862",
+      "base_index": 107,
+      "status": "completed",
+      "J": 0.9972323601050666,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418234.5998409
+    },
+    {
+      "sample_id": "lift_0863",
+      "base_index": 107,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418279.334002
+    },
+    {
+      "sample_id": "lift_0864",
+      "base_index": 108,
+      "status": "completed",
+      "J": 1.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418318.6708035
+    },
+    {
+      "sample_id": "lift_0867",
+      "base_index": 108,
+      "status": "completed",
+      "J": 1.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418321.3626707
+    },
+    {
+      "sample_id": "lift_0866",
+      "base_index": 108,
+      "status": "completed",
+      "J": 1.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418321.822758
+    },
+    {
+      "sample_id": "lift_0865",
+      "base_index": 108,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418327.077002
+    },
+    {
+      "sample_id": "lift_0868",
+      "base_index": 108,
+      "status": "completed",
+      "J": 1.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418332.4844236
+    },
+    {
+      "sample_id": "lift_0869",
+      "base_index": 108,
+      "status": "completed",
+      "J": 0.9747590995525909,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418376.8009853
+    },
+    {
+      "sample_id": "lift_0870",
+      "base_index": 108,
+      "status": "completed",
+      "J": 1.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418415.8527284
+    },
+    {
+      "sample_id": "lift_0873",
+      "base_index": 109,
+      "status": "completed",
+      "J": 0.9789387033610023,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418441.984381
+    },
+    {
+      "sample_id": "lift_0872",
+      "base_index": 109,
+      "status": "completed",
+      "J": 0.9746658049338848,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418452.660491
+    },
+    {
+      "sample_id": "lift_0871",
+      "base_index": 108,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418454.2281382
+    },
+    {
+      "sample_id": "lift_0874",
+      "base_index": 109,
+      "status": "completed_physical_failure",
+      "J": 0.9418863492053059,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418467.2079594
+    },
+    {
+      "sample_id": "lift_0875",
+      "base_index": 109,
+      "status": "completed",
+      "J": 0.9766679392283886,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418485.790403
+    },
+    {
+      "sample_id": "lift_0876",
+      "base_index": 109,
+      "status": "completed",
+      "J": 0.9583417846542379,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418540.6429288
+    },
+    {
+      "sample_id": "lift_0879",
+      "base_index": 109,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418549.6418164
+    },
+    {
+      "sample_id": "lift_0877",
+      "base_index": 109,
+      "status": "completed",
+      "J": 0.9984537654502744,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418554.3409731
+    },
+    {
+      "sample_id": "lift_0878",
+      "base_index": 109,
+      "status": "completed",
+      "J": 0.9744799669678859,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418576.6481533
+    },
+    {
+      "sample_id": "lift_0880",
+      "base_index": 110,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418651.3196754
+    },
+    {
+      "sample_id": "lift_0881",
+      "base_index": 110,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418659.963481
+    },
+    {
+      "sample_id": "lift_0885",
+      "base_index": 110,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418683.0349805
+    },
+    {
+      "sample_id": "lift_0883",
+      "base_index": 110,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418696.8156009
+    },
+    {
+      "sample_id": "lift_0884",
+      "base_index": 110,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418700.051106
+    },
+    {
+      "sample_id": "lift_0882",
+      "base_index": 110,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418713.53078
+    },
+    {
+      "sample_id": "lift_0887",
+      "base_index": 110,
+      "status": "completed",
+      "J": 0.9825472787027493,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418780.1974769
+    },
+    {
+      "sample_id": "lift_0888",
+      "base_index": 111,
+      "status": "completed",
+      "J": 0.9705055412972478,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418812.0944443
+    },
+    {
+      "sample_id": "lift_0886",
+      "base_index": 110,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418822.6214411
+    },
+    {
+      "sample_id": "lift_0889",
+      "base_index": 111,
+      "status": "completed",
+      "J": 0.9706506029810456,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418824.9888306
+    },
+    {
+      "sample_id": "lift_0891",
+      "base_index": 111,
+      "status": "completed",
+      "J": 0.9697164441212689,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418828.2206233
+    },
+    {
+      "sample_id": "lift_0890",
+      "base_index": 111,
+      "status": "completed",
+      "J": 0.9598464747342148,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418832.3202224
+    },
+    {
+      "sample_id": "lift_0892",
+      "base_index": 111,
+      "status": "completed",
+      "J": 0.988318314278591,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418892.9056458
+    },
+    {
+      "sample_id": "lift_0894",
+      "base_index": 111,
+      "status": "completed",
+      "J": 0.9705913636370292,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418941.4565475
+    },
+    {
+      "sample_id": "lift_0893",
+      "base_index": 111,
+      "status": "completed",
+      "J": 0.9535255989280405,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418954.4106212
+    },
+    {
+      "sample_id": "lift_0896",
+      "base_index": 112,
+      "status": "completed",
+      "J": 0.9622116207163002,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418956.8570328
+    },
+    {
+      "sample_id": "lift_0897",
+      "base_index": 112,
+      "status": "completed",
+      "J": 0.9617882344715126,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418959.5390472
+    },
+    {
+      "sample_id": "lift_0895",
+      "base_index": 111,
+      "status": "completed",
+      "J": 0.9768716309829709,
+      "error": null,
+      "task_executed": true,
+      "time": 1795418985.2668054
+    },
+    {
+      "sample_id": "lift_0898",
+      "base_index": 112,
+      "status": "completed",
+      "J": 0.9803581422481819,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419017.5962396
+    },
+    {
+      "sample_id": "lift_0899",
+      "base_index": 112,
+      "status": "completed",
+      "J": 0.9621497528009763,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419061.7801626
+    },
+    {
+      "sample_id": "lift_0900",
+      "base_index": 112,
+      "status": "completed",
+      "J": 0.8933005928040916,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419070.818542
+    },
+    {
+      "sample_id": "lift_0901",
+      "base_index": 112,
+      "status": "completed",
+      "J": 0.9564140942538664,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419075.0550942
+    },
+    {
+      "sample_id": "lift_0902",
+      "base_index": 112,
+      "status": "completed",
+      "J": 0.9622285171093586,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419078.1149526
+    },
+    {
+      "sample_id": "lift_0903",
+      "base_index": 112,
+      "status": "completed",
+      "J": 0.9467856269521507,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419099.1652596
+    },
+    {
+      "sample_id": "lift_0904",
+      "base_index": 113,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419134.4176602
+    },
+    {
+      "sample_id": "lift_0907",
+      "base_index": 113,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419175.4590776
+    },
+    {
+      "sample_id": "lift_0905",
+      "base_index": 113,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419181.6306727
+    },
+    {
+      "sample_id": "lift_0908",
+      "base_index": 113,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419184.6352425
+    },
+    {
+      "sample_id": "lift_0906",
+      "base_index": 113,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419190.6490457
+    },
+    {
+      "sample_id": "lift_0909",
+      "base_index": 113,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419207.4760544
+    },
+    {
+      "sample_id": "lift_0910",
+      "base_index": 113,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419241.8951352
+    },
+    {
+      "sample_id": "lift_0911",
+      "base_index": 113,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419287.311503
+    },
+    {
+      "sample_id": "lift_0913",
+      "base_index": 114,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419313.7352924
+    },
+    {
+      "sample_id": "lift_0912",
+      "base_index": 114,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419319.1138058
+    },
+    {
+      "sample_id": "lift_0914",
+      "base_index": 114,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419324.1766398
+    },
+    {
+      "sample_id": "lift_0915",
+      "base_index": 114,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419335.3093643
+    },
+    {
+      "sample_id": "lift_0916",
+      "base_index": 114,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419356.0943298
+    },
+    {
+      "sample_id": "lift_0917",
+      "base_index": 114,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419402.4156306
+    },
+    {
+      "sample_id": "lift_0919",
+      "base_index": 114,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419425.7970579
+    },
+    {
+      "sample_id": "lift_0918",
+      "base_index": 114,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419432.5777209
+    },
+    {
+      "sample_id": "lift_0920",
+      "base_index": 115,
+      "status": "completed",
+      "J": 0.9600268527816138,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419434.722572
+    },
+    {
+      "sample_id": "lift_0921",
+      "base_index": 115,
+      "status": "completed",
+      "J": 0.9614089370268372,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419455.0623777
+    },
+    {
+      "sample_id": "lift_0922",
+      "base_index": 115,
+      "status": "completed",
+      "J": 0.9152666287253602,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419468.4401963
+    },
+    {
+      "sample_id": "lift_0923",
+      "base_index": 115,
+      "status": "completed",
+      "J": 0.9632249339092831,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419510.9664776
+    },
+    {
+      "sample_id": "lift_0924",
+      "base_index": 115,
+      "status": "completed",
+      "J": 0.9529047740439058,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419527.9559941
+    },
+    {
+      "sample_id": "lift_0925",
+      "base_index": 115,
+      "status": "completed",
+      "J": 0.9652432996505959,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419531.2901883
+    },
+    {
+      "sample_id": "lift_0926",
+      "base_index": 115,
+      "status": "completed",
+      "J": 0.9600071094994134,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419533.9537497
+    },
+    {
+      "sample_id": "lift_0927",
+      "base_index": 115,
+      "status": "completed",
+      "J": 0.8941034612220958,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419598.7370696
+    },
+    {
+      "sample_id": "lift_0928",
+      "base_index": 116,
+      "status": "completed",
+      "J": 0.8340799965201751,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419639.0906153
+    },
+    {
+      "sample_id": "lift_0931",
+      "base_index": 116,
+      "status": "completed",
+      "J": 0.8316343604986633,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419669.6781287
+    },
+    {
+      "sample_id": "lift_0929",
+      "base_index": 116,
+      "status": "completed",
+      "J": 0.8388945184625275,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419676.7312279
+    },
+    {
+      "sample_id": "lift_0932",
+      "base_index": 116,
+      "status": "completed",
+      "J": 0.9545005198427523,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419686.2063327
+    },
+    {
+      "sample_id": "lift_0930",
+      "base_index": 116,
+      "status": "completed",
+      "J": 0.9315435687844611,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419690.5098798
+    },
+    {
+      "sample_id": "lift_0933",
+      "base_index": 116,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419703.175971
+    },
+    {
+      "sample_id": "lift_0935",
+      "base_index": 116,
+      "status": "completed",
+      "J": 1.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419778.532612
+    },
+    {
+      "sample_id": "lift_0936",
+      "base_index": 117,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419788.1917067
+    },
+    {
+      "sample_id": "lift_0934",
+      "base_index": 116,
+      "status": "completed",
+      "J": 0.8340799965201751,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419795.9610653
+    },
+    {
+      "sample_id": "lift_0937",
+      "base_index": 117,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419808.5791438
+    },
+    {
+      "sample_id": "lift_0938",
+      "base_index": 117,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419811.124103
+    },
+    {
+      "sample_id": "lift_0939",
+      "base_index": 117,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419824.96574
+    },
+    {
+      "sample_id": "lift_0940",
+      "base_index": 117,
+      "status": "completed",
+      "J": 0.9835733568480569,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419888.1047292
+    },
+    {
+      "sample_id": "lift_0942",
+      "base_index": 117,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419897.1559901
+    },
+    {
+      "sample_id": "lift_0941",
+      "base_index": 117,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419907.5234878
+    },
+    {
+      "sample_id": "lift_0944",
+      "base_index": 118,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419912.7144077
+    },
+    {
+      "sample_id": "lift_0945",
+      "base_index": 118,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419925.9812357
+    },
+    {
+      "sample_id": "lift_0943",
+      "base_index": 117,
+      "status": "completed",
+      "J": 0.9147851027218067,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419944.70093
+    },
+    {
+      "sample_id": "lift_0947",
+      "base_index": 118,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419987.0482771
+    },
+    {
+      "sample_id": "lift_0946",
+      "base_index": 118,
+      "status": "completed_physical_failure",
+      "J": 0.08475000000000006,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419995.5757241
+    },
+    {
+      "sample_id": "lift_0948",
+      "base_index": 118,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795419999.1158888
+    },
+    {
+      "sample_id": "lift_0950",
+      "base_index": 118,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420017.7208576
+    },
+    {
+      "sample_id": "lift_0949",
+      "base_index": 118,
+      "status": "completed",
+      "J": 0.929418016395679,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420078.6829393
+    },
+    {
+      "sample_id": "lift_0951",
+      "base_index": 118,
+      "status": "completed",
+      "J": 0.9347028898702504,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420097.4756842
+    },
+    {
+      "sample_id": "lift_0952",
+      "base_index": 119,
+      "status": "completed",
+      "J": 0.987718768333694,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420100.3137732
+    },
+    {
+      "sample_id": "lift_0953",
+      "base_index": 119,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420104.3499036
+    },
+    {
+      "sample_id": "lift_0954",
+      "base_index": 119,
+      "status": "completed",
+      "J": 0.9856597039234027,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420115.8381772
+    },
+    {
+      "sample_id": "lift_0955",
+      "base_index": 119,
+      "status": "completed",
+      "J": 0.987723815416281,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420120.1136022
+    },
+    {
+      "sample_id": "lift_0956",
+      "base_index": 119,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420200.0044723
+    },
+    {
+      "sample_id": "lift_0958",
+      "base_index": 119,
+      "status": "completed",
+      "J": 0.9877335683271402,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420202.576212
+    },
+    {
+      "sample_id": "lift_0957",
+      "base_index": 119,
+      "status": "completed",
+      "J": 0.9915552910295904,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420206.190153
+    },
+    {
+      "sample_id": "lift_0960",
+      "base_index": 120,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420227.068332
+    },
+    {
+      "sample_id": "lift_0961",
+      "base_index": 120,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420229.8022718
+    },
+    {
+      "sample_id": "lift_0959",
+      "base_index": 119,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420263.6343095
+    },
+    {
+      "sample_id": "lift_0963",
+      "base_index": 120,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420299.010101
+    },
+    {
+      "sample_id": "lift_0962",
+      "base_index": 120,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420310.4747448
+    },
+    {
+      "sample_id": "lift_0964",
+      "base_index": 120,
+      "status": "completed",
+      "J": 0.9882751657871226,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420312.659053
+    },
+    {
+      "sample_id": "lift_0965",
+      "base_index": 120,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420326.865205
+    },
+    {
+      "sample_id": "lift_0966",
+      "base_index": 120,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420328.4542608
+    },
+    {
+      "sample_id": "lift_0967",
+      "base_index": 120,
+      "status": "completed",
+      "J": 0.969880191959504,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420369.408679
+    },
+    {
+      "sample_id": "lift_0970",
+      "base_index": 121,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420420.6022022
+    },
+    {
+      "sample_id": "lift_0968",
+      "base_index": 121,
+      "status": "completed",
+      "J": 0.950054198824155,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420423.9392684
+    },
+    {
+      "sample_id": "lift_0969",
+      "base_index": 121,
+      "status": "completed",
+      "J": 0.9494355730605244,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420425.9931173
+    },
+    {
+      "sample_id": "lift_0972",
+      "base_index": 121,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420444.5518782
+    },
+    {
+      "sample_id": "lift_0971",
+      "base_index": 121,
+      "status": "completed",
+      "J": 0.9490759565067745,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420451.317506
+    },
+    {
+      "sample_id": "lift_0973",
+      "base_index": 121,
+      "status": "completed",
+      "J": 0.8872132441482014,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420524.6510794
+    },
+    {
+      "sample_id": "lift_0974",
+      "base_index": 121,
+      "status": "completed",
+      "J": 0.9500624328704461,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420537.599144
+    },
+    {
+      "sample_id": "lift_0977",
+      "base_index": 122,
+      "status": "completed",
+      "J": 0.9407753051344804,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420574.6441698
+    },
+    {
+      "sample_id": "lift_0976",
+      "base_index": 122,
+      "status": "completed",
+      "J": 0.9327402117288415,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420580.9688911
+    },
+    {
+      "sample_id": "lift_0975",
+      "base_index": 121,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420592.69891
+    },
+    {
+      "sample_id": "lift_0978",
+      "base_index": 122,
+      "status": "completed",
+      "J": 0.9627069489270469,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420601.4364274
+    },
+    {
+      "sample_id": "lift_0979",
+      "base_index": 122,
+      "status": "completed",
+      "J": 0.9328492374707151,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420650.8569334
+    },
+    {
+      "sample_id": "lift_0980",
+      "base_index": 122,
+      "status": "completed",
+      "J": 0.9436645748670953,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420678.79409
+    },
+    {
+      "sample_id": "lift_0983",
+      "base_index": 122,
+      "status": "completed",
+      "J": 0.9764059614874963,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420701.3322704
+    },
+    {
+      "sample_id": "lift_0981",
+      "base_index": 122,
+      "status": "completed",
+      "J": 0.9465877183300186,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420709.5682847
+    },
+    {
+      "sample_id": "lift_0984",
+      "base_index": 123,
+      "status": "completed",
+      "J": 0.9941236751639383,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420719.674444
+    },
+    {
+      "sample_id": "lift_0982",
+      "base_index": 122,
+      "status": "completed",
+      "J": 0.932657122063542,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420721.571309
+    },
+    {
+      "sample_id": "lift_0985",
+      "base_index": 123,
+      "status": "completed_physical_failure",
+      "J": 0.4950403840973307,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420764.387761
+    },
+    {
+      "sample_id": "lift_0986",
+      "base_index": 123,
+      "status": "completed",
+      "J": 0.9929236514606166,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420796.2228458
+    },
+    {
+      "sample_id": "lift_0987",
+      "base_index": 123,
+      "status": "completed",
+      "J": 0.9938841674862786,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420798.8392727
+    },
+    {
+      "sample_id": "lift_0988",
+      "base_index": 123,
+      "status": "completed",
+      "J": 0.9943337499443112,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420807.9129014
+    },
+    {
+      "sample_id": "lift_0989",
+      "base_index": 123,
+      "status": "completed",
+      "J": 1.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420812.9639976
+    },
+    {
+      "sample_id": "lift_0990",
+      "base_index": 123,
+      "status": "completed",
+      "J": 0.9941236751639383,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420819.9418
+    },
+    {
+      "sample_id": "lift_0991",
+      "base_index": 123,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420874.5022259
+    },
+    {
+      "sample_id": "lift_0993",
+      "base_index": 124,
+      "status": "completed",
+      "J": 0.9536269030729896,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420907.407827
+    },
+    {
+      "sample_id": "lift_0992",
+      "base_index": 124,
+      "status": "completed",
+      "J": 0.9523285765714369,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420910.2152088
+    },
+    {
+      "sample_id": "lift_0994",
+      "base_index": 124,
+      "status": "completed",
+      "J": 0.9746276895242901,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420913.2022126
+    },
+    {
+      "sample_id": "lift_0995",
+      "base_index": 124,
+      "status": "completed",
+      "J": 0.953049891022282,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420920.2458422
+    },
+    {
+      "sample_id": "lift_0996",
+      "base_index": 124,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420922.4466977
+    },
+    {
+      "sample_id": "lift_0997",
+      "base_index": 124,
+      "status": "completed",
+      "J": 0.9351676529958624,
+      "error": null,
+      "task_executed": true,
+      "time": 1795420971.0687854
+    },
+    {
+      "sample_id": "lift_0998",
+      "base_index": 124,
+      "status": "completed",
+      "J": 0.9522702710777042,
+      "error": null,
+      "task_executed": true,
+      "time": 1795421010.8679771
+    },
+    {
+      "sample_id": "lift_0999",
+      "base_index": 124,
+      "status": "completed",
+      "J": 0.9954210125288716,
+      "error": null,
+      "task_executed": true,
+      "time": 1795421039.0334027
+    },
+    {
+      "sample_id": "lift_1000",
+      "base_index": 125,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795421064.7165718
+    },
+    {
+      "sample_id": "lift_1002",
+      "base_index": 125,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795421077.110098
+    },
+    {
+      "sample_id": "lift_1001",
+      "base_index": 125,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795421088.3015542
+    },
+    {
+      "sample_id": "lift_1003",
+      "base_index": 125,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795421128.9515285
+    },
+    {
+      "sample_id": "lift_1005",
+      "base_index": 125,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795421137.8403013
+    },
+    {
+      "sample_id": "lift_1004",
+      "base_index": 125,
+      "status": "completed",
+      "J": 0.9338408764619102,
+      "error": null,
+      "task_executed": true,
+      "time": 1795421155.9819846
+    },
+    {
+      "sample_id": "lift_1007",
+      "base_index": 125,
+      "status": "completed_physical_failure",
+      "J": 0.4325060410527676,
+      "error": null,
+      "task_executed": true,
+      "time": 1795421193.947072
+    },
+    {
+      "sample_id": "lift_1006",
+      "base_index": 125,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795421205.1778107
+    },
+    {
+      "sample_id": "lift_1008",
+      "base_index": 126,
+      "status": "completed_physical_failure",
+      "J": 0.37709358187244124,
+      "error": null,
+      "task_executed": true,
+      "time": 1795421214.5972502
+    },
+    {
+      "sample_id": "lift_1009",
+      "base_index": 126,
+      "status": "completed",
+      "J": 0.9455750495172102,
+      "error": null,
+      "task_executed": true,
+      "time": 1795421254.7442584
+    },
+    {
+      "sample_id": "lift_1010",
+      "base_index": 126,
+      "status": "completed_physical_failure",
+      "J": 0.5873990057339317,
+      "error": null,
+      "task_executed": true,
+      "time": 1795421263.2572386
+    },
+    {
+      "sample_id": "lift_1011",
+      "base_index": 126,
+      "status": "completed_physical_failure",
+      "J": 0.37712610443792627,
+      "error": null,
+      "task_executed": true,
+      "time": 1795421271.4381714
+    },
+    {
+      "sample_id": "lift_1013",
+      "base_index": 126,
+      "status": "numerical_invalid",
+      "J": null,
+      "error": "FloatingPointError('Observed tetrahedron inversion')",
+      "task_executed": true,
+      "time": 1795421281.3462384
+    },
+    {
+      "sample_id": "lift_1012",
+      "base_index": 126,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795421297.0107315
+    },
+    {
+      "sample_id": "lift_1014",
+      "base_index": 126,
+      "status": "completed_physical_failure",
+      "J": 0.3661386093703754,
+      "error": null,
+      "task_executed": true,
+      "time": 1795421330.3136017
+    },
+    {
+      "sample_id": "lift_1015",
+      "base_index": 126,
+      "status": "completed",
+      "J": 0.9671140248387438,
+      "error": null,
+      "task_executed": true,
+      "time": 1795421373.128959
+    },
+    {
+      "sample_id": "lift_1016",
+      "base_index": 127,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795421396.80066
+    },
+    {
+      "sample_id": "lift_1017",
+      "base_index": 127,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795421407.540886
+    },
+    {
+      "sample_id": "lift_1018",
+      "base_index": 127,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795421420.7687428
+    },
+    {
+      "sample_id": "lift_1019",
+      "base_index": 127,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795421425.081998
+    },
+    {
+      "sample_id": "lift_1020",
+      "base_index": 127,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795421428.3065224
+    },
+    {
+      "sample_id": "lift_1022",
+      "base_index": 127,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795421504.3325007
+    },
+    {
+      "sample_id": "lift_1021",
+      "base_index": 127,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795421506.5361972
+    },
+    {
+      "sample_id": "lift_1023",
+      "base_index": 127,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "error": null,
+      "task_executed": true,
+      "time": 1795421515.1026857
+    }
+  ],
+  "consecutive_numerical": []
+}

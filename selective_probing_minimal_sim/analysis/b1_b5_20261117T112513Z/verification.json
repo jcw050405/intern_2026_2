@@ -1,0 +1,105 @@
+{
+  "checks": {
+    "lift_C0": {
+      "property_combinations": 1000,
+      "actual_model_expected_gradient_max_abs_error": 6.131550822630061e-11,
+      "identical_starts_and_budget": true,
+      "action_bounds_pass": true,
+      "best_of_eight_pass": true,
+      "initial_to_best_non_decrease": true,
+      "starts_final_score_below_initial": 0,
+      "same_no_information_under_two_external_truth_contexts": {
+        "contexts_never_passed_to_selector": [
+          {
+            "mass_kg": 0.01,
+            "keff_N_mm": 0.3,
+            "mu_table": 0.1
+          },
+          {
+            "mass_kg": 0.2,
+            "keff_N_mm": 1.0,
+            "mu_table": 1.0
+          }
+        ],
+        "repeat_exact": true
+      },
+      "strict_information_key_check": true
+    },
+    "lift_C1": {
+      "property_combinations": 1,
+      "actual_model_expected_gradient_max_abs_error": 2.901634488239324e-10,
+      "identical_starts_and_budget": true,
+      "action_bounds_pass": true,
+      "best_of_eight_pass": true,
+      "initial_to_best_non_decrease": true,
+      "starts_final_score_below_initial": 0,
+      "strict_information_key_check": true
+    },
+    "lift_C2": {
+      "property_combinations": 100,
+      "actual_model_expected_gradient_max_abs_error": 3.5707903300874477e-10,
+      "identical_starts_and_budget": true,
+      "action_bounds_pass": true,
+      "best_of_eight_pass": true,
+      "initial_to_best_non_decrease": true,
+      "starts_final_score_below_initial": 0,
+      "strict_information_key_check": true
+    },
+    "lift_weights_unchanged": true,
+    "push_C0": {
+      "property_combinations": 1000,
+      "actual_model_expected_gradient_max_abs_error": 7.316291322778667e-11,
+      "identical_starts_and_budget": true,
+      "action_bounds_pass": true,
+      "best_of_eight_pass": true,
+      "initial_to_best_non_decrease": true,
+      "starts_final_score_below_initial": 0,
+      "same_no_information_under_two_external_truth_contexts": {
+        "contexts_never_passed_to_selector": [
+          {
+            "mass_kg": 0.01,
+            "keff_N_mm": 0.3,
+            "mu_table": 0.1
+          },
+          {
+            "mass_kg": 0.2,
+            "keff_N_mm": 1.0,
+            "mu_table": 1.0
+          }
+        ],
+        "repeat_exact": true
+      },
+      "strict_information_key_check": true
+    },
+    "push_C1": {
+      "property_combinations": 1,
+      "actual_model_expected_gradient_max_abs_error": 7.02380376083056e-11,
+      "identical_starts_and_budget": true,
+      "action_bounds_pass": true,
+      "best_of_eight_pass": true,
+      "initial_to_best_non_decrease": true,
+      "starts_final_score_below_initial": 0,
+      "strict_information_key_check": true
+    },
+    "push_C2": {
+      "property_combinations": 100,
+      "actual_model_expected_gradient_max_abs_error": 8.966435927071359e-11,
+      "identical_starts_and_budget": true,
+      "action_bounds_pass": true,
+      "best_of_eight_pass": true,
+      "initial_to_best_non_decrease": true,
+      "starts_final_score_below_initial": 0,
+      "strict_information_key_check": true
+    },
+    "push_weights_unchanged": true
+  },
+  "actual_model_input_gradients_checked": true,
+  "model_weights_and_A_files_unchanged": true,
+  "all_six_same_start_array": true,
+  "all_six_settings_identical": true,
+  "no_new_simulations": true,
+  "collector_resumed": false,
+  "insertion_work": false,
+  "independent_action_selection_performance": "deferred: no independent ground truth",
+  "wall_seconds": 3.342715263366699
+}

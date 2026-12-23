@@ -1,0 +1,79 @@
+{
+  "push_closed_only": {
+    "task": "push",
+    "status": "geometry_blocked",
+    "J": null,
+    "outer_wall_seconds": 3.7178430478088558,
+    "episode_wall_seconds": 3.2660049649421126,
+    "simulated_seconds": 0.5000000000000003,
+    "steps": 1000,
+    "bytes": 2408515,
+    "storage": null,
+    "returncode": 0,
+    "error": null,
+    "failure_reason": "geometry_blocked_preapproach_raise"
+  },
+  "lift_optimized": {
+    "task": "lift",
+    "status": "completed",
+    "J": 1.0,
+    "outer_wall_seconds": 76.50748784397729,
+    "episode_wall_seconds": 75.46840510098264,
+    "simulated_seconds": 16.667000000006507,
+    "steps": 33334,
+    "bytes": 36705211,
+    "storage": {
+      "contact_format": "gzip JSONL; lossless float64 JSON representation",
+      "contact_compression_level": 3,
+      "record_write_wall_seconds": 2.7507852043490857,
+      "close_wall_seconds": 0.5934165290091187,
+      "contact_bytes": 19222991,
+      "trajectory_bytes": 15306019
+    },
+    "returncode": 0,
+    "error": null,
+    "failure_reason": null
+  },
+  "push_optimized": {
+    "task": "push",
+    "status": "geometry_blocked",
+    "J": null,
+    "outer_wall_seconds": 3.288909693947062,
+    "episode_wall_seconds": 2.8281213438604027,
+    "simulated_seconds": 0.5000000000000003,
+    "steps": 1000,
+    "bytes": 1003728,
+    "storage": {
+      "contact_format": "gzip JSONL; lossless float64 JSON representation",
+      "contact_compression_level": 3,
+      "record_write_wall_seconds": 0.06492086872458458,
+      "close_wall_seconds": 0.018850611057132483,
+      "contact_bytes": 418981,
+      "trajectory_bytes": 437082
+    },
+    "returncode": 0,
+    "error": null,
+    "failure_reason": "geometry_blocked_preapproach_raise"
+  },
+  "insertion_optimized": {
+    "task": "insertion",
+    "status": "completed",
+    "J": 0.0,
+    "outer_wall_seconds": 354.984903852921,
+    "episode_wall_seconds": 353.0664105848409,
+    "simulated_seconds": 33.05325000006681,
+    "steps": 132213,
+    "bytes": 79406699,
+    "storage": {
+      "contact_format": "gzip JSONL; lossless float64 JSON representation",
+      "contact_compression_level": 3,
+      "record_write_wall_seconds": 4.861195630859584,
+      "close_wall_seconds": 1.374386559939012,
+      "contact_bytes": 33112625,
+      "trajectory_bytes": 35105632
+    },
+    "returncode": 0,
+    "error": null,
+    "failure_reason": null
+  }
+}

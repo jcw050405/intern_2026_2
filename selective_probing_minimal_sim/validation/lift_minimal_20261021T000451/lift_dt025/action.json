@@ -1,0 +1,16 @@
+{
+  "status": "Approved minimal implementation engineering condition; not final research criteria or physical calibration",
+  "scene_config": "piper_visual_demo.json",
+  "timestep_s": 0.00025,
+  "final_gap_ratio_W0": 0.9,
+  "grasp_height_ratio_H0": 0.55,
+  "closing_gap_speed_m_s": 0.007,
+  "approach_speed_m_s": 0.02,
+  "lift_speed_m_s": 0.02,
+  "max_lift_command_m": 0.05,
+  "target_bottom_m": 0.05,
+  "hold_s": 4.0,
+  "initial_settle_s": 0.5,
+  "grasp_settle_s": 0.5,
+  "detail_period_s": 0.01
+}

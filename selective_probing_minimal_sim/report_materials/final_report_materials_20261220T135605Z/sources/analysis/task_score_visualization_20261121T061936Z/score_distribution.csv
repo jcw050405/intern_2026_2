@@ -1,0 +1,4 @@
+task,planned,finished,pending,valid,J_zero,J_one,J_partial,J_null,endpoint_fraction_among_valid
+lift,1024,1024,0,1024,690,321,13,0,0.9873046875
+push,1024,1024,0,814,0,0,814,210,0.0
+insertion,1024,674,350,590,587,0,3,84,0.9949152542372881

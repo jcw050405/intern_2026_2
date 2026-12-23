@@ -1,0 +1,124 @@
+{
+  "package": "Lift/Push frozen score MLP and C0/C1/C2 selector",
+  "created_utc": "2026-11-28T05:45:39Z",
+  "source_directory": "/home/rllab/selective_probing_minimal_sim/analysis/new_mlp_selection_20261124T111340Z",
+  "source_files": {
+    "analysis/new_mlp_selection_20261124T111340Z/lift_model.npz": {
+      "original_path": "/home/rllab/selective_probing_minimal_sim/analysis/new_mlp_selection_20261124T111340Z/lift_model.npz",
+      "sha256": "184013df6d6fd9d8cc13dd63c0ece2eee63268e85639ea7e80a6311bf530d6b0",
+      "bytes": 21909,
+      "mtime_ns": 1795518949866282056,
+      "copy_byte_identical": true
+    },
+    "analysis/new_mlp_selection_20261124T111340Z/push_model.npz": {
+      "original_path": "/home/rllab/selective_probing_minimal_sim/analysis/new_mlp_selection_20261124T111340Z/push_model.npz",
+      "sha256": "2048e9c83ec8e7fdc512d53be8fa6a9817b4bd3b68ef2ab3770fd28b41d46ca0",
+      "bytes": 21907,
+      "mtime_ns": 1795518975320861006,
+      "copy_byte_identical": true
+    },
+    "analysis/new_mlp_selection_20261124T111340Z/mlp.py": {
+      "original_path": "/home/rllab/selective_probing_minimal_sim/analysis/new_mlp_selection_20261124T111340Z/mlp.py",
+      "sha256": "23dad68cb10d37b9945b077d45cc877cd75c6371fdc6710d6b907e51b2179b5e",
+      "bytes": 6447,
+      "mtime_ns": 1795518937966479579,
+      "copy_byte_identical": true
+    },
+    "analysis/new_mlp_selection_20261124T111340Z/lift_normalization.json": {
+      "original_path": "/home/rllab/selective_probing_minimal_sim/analysis/new_mlp_selection_20261124T111340Z/lift_normalization.json",
+      "sha256": "a5e23c7b6eedc7615538d967d1f33772b767ccd8e80f2f2e32dc17bf8c4bbdcc",
+      "bytes": 722,
+      "mtime_ns": 1795518937970479512,
+      "copy_byte_identical": true
+    },
+    "analysis/new_mlp_selection_20261124T111340Z/push_normalization.json": {
+      "original_path": "/home/rllab/selective_probing_minimal_sim/analysis/new_mlp_selection_20261124T111340Z/push_normalization.json",
+      "sha256": "dec2767ccd9031e61d31ea5c64a804d3f04f7cc44a4c03f8d6b4804aa9ebc83d",
+      "bytes": 737,
+      "mtime_ns": 1795518949880281824,
+      "copy_byte_identical": true
+    },
+    "analysis/new_mlp_selection_20261124T111340Z/c2_selection.json": {
+      "original_path": "/home/rllab/selective_probing_minimal_sim/analysis/new_mlp_selection_20261124T111340Z/c2_selection.json",
+      "sha256": "be1badd489af5af665e2713822ded8d830df6236ed3be0c2f8684da4034d768f",
+      "bytes": 631,
+      "mtime_ns": 1795518937966479579,
+      "copy_byte_identical": true
+    },
+    "analysis/new_mlp_selection_20261124T111340Z/selector_adapter.py": {
+      "original_path": "/home/rllab/selective_probing_minimal_sim/analysis/new_mlp_selection_20261124T111340Z/selector_adapter.py",
+      "sha256": "4d11a516fabeb4e552759766b65b284835e0749b15ecbaf8b471612c4f55d0dc",
+      "bytes": 1907,
+      "mtime_ns": 1795518975682855033,
+      "copy_byte_identical": true
+    },
+    "analysis/new_mlp_selection_20261124T111340Z/artifact_manifest.json": {
+      "original_path": "/home/rllab/selective_probing_minimal_sim/analysis/new_mlp_selection_20261124T111340Z/artifact_manifest.json",
+      "sha256": "105fc4d63dfbcc5f0d8dbd24a70023373d4be81a448fe1008e63f8a241601ca0",
+      "bytes": 5561,
+      "mtime_ns": 1795519199779221610,
+      "copy_byte_identical": true
+    },
+    "analysis/new_mlp_selection_20261124T111340Z/protected_inputs.json": {
+      "original_path": "/home/rllab/selective_probing_minimal_sim/analysis/new_mlp_selection_20261124T111340Z/protected_inputs.json",
+      "sha256": "cca90dce2dd5b96ca8b625b11bfba201cb8a06efd1b52074474bfc87a38df718",
+      "bytes": 7755,
+      "mtime_ns": 1795518937966479579,
+      "copy_byte_identical": true
+    },
+    "analysis/b1_b5_20261117T112513Z/selector.py": {
+      "original_path": "/home/rllab/selective_probing_minimal_sim/analysis/b1_b5_20261117T112513Z/selector.py",
+      "sha256": "45059e200e58d00e89c3766028922193352b39af01b76ef890da71651038b0fc",
+      "bytes": 13793,
+      "mtime_ns": 1794915059985256045,
+      "copy_byte_identical": true
+    }
+  },
+  "reference_source": {
+    "path": "/home/rllab/selective_probing_minimal_sim/analysis/new_mlp_selection_20261124T111340Z/selection_examples.json",
+    "sha256": "0732202e0bb4368a6aad2aa503c0478f075b2d25200299ca722fe662b46d57e3"
+  },
+  "tested_environment": {
+    "python": "3.12.3",
+    "numpy": "2.5.3",
+    "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+    "executable": "/home/rllab/selective_probing_sim/.venv/bin/python",
+    "requires_python": ">=3.12",
+    "third_party_dependencies": [
+      "numpy==2.5.3"
+    ]
+  },
+  "model": {
+    "architecture": [
+      6,
+      64,
+      32,
+      1
+    ],
+    "hidden": "tanh",
+    "output": "sigmoid",
+    "target": "continuous J regression",
+    "dtype": "float64",
+    "normalization": "(physical_input-low)/(high-low)"
+  },
+  "C2": {
+    "lift": "mass_kg",
+    "push": "mu_table",
+    "push_selection": "ST point estimate only; dominance CI includes0"
+  },
+  "optimizer": {
+    "starts": 8,
+    "updates": 50,
+    "learning_rate": 0.03,
+    "seed": 20261124,
+    "property_grid_points": 10,
+    "endpoints_included": true,
+    "combinations": {
+      "C0": 1000,
+      "C1": 1,
+      "C2": 100
+    },
+    "rule": "best visited point per start, then global best among starts"
+  },
+  "deployment_scope": "inference and offline verification only; no ROS, MuJoCo or robot commands"
+}

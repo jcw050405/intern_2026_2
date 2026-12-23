@@ -1,0 +1,2 @@
+sample_id,task,state,status,J,valid_score_row,wall_seconds,worker_pid,ended_at_unix,error
+I01,insertion,finished,numerical_invalid,,False,376.02861043903977,801540,1794471084.624735,FloatingPointError('Observed tetrahedron inversion')

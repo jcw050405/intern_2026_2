@@ -1,0 +1,124 @@
+{
+  "cases": [
+    {
+      "sample_id": "lift_0017",
+      "J": 0.4317398450355171,
+      "R_hold": 0.4856249999999604,
+      "Q_shape": 0.8890395779367872,
+      "height_window_start_s": 14.465000000006187,
+      "height_window_end_s": 18.465000000006185,
+      "exact_good_time_s": 1.9424999999998416,
+      "recorded_frame_approx_good_time_s": 1.9400000000009126,
+      "failure_time_s": 16.325000000007304,
+      "failure_reason": "height_tracking_travel_limit",
+      "epsilon_max": 0.03215834071869974,
+      "epsilon_peak_seen_s": 13.050000000004458,
+      "epsilon_peak_phase": "rise",
+      "final_bottom_m": -4.141314567673518e-05,
+      "maximum_recorded_bottom_m": 0.05397872843399484,
+      "final_vertex_bounds_world": [
+        [
+          0.2025338494089287,
+          -0.025129590778389072,
+          0.22937842885432327
+        ],
+        [
+          0.24853148604668623,
+          0.020831800760928068,
+          0.27265943044906654
+        ]
+      ],
+      "table_center": [
+        0.3255179277098933,
+        1.6053534441318922e-05,
+        0.21911984197648798
+      ],
+      "table_halfsize": [
+        0.13,
+        0.08,
+        0.01
+      ]
+    },
+    {
+      "sample_id": "lift_0200",
+      "J": 0.400794125318969,
+      "R_hold": 0.4021249999999696,
+      "Q_shape": 0.9966903955710272,
+      "height_window_start_s": 13.68950000000524,
+      "height_window_end_s": 17.68950000000524,
+      "exact_good_time_s": 1.6084999999998784,
+      "recorded_frame_approx_good_time_s": 1.6200000000019799,
+      "failure_time_s": 15.319500000007231,
+      "failure_reason": "height_tracking_travel_limit",
+      "epsilon_max": 0.001495411266668683,
+      "epsilon_peak_seen_s": 10.690000000001573,
+      "epsilon_peak_phase": "rise",
+      "final_bottom_m": -0.003254276036459721,
+      "maximum_recorded_bottom_m": 0.05143621061603778,
+      "final_vertex_bounds_world": [
+        [
+          0.1733214479598505,
+          -0.023558341109922522,
+          0.2261655659635403
+        ],
+        [
+          0.22860564801088162,
+          0.02370505323697643,
+          0.27898987368772754
+        ]
+      ],
+      "table_center": [
+        0.3255179277098933,
+        1.6053534441318922e-05,
+        0.21911984197648798
+      ],
+      "table_halfsize": [
+        0.13,
+        0.08,
+        0.01
+      ]
+    },
+    {
+      "sample_id": "lift_0278",
+      "J": 0.48639579417363515,
+      "R_hold": 0.498374999999959,
+      "Q_shape": 0.9759634696236271,
+      "height_window_start_s": 13.498500000005006,
+      "height_window_end_s": 17.498500000005006,
+      "exact_good_time_s": 1.993499999999836,
+      "recorded_frame_approx_good_time_s": 2.0000000000024443,
+      "failure_time_s": 15.558500000007523,
+      "failure_reason": "height_tracking_travel_limit",
+      "epsilon_max": 0.009642498900719023,
+      "epsilon_peak_seen_s": 10.340000000001146,
+      "epsilon_peak_phase": "rise",
+      "final_bottom_m": -10.458307667630748,
+      "maximum_recorded_bottom_m": 0.055476381402612095,
+      "final_vertex_bounds_world": [
+        [
+          -0.2382132165991997,
+          -0.014011036210120575,
+          -10.22888782563075
+        ],
+        [
+          -0.1790456267679122,
+          0.03601037702720865,
+          -10.168704480761772
+        ]
+      ],
+      "table_center": [
+        0.3255179277098933,
+        1.6053534441318922e-05,
+        0.21911984197648798
+      ],
+      "table_halfsize": [
+        0.13,
+        0.08,
+        0.01
+      ]
+    }
+  ],
+  "arithmetic_consistent": true,
+  "frame_timing_approximation": "trajectory is sampled at about10ms, R_hold is integrated at0.5ms; cumulative metric agrees exactly",
+  "no_simulation": true
+}

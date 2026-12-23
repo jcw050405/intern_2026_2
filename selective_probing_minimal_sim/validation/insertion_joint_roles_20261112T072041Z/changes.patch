@@ -1,0 +1,160 @@
+--- before/research_tasks.py
++++ after/research_tasks.py
+@@ -23,6 +23,7 @@
+ from initial_layout import apply_home_gripper_layout,apply_home_contact_layout
+ from research_spec import insertion_slot_width,INSERTION_SLOT_WIDTH_RATIO
+ from grasp_insertion_geometry import task_pose_segment,clear_proximal_grasp_target
++from insertion_joint_ik import InsertionJointPlanner
+ 
+ DEFAULT_CONFIG=ROOT/'config/research_b3_b5.json'
+ 
+@@ -135,6 +136,7 @@
+         mujoco.mj_resetDataKeyframe(m,d,mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_KEY,initial_key));mujoco.mj_forward(m,d)
+         wrist=mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_BODY,'link6');grip=mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_ACTUATOR,'gripper')
+         table=mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_GEOM,'research_table');top=float(d.geom_xpos[table,2]+m.geom_size[table,2]);q=d.qpos[:6].copy()
++        joint_planner=InsertionJointPlanner(m,q) if task=='insertion' else None
+         if task=='push' and not layout:
+             origin=d.xpos[wrist].copy();R=d.xmat[wrist].reshape(3,3).copy();pad=mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_GEOM,'link7_collision_0')
+             dz=top+a['height_ratio']*H-d.geom_xpos[pad,2];q=solve_offset(m,q,origin,R,execution['push_start_offset_m'],dz)
+@@ -183,10 +185,16 @@
+                 actual_wrist_x_m=float(obs.s.xpos[wrist,0]),actual_wrist_y_m=float(obs.s.xpos[wrist,1]),
+                 hold_elapsed_s=hold_elapsed,hold_valid_time_s=hold_good)
+             arrays['arm_reference_qpos']=q.copy()
++            if task=='insertion':
++                for j in range(6):
++                    row[f'joint{j+1}_actual_rad']=float(d.qpos[j])
++                    row[f'joint{j+1}_reference_rad']=float(q[j])
+             log.frame(row,arrays,contacts);phase_end[phase]=row
+             if row['inverted_tetrahedra']:raise FloatingPointError('Observed tetrahedron inversion')
+         def advance(joints,command_position=None):
+             nonlocal steps,gap,normals,max_pen,hold_good,hold_elapsed,max_compression
++            if task=='insertion' and (joints[0]!=0. or joints[3]!=0.):
++                raise IKError('Insertion fixed Joint 1/4 command invariant violated')
+             if command_position is not None:command[:]=command_position
+             if force_active:gap=servo.update(gap,normals,dt)
+             d.ctrl[:6]=joints;d.ctrl[grip]=gap/2
+@@ -286,10 +294,13 @@
+             summary.update(status='completed_physical_failure',engineering_result='physical_failure_evaluated',evaluation_complete=True,
+                            score_observation_time_s=float(d.time),failure_observation_seconds=float(d.time)-start_observation)
+             transition('done');record(obs.state(d))
+-        def move(target,Rtarget,name,speed,grasp_required=False):
++        def move(target,Rtarget,name,speed,grasp_required=False,tilt_rad=None):
+             nonlocal q
+             p=obs.s.xpos[wrist].copy();R=obs.s.xmat[wrist].reshape(3,3).copy()
+-            seg=task_pose_segment(m,d.qpos[:6],p,R,np.asarray(target),Rtarget,gap,name)
++            if task=='insertion':
++                try:seg=joint_planner.segment(q,np.asarray(target),gap,name,tilt_rad=tilt_rad)
++                except ValueError as exc:raise IKError('Restricted Insertion IK: '+str(exc)) from exc
++            else:seg=task_pose_segment(m,d.qpos[:6],p,R,np.asarray(target),Rtarget,gap,name)
+             if task in ['lift','push','insertion']:
+                 gate=collision_gate(m,d,[seg]);log.write_json('path_'+name+'.json',dict(segment=seg,gate=gate))
+                 if not gate['pass']:raise PhysicalStop('geometry_blocked_'+name)
+@@ -302,12 +313,12 @@
+                 alpha=(i+1)/n*(len(items)-1);j=min(int(alpha),len(items)-2);w=alpha-j
+                 q=np.array(items[j]['q'])*(1-w)+np.array(items[j+1]['q'])*w
+                 state=advance(q,np.array(items[j]['p'])*(1-w)+np.array(items[j+1]['p'])*w)
+-                if grasp_required and not all(state['counts']):record(state);raise PhysicalStop('bilateral_contact_lost_'+name)
+-            if (grasp_required and name in ['lift','transport','tilt','align']) or (task=='push' and name in ['preapproach_raise','contact_height_align','push_preapproach','lateral_align']) or (task in ['lift','insertion'] and name=='preapproach_raise'):
++                if task!='insertion' and grasp_required and not all(state['counts']):record(state);raise PhysicalStop('bilateral_contact_lost_'+name)
++            if (grasp_required and name in ['lift','transport','tilt','align']) or (task=='insertion' and name in ['approach_clearance','approach','lift','transport','tilt','align']) or (task=='push' and name in ['preapproach_raise','contact_height_align','push_preapproach','lateral_align']) or (task=='lift' and name=='preapproach_raise'):
+                 stable=0.
+                 for _ in range(round(2./dt)):
+                     state=advance(q,np.asarray(items[-1]['p']))
+-                    if grasp_required and not all(state['counts']):record(state);raise PhysicalStop('bilateral_contact_lost_'+name+'_settle')
++                    if task!='insertion' and grasp_required and not all(state['counts']):record(state);raise PhysicalStop('bilateral_contact_lost_'+name+'_settle')
+                     stable=stable+dt if float(np.max(np.abs(d.qvel[:6])))<.02 else 0.
+                     if stable>=.1:break
+                 log.event(dict(type='motion_settle',phase=name,time_s=float(d.time),
+@@ -373,9 +384,25 @@
+                 post_release_displacement_m=(state['center']-release_center).tolist(),fallen=fallen,engineering_result='evaluated')
+         else:
+             if task=='insertion':
+-                p=obs.s.xpos[wrist].copy();R=obs.s.xmat[wrist].reshape(3,3).copy();move(p+[0,0,max(.02,layout.get('working_clearance_m',0.) if layout else 0.)],R,'preapproach_raise',.02)
+-                state=obs.state(d);target,Rgrasp=grasp_target(m,d,state['center'],state['height_m']+top,a['height_ratio'],W,H)
+-                move(target,Rgrasp,'approach',.01)
++                # Freeze nominal geometry before grasp; dropped/slipped objects
++                # never redirect or cancel the commanded Insertion route.
++                home_p,Rgrasp=joint_planner.fk(np.zeros(6),gap)
++                nominal_center=obs.reference.mean(axis=0)
++                pad_local=(obs.s.geom_xpos[[obs.pads[0],obs.pads[2]]].mean(axis=0)-obs.s.xpos[wrist])@obs.s.xmat[wrist].reshape(3,3)
++                pad_goal=np.array([nominal_center[0],nominal_center[1],top+a['height_ratio']*H])
++                insertion_grasp_p=pad_goal-Rgrasp@pad_local
++                insertion_grasp_p[1]=joint_planner.reference_p[1]
++                nominal_local_vertices=(obs.reference-insertion_grasp_p)@Rgrasp
++                clearance=max(.02,layout.get('working_clearance_m',0.) if layout else 0.)
++                log.write_json('joint_roles.json',dict(fixed_joint_targets_rad={'joint1':0.,'joint4':0.},
++                    position_joints=['joint2','joint3','joint5'],tilt_joint='joint6',
++                    tilt_target_rad=math.radians(a['tilt_deg']),grasp_loss_checks=False,
++                    target_reference='frozen initial nominal object geometry; no object-state replanning',
++                    home_wrist_R_world=Rgrasp.tolist(),home_joint6_axis_world=Rgrasp[:,2].tolist()))
++                move(home_p+[0,0,clearance],Rgrasp,'approach_clearance',.02)
++                log.write_json('grasp_target.json',dict(target_m=insertion_grasp_p.tolist(),R=Rgrasp.tolist(),
++                    contact_height_ratio=a['height_ratio'],planner='restricted_joints_2_3_5'))
++                move(insertion_grasp_p,Rgrasp,'approach',.01)
+             else:
+                 if layout and layout.get('working_clearance_m'):
+                     p=obs.s.xpos[wrist].copy();R=obs.s.xmat[wrist].reshape(3,3).copy()
+@@ -403,7 +430,7 @@
+             for _ in range(round(.07/.01/dt)):
+                 gap=max(.001,gap-.01*dt);state=advance(q)
+                 if min(normals)>0:break
+-            if min(normals)<=0:raise PhysicalStop('bilateral_force_not_established')
++            if task!='insertion' and min(normals)<=0:raise PhysicalStop('bilateral_force_not_established')
+             force_active=True;transition('grasp_settle');stable_time=0.
+             # Common controller settings: <=5% force error for100ms, maximum3s.
+             # These are force-control settling settings, not score thresholds.
+@@ -413,7 +440,7 @@
+                 if stable_time>=.1:break
+             record(state);summary.update(grasp_normals_N=list(normals),grasp_force_sum_N=sum(normals),
+                 grasp_force_error_N=sum(normals)-a['grip_force_N'],force_settled=stable_time>=.1)
+-            if stable_time<.1:raise PhysicalStop('grip_force_target_not_settled')
++            if task!='insertion' and stable_time<.1:raise PhysicalStop('grip_force_target_not_settled')
+             if task=='lift':
+                 # 50mm is the evaluated minimum, not an exact-pose objective.
+                 # Reserve the commanded braking distance; do not change scoring.
+@@ -465,29 +492,24 @@
+                     height_tracking_extra_m=tracker.reference-tracking_origin[2],control_clearance_m=clearance,
+                     hold_window_start_s=reached,hold_elapsed_s=hold_elapsed)
+             else:
+-                state=move(obs.s.xpos[wrist]+[0,0,execution['insertion_lift_m']],Rgrasp,'lift',.02,True)
+-                if float(obs.s.flexvert_xpos[:,2].min())-m.flex_radius[0]<=fixture['mouth_world_m'][2]:raise PhysicalStop('object_below_mouth_before_transport')
+-                p=obs.s.xpos[wrist].copy();shift=np.asarray(fixture['mouth_world_m'])[:2]-state['center'][:2]
+-                move(p+[shift[0],shift[1],0],Rgrasp,'transport',.02,True)
+-                # Slot length is world x and its narrow left/right gap is y.
+-                # Rotate about +world x so positive tilt leans the top to -y.
+-                axis=np.array([1.,0.,0.])
+-                state=obs.state(d);p=obs.s.xpos[wrist].copy();R=obs.s.xmat[wrist].reshape(3,3).copy()
+-                log.write_json('tilt_target.json',dict(axis_world=axis.tolist(),angle_deg=a['tilt_deg'],
+-                    convention='world +x right-hand rotation; object top leans toward -y for positive angle',
+-                    reference_wrist_R_world=Rgrasp.tolist()))
+-                target,Rtilt=tilt_target(Rgrasp,R,axis,a['tilt_deg'],p,state['center']);move(target,Rtilt,'tilt',.02,True)
+-                state=obs.state(d)
+-                vertices=obs.s.flexvert_xpos.copy()
++                lift_target=insertion_grasp_p+[0,0,execution['insertion_lift_m']]
++                state=move(lift_target,Rgrasp,'lift',.02)
++                transport_target=lift_target+[fixture['mouth_world_m'][0]-nominal_center[0],0,0]
++                move(transport_target,Rgrasp,'transport',.02)
++                move(transport_target,Rgrasp,'tilt',.02,tilt_rad=math.radians(a['tilt_deg']))
++                p,Rtilt=joint_planner.fk(q,gap)
++                vertices=p+nominal_local_vertices@Rtilt.T
+                 leading=vertices[vertices[:,2]<=vertices[:,2].min()+.015]
+                 footprint=(leading[:,:2].min(axis=0)+leading[:,:2].max(axis=0))/2
+-                shift=np.asarray(fixture['mouth_world_m'])[:2]-footprint
+-                log.write_json('alignment_target.json',dict(reference='actual lower 15mm vertex footprint center',
+-                    selected_vertices=len(leading),footprint_center_xy_m=footprint.tolist(),shift_xy_m=shift.tolist()))
+-                move(obs.s.xpos[wrist]+[shift[0],shift[1],0],Rtilt,'align',.02,True)
+-                state=obs.state(d);depth=state['inside_leading_depth_m']
+-                if depth is None:raise PhysicalStop('outside_aperture_before_insert')
+-                move(obs.s.xpos[wrist]+[0,0,-.015+depth],Rtilt,'insert',.01,True)
++                shift_x=fixture['mouth_world_m'][0]-footprint[0]
++                log.write_json('alignment_target.json',dict(reference='frozen nominal lower 15mm footprint; fixed wrist y plane',
++                    selected_vertices=len(leading),footprint_center_xy_m=footprint.tolist(),shift_x_m=float(shift_x),
++                    nominal_lateral_residual_m=float(footprint[1]-fixture['mouth_world_m'][1])))
++                move(p+[shift_x,0,0],Rtilt,'align',.02)
++                p,Rtilt=joint_planner.fk(q,gap);vertices=p+nominal_local_vertices@Rtilt.T
++                ends=np.r_[obs.end_vertex_ids[0],obs.end_vertex_ids[1]]
++                descent=fixture['mouth_world_m'][2]-.015-float(vertices[ends,2].max())
++                move(p+[0,0,descent],Rtilt,'insert',.01)
+                 state=release_gripper_and_observe();evaluate_insertion(state)
+         summary.update(status='completed',evaluation_complete=True,score_observation_time_s=float(d.time));transition('done');record(obs.state(d))
+     except PhysicalStop as exc:

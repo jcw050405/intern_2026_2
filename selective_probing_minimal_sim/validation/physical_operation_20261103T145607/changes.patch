@@ -1,0 +1,261 @@
+--- before/research_tasks.py
++++ after/research_tasks.py
+@@ -12,10 +12,10 @@
+ from push_observation import PushObserver
+ from insertion_observation import InsertionObserver
+ from insertion_scene import build_insertion_scene
+-from grasp_insertion_geometry import grasp_target,pose_segment,tilt_target,collision_gate
++from grasp_insertion_geometry import grasp_target,pose_segment,tilt_target,collision_gate,solve_pose,joint_tilt_segment
+ from grasp_development import solve_vertical_pose
+ from push_development import solve_offset
+-from research_spec import object_profile,validate_action,NormalForceServo,force_measure,grip_target_reached,vertical_profile,shape_score,lift_score,push_score,insertion_score
++from research_spec import object_profile,validate_action,NormalForceServo,force_measure,grip_target_reached,vertical_profile,shape_score,lift_score,push_score,insertion_score,LiftHeightTracker,ContactReleaseTracker
+ from viewer_lifecycle import finish_passive_viewer
+ 
+ DEFAULT_CONFIG=ROOT/'config/research_b3_b5.json'
+@@ -53,7 +53,11 @@
+     if props['mass_kg'] is None:props['mass_kg']=profile['mass_kg']
+     calibration=Path(calibration or c['calibration']).resolve();cal=json.loads(calibration.read_text())
+     material=scene_settings(profile,cal,props,dt);x,W,H=profile['dimensions_xyz_m'];execution=c['execution']
++    if 'contact_model' in c:material['contact_model']=c['contact_model']
+     fixture={**c['fixture'],'gap_m':.9*W}
++    # Apply one explicit compliance setting to every research contact surface,
++    # including slot walls; action.json must describe the actual applied value.
++    if 'solref' in c.get('contact_model',{}):fixture['solref']=list(c['contact_model']['solref'])
+     log=EpisodeLog(output);start=time.monotonic();phase='setup';steps=0;obs=None;m=d=None;viewer=None
+     summary=dict(task=task,status='started',J=None,raw_score=None,research_success=None,eligible_for_dataset=False)
+     viewer_threads_before=set()
+@@ -111,6 +115,7 @@
+                 command_wrist_x_m=float(command[0]),command_wrist_y_m=float(command[1]),command_wrist_z_m=float(command[2]),
+                 actual_wrist_x_m=float(obs.s.xpos[wrist,0]),actual_wrist_y_m=float(obs.s.xpos[wrist,1]),
+                 hold_elapsed_s=hold_elapsed,hold_valid_time_s=hold_good)
++            arrays['arm_reference_qpos']=q.copy()
+             log.frame(row,arrays,contacts);phase_end[phase]=row
+             if row['inverted_tetrahedra']:raise FloatingPointError('Observed tetrahedron inversion')
+         def advance(joints,command_position=None):
+@@ -129,7 +134,8 @@
+             max_pen=max(max_pen,max(0.,-float(d.contact.dist.min())) if d.ncon else 0.)
+             state=obs.state(d)
+             axis=obs.s.xaxis[obs.joint7];max_compression=max(max_compression,max(0.,(W-float(np.ptp(obs.s.flexvert_xpos@axis)))/W))
+-            if phase=='hold':hold_elapsed+=dt;hold_good+=dt*int(state['height_m']>=.05)
++            if reached is not None and d.time<=reached+4.+dt*.1:
++                hold_elapsed+=dt;hold_good+=dt*int(state['envelope_height_m']>=.05)
+             if steps%stride==0:record(state)
+             if state['robot_table_contacts'] or state.get('robot_fixture_contacts',0):
+                 record(state);raise PhysicalStop('robot_environment_contact')
+@@ -144,7 +150,8 @@
+         def move(target,Rtarget,name,speed,grasp_required=False):
+             nonlocal q
+             p=obs.s.xpos[wrist].copy();R=obs.s.xmat[wrist].reshape(3,3).copy()
+-            seg=pose_segment(m,d.qpos[:6],p,R,np.asarray(target),Rtarget,gap,name)
++            seg=(joint_tilt_segment(m,d.qpos[:6],target,Rtarget,gap,name) if name=='tilt'
++                 else pose_segment(m,d.qpos[:6],p,R,np.asarray(target),Rtarget,gap,name))
+             if task=='insertion':
+                 gate=collision_gate(m,d,[seg]);log.write_json('path_'+name+'.json',dict(segment=seg,gate=gate))
+                 if not gate['pass']:raise PhysicalStop('geometry_blocked_'+name)
+@@ -171,16 +178,21 @@
+                 target=p+[a['speed_m_s']*dt*(i+1),0,0];q=solve_offset(m,q,p,R,target[0]-p[0],0.)
+                 state=advance(q,target)
+                 if not state['robot_contacts']:release=float(d.time);release_center=state['center'].copy();break
+-            if release is None:
+-                transition('release');p=obs.s.xpos[wrist].copy()
+-                for i in range(round(.04/.02/dt)):
+-                    target=p+[-.02*dt*(i+1),0,0];q=solve_offset(m,q,p,R,target[0]-p[0],0.)
+-                    state=advance(q,target)
+-                    if not state['robot_contacts']:release=float(d.time);release_center=state['center'].copy();break
+-            if release is None:raise PhysicalStop('release_not_observed')
+-            log.event(dict(type='actual_release',time_s=release));transition('post_release')
+-            for _ in range(round(.3/dt)):
+-                state=advance(q);recontact|=bool(state['robot_contacts'])
++            # Withdraw during observation rather than freeze at a transient gap.
++            # Every actual recontact invalidates that candidate release interval.
++            transition('release');p=obs.s.xpos[wrist].copy();release_tracker=ContactReleaseTracker(.3)
++            for i in range(round(.04/.02/dt)):
++                target=p+[-.02*dt*(i+1),0,0];q=solve_offset(m,q,p,R,target[0]-p[0],0.)
++                state=advance(q,target);previous=release_tracker.time
++                ready=release_tracker.observe(float(d.time),bool(state['robot_contacts']),state['center'])
++                if previous is None and release_tracker.time is not None:transition('post_release')
++                elif previous is not None and release_tracker.time is None:
++                    log.event(dict(type='recontact_before_evaluation',time_s=float(d.time)));transition('release')
++                if ready:break
++            if not ready:raise PhysicalStop('release_not_observed')
++            release=release_tracker.time;release_center=release_tracker.center
++            log.event(dict(type='actual_release',time_s=release,confirmed_at_s=float(d.time)))
++            summary['pre_evaluation_recontacts']=release_tracker.recontacts
+             record(state);goal=baseline[:2]+[.07,0];error=float(np.linalg.norm(state['center'][:2]-goal))
+             fallen=state['outside_vertices']==m.nflexvert and state['center'][2]<top
+             raw=push_score(error,fallen);summary.update(raw_score=raw,J=None if recontact else raw,position_error_m=error,
+@@ -211,23 +223,50 @@
+                 grasp_force_error_N=sum(normals)-a['grip_force_N'],force_settled=stable_time>=.1)
+             if stable_time<.1:raise PhysicalStop('grip_force_target_not_settled')
+             if task=='lift':
+-                p=obs.s.xpos[wrist].copy();ts,zs,vs,accs=vertical_profile(.05,a['acceleration_m_s2'],execution['lift_speed_limit_m_s'],dt)
+-                poses=np.array([solve_vertical_pose(m,q,p,Rgrasp,float(z)) for z in np.linspace(0,.05,101)])
++                # 50mm is the evaluated minimum, not an exact-pose objective.
++                # Reserve the commanded braking distance; do not change scoring.
++                clearance=execution['lift_speed_limit_m_s']**2/(2*a['acceleration_m_s2'])
++                control_height=.05+clearance
++                p=obs.s.xpos[wrist].copy();distance=max(0.,control_height-state['envelope_height_m'])
++                ts,zs,vs,accs=vertical_profile(distance,a['acceleration_m_s2'],execution['lift_speed_limit_m_s'],dt)
++                poses=np.array([solve_vertical_pose(m,q,p,Rgrasp,float(z)) for z in np.linspace(0,distance,101)])
+                 transition('rise')
+                 for z,v,acc in zip(zs[1:],vs[1:],accs[1:]):
+-                    alpha=z/.05*100;j=min(int(alpha),99);blend=alpha-j;q=poses[j]*(1-blend)+poses[j+1]*blend
++                    alpha=z/distance*100;j=min(int(alpha),99);blend=alpha-j;q=poses[j]*(1-blend)+poses[j+1]*blend
+                     state=advance(q,p+[0,0,z])
+-                    if state['height_m']>=.05:reached=float(d.time);break
+-                # Allow a short common servo settling interval to observe late crossing, no teleport.
++                    if not all(state['counts']):record(state);raise PhysicalStop('bilateral_contact_lost_rise')
++                    if reached is None and state['envelope_height_m']>=.05:
++                        reached=float(d.time);log.event(dict(type='target_height_reached',time_s=reached))
++                # Correct payload lag with measured surface height, not wrist travel.
++                # A bounded 20mm catch-up is an execution safeguard, not a new action.
++                tracking_origin=command.copy();tracker=LiftHeightTracker(command[2],execution['lift_speed_limit_m_s'],a['acceleration_m_s2'])
++                period=max(1,round(.01/dt))
++                def track_height():
++                    nonlocal q
++                    tracker.update(control_height-state['envelope_height_m'],period*dt)
++                    if tracker.reference-tracking_origin[2]>.02:raise PhysicalStop('height_tracking_travel_limit')
++                    target=tracking_origin.copy();target[2]=tracker.reference
++                    q=solve_pose(m,q,target,Rgrasp);command[:]=target
+                 if reached is None:
+                     transition('rise_settle')
+-                    for _ in range(round(.3/dt)):
++                    for i in range(round(2./dt)):
++                        if i%period==0:track_height()
+                         state=advance(q)
+-                        if state['height_m']>=.05:reached=float(d.time);break
+-                hold(q,4.,'hold' if reached is not None else 'observe_failure')
++                        if not all(state['counts']):record(state);raise PhysicalStop('bilateral_contact_lost_rise_settle')
++                        if state['envelope_height_m']>=.05:
++                            reached=float(d.time);log.event(dict(type='target_height_reached',time_s=reached));break
++                transition('hold' if reached is not None else 'observe_failure')
++                remaining=max(0.,4.-(float(d.time)-reached)) if reached is not None else 4.
++                for i in range(round(remaining/dt)):
++                    if reached is not None and i%period==0:track_height()
++                    state=advance(q)
++                    if not all(state['counts']):record(state);raise PhysicalStop('bilateral_contact_lost_'+phase)
++                record(state)
+                 fraction=hold_good/4. if reached is not None else 0.
+                 summary.update(raw_score=lift_score(fraction,max_compression),J=lift_score(fraction,max_compression),R_hold=fraction,
+-                    Q_shape=shape_score(max_compression),target_reached_s=reached,engineering_result='evaluated',final_bottom_m=obs.state(d)['height_m'])
++                    Q_shape=shape_score(max_compression),target_reached_s=reached,engineering_result='evaluated',final_bottom_m=obs.state(d)['envelope_height_m'],
++                    height_tracking_extra_m=tracker.reference-tracking_origin[2],control_clearance_m=clearance,
++                    hold_window_start_s=reached,hold_elapsed_s=hold_elapsed)
+             else:
+                 state=move(obs.s.xpos[wrist]+[0,0,execution['insertion_lift_m']],Rgrasp,'lift',.02,True)
+                 if float(obs.s.flexvert_xpos[:,2].min())-m.flex_radius[0]<=fixture['mouth_world_m'][2]:raise PhysicalStop('object_below_mouth_before_transport')
+@@ -242,13 +281,18 @@
+                 if depth is None:raise PhysicalStop('outside_aperture_before_insert')
+                 move(obs.s.xpos[wrist]+[0,0,-.015+depth],Rtilt,'insert',.01,True)
+                 force_active=False;transition('release')
++                release_tracker=ContactReleaseTracker(.3)
+                 for _ in range(round(.07/.01/dt)):
+                     gap=min(.07,gap+.01*dt);state=advance(q)
+-                    if not state['robot_contacts']:release=float(d.time);break
+-                if release is None:raise PhysicalStop('release_not_observed')
+-                log.event(dict(type='actual_release',time_s=release));transition('post_release')
+-                for _ in range(round(.3/dt)):
+-                    state=advance(q);recontact|=bool(state['robot_contacts'])
++                    previous=release_tracker.time
++                    ready=release_tracker.observe(float(d.time),bool(state['robot_contacts']),state['center'])
++                    if previous is None and release_tracker.time is not None:transition('post_release')
++                    elif previous is not None and release_tracker.time is None:
++                        log.event(dict(type='recontact_before_evaluation',time_s=float(d.time)));transition('release')
++                    if ready:break
++                if not ready:raise PhysicalStop('release_not_observed')
++                release=release_tracker.time;summary['pre_evaluation_recontacts']=release_tracker.recontacts
++                log.event(dict(type='actual_release',time_s=release,confirmed_at_s=float(d.time)))
+                 record(state);depth=state['inside_leading_depth_m']
+                 # Complete separation is proved conservatively by a separating
+                 # coordinate plane; absence of an inside sampled node is not proof.
+--- before/research_spec.py
++++ after/research_spec.py
+@@ -62,6 +62,31 @@
+         velocity=np.clip(self.gain*(force_measure(normals,self.definition)-self.target),-self.speed_limit,self.speed_limit)
+         return float(np.clip(gap+dt*velocity,.001,.07))
+ 
++class LiftHeightTracker:
++    """Bounded upward reference correction from measured payload surface height.
++
++    No change to grip action or gains. Contact loss must still stop the task.
++    """
++    def __init__(self,reference,speed_limit,acceleration):
++        self.reference=float(reference);self.speed_limit=speed_limit;self.acceleration=acceleration;self.velocity=0.
++    def update(self,height_deficit,dt):
++        desired=float(np.clip(height_deficit/.1,0.,self.speed_limit))
++        self.velocity+=float(np.clip(desired-self.velocity,-self.acceleration*dt,self.acceleration*dt))
++        self.reference+=self.velocity*dt
++        return self.reference
++
++class ContactReleaseTracker:
++    """Actual release starts a new observation interval after every recontact."""
++    def __init__(self,duration):
++        self.duration=duration;self.time=None;self.center=None;self.recontacts=0
++    def observe(self,time,contact,center):
++        if contact:
++            if self.time is not None:self.recontacts+=1
++            self.time=None;self.center=None
++        elif self.time is None:
++            self.time=float(time);self.center=np.asarray(center).copy()
++        return self.time is not None and time-self.time>=self.duration-1e-12
++
+ def vertical_profile(distance,acceleration,speed_limit,dt):
+     """Symmetric trapezoid (or triangle): acceleration is the research action.
+ 
+--- before/build_piper_scene.py
++++ after/build_piper_scene.py
+@@ -74,6 +74,16 @@
+             geom.set("friction", f'{settings["mu_grip"]} 0.005 0.0001')
+             geom.set("priority", "1")
+ 
++    # Explicit research-only compliance override; legacy configs stay unchanged.
++    # Priority-one rigid surfaces determine these flex contact parameters.
++    contact_model = settings.get("contact_model", {})
++    if "impratio" in contact_model:
++        option.set("impratio", vec([contact_model["impratio"]]))
++    if "solref" in contact_model:
++        for geom in world.findall(".//geom"):
++            if geom.get("name", "").startswith(("link7_collision_", "link8_collision_")) or geom is table:
++                geom.set("solref", vec(contact_model["solref"]))
++
+     if "gripper_position_kp_N_per_m" in dev:
+         # Development-only actuator override; Menagerie piper.xml is untouched.
+         root.find("actuator/position[@name='gripper']").set(
+--- before/grasp_insertion_geometry.py
++++ after/grasp_insertion_geometry.py
+@@ -75,6 +75,24 @@
+     return pad-R@local,R
+ 
+ 
++def joint_tilt_segment(m,seed,target,rotation,gap,phase):
++    """Same final tilt pose, continuous joint route near the wrist singularity.
++
++    Linear Cartesian pose interpolation can request unreachable intermediate
++    poses even with reachable endpoints. FK waypoints remain collision-gated;
++    this planner never writes the live simulation state.
++    """
++    q0=np.asarray(seed).copy();q1=solve_pose(m,q0,np.asarray(target),rotation)
++    n=max(2,math.ceil(float(np.sum(np.abs(q1-q0)))*.7/.0005))
++    d=mujoco.MjData(m);bid=mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_BODY,'link6');items=[]
++    for alpha in np.linspace(0,1,n+1):
++        q=q0+alpha*(q1-q0);d.qpos[:6]=q;d.qpos[6:8]=[gap/2,-gap/2];mujoco.mj_fwdPosition(m,d)
++        items.append(dict(q=q.tolist(),p=d.xpos[bid].tolist(),R=d.xmat[bid].reshape(3,3).tolist(),gap_m=gap))
++    distance=sum(float(np.linalg.norm(np.asarray(b['p'])-a['p'])) for a,b in zip(items,items[1:]))
++    angle=sum(float(np.linalg.norm(rotation_vector(np.asarray(b['R'])@np.asarray(a['R']).T))) for a,b in zip(items,items[1:]))
++    return dict(phase=phase,distance_m=distance,angle_rad=angle,items=items,trajectory_kind='joint_interpolation_to_same_tilt_pose')
++
++
+ def collision_gate(m,initial,segments):
+     d=mujoco.MjData(m);mujoco.mj_copyData(d,m,initial)
+     fixtures=[mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_GEOM,n) for n in FIXTURE_NAMES]
+--- before/config/research_b3_b5.json
++++ after/config/research_b3_b5.json
+@@ -1,6 +1,7 @@
+ {
+   "status": "2026-11-03 approved B3-B5; execution settings are explicit engineering defaults, not extra research actions",
+   "object": "squishy",
++  "contact_model": {"solref": [0.004, 1.0]},
+   "calibration": null,
+   "properties": {"mass_kg": null, "keff_N_mm": 0.5, "mu_table": 0.5},
+   "actions": {

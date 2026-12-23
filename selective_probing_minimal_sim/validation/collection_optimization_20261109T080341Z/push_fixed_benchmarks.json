@@ -1,0 +1,124 @@
+{
+  "push_closed_only_fixed": {
+    "task": "push",
+    "status": "completed",
+    "J": 0.3607314021065028,
+    "outer_wall_seconds": 73.64686050708406,
+    "episode_wall_seconds": 72.80041657411493,
+    "simulated_seconds": 11.428000000002475,
+    "steps": 22856,
+    "bytes": 53390301,
+    "storage": null,
+    "returncode": 0,
+    "error": null,
+    "failure_reason": null
+  },
+  "push_optimized_fixed": {
+    "task": "push",
+    "status": "completed",
+    "J": 0.3607314021065028,
+    "outer_wall_seconds": 80.49264620803297,
+    "episode_wall_seconds": 61.37236466398463,
+    "simulated_seconds": 11.428000000002475,
+    "steps": 22856,
+    "bytes": 21471772,
+    "storage": {
+      "contact_format": "gzip JSONL; lossless float64 JSON representation",
+      "contact_compression_level": 3,
+      "record_write_wall_seconds": 1.4988390451762825,
+      "close_wall_seconds": 0.4090992340352386,
+      "contact_bytes": 9504585,
+      "trajectory_bytes": 10461213
+    },
+    "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/collection_optimization_20261109T080341Z/worker_smoke/episodes/push/push_0000",
+    "worker_result": {
+      "stage": "episode",
+      "config_path": "/home/rllab/selective_probing_minimal_sim/validation/collection_optimization_20261109T080341Z/worker_smoke/inputs/push_0000.json",
+      "calibration_path": "/home/rllab/selective_probing_minimal_sim/validation/collection_optimization_20261109T080341Z/worker_smoke/calibrations/573a8c8547447b660c084c90b260f65c3c898e3fba54c83f9eb2656cccd8d71a/calibration.json",
+      "calibration_key": "573a8c8547447b660c084c90b260f65c3c898e3fba54c83f9eb2656cccd8d71a",
+      "task_executed": true,
+      "calibrated_keff_N_mm": 1.0128588193494772,
+      "young_pa": 27611.781531422075,
+      "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/collection_optimization_20261109T080341Z/worker_smoke/episodes/push/push_0000",
+      "returncode": 0,
+      "status": "completed",
+      "J": 0.3607314021065028,
+      "numerically_valid": true,
+      "score_valid": true,
+      "evaluation_complete": true,
+      "error": null,
+      "error_kind": null,
+      "traceback": null,
+      "failure_reason": null,
+      "simulated_seconds": 11.428000000002475,
+      "termination_phase": "done",
+      "input_verified": true,
+      "mass_verification": {
+        "requested_kg": 0.01,
+        "xml_kg": 0.01,
+        "compiled_flex_kg": 0.01,
+        "xml_error_kg": 0.0,
+        "compiled_error_kg": 0.0,
+        "tolerance_kg": 1.01e-10,
+        "passed": true
+      },
+      "actual_mass_kg": 0.01,
+      "actual_mu_table": 0.1,
+      "actual_mu_grip": [
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "actual_young_xml_pa": 27611.7815,
+      "dt": 0.0005,
+      "calibration_spec": {
+        "object": "squishy",
+        "dimensions": [
+          0.045,
+          0.045,
+          0.045
+        ],
+        "mass_kg": 0.01,
+        "keff_N_mm": 1.0,
+        "calibration_source": "23210613223f8b120092565e42d3763b740389b4882d96cb3560d35f7f721626",
+        "mujoco": "3.13.0"
+      },
+      "wall_seconds": 80.49264620803297,
+      "worker_pid": 570312,
+      "cache_hit": false,
+      "calibration_wall_seconds": 17.890789358876646,
+      "worker_peak_rss_kib": 469144,
+      "children_peak_rss_kib": 627568,
+      "thread_environment": {
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1",
+        "NUMEXPR_NUM_THREADS": "1"
+      },
+      "episode_J": 0.3607314021065028
+    },
+    "cache_hit_recheck_seconds": 0.0001552230678498745,
+    "cache_hit_result": {
+      "status": "cached",
+      "cache_hit": true,
+      "calibration_path": "/home/rllab/selective_probing_minimal_sim/validation/collection_optimization_20261109T080341Z/worker_smoke/calibrations/573a8c8547447b660c084c90b260f65c3c898e3fba54c83f9eb2656cccd8d71a/calibration.json"
+    },
+    "coordinator_progress": {
+      "phase": "attempts_finished",
+      "counts": {
+        "planned": 1,
+        "pending": 0,
+        "running": 0,
+        "finished": 1,
+        "interrupted": 0,
+        "valid": 1,
+        "failed": 0
+      },
+      "sobol_ready": true,
+      "mlp_dataset_complete": true,
+      "submitted_this_run": 1,
+      "unscored_rows_are_missing_never_zero": true
+    }
+  }
+}

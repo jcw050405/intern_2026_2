@@ -1,0 +1,112 @@
+{
+  "task": "push",
+  "condition": "C2",
+  "input_estimates": {
+    "mass_kg": 0.08
+  },
+  "known_properties": [
+    "mass_kg"
+  ],
+  "estimate_source": "externally supplied probing estimates; no sensor implementation in this module",
+  "property_units": {
+    "mass_kg": "kg",
+    "keff_N_mm": "N/mm",
+    "mu_table": "dimensionless"
+  },
+  "property_combinations": 100,
+  "grid": {
+    "points_per_unknown": 10,
+    "endpoints_included": true,
+    "weighting": "equal discrete mean",
+    "spacing_physical": [
+      0.021111111111111112,
+      0.07777777777777778,
+      0.1
+    ]
+  },
+  "c2_property": "mass_kg",
+  "c2_matches_A_stage": true,
+  "c2_uncertainty": "Mass is the point-estimate winner; bootstrap does not establish a clear winner over table friction.",
+  "action_normalized": {
+    "speed_m_s": 0.47682912202129213,
+    "height_ratio": 0.2900209650846618,
+    "lateral_offset_ratio": 0.5895307149254612
+  },
+  "action_physical": {
+    "speed_m_s": 0.02907316488085169,
+    "height_ratio": 0.6515073377796317,
+    "lateral_offset_ratio": 0.026859214477638338
+  },
+  "action_units": {
+    "speed_m_s": "m/s",
+    "height_ratio": "H ratio",
+    "lateral_offset_ratio": "W ratio"
+  },
+  "predicted_expected_score": 0.915858107896804,
+  "settings": {
+    "starts": 8,
+    "updates": 50,
+    "learning_rate": 0.03,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "epsilon": 1e-08
+  },
+  "seed": 20261117,
+  "selection_rule": "best visited point per start (steps 0..50), then highest among starts; first-start/first-step ties",
+  "model_path": "/home/rllab/selective_probing_minimal_sim/analysis/a1_a4_20261117T103914Z/push_model.npz",
+  "source_hashes": {
+    "mlp.py": "23dad68cb10d37b9945b077d45cc877cd75c6371fdc6710d6b907e51b2179b5e",
+    "push_model.npz": "5abf6455c66d37f18a266c73f9091f196223a7ad43f74bc03907b1dc9c98e668",
+    "push_normalization.json": "6d1ec296f97cdf185b534cd062bf782d4ed3953c7f2e93460f36b750078b62fb",
+    "c2_selection.json": "69979e0488dbdc90aa8d9b27bc33e3868ca48afd1974de87cac373671e78fd8d"
+  },
+  "normalization": {
+    "columns": [
+      "mass_kg",
+      "keff_N_mm",
+      "mu_table",
+      "speed_m_s",
+      "height_ratio",
+      "lateral_offset_ratio"
+    ],
+    "units": [
+      "kg",
+      "N/mm",
+      "dimensionless",
+      "m/s",
+      "H ratio",
+      "W ratio"
+    ],
+    "bounds": [
+      [
+        0.01,
+        0.2
+      ],
+      [
+        0.3,
+        1.0
+      ],
+      [
+        0.1,
+        1.0
+      ],
+      [
+        0.01,
+        0.05
+      ],
+      [
+        0.55,
+        0.9
+      ],
+      [
+        -0.15,
+        0.15
+      ]
+    ],
+    "formula": "(physical_input-low)/(high-low)",
+    "stiffness_coordinate": "design target k_eff, not calibrated realized k_eff",
+    "target": "original J when non-null, otherwise 0 (user-adopted derived score)"
+  },
+  "actual_task_score": null,
+  "evaluation_status": "MLP objective optimization only; no MuJoCo or hardware evaluation"
+}

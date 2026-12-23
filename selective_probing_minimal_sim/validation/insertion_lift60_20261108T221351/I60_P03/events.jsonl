@@ -1,0 +1,9 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "settle", "time_s": 0.0}
+{"type": "phase_enter", "phase": "preapproach_raise", "time_s": 0.5000000000000003}
+{"type": "motion_settle", "phase": "preapproach_raise", "time_s": 3.0015000000001697, "velocity_max_rad_s": 0.01800815325584953, "settled": true}
+{"type": "phase_enter", "phase": "close", "time_s": 3.0015000000001697}
+{"type": "phase_enter", "phase": "contact_height_align", "time_s": 10.001500000000732}
+{"type": "motion_settle", "phase": "contact_height_align", "time_s": 10.985500000001934, "velocity_max_rad_s": 0.016180264961692822, "settled": true}
+{"type": "phase_enter", "phase": "push_preapproach", "time_s": 10.985500000001934}
+{"type": "physical_stop", "reason": "robot_environment_contact", "phase": "push_preapproach", "time_s": 13.440500000004935}

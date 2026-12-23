@@ -1,0 +1,207 @@
+{
+  "scope": "Active research_tasks.py path plus its calibration/IK/observer dependencies; legacy development runners are not used by these references.",
+  "recoverable_physical_failures": {
+    "bilateral_contact_lost_*": "stop carrying, preserve detection event, observe Lift remaining window or Insertion actual release +0.3s",
+    "bilateral_force_not_established/grip_force_target_not_settled": "cancel lift/transport, observe at stationary robot; score from measured outcome",
+    "contact_not_found": "stationary observation until confirmed actual0.3s release; position sigmoid, not forced zero",
+    "object_below_mouth_before_transport/outside_aperture_before_insert": "cancel unsafe following motion; release in place and evaluate actual depth/shape",
+    "height_tracking_travel_limit": "retain travel bound; stop corrective movement and observe remaining Lift window"
+  },
+  "hard_stops_unscored": {
+    "robot_environment_contact": "dangerous rigid collision; no forced continuation",
+    "geometry_blocked_*": "collision gate rejects route; no forced motion",
+    "release_not_observed": "approved post-release evaluation time is undefined; no invented zero",
+    "viewer_closed": "user abort; no continuation",
+    "IK RuntimeError": "planning/execution error remains unscored; no guessed route",
+    "invalid config/calibration/version/mass": "reject invalid setup rather than claim a Task failure"
+  },
+  "numerical_invalid": [
+    "NaN/Inf qpos/qvel",
+    "MuJoCo warnings/FatalError",
+    "nonfinite flex coordinates/recorded metrics",
+    "tetrahedron inversion",
+    "linear-algebra failure"
+  ],
+  "old_k001_evidence": {
+    "lift": {
+      "path": "/home/rllab/selective_probing_minimal_sim/validation/soft_material_20261103T190152/lift",
+      "time_s": 0.07000000000000005,
+      "error": "FloatingPointError('Observed tetrahedron inversion')",
+      "min_volume_ratio": -0.0311357326718285,
+      "warning_counters": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "interpretation": "Negative element volume is loss of FEM geometry validity even without solver warning/NaN; not an arbitrary0.070s timeout."
+    },
+    "push": {
+      "path": "/home/rllab/selective_probing_minimal_sim/validation/soft_material_20261103T190152/push",
+      "time_s": 0.07000000000000005,
+      "error": "FloatingPointError('Observed tetrahedron inversion')",
+      "min_volume_ratio": -0.06047507279340219,
+      "warning_counters": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "interpretation": "Negative element volume is loss of FEM geometry validity even without solver warning/NaN; not an arbitrary0.070s timeout."
+    },
+    "insertion": {
+      "path": "/home/rllab/selective_probing_minimal_sim/validation/soft_material_20261103T190152/insertion",
+      "time_s": 0.07000000000000005,
+      "error": "FloatingPointError('Observed tetrahedron inversion')",
+      "min_volume_ratio": -0.025703577772714318,
+      "warning_counters": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "interpretation": "Negative element volume is loss of FEM geometry validity even without solver warning/NaN; not an arbitrary0.070s timeout."
+    }
+  },
+  "raise_sites": [
+    {
+      "line": 43,
+      "expression": "raise ValueError(task)"
+    },
+    {
+      "line": 416,
+      "expression": "raise SystemExit(main())"
+    },
+    {
+      "line": 46,
+      "expression": "raise ValueError('A completed virtual stiffness calibration is required')"
+    },
+    {
+      "line": 47,
+      "expression": "raise ValueError('Calibration geometry mismatch')"
+    },
+    {
+      "line": 48,
+      "expression": "raise ValueError('Calibration loading mass mismatch; use --mass-kg in calibration')"
+    },
+    {
+      "line": 49,
+      "expression": "raise ValueError('Calibrate requested k_eff; no direct k-to-E assignment')"
+    },
+    {
+      "line": 50,
+      "expression": "raise ValueError('Outside approved property bounds')"
+    },
+    {
+      "line": 61,
+      "expression": "raise RuntimeError('Use the existing MuJoCo 3.13.0 environment')"
+    },
+    {
+      "line": 64,
+      "expression": "raise ValueError('Use bounded .5/.25ms validation')"
+    },
+    {
+      "line": 66,
+      "expression": "raise ValueError('Approved grip action is the bilateral sum of contact normal forces, N')"
+    },
+    {
+      "line": 124,
+      "expression": "raise RuntimeError('Compiled total flex mass differs from requested mass')"
+    },
+    {
+      "line": 141,
+      "expression": "raise FloatingPointError('Nonfinite observation metrics')"
+    },
+    {
+      "line": 150,
+      "expression": "raise FloatingPointError('Observed tetrahedron inversion')"
+    },
+    {
+      "line": 157,
+      "expression": "raise FloatingPointError('Nonfinite state or MuJoCo warning')"
+    },
+    {
+      "line": 166,
+      "expression": "raise FloatingPointError('Nonfinite flex coordinates')"
+    },
+    {
+      "line": 172,
+      "expression": "raise PhysicalStop('robot_environment_contact')"
+    },
+    {
+      "line": 191,
+      "expression": "raise PhysicalStop('release_not_observed')"
+    },
+    {
+      "line": 271,
+      "expression": "raise PhysicalStop('contact_not_found')"
+    },
+    {
+      "line": 288,
+      "expression": "raise PhysicalStop('release_not_observed')"
+    },
+    {
+      "line": 310,
+      "expression": "raise PhysicalStop('bilateral_force_not_established')"
+    },
+    {
+      "line": 320,
+      "expression": "raise PhysicalStop('grip_force_target_not_settled')"
+    },
+    {
+      "line": 174,
+      "expression": "raise PhysicalStop('viewer_closed')"
+    },
+    {
+      "line": 253,
+      "expression": "raise PhysicalStop('geometry_blocked_'+name)"
+    },
+    {
+      "line": 259,
+      "expression": "raise PhysicalStop('bilateral_contact_lost_'+name)"
+    },
+    {
+      "line": 369,
+      "expression": "raise PhysicalStop('object_below_mouth_before_transport')"
+    },
+    {
+      "line": 378,
+      "expression": "raise PhysicalStop('outside_aperture_before_insert')"
+    },
+    {
+      "line": 234,
+      "expression": "raise PhysicalStop('release_not_observed')"
+    },
+    {
+      "line": 334,
+      "expression": "raise PhysicalStop('bilateral_contact_lost_rise')"
+    },
+    {
+      "line": 344,
+      "expression": "raise PhysicalStop('height_tracking_travel_limit')"
+    },
+    {
+      "line": 360,
+      "expression": "raise PhysicalStop('bilateral_contact_lost_'+phase)"
+    },
+    {
+      "line": 352,
+      "expression": "raise PhysicalStop('bilateral_contact_lost_rise_settle')"
+    }
+  ],
+  "normal_non_aborting_failures": [
+    "target height never reached: observed Lift score0",
+    "partial holding: R_hold fraction",
+    "Push target error: continuous sigmoid, fall0",
+    "Insertion insufficient depth: measured Q_depth times Q_shape; fully_out0"
+  ]
+}

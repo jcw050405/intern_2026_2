@@ -1,0 +1,40 @@
+{
+  "phase": "halted_existing_failure",
+  "main_started": false,
+  "counts": {
+    "lift": {
+      "planned": 1024,
+      "finished_rows": 1,
+      "task_runs": 1,
+      "valid": 0,
+      "numerical_invalid": 0,
+      "calibration_failures": 0,
+      "mean_J": null
+    },
+    "push": {
+      "planned": 1024,
+      "finished_rows": 1,
+      "task_runs": 1,
+      "valid": 0,
+      "numerical_invalid": 0,
+      "calibration_failures": 0,
+      "mean_J": null
+    },
+    "insertion": {
+      "planned": 1024,
+      "finished_rows": 1,
+      "task_runs": 1,
+      "valid": 1,
+      "numerical_invalid": 0,
+      "calibration_failures": 0,
+      "mean_J": 0.0008169800679080907
+    }
+  },
+  "blocking_rows": [
+    "lift_0000",
+    "push_0000"
+  ],
+  "sobol_ready": false,
+  "mlp_dataset_complete": false,
+  "ordering": "Task order,then frozen row_index; blank J is missing, NEVER zero"
+}

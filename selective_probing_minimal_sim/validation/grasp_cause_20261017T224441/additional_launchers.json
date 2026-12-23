@@ -1,0 +1,44 @@
+[
+  {
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/validation/grasp_cause_20261017T224441/run_causes.py",
+      "--label",
+      "hold_coupling_ref",
+      "--weld",
+      "none",
+      "--variant",
+      "coupling_ref"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/validation/grasp_cause_20261017T224441/run_causes.py",
+      "--label",
+      "hold_impratio100",
+      "--weld",
+      "none",
+      "--variant",
+      "impratio100"
+    ],
+    "returncode": 0
+  },
+  {
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/validation/grasp_cause_20261017T224441/run_causes.py",
+      "--label",
+      "hold_all_fixed_impratio100",
+      "--weld",
+      "all",
+      "--variant",
+      "impratio100"
+    ],
+    "returncode": 0
+  }
+]

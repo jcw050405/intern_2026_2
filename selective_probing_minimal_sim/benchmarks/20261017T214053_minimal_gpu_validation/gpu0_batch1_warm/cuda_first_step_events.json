@@ -1,0 +1,1517 @@
+[
+  {
+    "name": "forward kernel _kinematics_branch_95f8028e",
+    "device": "cuda:0",
+    "ms": 0.035360001027584076
+  },
+  {
+    "name": "forward kernel _compute_body_matrices_27760750",
+    "device": "cuda:0",
+    "ms": 0.007135999854654074
+  },
+  {
+    "name": "forward kernel _compute_body_inertial_frames_d3bdd81a",
+    "device": "cuda:0",
+    "ms": 0.007327999919652939
+  },
+  {
+    "name": "forward kernel _geom_local_to_global_e28b714c",
+    "device": "cuda:0",
+    "ms": 0.009056000038981438
+  },
+  {
+    "name": "forward kernel _subtree_com_init_002b02fd",
+    "device": "cuda:0",
+    "ms": 0.006144000217318535
+  },
+  {
+    "name": "forward kernel _subtree_com_acc_350f0560",
+    "device": "cuda:0",
+    "ms": 0.006432000081986189
+  },
+  {
+    "name": "forward kernel _subtree_com_acc_350f0560",
+    "device": "cuda:0",
+    "ms": 0.005727999843657017
+  },
+  {
+    "name": "forward kernel _subtree_com_acc_350f0560",
+    "device": "cuda:0",
+    "ms": 0.005919999908655882
+  },
+  {
+    "name": "forward kernel _subtree_com_acc_350f0560",
+    "device": "cuda:0",
+    "ms": 0.005696000065654516
+  },
+  {
+    "name": "forward kernel _subtree_com_acc_350f0560",
+    "device": "cuda:0",
+    "ms": 0.00470399996265769
+  },
+  {
+    "name": "forward kernel _subtree_com_acc_350f0560",
+    "device": "cuda:0",
+    "ms": 0.005824000108987093
+  },
+  {
+    "name": "forward kernel _subtree_com_acc_350f0560",
+    "device": "cuda:0",
+    "ms": 0.005504000000655651
+  },
+  {
+    "name": "forward kernel _subtree_com_acc_350f0560",
+    "device": "cuda:0",
+    "ms": 0.005888000130653381
+  },
+  {
+    "name": "forward kernel _subtree_com_acc_350f0560",
+    "device": "cuda:0",
+    "ms": 0.0050559998489916325
+  },
+  {
+    "name": "forward kernel _subtree_div_0ef57c26",
+    "device": "cuda:0",
+    "ms": 0.006016000173985958
+  },
+  {
+    "name": "forward kernel _cinert_1261260c",
+    "device": "cuda:0",
+    "ms": 0.007327999919652939
+  },
+  {
+    "name": "forward kernel _cdof_3e73eb78",
+    "device": "cuda:0",
+    "ms": 0.009375999681651592
+  },
+  {
+    "name": "forward kernel _light_local_to_global_1966b84b",
+    "device": "cuda:0",
+    "ms": 0.00825599953532219
+  },
+  {
+    "name": "forward kernel _flex_vertices_68b379d4",
+    "device": "cuda:0",
+    "ms": 0.008191999979317188
+  },
+  {
+    "name": "forward kernel _flex_edges_4aa58739",
+    "device": "cuda:0",
+    "ms": 0.016127999871969223
+  },
+  {
+    "name": "forward kernel _crb_accumulate_073a11b8",
+    "device": "cuda:0",
+    "ms": 0.007296000141650438
+  },
+  {
+    "name": "forward kernel _crb_accumulate_073a11b8",
+    "device": "cuda:0",
+    "ms": 0.00470399996265769
+  },
+  {
+    "name": "forward kernel _crb_accumulate_073a11b8",
+    "device": "cuda:0",
+    "ms": 0.005024000070989132
+  },
+  {
+    "name": "forward kernel _crb_accumulate_073a11b8",
+    "device": "cuda:0",
+    "ms": 0.004863999783992767
+  },
+  {
+    "name": "forward kernel _crb_accumulate_073a11b8",
+    "device": "cuda:0",
+    "ms": 0.00559999980032444
+  },
+  {
+    "name": "forward kernel _crb_accumulate_073a11b8",
+    "device": "cuda:0",
+    "ms": 0.00508800009265542
+  },
+  {
+    "name": "forward kernel _crb_accumulate_073a11b8",
+    "device": "cuda:0",
+    "ms": 0.005024000070989132
+  },
+  {
+    "name": "forward kernel _crb_accumulate_073a11b8",
+    "device": "cuda:0",
+    "ms": 0.005535999778658152
+  },
+  {
+    "name": "forward kernel _crb_accumulate_073a11b8",
+    "device": "cuda:0",
+    "ms": 0.0049600000493228436
+  },
+  {
+    "name": "forward kernel _M_13671fca",
+    "device": "cuda:0",
+    "ms": 0.0098879998549819
+  },
+  {
+    "name": "forward kernel _nxn_broadphase__locals__kernel_0059d455",
+    "device": "cuda:0",
+    "ms": 0.009920000098645687
+  },
+  {
+    "name": "forward kernel ccd_kernel_builder__locals__ccd_kernel_371cbbde",
+    "device": "cuda:0",
+    "ms": 0.6676480174064636
+  },
+  {
+    "name": "forward kernel _primitive_narrowphase__locals__primitive_narrowphase_8dd9f0df",
+    "device": "cuda:0",
+    "ms": 0.017696000635623932
+  },
+  {
+    "name": "forward kernel _flex_broadphase_bounds_18aa0451",
+    "device": "cuda:0",
+    "ms": 0.01408000010997057
+  },
+  {
+    "name": "forward kernel _flex_narrowphase_elem_detect__locals__kernel_8ab29fdd",
+    "device": "cuda:0",
+    "ms": 0.3469119966030121
+  },
+  {
+    "name": "forward kernel _compute_filter_key_45254f93",
+    "device": "cuda:0",
+    "ms": 0.008704000152647495
+  },
+  {
+    "name": "forward kernel _filter_flex_candidates_sorted_01c65b1e",
+    "device": "cuda:0",
+    "ms": 0.00684799998998642
+  },
+  {
+    "name": "forward kernel _write_filtered_contacts__locals__kernel_24c9a87a",
+    "device": "cuda:0",
+    "ms": 0.01228800043463707
+  },
+  {
+    "name": "forward kernel _zero_constraint_counts_82d999b9",
+    "device": "cuda:0",
+    "ms": 0.006144000217318535
+  },
+  {
+    "name": "forward kernel _equality_joint__locals__kernel_9f8535dc",
+    "device": "cuda:0",
+    "ms": 0.01708799973130226
+  },
+  {
+    "name": "forward kernel _friction_dof__locals__kernel_9d490cda",
+    "device": "cuda:0",
+    "ms": 0.01152000017464161
+  },
+  {
+    "name": "forward kernel _limit_slide_hinge__locals__kernel_42a3bdee",
+    "device": "cuda:0",
+    "ms": 0.011744000017642975
+  },
+  {
+    "name": "forward kernel _efc_contact_init_flex__locals__kernel_8cf62ae6",
+    "device": "cuda:0",
+    "ms": 0.008224000222980976
+  },
+  {
+    "name": "forward kernel _efc_contact_jac_sparse_flex__locals__kernel_bc7bb4f1",
+    "device": "cuda:0",
+    "ms": 0.01228800043463707
+  },
+  {
+    "name": "forward kernel _efc_contact_update_flex__locals__kernel_8e4a0c15",
+    "device": "cuda:0",
+    "ms": 0.009920000098645687
+  },
+  {
+    "name": "forward kernel _transmission_13b1d1f2",
+    "device": "cuda:0",
+    "ms": 0.012032000347971916
+  },
+  {
+    "name": "forward kernel _flex_hessian_clear_93e33936",
+    "device": "cuda:0",
+    "ms": 0.012799999676644802
+  },
+  {
+    "name": "forward kernel _flex_hessian_elem_e091c54e",
+    "device": "cuda:0",
+    "ms": 0.053727999329566956
+  },
+  {
+    "name": "forward kernel _flex_hessian_diag_0362059a",
+    "device": "cuda:0",
+    "ms": 0.011615999974310398
+  },
+  {
+    "name": "forward kernel _eff_flex_stretch_stiff_vert_40df6972",
+    "device": "cuda:0",
+    "ms": 0.018112000077962875
+  },
+  {
+    "name": "forward kernel _eff_flex_stretch_stiff_edge_caf1c505",
+    "device": "cuda:0",
+    "ms": 0.017472000792622566
+  },
+  {
+    "name": "forward kernel _eff_flex_bend_stiff_3f1f8139",
+    "device": "cuda:0",
+    "ms": 0.008031999692320824
+  },
+  {
+    "name": "forward kernel _eff_factor_blocks_b035ef86",
+    "device": "cuda:0",
+    "ms": 0.03478400036692619
+  },
+  {
+    "name": "forward kernel _actuator_velocity_00a052f5",
+    "device": "cuda:0",
+    "ms": 0.007840000092983246
+  },
+  {
+    "name": "forward kernel _comvel_root_15820f35",
+    "device": "cuda:0",
+    "ms": 0.005791999865323305
+  },
+  {
+    "name": "forward kernel _comvel_branch_0f933c58",
+    "device": "cuda:0",
+    "ms": 0.016383999958634377
+  },
+  {
+    "name": "forward kernel _spring_damper_dof_passive_44d3399c",
+    "device": "cuda:0",
+    "ms": 0.008383999578654766
+  },
+  {
+    "name": "forward kernel _spring_damper_flexedge_passive_ade4181f",
+    "device": "cuda:0",
+    "ms": 0.00854399986565113
+  },
+  {
+    "name": "forward kernel _flex_elasticity_88cad0ef",
+    "device": "cuda:0",
+    "ms": 0.038495998829603195
+  },
+  {
+    "name": "forward kernel _flex_bending_77a8ccd9",
+    "device": "cuda:0",
+    "ms": 0.007840000092983246
+  },
+  {
+    "name": "forward kernel _gravity_force_7c63ac28",
+    "device": "cuda:0",
+    "ms": 0.008671999908983707
+  },
+  {
+    "name": "forward kernel _apply_ft_9dc677d0",
+    "device": "cuda:0",
+    "ms": 0.008191999979317188
+  },
+  {
+    "name": "forward kernel _apply_ft_9dc677d0",
+    "device": "cuda:0",
+    "ms": 0.006496000103652477
+  },
+  {
+    "name": "forward kernel _qfrc_passive_kernel__locals__kernel_d84f5901",
+    "device": "cuda:0",
+    "ms": 0.006976000033318996
+  },
+  {
+    "name": "forward kernel _cacc_world_6ec26fdb",
+    "device": "cuda:0",
+    "ms": 0.008383999578654766
+  },
+  {
+    "name": "forward kernel _cacc_branch_ffe1d6c4",
+    "device": "cuda:0",
+    "ms": 0.012223999947309494
+  },
+  {
+    "name": "forward kernel _cfrc_3922b605",
+    "device": "cuda:0",
+    "ms": 0.006432000081986189
+  },
+  {
+    "name": "forward kernel _cfrc_backward_72237d38",
+    "device": "cuda:0",
+    "ms": 0.00598399993032217
+  },
+  {
+    "name": "forward kernel _cfrc_backward_72237d38",
+    "device": "cuda:0",
+    "ms": 0.005696000065654516
+  },
+  {
+    "name": "forward kernel _cfrc_backward_72237d38",
+    "device": "cuda:0",
+    "ms": 0.005119999870657921
+  },
+  {
+    "name": "forward kernel _cfrc_backward_72237d38",
+    "device": "cuda:0",
+    "ms": 0.004191999789327383
+  },
+  {
+    "name": "forward kernel _cfrc_backward_72237d38",
+    "device": "cuda:0",
+    "ms": 0.00431999983265996
+  },
+  {
+    "name": "forward kernel _cfrc_backward_72237d38",
+    "device": "cuda:0",
+    "ms": 0.005216000135987997
+  },
+  {
+    "name": "forward kernel _cfrc_backward_72237d38",
+    "device": "cuda:0",
+    "ms": 0.005311999935656786
+  },
+  {
+    "name": "forward kernel _cfrc_backward_72237d38",
+    "device": "cuda:0",
+    "ms": 0.006144000217318535
+  },
+  {
+    "name": "forward kernel _cfrc_backward_72237d38",
+    "device": "cuda:0",
+    "ms": 0.004896000027656555
+  },
+  {
+    "name": "forward kernel _qfrc_bias_4085b6de",
+    "device": "cuda:0",
+    "ms": 0.005791999865323305
+  },
+  {
+    "name": "forward kernel _eff_diag_stiff_6e912a1c",
+    "device": "cuda:0",
+    "ms": 0.0063680000603199005
+  },
+  {
+    "name": "forward kernel _eff_diag_damp_shift_44d6f8a3",
+    "device": "cuda:0",
+    "ms": 0.006271999794989824
+  },
+  {
+    "name": "forward kernel _flex_hessian_clear_93e33936",
+    "device": "cuda:0",
+    "ms": 0.006399999838322401
+  },
+  {
+    "name": "forward kernel _flex_hessian_elem_e091c54e",
+    "device": "cuda:0",
+    "ms": 0.008191999979317188
+  },
+  {
+    "name": "forward kernel _flex_hessian_diag_0362059a",
+    "device": "cuda:0",
+    "ms": 0.006144000217318535
+  },
+  {
+    "name": "forward kernel _flex_bend_mul__locals__kernel_374fbb7e",
+    "device": "cuda:0",
+    "ms": 0.006144000217318535
+  },
+  {
+    "name": "forward kernel _flex_gather_kernel__locals__kernel_c1a00bd8",
+    "device": "cuda:0",
+    "ms": 0.009088000282645226
+  },
+  {
+    "name": "forward kernel _flex_hessian_mul_vert__locals__kernel_cbede36d",
+    "device": "cuda:0",
+    "ms": 0.010784000158309937
+  },
+  {
+    "name": "forward kernel _flex_hessian_mul_edge__locals__kernel_fd74e88d",
+    "device": "cuda:0",
+    "ms": 0.012095999903976917
+  },
+  {
+    "name": "forward kernel _flex_scatter_kernel__locals__kernel_ba3163d5",
+    "device": "cuda:0",
+    "ms": 0.00723200011998415
+  },
+  {
+    "name": "forward kernel _actuator_force_a8c1d316",
+    "device": "cuda:0",
+    "ms": 0.01548799965530634
+  },
+  {
+    "name": "forward kernel _qfrc_actuator_6de5c51c",
+    "device": "cuda:0",
+    "ms": 0.007935999892652035
+  },
+  {
+    "name": "forward kernel _qfrc_actuator_gravcomp_limits_a91eb6a0",
+    "device": "cuda:0",
+    "ms": 0.007712000049650669
+  },
+  {
+    "name": "forward kernel _eff_actuator_actuation_f6d96889",
+    "device": "cuda:0",
+    "ms": 0.010208000428974628
+  },
+  {
+    "name": "forward kernel _eff_init_sdiag_24e84c44",
+    "device": "cuda:0",
+    "ms": 0.006111999973654747
+  },
+  {
+    "name": "forward kernel _eff_add_actuator_qH_diag_ae1480da",
+    "device": "cuda:0",
+    "ms": 0.006912000011652708
+  },
+  {
+    "name": "forward kernel _small_cholesky_factorize_block__locals__kernel_0fc00060",
+    "device": "cuda:0",
+    "ms": 0.008031999692320824
+  },
+  {
+    "name": "forward kernel _tile_cholesky_factorize_block__locals__kernel_4706addd",
+    "device": "cuda:0",
+    "ms": 0.016383999958634377
+  },
+  {
+    "name": "forward kernel _regularize_constraint__locals__kernel_d71648ba",
+    "device": "cuda:0",
+    "ms": 0.012415999546647072
+  },
+  {
+    "name": "forward kernel _qfrc_smooth__locals__kernel_33de72f1",
+    "device": "cuda:0",
+    "ms": 0.00774399982765317
+  },
+  {
+    "name": "forward kernel _apply_ft_9dc677d0",
+    "device": "cuda:0",
+    "ms": 0.008191999979317188
+  },
+  {
+    "name": "forward kernel _eff_rhs_de934589",
+    "device": "cuda:0",
+    "ms": 0.006432000081986189
+  },
+  {
+    "name": "forward kernel _eff_copy_backbone_rhs_9f29ad70",
+    "device": "cuda:0",
+    "ms": 0.006047999951988459
+  },
+  {
+    "name": "forward kernel _small_cholesky_solve_block__locals__kernel_cd1ea155",
+    "device": "cuda:0",
+    "ms": 0.008415999822318554
+  },
+  {
+    "name": "forward kernel _tile_cholesky_solve_block__locals__kernel_253b692a",
+    "device": "cuda:0",
+    "ms": 0.015807999297976494
+  },
+  {
+    "name": "forward kernel _eff_block_solve_46d80904",
+    "device": "cuda:0",
+    "ms": 0.008063999935984612
+  },
+  {
+    "name": "forward kernel _pcg_init_tiled_8ee8d5f3",
+    "device": "cuda:0",
+    "ms": 0.009375999681651592
+  },
+  {
+    "name": "forward kernel mul_m_kernel__locals___mul_m_9c0838e9",
+    "device": "cuda:0",
+    "ms": 0.011744000017642975
+  },
+  {
+    "name": "forward kernel _eff_mul_diag_and_csr__locals__kernel_97ce3450",
+    "device": "cuda:0",
+    "ms": 0.014879999682307243
+  },
+  {
+    "name": "forward kernel _eff_mul_add_actuator__locals__kernel_055c9844",
+    "device": "cuda:0",
+    "ms": 0.008927999995648861
+  },
+  {
+    "name": "forward kernel _pcg_pAp_step_and_check_tiled_8052c135",
+    "device": "cuda:0",
+    "ms": 0.010367999784648418
+  },
+  {
+    "name": "forward kernel _eff_copy_backbone_rhs_9f29ad70",
+    "device": "cuda:0",
+    "ms": 0.006144000217318535
+  },
+  {
+    "name": "forward kernel _small_cholesky_solve_block__locals__kernel_cd1ea155",
+    "device": "cuda:0",
+    "ms": 0.007360000163316727
+  },
+  {
+    "name": "forward kernel _tile_cholesky_solve_block__locals__kernel_253b692a",
+    "device": "cuda:0",
+    "ms": 0.007968000136315823
+  },
+  {
+    "name": "forward kernel _eff_block_solve_46d80904",
+    "device": "cuda:0",
+    "ms": 0.006144000217318535
+  },
+  {
+    "name": "forward kernel _pcg_beta_and_p_update_tiled_cc2afacf",
+    "device": "cuda:0",
+    "ms": 0.009472000412642956
+  },
+  {
+    "name": "forward kernel mul_m_kernel__locals___mul_m_9c0838e9",
+    "device": "cuda:0",
+    "ms": 0.009920000098645687
+  },
+  {
+    "name": "forward kernel _eff_mul_diag_and_csr__locals__kernel_97ce3450",
+    "device": "cuda:0",
+    "ms": 0.010784000158309937
+  },
+  {
+    "name": "forward kernel _eff_mul_add_actuator__locals__kernel_055c9844",
+    "device": "cuda:0",
+    "ms": 0.006335999816656113
+  },
+  {
+    "name": "forward kernel _pcg_pAp_step_and_check_tiled_8052c135",
+    "device": "cuda:0",
+    "ms": 0.008767999708652496
+  },
+  {
+    "name": "forward kernel _eff_copy_backbone_rhs_9f29ad70",
+    "device": "cuda:0",
+    "ms": 0.005791999865323305
+  },
+  {
+    "name": "forward kernel _small_cholesky_solve_block__locals__kernel_cd1ea155",
+    "device": "cuda:0",
+    "ms": 0.006207999773323536
+  },
+  {
+    "name": "forward kernel _tile_cholesky_solve_block__locals__kernel_253b692a",
+    "device": "cuda:0",
+    "ms": 0.006527999881654978
+  },
+  {
+    "name": "forward kernel _eff_block_solve_46d80904",
+    "device": "cuda:0",
+    "ms": 0.0049600000493228436
+  },
+  {
+    "name": "forward kernel _pcg_beta_and_p_update_tiled_cc2afacf",
+    "device": "cuda:0",
+    "ms": 0.0071680000983178616
+  },
+  {
+    "name": "forward kernel mul_m_kernel__locals___mul_m_9c0838e9",
+    "device": "cuda:0",
+    "ms": 0.007840000092983246
+  },
+  {
+    "name": "forward kernel _eff_mul_diag_and_csr__locals__kernel_97ce3450",
+    "device": "cuda:0",
+    "ms": 0.011071999557316303
+  },
+  {
+    "name": "forward kernel _eff_mul_add_actuator__locals__kernel_055c9844",
+    "device": "cuda:0",
+    "ms": 0.006304000038653612
+  },
+  {
+    "name": "forward kernel _pcg_pAp_step_and_check_tiled_8052c135",
+    "device": "cuda:0",
+    "ms": 0.008415999822318554
+  },
+  {
+    "name": "forward kernel _eff_copy_backbone_rhs_9f29ad70",
+    "device": "cuda:0",
+    "ms": 0.004736000206321478
+  },
+  {
+    "name": "forward kernel _small_cholesky_solve_block__locals__kernel_cd1ea155",
+    "device": "cuda:0",
+    "ms": 0.006047999951988459
+  },
+  {
+    "name": "forward kernel _tile_cholesky_solve_block__locals__kernel_253b692a",
+    "device": "cuda:0",
+    "ms": 0.020640000700950623
+  },
+  {
+    "name": "forward kernel _eff_block_solve_46d80904",
+    "device": "cuda:0",
+    "ms": 0.004511999897658825
+  },
+  {
+    "name": "forward kernel _pcg_beta_and_p_update_tiled_cc2afacf",
+    "device": "cuda:0",
+    "ms": 0.006783999968320131
+  },
+  {
+    "name": "forward kernel mul_m_kernel__locals___mul_m_9c0838e9",
+    "device": "cuda:0",
+    "ms": 0.008352000266313553
+  },
+  {
+    "name": "forward kernel _eff_mul_diag_and_csr__locals__kernel_97ce3450",
+    "device": "cuda:0",
+    "ms": 0.010239999741315842
+  },
+  {
+    "name": "forward kernel _eff_mul_add_actuator__locals__kernel_055c9844",
+    "device": "cuda:0",
+    "ms": 0.006144000217318535
+  },
+  {
+    "name": "forward kernel _pcg_pAp_step_and_check_tiled_8052c135",
+    "device": "cuda:0",
+    "ms": 0.009151999838650227
+  },
+  {
+    "name": "forward kernel _eff_copy_backbone_rhs_9f29ad70",
+    "device": "cuda:0",
+    "ms": 0.005824000108987093
+  },
+  {
+    "name": "forward kernel _small_cholesky_solve_block__locals__kernel_cd1ea155",
+    "device": "cuda:0",
+    "ms": 0.004575999919325113
+  },
+  {
+    "name": "forward kernel _tile_cholesky_solve_block__locals__kernel_253b692a",
+    "device": "cuda:0",
+    "ms": 0.006816000211983919
+  },
+  {
+    "name": "forward kernel _eff_block_solve_46d80904",
+    "device": "cuda:0",
+    "ms": 0.004991999827325344
+  },
+  {
+    "name": "forward kernel _pcg_beta_and_p_update_tiled_cc2afacf",
+    "device": "cuda:0",
+    "ms": 0.006496000103652477
+  },
+  {
+    "name": "forward kernel mul_m_kernel__locals___mul_m_9c0838e9",
+    "device": "cuda:0",
+    "ms": 0.007935999892652035
+  },
+  {
+    "name": "forward kernel _eff_mul_diag_and_csr__locals__kernel_97ce3450",
+    "device": "cuda:0",
+    "ms": 0.01104000024497509
+  },
+  {
+    "name": "forward kernel _eff_mul_add_actuator__locals__kernel_055c9844",
+    "device": "cuda:0",
+    "ms": 0.006335999816656113
+  },
+  {
+    "name": "forward kernel _pcg_pAp_step_and_check_tiled_8052c135",
+    "device": "cuda:0",
+    "ms": 0.008191999979317188
+  },
+  {
+    "name": "forward kernel _eff_copy_backbone_rhs_9f29ad70",
+    "device": "cuda:0",
+    "ms": 0.0049600000493228436
+  },
+  {
+    "name": "forward kernel _small_cholesky_solve_block__locals__kernel_cd1ea155",
+    "device": "cuda:0",
+    "ms": 0.005696000065654516
+  },
+  {
+    "name": "forward kernel _tile_cholesky_solve_block__locals__kernel_253b692a",
+    "device": "cuda:0",
+    "ms": 0.006943999789655209
+  },
+  {
+    "name": "forward kernel _eff_block_solve_46d80904",
+    "device": "cuda:0",
+    "ms": 0.006111999973654747
+  },
+  {
+    "name": "forward kernel _pcg_beta_and_p_update_tiled_cc2afacf",
+    "device": "cuda:0",
+    "ms": 0.0077760000713169575
+  },
+  {
+    "name": "forward kernel mul_m_kernel__locals___mul_m_9c0838e9",
+    "device": "cuda:0",
+    "ms": 0.008608000352978706
+  },
+  {
+    "name": "forward kernel _eff_mul_diag_and_csr__locals__kernel_97ce3450",
+    "device": "cuda:0",
+    "ms": 0.011455999687314034
+  },
+  {
+    "name": "forward kernel _eff_mul_add_actuator__locals__kernel_055c9844",
+    "device": "cuda:0",
+    "ms": 0.006240000016987324
+  },
+  {
+    "name": "forward kernel _pcg_pAp_step_and_check_tiled_8052c135",
+    "device": "cuda:0",
+    "ms": 0.008320000022649765
+  },
+  {
+    "name": "forward kernel _eff_copy_backbone_rhs_9f29ad70",
+    "device": "cuda:0",
+    "ms": 0.005216000135987997
+  },
+  {
+    "name": "forward kernel _small_cholesky_solve_block__locals__kernel_cd1ea155",
+    "device": "cuda:0",
+    "ms": 0.005888000130653381
+  },
+  {
+    "name": "forward kernel _tile_cholesky_solve_block__locals__kernel_253b692a",
+    "device": "cuda:0",
+    "ms": 0.006560000125318766
+  },
+  {
+    "name": "forward kernel _eff_block_solve_46d80904",
+    "device": "cuda:0",
+    "ms": 0.007424000184983015
+  },
+  {
+    "name": "forward kernel _pcg_beta_and_p_update_tiled_cc2afacf",
+    "device": "cuda:0",
+    "ms": 0.007840000092983246
+  },
+  {
+    "name": "forward kernel mul_m_kernel__locals___mul_m_9c0838e9",
+    "device": "cuda:0",
+    "ms": 0.008448000065982342
+  },
+  {
+    "name": "forward kernel _eff_mul_diag_and_csr__locals__kernel_97ce3450",
+    "device": "cuda:0",
+    "ms": 0.01158399973064661
+  },
+  {
+    "name": "forward kernel _eff_mul_add_actuator__locals__kernel_055c9844",
+    "device": "cuda:0",
+    "ms": 0.010080000385642052
+  },
+  {
+    "name": "forward kernel _pcg_pAp_step_and_check_tiled_8052c135",
+    "device": "cuda:0",
+    "ms": 0.008352000266313553
+  },
+  {
+    "name": "forward kernel _eff_copy_backbone_rhs_9f29ad70",
+    "device": "cuda:0",
+    "ms": 0.004224000032991171
+  },
+  {
+    "name": "forward kernel _small_cholesky_solve_block__locals__kernel_cd1ea155",
+    "device": "cuda:0",
+    "ms": 0.005919999908655882
+  },
+  {
+    "name": "forward kernel _tile_cholesky_solve_block__locals__kernel_253b692a",
+    "device": "cuda:0",
+    "ms": 0.006144000217318535
+  },
+  {
+    "name": "forward kernel _eff_block_solve_46d80904",
+    "device": "cuda:0",
+    "ms": 0.006047999951988459
+  },
+  {
+    "name": "forward kernel _pcg_beta_and_p_update_tiled_cc2afacf",
+    "device": "cuda:0",
+    "ms": 0.006816000211983919
+  },
+  {
+    "name": "forward kernel mul_m_kernel__locals___mul_m_9c0838e9",
+    "device": "cuda:0",
+    "ms": 0.008927999995648861
+  },
+  {
+    "name": "forward kernel _eff_mul_diag_and_csr__locals__kernel_97ce3450",
+    "device": "cuda:0",
+    "ms": 0.010304000228643417
+  },
+  {
+    "name": "forward kernel _eff_mul_add_actuator__locals__kernel_055c9844",
+    "device": "cuda:0",
+    "ms": 0.006399999838322401
+  },
+  {
+    "name": "forward kernel _pcg_pAp_step_and_check_tiled_8052c135",
+    "device": "cuda:0",
+    "ms": 0.008191999979317188
+  },
+  {
+    "name": "forward kernel _eff_copy_backbone_rhs_9f29ad70",
+    "device": "cuda:0",
+    "ms": 0.004095999989658594
+  },
+  {
+    "name": "forward kernel _small_cholesky_solve_block__locals__kernel_cd1ea155",
+    "device": "cuda:0",
+    "ms": 0.0060800001956522465
+  },
+  {
+    "name": "forward kernel _tile_cholesky_solve_block__locals__kernel_253b692a",
+    "device": "cuda:0",
+    "ms": 0.007040000054985285
+  },
+  {
+    "name": "forward kernel _eff_block_solve_46d80904",
+    "device": "cuda:0",
+    "ms": 0.005760000087320805
+  },
+  {
+    "name": "forward kernel _pcg_beta_and_p_update_tiled_cc2afacf",
+    "device": "cuda:0",
+    "ms": 0.008511999621987343
+  },
+  {
+    "name": "forward kernel mul_m_kernel__locals___mul_m_9c0838e9",
+    "device": "cuda:0",
+    "ms": 0.008991999551653862
+  },
+  {
+    "name": "forward kernel _eff_mul_diag_and_csr__locals__kernel_97ce3450",
+    "device": "cuda:0",
+    "ms": 0.011455999687314034
+  },
+  {
+    "name": "forward kernel _eff_mul_add_actuator__locals__kernel_055c9844",
+    "device": "cuda:0",
+    "ms": 0.00684799998998642
+  },
+  {
+    "name": "forward kernel _pcg_pAp_step_and_check_tiled_8052c135",
+    "device": "cuda:0",
+    "ms": 0.008576000109314919
+  },
+  {
+    "name": "forward kernel _eff_copy_backbone_rhs_9f29ad70",
+    "device": "cuda:0",
+    "ms": 0.004383999854326248
+  },
+  {
+    "name": "forward kernel _small_cholesky_solve_block__locals__kernel_cd1ea155",
+    "device": "cuda:0",
+    "ms": 0.006144000217318535
+  },
+  {
+    "name": "forward kernel _tile_cholesky_solve_block__locals__kernel_253b692a",
+    "device": "cuda:0",
+    "ms": 0.008191999979317188
+  },
+  {
+    "name": "forward kernel _eff_block_solve_46d80904",
+    "device": "cuda:0",
+    "ms": 0.006047999951988459
+  },
+  {
+    "name": "forward kernel _pcg_beta_and_p_update_tiled_cc2afacf",
+    "device": "cuda:0",
+    "ms": 0.007071999832987785
+  },
+  {
+    "name": "forward kernel mul_m_kernel__locals___mul_m_9c0838e9",
+    "device": "cuda:0",
+    "ms": 0.00848000030964613
+  },
+  {
+    "name": "forward kernel _eff_mul_diag_and_csr__locals__kernel_97ce3450",
+    "device": "cuda:0",
+    "ms": 0.010495999827980995
+  },
+  {
+    "name": "forward kernel _eff_mul_add_actuator__locals__kernel_055c9844",
+    "device": "cuda:0",
+    "ms": 0.009664000011980534
+  },
+  {
+    "name": "forward kernel _pcg_pAp_step_and_check_tiled_8052c135",
+    "device": "cuda:0",
+    "ms": 0.00863999966531992
+  },
+  {
+    "name": "forward kernel _eff_copy_backbone_rhs_9f29ad70",
+    "device": "cuda:0",
+    "ms": 0.00470399996265769
+  },
+  {
+    "name": "forward kernel _small_cholesky_solve_block__locals__kernel_cd1ea155",
+    "device": "cuda:0",
+    "ms": 0.005152000114321709
+  },
+  {
+    "name": "forward kernel _tile_cholesky_solve_block__locals__kernel_253b692a",
+    "device": "cuda:0",
+    "ms": 0.008031999692320824
+  },
+  {
+    "name": "forward kernel _eff_block_solve_46d80904",
+    "device": "cuda:0",
+    "ms": 0.006207999773323536
+  },
+  {
+    "name": "forward kernel _pcg_beta_and_p_update_tiled_cc2afacf",
+    "device": "cuda:0",
+    "ms": 0.007360000163316727
+  },
+  {
+    "name": "forward kernel mul_m_kernel__locals___mul_m_9c0838e9",
+    "device": "cuda:0",
+    "ms": 0.008671999908983707
+  },
+  {
+    "name": "forward kernel _eff_mul_diag_and_csr__locals__kernel_97ce3450",
+    "device": "cuda:0",
+    "ms": 0.011487999930977821
+  },
+  {
+    "name": "forward kernel _eff_mul_add_actuator__locals__kernel_055c9844",
+    "device": "cuda:0",
+    "ms": 0.006144000217318535
+  },
+  {
+    "name": "forward kernel _pcg_pAp_step_and_check_tiled_8052c135",
+    "device": "cuda:0",
+    "ms": 0.00863999966531992
+  },
+  {
+    "name": "forward kernel _eff_copy_backbone_rhs_9f29ad70",
+    "device": "cuda:0",
+    "ms": 0.00559999980032444
+  },
+  {
+    "name": "forward kernel _small_cholesky_solve_block__locals__kernel_cd1ea155",
+    "device": "cuda:0",
+    "ms": 0.004896000027656555
+  },
+  {
+    "name": "forward kernel _tile_cholesky_solve_block__locals__kernel_253b692a",
+    "device": "cuda:0",
+    "ms": 0.006591999903321266
+  },
+  {
+    "name": "forward kernel _eff_block_solve_46d80904",
+    "device": "cuda:0",
+    "ms": 0.004544000141322613
+  },
+  {
+    "name": "forward kernel _pcg_beta_and_p_update_tiled_cc2afacf",
+    "device": "cuda:0",
+    "ms": 0.006335999816656113
+  },
+  {
+    "name": "forward kernel mul_m_kernel__locals___mul_m_9c0838e9",
+    "device": "cuda:0",
+    "ms": 0.009056000038981438
+  },
+  {
+    "name": "forward kernel _eff_mul_diag_and_csr__locals__kernel_97ce3450",
+    "device": "cuda:0",
+    "ms": 0.011615999974310398
+  },
+  {
+    "name": "forward kernel _eff_mul_add_actuator__locals__kernel_055c9844",
+    "device": "cuda:0",
+    "ms": 0.00598399993032217
+  },
+  {
+    "name": "forward kernel _pcg_pAp_step_and_check_tiled_8052c135",
+    "device": "cuda:0",
+    "ms": 0.008191999979317188
+  },
+  {
+    "name": "forward kernel _eff_copy_backbone_rhs_9f29ad70",
+    "device": "cuda:0",
+    "ms": 0.005919999908655882
+  },
+  {
+    "name": "forward kernel _small_cholesky_solve_block__locals__kernel_cd1ea155",
+    "device": "cuda:0",
+    "ms": 0.005375999957323074
+  },
+  {
+    "name": "forward kernel _tile_cholesky_solve_block__locals__kernel_253b692a",
+    "device": "cuda:0",
+    "ms": 0.007968000136315823
+  },
+  {
+    "name": "forward kernel _eff_block_solve_46d80904",
+    "device": "cuda:0",
+    "ms": 0.006144000217318535
+  },
+  {
+    "name": "forward kernel _pcg_beta_and_p_update_tiled_cc2afacf",
+    "device": "cuda:0",
+    "ms": 0.0066559999249875546
+  },
+  {
+    "name": "forward kernel mul_m_kernel__locals___mul_m_9c0838e9",
+    "device": "cuda:0",
+    "ms": 0.008767999708652496
+  },
+  {
+    "name": "forward kernel _eff_mul_diag_and_csr__locals__kernel_97ce3450",
+    "device": "cuda:0",
+    "ms": 0.01158399973064661
+  },
+  {
+    "name": "forward kernel _eff_mul_add_actuator__locals__kernel_055c9844",
+    "device": "cuda:0",
+    "ms": 0.00723200011998415
+  },
+  {
+    "name": "forward kernel _pcg_pAp_step_and_check_tiled_8052c135",
+    "device": "cuda:0",
+    "ms": 0.00854399986565113
+  },
+  {
+    "name": "forward kernel _eff_copy_backbone_rhs_9f29ad70",
+    "device": "cuda:0",
+    "ms": 0.004480000119656324
+  },
+  {
+    "name": "forward kernel _small_cholesky_solve_block__locals__kernel_cd1ea155",
+    "device": "cuda:0",
+    "ms": 0.00559999980032444
+  },
+  {
+    "name": "forward kernel _tile_cholesky_solve_block__locals__kernel_253b692a",
+    "device": "cuda:0",
+    "ms": 0.007584000006318092
+  },
+  {
+    "name": "forward kernel _eff_block_solve_46d80904",
+    "device": "cuda:0",
+    "ms": 0.004575999919325113
+  },
+  {
+    "name": "forward kernel _pcg_beta_and_p_update_tiled_cc2afacf",
+    "device": "cuda:0",
+    "ms": 0.007935999892652035
+  },
+  {
+    "name": "forward kernel mul_m_kernel__locals___mul_m_9c0838e9",
+    "device": "cuda:0",
+    "ms": 0.00848000030964613
+  },
+  {
+    "name": "forward kernel _eff_mul_diag_and_csr__locals__kernel_97ce3450",
+    "device": "cuda:0",
+    "ms": 0.01033599954098463
+  },
+  {
+    "name": "forward kernel _eff_mul_add_actuator__locals__kernel_055c9844",
+    "device": "cuda:0",
+    "ms": 0.006719999946653843
+  },
+  {
+    "name": "forward kernel _pcg_pAp_step_and_check_tiled_8052c135",
+    "device": "cuda:0",
+    "ms": 0.008191999979317188
+  },
+  {
+    "name": "forward kernel _eff_copy_backbone_rhs_9f29ad70",
+    "device": "cuda:0",
+    "ms": 0.00559999980032444
+  },
+  {
+    "name": "forward kernel _small_cholesky_solve_block__locals__kernel_cd1ea155",
+    "device": "cuda:0",
+    "ms": 0.006144000217318535
+  },
+  {
+    "name": "forward kernel _tile_cholesky_solve_block__locals__kernel_253b692a",
+    "device": "cuda:0",
+    "ms": 0.006688000168651342
+  },
+  {
+    "name": "forward kernel _eff_block_solve_46d80904",
+    "device": "cuda:0",
+    "ms": 0.0050559998489916325
+  },
+  {
+    "name": "forward kernel _pcg_beta_and_p_update_tiled_cc2afacf",
+    "device": "cuda:0",
+    "ms": 0.007872000336647034
+  },
+  {
+    "name": "forward kernel mul_m_kernel__locals___mul_m_9c0838e9",
+    "device": "cuda:0",
+    "ms": 0.008448000065982342
+  },
+  {
+    "name": "forward kernel _eff_mul_diag_and_csr__locals__kernel_97ce3450",
+    "device": "cuda:0",
+    "ms": 0.010751999914646149
+  },
+  {
+    "name": "forward kernel _eff_mul_add_actuator__locals__kernel_055c9844",
+    "device": "cuda:0",
+    "ms": 0.005311999935656786
+  },
+  {
+    "name": "forward kernel _pcg_pAp_step_and_check_tiled_8052c135",
+    "device": "cuda:0",
+    "ms": 0.008191999979317188
+  },
+  {
+    "name": "forward kernel _eff_copy_backbone_rhs_9f29ad70",
+    "device": "cuda:0",
+    "ms": 0.005919999908655882
+  },
+  {
+    "name": "forward kernel _small_cholesky_solve_block__locals__kernel_cd1ea155",
+    "device": "cuda:0",
+    "ms": 0.0058559998869895935
+  },
+  {
+    "name": "forward kernel _tile_cholesky_solve_block__locals__kernel_253b692a",
+    "device": "cuda:0",
+    "ms": 0.007007999811321497
+  },
+  {
+    "name": "forward kernel _eff_block_solve_46d80904",
+    "device": "cuda:0",
+    "ms": 0.005119999870657921
+  },
+  {
+    "name": "forward kernel _pcg_beta_and_p_update_tiled_cc2afacf",
+    "device": "cuda:0",
+    "ms": 0.00684799998998642
+  },
+  {
+    "name": "forward kernel mul_m_kernel__locals___mul_m_9c0838e9",
+    "device": "cuda:0",
+    "ms": 0.00863999966531992
+  },
+  {
+    "name": "forward kernel _eff_mul_diag_and_csr__locals__kernel_97ce3450",
+    "device": "cuda:0",
+    "ms": 0.01190400030463934
+  },
+  {
+    "name": "forward kernel _eff_mul_add_actuator__locals__kernel_055c9844",
+    "device": "cuda:0",
+    "ms": 0.006047999951988459
+  },
+  {
+    "name": "forward kernel _pcg_pAp_step_and_check_tiled_8052c135",
+    "device": "cuda:0",
+    "ms": 0.008191999979317188
+  },
+  {
+    "name": "forward kernel _eff_copy_backbone_rhs_9f29ad70",
+    "device": "cuda:0",
+    "ms": 0.005024000070989132
+  },
+  {
+    "name": "forward kernel _small_cholesky_solve_block__locals__kernel_cd1ea155",
+    "device": "cuda:0",
+    "ms": 0.005791999865323305
+  },
+  {
+    "name": "forward kernel _tile_cholesky_solve_block__locals__kernel_253b692a",
+    "device": "cuda:0",
+    "ms": 0.00800000037997961
+  },
+  {
+    "name": "forward kernel _eff_block_solve_46d80904",
+    "device": "cuda:0",
+    "ms": 0.006047999951988459
+  },
+  {
+    "name": "forward kernel _pcg_beta_and_p_update_tiled_cc2afacf",
+    "device": "cuda:0",
+    "ms": 0.0066559999249875546
+  },
+  {
+    "name": "forward kernel mul_m_kernel__locals___mul_m_9c0838e9",
+    "device": "cuda:0",
+    "ms": 0.008352000266313553
+  },
+  {
+    "name": "forward kernel _eff_mul_diag_and_csr__locals__kernel_97ce3450",
+    "device": "cuda:0",
+    "ms": 0.01190400030463934
+  },
+  {
+    "name": "forward kernel _eff_mul_add_actuator__locals__kernel_055c9844",
+    "device": "cuda:0",
+    "ms": 0.006271999794989824
+  },
+  {
+    "name": "forward kernel _pcg_pAp_step_and_check_tiled_8052c135",
+    "device": "cuda:0",
+    "ms": 0.008383999578654766
+  },
+  {
+    "name": "forward kernel _eff_copy_backbone_rhs_9f29ad70",
+    "device": "cuda:0",
+    "ms": 0.00470399996265769
+  },
+  {
+    "name": "forward kernel _small_cholesky_solve_block__locals__kernel_cd1ea155",
+    "device": "cuda:0",
+    "ms": 0.006047999951988459
+  },
+  {
+    "name": "forward kernel _tile_cholesky_solve_block__locals__kernel_253b692a",
+    "device": "cuda:0",
+    "ms": 0.006912000011652708
+  },
+  {
+    "name": "forward kernel _eff_block_solve_46d80904",
+    "device": "cuda:0",
+    "ms": 0.006144000217318535
+  },
+  {
+    "name": "forward kernel _pcg_beta_and_p_update_tiled_cc2afacf",
+    "device": "cuda:0",
+    "ms": 0.027424000203609467
+  },
+  {
+    "name": "forward kernel mul_m_kernel__locals___mul_m_9c0838e9",
+    "device": "cuda:0",
+    "ms": 0.008608000352978706
+  },
+  {
+    "name": "forward kernel _eff_mul_diag_and_csr__locals__kernel_97ce3450",
+    "device": "cuda:0",
+    "ms": 0.01462399959564209
+  },
+  {
+    "name": "forward kernel _eff_mul_add_actuator__locals__kernel_055c9844",
+    "device": "cuda:0",
+    "ms": 0.006335999816656113
+  },
+  {
+    "name": "forward kernel _pcg_pAp_step_and_check_tiled_8052c135",
+    "device": "cuda:0",
+    "ms": 0.008511999621987343
+  },
+  {
+    "name": "forward kernel _eff_copy_backbone_rhs_9f29ad70",
+    "device": "cuda:0",
+    "ms": 0.004095999989658594
+  },
+  {
+    "name": "forward kernel _small_cholesky_solve_block__locals__kernel_cd1ea155",
+    "device": "cuda:0",
+    "ms": 0.005791999865323305
+  },
+  {
+    "name": "forward kernel _tile_cholesky_solve_block__locals__kernel_253b692a",
+    "device": "cuda:0",
+    "ms": 0.006432000081986189
+  },
+  {
+    "name": "forward kernel _eff_block_solve_46d80904",
+    "device": "cuda:0",
+    "ms": 0.005727999843657017
+  },
+  {
+    "name": "forward kernel _pcg_beta_and_p_update_tiled_cc2afacf",
+    "device": "cuda:0",
+    "ms": 0.00595200015231967
+  },
+  {
+    "name": "forward kernel _add_qfrc_smooth_eff_2a65403f",
+    "device": "cuda:0",
+    "ms": 0.006144000217318535
+  },
+  {
+    "name": "forward kernel _solve_init_dof__locals__kernel_a1349e36",
+    "device": "cuda:0",
+    "ms": 0.007903999648988247
+  },
+  {
+    "name": "forward kernel _solve_init_efc_332d2fcc",
+    "device": "cuda:0",
+    "ms": 0.00559999980032444
+  },
+  {
+    "name": "forward kernel _solve_init_jaref_kernel__locals__kernel_c9b8f517",
+    "device": "cuda:0",
+    "ms": 0.008191999979317188
+  },
+  {
+    "name": "forward kernel mul_m_kernel__locals___mul_m_9c0838e9",
+    "device": "cuda:0",
+    "ms": 0.007840000092983246
+  },
+  {
+    "name": "forward kernel _eff_mul_diag_and_csr__locals__kernel_97ce3450",
+    "device": "cuda:0",
+    "ms": 0.01228800043463707
+  },
+  {
+    "name": "forward kernel _eff_mul_add_actuator__locals__kernel_055c9844",
+    "device": "cuda:0",
+    "ms": 0.006175999995321035
+  },
+  {
+    "name": "forward kernel _update_constraint_efc__locals__kernel_d88e782a",
+    "device": "cuda:0",
+    "ms": 0.009920000098645687
+  },
+  {
+    "name": "forward kernel _zero_qfrc_constraint_sparse_6b3cbe94",
+    "device": "cuda:0",
+    "ms": 0.006399999838322401
+  },
+  {
+    "name": "forward kernel _update_constraint_init_qfrc_constraint_sparse__locals__kernel_db057b48",
+    "device": "cuda:0",
+    "ms": 0.007968000136315823
+  },
+  {
+    "name": "forward kernel _update_gradient_zero_grad_dot__locals__kernel_591ead3f",
+    "device": "cuda:0",
+    "ms": 0.006304000038653612
+  },
+  {
+    "name": "forward kernel _update_gradient_grad__locals__kernel_72941948",
+    "device": "cuda:0",
+    "ms": 0.007712000049650669
+  },
+  {
+    "name": "forward kernel _update_gradient_init_h_sparse__locals__kernel_cb87950b",
+    "device": "cuda:0",
+    "ms": 0.008511999621987343
+  },
+  {
+    "name": "forward kernel _JTDACJ_sparse__locals__kernel_8200990d",
+    "device": "cuda:0",
+    "ms": 0.016383999958634377
+  },
+  {
+    "name": "forward kernel _add_actuator_metric_dense_50eda8d5",
+    "device": "cuda:0",
+    "ms": 0.009920000098645687
+  },
+  {
+    "name": "forward kernel _add_efmK_metric_dense_cbbd6f7d",
+    "device": "cuda:0",
+    "ms": 0.03251200169324875
+  },
+  {
+    "name": "forward kernel _update_gradient_cholesky_blocked__locals__kernel_0f2e3a98",
+    "device": "cuda:0",
+    "ms": 0.5217599868774414
+  },
+  {
+    "name": "forward kernel mul_m_kernel__locals___mul_m_9c0838e9",
+    "device": "cuda:0",
+    "ms": 0.009759999811649323
+  },
+  {
+    "name": "forward kernel _eff_mul_diag_and_csr__locals__kernel_97ce3450",
+    "device": "cuda:0",
+    "ms": 0.015135999768972397
+  },
+  {
+    "name": "forward kernel _eff_mul_add_actuator__locals__kernel_055c9844",
+    "device": "cuda:0",
+    "ms": 0.008031999692320824
+  },
+  {
+    "name": "forward kernel _linesearch_jv_fused_kernel__locals__kernel_6cc2cfe0",
+    "device": "cuda:0",
+    "ms": 0.008191999979317188
+  },
+  {
+    "name": "forward kernel _linesearch_iterative_kernel__locals__kernel_35a60ed6",
+    "device": "cuda:0",
+    "ms": 0.026688000187277794
+  },
+  {
+    "name": "forward kernel _update_constraint_efc__locals__kernel_d88e782a",
+    "device": "cuda:0",
+    "ms": 0.01017600018531084
+  },
+  {
+    "name": "forward kernel _zero_qfrc_constraint_sparse_6b3cbe94",
+    "device": "cuda:0",
+    "ms": 0.006719999946653843
+  },
+  {
+    "name": "forward kernel _update_constraint_init_qfrc_constraint_sparse__locals__kernel_db057b48",
+    "device": "cuda:0",
+    "ms": 0.009472000412642956
+  },
+  {
+    "name": "forward kernel _update_gradient_zero_grad_dot__locals__kernel_591ead3f",
+    "device": "cuda:0",
+    "ms": 0.007199999876320362
+  },
+  {
+    "name": "forward kernel _update_gradient_grad__locals__kernel_72941948",
+    "device": "cuda:0",
+    "ms": 0.007296000141650438
+  },
+  {
+    "name": "forward kernel _update_gradient_init_h_sparse__locals__kernel_cb87950b",
+    "device": "cuda:0",
+    "ms": 0.007648000027984381
+  },
+  {
+    "name": "forward kernel _JTDACJ_sparse__locals__kernel_8200990d",
+    "device": "cuda:0",
+    "ms": 0.010528000071644783
+  },
+  {
+    "name": "forward kernel _add_actuator_metric_dense_50eda8d5",
+    "device": "cuda:0",
+    "ms": 0.007455999962985516
+  },
+  {
+    "name": "forward kernel _add_efmK_metric_dense_cbbd6f7d",
+    "device": "cuda:0",
+    "ms": 0.03097599931061268
+  },
+  {
+    "name": "forward kernel _update_gradient_cholesky_blocked__locals__kernel_0f2e3a98",
+    "device": "cuda:0",
+    "ms": 0.5004799962043762
+  },
+  {
+    "name": "forward kernel _solve_done__locals__kernel_11e78029",
+    "device": "cuda:0",
+    "ms": 0.008191999979317188
+  },
+  {
+    "name": "forward kernel _next_activation_cf227b4a",
+    "device": "cuda:0",
+    "ms": 0.010048000141978264
+  },
+  {
+    "name": "forward kernel _next_velocity_d66c2f53",
+    "device": "cuda:0",
+    "ms": 0.007391999941319227
+  },
+  {
+    "name": "forward kernel _next_position_1c101e8d",
+    "device": "cuda:0",
+    "ms": 0.007903999648988247
+  },
+  {
+    "name": "forward kernel _next_time_builder__locals___next_time_6bcfac29",
+    "device": "cuda:0",
+    "ms": 0.008704000152647495
+  }
+]

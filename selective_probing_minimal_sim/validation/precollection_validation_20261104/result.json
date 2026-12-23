@@ -1,0 +1,126 @@
+{
+  "status": "halted_pilot",
+  "collection_started": false,
+  "stage4_prepared": false,
+  "calibrations": {
+    "C01": {
+      "path": "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/C01",
+      "passed": true,
+      "returncode": 0,
+      "status": "virtual_calibrated",
+      "target_keff_N_mm": 0.4,
+      "keff_N_mm": 0.40066365520993996,
+      "error": null,
+      "source_sha256": "38c7107111e42254fef5de59d51ad034de6b5bbd6a1422f0f2440e932dff20e7"
+    },
+    "C02": {
+      "path": "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/C02",
+      "passed": true,
+      "returncode": 0,
+      "status": "virtual_calibrated",
+      "target_keff_N_mm": 1.0,
+      "keff_N_mm": 1.0230880605531063,
+      "error": null,
+      "source_sha256": "38c7107111e42254fef5de59d51ad034de6b5bbd6a1422f0f2440e932dff20e7"
+    },
+    "m200g_k0.4": {
+      "path": "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/calibrations/m200g_k0.4",
+      "passed": true,
+      "returncode": 0,
+      "status": "virtual_calibrated",
+      "target_keff_N_mm": 0.4,
+      "keff_N_mm": 0.40877550748122754,
+      "error": null,
+      "source_sha256": "38c7107111e42254fef5de59d51ad034de6b5bbd6a1422f0f2440e932dff20e7"
+    },
+    "m010g_k1.0": {
+      "path": "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/calibrations/m010g_k1.0",
+      "passed": true,
+      "returncode": 0,
+      "status": "virtual_calibrated",
+      "target_keff_N_mm": 1.0,
+      "keff_N_mm": 1.0128588193494772,
+      "error": null,
+      "source_sha256": "38c7107111e42254fef5de59d51ad034de6b5bbd6a1422f0f2440e932dff20e7"
+    }
+  },
+  "pilots": {
+    "P01": {
+      "task": "lift",
+      "returncode": 0,
+      "status": "completed",
+      "J": 1.0,
+      "valid_score": true,
+      "error": null,
+      "failure_reason": null,
+      "termination_phase": "done",
+      "simulated_seconds": 12.384500000003644,
+      "path": "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/P01"
+    },
+    "P02": {
+      "task": "lift",
+      "returncode": 0,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "valid_score": true,
+      "error": null,
+      "failure_reason": "bilateral_contact_lost_rise",
+      "termination_phase": "done",
+      "simulated_seconds": 13.744000000005306,
+      "path": "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/P02"
+    },
+    "P03": {
+      "task": "lift",
+      "returncode": 0,
+      "status": "completed_physical_failure",
+      "J": 0.0,
+      "valid_score": true,
+      "error": null,
+      "failure_reason": "bilateral_contact_lost_rise",
+      "termination_phase": "done",
+      "simulated_seconds": 14.250500000005925,
+      "path": "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/P03"
+    },
+    "P04": {
+      "task": "push",
+      "returncode": 0,
+      "status": "completed",
+      "J": 0.8779631107759286,
+      "valid_score": true,
+      "error": null,
+      "failure_reason": null,
+      "termination_phase": "done",
+      "simulated_seconds": 5.543499999999647,
+      "path": "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/P04"
+    },
+    "P05": {
+      "task": "push",
+      "returncode": 0,
+      "status": "completed",
+      "J": 8.303195828255288e-15,
+      "valid_score": true,
+      "error": null,
+      "failure_reason": null,
+      "termination_phase": "done",
+      "simulated_seconds": 2.095499999999867,
+      "path": "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/P05"
+    },
+    "P06": {
+      "task": "insertion",
+      "returncode": 1,
+      "status": "execution_error",
+      "J": null,
+      "valid_score": false,
+      "error": "RuntimeError('IK target not reached: [0.3843881722779713, 0.0007296295794103147, 0.4270623652577837] err=0.00011307484871234907')",
+      "failure_reason": null,
+      "termination_phase": "lift",
+      "simulated_seconds": 9.96974999999944,
+      "path": "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/P06"
+    }
+  },
+  "stop_reason": "P06",
+  "changed_protected_files": [
+    "minimal_scene/material_calibration.py"
+  ],
+  "only_metadata_source_changed": true
+}

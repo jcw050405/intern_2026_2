@@ -1,0 +1,354 @@
+{
+  "args": {
+    "label": "hold_gripper_fixed",
+    "prepare": false,
+    "weld": "gripper",
+    "variant": "base"
+  },
+  "version": "3.13.0",
+  "status": "completed",
+  "diagnostic_only": true,
+  "steps": 8000,
+  "max_applied_penetration_m": 0.0007961710065367504,
+  "phase_end": {
+    "hold": {
+      "time_state_s": 13.147500000004577,
+      "time_force_s": 13.147000000004576,
+      "phase": "hold",
+      "center_x": 0.4702127177661003,
+      "center_y": 0.0009303209058598436,
+      "center_z": 0.36986278508725356,
+      "bottom_m": 0.0032386224010647058,
+      "pad_mid_z": 0.41401602256713244,
+      "wrist_z": 0.4310176334531529,
+      "rel_x": 0.04642684510190736,
+      "rel_y": -0.0007781970116845256,
+      "rel_z": -0.012746516532077545,
+      "inner_pad_gap_m": 0.02829399301236369,
+      "deformation_rms_m": 5.59731695453232e-06,
+      "volume_ratio_min": 0.9990335813300808,
+      "inverted": 0,
+      "finger_support_z_N": 0.0,
+      "normal_support_z_N": 0.0,
+      "tangent_support_z_N": 0.0,
+      "vertical_capacity_upper_N": 0.0,
+      "normal_weighted_tangent_speed_m_s": 0.0,
+      "normal_weight_saturated_fraction": 0.0,
+      "friction_power_W": 0.0,
+      "contact_force_projection_error_N": 0.0,
+      "momentum_balance_error_N": 2.7763338634245826e-16,
+      "momentum_balance_z_N": 2.7755575615628914e-16,
+      "solver_iterations": 1,
+      "warnings": 0,
+      "max_penetration_m": 0.0,
+      "finger7_normal_N": 0.0,
+      "finger7_contacts": 0,
+      "finger7_support_z_N": 0.0,
+      "finger8_normal_N": 0.0,
+      "finger8_contacts": 0,
+      "finger8_support_z_N": 0.0,
+      "table_normal_N": 0.0,
+      "table_contacts": 0,
+      "table_support_z_N": 0.0,
+      "other_normal_N": 0.0,
+      "other_contacts": 0,
+      "other_support_z_N": 0.0,
+      "joint1_ctrl": 6.519821297930919e-07,
+      "joint1_actuator_force": 0.00010781400924862924,
+      "joint1_length_error_m_or_rad": 2.1782273476160167e-07,
+      "joint1_velocity": -2.504796560591148e-05,
+      "joint1_qpos_end": 8.576515074987132e-07,
+      "joint1_contact_joint_load": 0.0,
+      "joint2_ctrl": 1.5794118529041399,
+      "joint2_actuator_force": -0.11337711596058853,
+      "joint2_length_error_m_or_rad": 0.0015968404805490888,
+      "joint2_velocity": -0.002874024496669669,
+      "joint2_qpos_end": 1.581007251871009,
+      "joint2_contact_joint_load": 0.0,
+      "joint3_ctrl": -1.5579317233100316,
+      "joint3_actuator_force": -0.116619998475187,
+      "joint3_length_error_m_or_rad": 0.001564101303465515,
+      "joint3_velocity": -0.0017016211604088307,
+      "joint3_qpos_end": -1.5563684748946527,
+      "joint3_contact_joint_load": 0.0,
+      "joint4_ctrl": 1.6696879383899972e-07,
+      "joint4_actuator_force": 0.0006094768976753538,
+      "joint4_length_error_m_or_rad": -1.826338313717599e-05,
+      "joint4_velocity": 2.4211685562337123e-05,
+      "joint4_qpos_end": -1.8083964297592873e-05,
+      "joint4_contact_joint_load": 0.0,
+      "joint5_ctrl": 0.20001972303946525,
+      "joint5_actuator_force": -0.040341301012337905,
+      "joint5_length_error_m_or_rad": 0.004712619849315175,
+      "joint5_velocity": -0.004523264987209171,
+      "joint5_qpos_end": 0.204730076707236,
+      "joint5_contact_joint_load": 0.0,
+      "joint6_ctrl": -5.021092838034587e-07,
+      "joint6_actuator_force": 0.00030297246651926434,
+      "joint6_length_error_m_or_rad": -3.002646280604267e-05,
+      "joint6_velocity": -1.8052256392250948e-06,
+      "joint6_qpos_end": -3.052904180319281e-05,
+      "joint6_contact_joint_load": 0.0
+    }
+  },
+  "model": {
+    "nq": 198,
+    "nv": 198,
+    "dt": 0.0005,
+    "solver": 2,
+    "iterations": 100,
+    "tolerance": 1e-08,
+    "noslip_iterations": 0,
+    "mass_kg": 0.03,
+    "actuator_names": [
+      "joint1",
+      "joint2",
+      "joint3",
+      "joint4",
+      "joint5",
+      "joint6"
+    ],
+    "ctrlrange": [
+      [
+        -2.618,
+        2.618
+      ],
+      [
+        0.0,
+        3.14
+      ],
+      [
+        -2.697,
+        0.0
+      ],
+      [
+        -1.832,
+        1.832
+      ],
+      [
+        -1.22,
+        1.22
+      ],
+      [
+        -3.14,
+        3.14
+      ]
+    ],
+    "forcerange": [
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -100.0,
+        100.0
+      ],
+      [
+        -100.0,
+        100.0
+      ]
+    ],
+    "gainprm": [
+      [
+        80.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        80.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        80.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        40.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        10.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        10.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "biasprm": [
+      [
+        0.0,
+        -80.0,
+        -5.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -80.0,
+        -5.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -80.0,
+        -5.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -40.0,
+        -5.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -10.0,
+        -1.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -10.0,
+        -1.5,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "pad_solref": [
+      [
+        0.02,
+        1.0
+      ],
+      [
+        0.02,
+        1.0
+      ]
+    ],
+    "pad_solimp": [
+      [
+        0.9,
+        0.95,
+        0.001,
+        0.5,
+        2.0
+      ],
+      [
+        0.9,
+        0.95,
+        0.001,
+        0.5,
+        2.0
+      ]
+    ],
+    "pad_friction": [
+      [
+        0.5,
+        0.005,
+        0.0001
+      ],
+      [
+        0.5,
+        0.005,
+        0.0001
+      ]
+    ]
+  },
+  "warnings": [
+    0
+  ],
+  "wall_s": 23.061211977998028
+}

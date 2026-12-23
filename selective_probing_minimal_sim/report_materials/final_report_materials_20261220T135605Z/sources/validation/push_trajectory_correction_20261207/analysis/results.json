@@ -1,0 +1,1251 @@
+{
+  "contact_stop_phase_counts": {
+    "push": 164,
+    "post_release": 307,
+    "release": 131
+  },
+  "runs": [
+    {
+      "id": "push_0000_original",
+      "episode": "data_collection/push_saltelli_final_20261206T111110Z/episodes/push/push_0000",
+      "corrected": false,
+      "speed_m_s": 0.05084591871127486,
+      "height_H": 0.6132891175802797,
+      "offset_W": -0.1384928997606039,
+      "properties": {
+        "mass_kg": 0.13180744559504093,
+        "keff_N_mm": 0.6226066612638532,
+        "mu_table": 0.10713339019566775
+      },
+      "status": "physical_stop",
+      "phase": "push",
+      "reason": "robot_environment_contact",
+      "J": null,
+      "position_error_mm": null,
+      "actual_displacement_m": null,
+      "push_seen": true,
+      "push_start_s": 8.867499999999346,
+      "push_end_s": null,
+      "initial_table_top_m": 0.229119829,
+      "target_pad_center_z_m": 0.2567178392911126,
+      "target_z_mm": 246.25395124204363,
+      "target_y_span_mm": 0.0,
+      "target_z_span_mm": 0.0,
+      "target_pitch_deg": 4.998851454820962,
+      "push_max_x_error_mm": 3.860247988969792,
+      "push_max_z_error_mm": 5.318829203499548,
+      "push_worst_signed_z_error_mm": -5.318829203499548,
+      "push_max_abs_pitch_deg": 4.957016641566125,
+      "push_min_pitch_deg": 2.039469925330094,
+      "push_max_rotation_error_deg": 3.778352187232051,
+      "push_max_joint5_error_deg": 3.7419337124765373,
+      "push_min_clearance_mm": -0.0008552073060643006,
+      "min_clearance_mm": -0.0008552073060643006,
+      "push_min_command_clearance_mm": 9.979796324586612,
+      "push_min_command_jacobian_sigma": 0.008650611246571302,
+      "push_min_joint_limit_margin_rad": 0.15066405732766025,
+      "push_final_target_travel_mm": null,
+      "observed_push_duration_s": 0.705,
+      "measured_max_wrist_speed_m_s": 0.05398234480141017,
+      "measured_mean_wrist_vx_m_s": 0.04808622982344619,
+      "hit": {
+        "phase": "push",
+        "time_s": 9.572500000000208,
+        "push_elapsed_s": 0.7050000000008616,
+        "actual_xyz_m": [
+          0.14370707041550576,
+          -0.004525219657671968,
+          0.24093601014852387
+        ],
+        "target_xyz_m": [
+          0.14752993787660643,
+          -0.004816948594675202,
+          0.24625395124204363
+        ],
+        "actual_R_world": [
+          [
+            0.035392989193333314,
+            -0.005884579116728954,
+            0.9993561467487848
+          ],
+          [
+            0.03740140308728918,
+            0.9992899204918629,
+            0.004559588848504541
+          ],
+          [
+            -0.9986733556889669,
+            0.037215944593470274,
+            0.03558794887251917
+          ]
+        ],
+        "target_R_world": [
+          [
+            0.0871357731056494,
+            2.796411804408069e-06,
+            0.9961964450034243
+          ],
+          [
+            -3.9893174776625244e-06,
+            0.9999999999890212,
+            -2.4581492476505953e-06
+          ],
+          [
+            -0.9961964449993616,
+            -3.7599511541343297e-06,
+            0.08713577311584858
+          ]
+        ],
+        "actual_pitch_deg": 2.039469925330094,
+        "target_pitch_deg": 4.998851454820962,
+        "actual_joint_rad": [
+          -0.11942203523137188,
+          0.8211682596592936,
+          -0.18455994105725168,
+          -0.22175933181333937,
+          -0.5967051856394141,
+          0.22607280427627283
+        ],
+        "target_joint_rad": [
+          -0.10891098974313572,
+          0.8474359543887655,
+          -0.19356768128818144,
+          -0.17707876434199157,
+          -0.6620142493135045,
+          0.14975128637677562
+        ],
+        "min_pad_table_distance_mm": -0.0008552073060643006,
+        "lowest_pad_plane_distance_mm": -0.6799054178759922,
+        "contact_pairs": [
+          {
+            "geom_names": [
+              "research_table",
+              "link7_collision_1"
+            ],
+            "geom_ids": [
+              0,
+              85
+            ],
+            "position_world_m": [
+              0.23831764521776294,
+              -0.008533375945216226,
+              0.22911940166722125
+            ],
+            "distance_m": -8.552073060541372e-07
+          }
+        ]
+      }
+    },
+    {
+      "id": "push_0000_horizontal",
+      "episode": "validation/push_trajectory_correction_20261207/episodes/push_0000_horizontal",
+      "corrected": true,
+      "speed_m_s": 0.05084591871127486,
+      "height_H": 0.6132891175802797,
+      "offset_W": -0.1384928997606039,
+      "properties": {
+        "mass_kg": 0.13180744559504093,
+        "keff_N_mm": 0.6226066612638532,
+        "mu_table": 0.10713339019566775
+      },
+      "status": "completed",
+      "phase": "done",
+      "reason": null,
+      "J": 0.7665079609518997,
+      "position_error_mm": 3.225115488530754,
+      "actual_displacement_m": [
+        0.06914020256538222,
+        0.0031083948085443786,
+        4.044156325211379e-06
+      ],
+      "push_seen": true,
+      "push_start_s": 10.261000000001049,
+      "push_end_s": 11.638000000002732,
+      "initial_table_top_m": 0.229119829,
+      "target_pad_center_z_m": 0.2567178392911126,
+      "target_z_mm": 256.71782975701706,
+      "target_y_span_mm": 0.0,
+      "target_z_span_mm": 0.0,
+      "target_pitch_deg": 0.0,
+      "push_max_x_error_mm": 4.3043270015395985,
+      "push_max_z_error_mm": 4.875482533170883,
+      "push_worst_signed_z_error_mm": -4.875482533170883,
+      "push_max_abs_pitch_deg": 2.7039753763795256,
+      "push_min_pitch_deg": -2.7039753763795256,
+      "push_max_rotation_error_deg": 3.721387517129341,
+      "push_max_joint5_error_deg": 3.393100137661743,
+      "push_min_clearance_mm": 2.6545819603733807,
+      "min_clearance_mm": 2.6545819603733807,
+      "push_min_command_clearance_mm": 12.597782943015833,
+      "push_min_command_jacobian_sigma": 0.00788530570279597,
+      "push_min_joint_limit_margin_rad": 0.22406063497832185,
+      "push_final_target_travel_mm": 70.0,
+      "observed_push_duration_s": 1.377,
+      "measured_max_wrist_speed_m_s": 0.05302623361761827,
+      "measured_mean_wrist_vx_m_s": 0.049120005602791804,
+      "hit": null
+    },
+    {
+      "id": "push_0533_original",
+      "episode": "data_collection/push_saltelli_final_20261206T111110Z/episodes/push/push_0533",
+      "corrected": false,
+      "speed_m_s": 1.2472980641759932,
+      "height_H": 0.8996608695015311,
+      "offset_W": 0.0006422365084290393,
+      "properties": {
+        "mass_kg": 0.043862632932141425,
+        "keff_N_mm": 0.5423227425664663,
+        "mu_table": 0.563263360131532
+      },
+      "status": "physical_stop",
+      "phase": "post_release",
+      "reason": "robot_environment_contact",
+      "J": null,
+      "position_error_mm": null,
+      "actual_displacement_m": null,
+      "push_seen": true,
+      "push_start_s": 8.28199999999863,
+      "push_end_s": 8.337999999998699,
+      "initial_table_top_m": 0.229119829,
+      "target_pad_center_z_m": 0.2696045681275689,
+      "target_z_mm": 259.1416175860468,
+      "target_y_span_mm": 0.0,
+      "target_z_span_mm": 0.0,
+      "target_pitch_deg": 4.998851454820962,
+      "push_max_x_error_mm": 47.919927548558476,
+      "push_max_z_error_mm": 4.217173695514553,
+      "push_worst_signed_z_error_mm": -4.217173695514553,
+      "push_max_abs_pitch_deg": 2.897396636277081,
+      "push_min_pitch_deg": 1.713593685440557,
+      "push_max_rotation_error_deg": 3.28597954632048,
+      "push_max_joint5_error_deg": 17.41182446242467,
+      "push_min_clearance_mm": 16.751266588276064,
+      "min_clearance_mm": -0.01692722541948855,
+      "push_min_command_clearance_mm": 21.61532708005398,
+      "push_min_command_jacobian_sigma": 0.008738490701092302,
+      "push_min_joint_limit_margin_rad": 0.20540812986434206,
+      "push_final_target_travel_mm": null,
+      "observed_push_duration_s": 0.056,
+      "measured_max_wrist_speed_m_s": 0.6780440914669371,
+      "measured_mean_wrist_vx_m_s": 0.3329909729328206,
+      "hit": {
+        "phase": "post_release",
+        "time_s": 8.442499999998827,
+        "push_elapsed_s": 0.16050000000019615,
+        "actual_xyz_m": [
+          0.17360548714064364,
+          0.001436926056786368,
+          0.24900769847584506
+        ],
+        "target_xyz_m": [
+          0.17941520413107423,
+          0.0014452757034561102,
+          0.2591403809769807
+        ],
+        "actual_R_world": [
+          [
+            -0.04682664124908935,
+            0.0006208637203912947,
+            0.9989028382167957
+          ],
+          [
+            0.0006308113748164307,
+            0.999999625821707,
+            -0.0005919742016038365
+          ],
+          [
+            -0.998902831984342,
+            0.0006023991091163526,
+            -0.04682701537547369
+          ]
+        ],
+        "target_R_world": [
+          [
+            0.0871357731056494,
+            2.796411804408069e-06,
+            0.9961964450034243
+          ],
+          [
+            -3.9893174776625244e-06,
+            0.9999999999890212,
+            -2.4581492476505953e-06
+          ],
+          [
+            -0.9961964449993616,
+            -3.7599511541343297e-06,
+            0.08713577311584858
+          ]
+        ],
+        "actual_pitch_deg": -2.683971846849835,
+        "target_pitch_deg": 4.998851454820962,
+        "actual_joint_rad": [
+          0.0009049962194705645,
+          0.9585313361657185,
+          -0.2944964744741579,
+          0.0029524859221480397,
+          -0.5299461208441479,
+          -0.0018719116813239757
+        ],
+        "target_joint_rad": [
+          0.0003334397106492585,
+          0.9992342230361494,
+          -0.30101435185334124,
+          0.0005154421328591185,
+          -0.6982200576656649,
+          -0.0004243959854291301
+        ],
+        "min_pad_table_distance_mm": -0.01692722541948855,
+        "lowest_pad_plane_distance_mm": -0.016927225419488545,
+        "contact_pairs": [
+          {
+            "geom_names": [
+              "research_table",
+              "link7_collision_1"
+            ],
+            "geom_ids": [
+              0,
+              85
+            ],
+            "position_world_m": [
+              0.2778178525423972,
+              0.0013840880656506758,
+              0.2291128717479112
+            ],
+            "distance_m": -1.3914504177565614e-05
+          },
+          {
+            "geom_names": [
+              "research_table",
+              "link7_collision_1"
+            ],
+            "geom_ids": [
+              0,
+              85
+            ],
+            "position_world_m": [
+              0.27781476942628003,
+              -0.0036159100761395534,
+              0.22911136538729024
+            ],
+            "distance_m": -1.6927225419475575e-05
+          },
+          {
+            "geom_names": [
+              "research_table",
+              "link8_collision_1"
+            ],
+            "geom_ids": [
+              0,
+              88
+            ],
+            "position_world_m": [
+              0.27781785285760086,
+              0.001384593995593223,
+              0.22911287190025717
+            ],
+            "distance_m": -1.3914199485641848e-05
+          },
+          {
+            "geom_names": [
+              "research_table",
+              "link8_collision_1"
+            ],
+            "geom_ids": [
+              0,
+              88
+            ],
+            "position_world_m": [
+              0.2778209783535932,
+              0.006384592112268103,
+              0.22911437726752673
+            ],
+            "distance_m": -1.0903464946529438e-05
+          }
+        ]
+      }
+    },
+    {
+      "id": "push_0533_horizontal",
+      "episode": "validation/push_trajectory_correction_20261207/episodes/push_0533_horizontal",
+      "corrected": true,
+      "speed_m_s": 1.2472980641759932,
+      "height_H": 0.8996608695015311,
+      "offset_W": 0.0006422365084290393,
+      "properties": {
+        "mass_kg": 0.043862632932141425,
+        "keff_N_mm": 0.5423227425664663,
+        "mu_table": 0.563263360131532
+      },
+      "status": "completed",
+      "phase": "done",
+      "reason": null,
+      "J": 0.05459593109986467,
+      "position_error_mm": 10.869827896882084,
+      "actual_displacement_m": [
+        0.08083450318160501,
+        -0.000875613679442614,
+        1.1157038855735824e-05
+      ],
+      "push_seen": true,
+      "push_start_s": 9.315999999999894,
+      "push_end_s": 9.372499999999963,
+      "initial_table_top_m": 0.229119829,
+      "target_pad_center_z_m": 0.2696045681275689,
+      "target_z_mm": 269.60455859347337,
+      "target_y_span_mm": 0.0,
+      "target_z_span_mm": 0.0,
+      "target_pitch_deg": 0.0,
+      "push_max_x_error_mm": 53.46504898332746,
+      "push_max_z_error_mm": 3.7713911729232996,
+      "push_worst_signed_z_error_mm": -3.7713911729232996,
+      "push_max_abs_pitch_deg": 3.6690106562687186,
+      "push_min_pitch_deg": -3.6690106562687186,
+      "push_max_rotation_error_deg": 3.6711505979548025,
+      "push_max_joint5_error_deg": 17.58938892590538,
+      "push_min_clearance_mm": 16.15628365942526,
+      "min_clearance_mm": 1.1411741445642165,
+      "push_min_command_clearance_mm": 25.483428237178586,
+      "push_min_command_jacobian_sigma": 0.0037389529435913386,
+      "push_min_joint_limit_margin_rad": 0.27295344000898675,
+      "push_final_target_travel_mm": 70.0,
+      "observed_push_duration_s": 0.0565,
+      "measured_max_wrist_speed_m_s": 0.669430104733707,
+      "measured_mean_wrist_vx_m_s": 0.3259944838333509,
+      "hit": null
+    },
+    {
+      "id": "push_0951_original",
+      "episode": "data_collection/push_saltelli_final_20261206T111110Z/episodes/push/push_0951",
+      "corrected": false,
+      "speed_m_s": 1.9890707020647824,
+      "height_H": 0.6614498633891345,
+      "offset_W": 0.04929994633421303,
+      "properties": {
+        "mass_kg": 0.08871778784319757,
+        "keff_N_mm": 0.7320475859567523,
+        "mu_table": 0.6371870019473136
+      },
+      "status": "physical_stop",
+      "phase": "post_release",
+      "reason": "robot_environment_contact",
+      "J": null,
+      "position_error_mm": null,
+      "actual_displacement_m": null,
+      "push_seen": true,
+      "push_start_s": 8.78949999999925,
+      "push_end_s": 8.824499999999293,
+      "initial_table_top_m": 0.229119829,
+      "target_pad_center_z_m": 0.25888507285251106,
+      "target_z_mm": 248.42159756012165,
+      "target_y_span_mm": 0.0,
+      "target_z_span_mm": 0.0,
+      "target_pitch_deg": 4.998851454820962,
+      "push_max_x_error_mm": 54.58548579520461,
+      "push_max_z_error_mm": 3.4894419244217434,
+      "push_worst_signed_z_error_mm": -3.4894419244217434,
+      "push_max_abs_pitch_deg": 3.37220293610011,
+      "push_min_pitch_deg": 2.690275878441603,
+      "push_max_rotation_error_deg": 3.340753870667734,
+      "push_max_joint5_error_deg": 18.14981782240957,
+      "push_min_clearance_mm": 9.25980544281718,
+      "min_clearance_mm": -0.0005077833866995451,
+      "push_min_command_clearance_mm": 10.893170768709465,
+      "push_min_command_jacobian_sigma": 0.006415776313731562,
+      "push_min_joint_limit_margin_rad": 0.1550831362507289,
+      "push_final_target_travel_mm": null,
+      "observed_push_duration_s": 0.035,
+      "measured_max_wrist_speed_m_s": 0.658114071896505,
+      "measured_mean_wrist_vx_m_s": 0.3002189060722844,
+      "hit": {
+        "phase": "post_release",
+        "time_s": 8.87049999999935,
+        "push_elapsed_s": 0.08100000000009899,
+        "actual_xyz_m": [
+          0.15253128514356729,
+          0.0012326052716841365,
+          0.24541424421333938
+        ],
+        "target_xyz_m": [
+          0.18033440864881978,
+          0.0036340237285494934,
+          0.24841833606030164
+        ],
+        "actual_R_world": [
+          [
+            -0.012171216576709616,
+            0.039896906921963134,
+            0.9991296704157592
+          ],
+          [
+            -0.05640745109465769,
+            0.9975851524631913,
+            -0.04052237710198521
+          ],
+          [
+            -0.9983336420996977,
+            -0.056851564649109745,
+            -0.009891342118310657
+          ]
+        ],
+        "target_R_world": [
+          [
+            0.0871357731056494,
+            2.796411804408069e-06,
+            0.9961964450034243
+          ],
+          [
+            -3.9893174776625244e-06,
+            0.9999999999890212,
+            -2.4581492476505953e-06
+          ],
+          [
+            -0.9961964449993616,
+            -3.7599511541343297e-06,
+            0.08713577311584858
+          ]
+        ],
+        "actual_pitch_deg": -0.5667413988908464,
+        "target_pitch_deg": 4.998851454820962,
+        "actual_joint_rad": [
+          0.05720006150375707,
+          0.8519903772949986,
+          -0.22829662915186644,
+          0.19267696021171205,
+          -0.5346587978527478,
+          -0.22223158681964322
+        ],
+        "target_joint_rad": [
+          0.024736511588969605,
+          1.0423439879940686,
+          -0.2685820069332885,
+          0.03525249194995365,
+          -0.774098909536079,
+          -0.027368805673772766
+        ],
+        "min_pad_table_distance_mm": -0.0005077833866995451,
+        "lowest_pad_plane_distance_mm": -0.0005077833866995451,
+        "contact_pairs": [
+          {
+            "geom_names": [
+              "research_table",
+              "link8_collision_1"
+            ],
+            "geom_ids": [
+              0,
+              88
+            ],
+            "position_world_m": [
+              0.257484546625764,
+              0.0010617179581007606,
+              0.22911957510830666
+            ],
+            "distance_m": -5.077833866799211e-07
+          }
+        ]
+      }
+    },
+    {
+      "id": "push_0951_horizontal",
+      "episode": "validation/push_trajectory_correction_20261207/episodes/push_0951_horizontal",
+      "corrected": true,
+      "speed_m_s": 1.9890707020647824,
+      "height_H": 0.6614498633891345,
+      "offset_W": 0.04929994633421303,
+      "properties": {
+        "mass_kg": 0.08871778784319757,
+        "keff_N_mm": 0.7320475859567523,
+        "mu_table": 0.6371870019473136
+      },
+      "status": "physical_stop",
+      "phase": "post_release",
+      "reason": "robot_environment_contact",
+      "J": null,
+      "position_error_mm": null,
+      "actual_displacement_m": null,
+      "push_seen": true,
+      "push_start_s": 10.202500000000978,
+      "push_end_s": 10.238000000001021,
+      "initial_table_top_m": 0.229119829,
+      "target_pad_center_z_m": 0.25888507285251106,
+      "target_z_mm": 258.8850633184155,
+      "target_y_span_mm": 0.0,
+      "target_z_span_mm": 0.0,
+      "target_pitch_deg": 0.0,
+      "push_max_x_error_mm": 61.38100273084965,
+      "push_max_z_error_mm": 1.4362299529141476,
+      "push_worst_signed_z_error_mm": -1.4362299529141476,
+      "push_max_abs_pitch_deg": 1.6186141153943723,
+      "push_min_pitch_deg": -1.6186141153943723,
+      "push_max_rotation_error_deg": 3.9092138785984614,
+      "push_max_joint5_error_deg": 16.821965420708487,
+      "push_min_clearance_mm": 12.44305073817964,
+      "min_clearance_mm": -0.010462681220901882,
+      "push_min_command_clearance_mm": 14.761929386500562,
+      "push_min_command_jacobian_sigma": 0.008164014161392603,
+      "push_min_joint_limit_margin_rad": 0.23909189363380706,
+      "push_final_target_travel_mm": 70.00000000000001,
+      "observed_push_duration_s": 0.035500000000000004,
+      "measured_max_wrist_speed_m_s": 0.6551171077349218,
+      "measured_mean_wrist_vx_m_s": 0.295267394043603,
+      "hit": {
+        "phase": "post_release",
+        "time_s": 10.328000000001131,
+        "push_elapsed_s": 0.12550000000015338,
+        "actual_xyz_m": [
+          0.16923039821506924,
+          -0.0007638827526561167,
+          0.25468162657070836
+        ],
+        "target_xyz_m": [
+          0.18041570364106715,
+          0.0036349878541643565,
+          0.25888506331841554
+        ],
+        "actual_R_world": [
+          [
+            -0.10222814811068184,
+            0.050330451028796394,
+            0.9934869155822325
+          ],
+          [
+            -0.07462473622815821,
+            0.995517020177255,
+            -0.05811205795939711
+          ],
+          [
+            -0.9919579398728243,
+            -0.08007938708954038,
+            -0.09801396475311694
+          ]
+        ],
+        "target_R_world": [
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            -3.759951154149032e-06,
+            0.9999999999929314,
+            0.0
+          ],
+          [
+            -0.9999999999929314,
+            -3.759951154149032e-06,
+            0.0
+          ]
+        ],
+        "actual_pitch_deg": -5.62481717253664,
+        "target_pitch_deg": 0.0,
+        "actual_joint_rad": [
+          0.03994041138756997,
+          0.9081506384792393,
+          -0.3208141447748884,
+          0.24621907152956507,
+          -0.41257418417577096,
+          -0.2971669029967644
+        ],
+        "target_joint_rad": [
+          0.02482444918027615,
+          0.9799518600210765,
+          -0.3277350945553158,
+          0.04633696794632061,
+          -0.5654556577953118,
+          -0.03913338142062422
+        ],
+        "min_pad_table_distance_mm": -0.010462681220901882,
+        "lowest_pad_plane_distance_mm": -0.010462681220901882,
+        "contact_pairs": [
+          {
+            "geom_names": [
+              "research_table",
+              "link8_collision_1"
+            ],
+            "geom_ids": [
+              0,
+              88
+            ],
+            "position_world_m": [
+              0.27229337645281226,
+              -0.0030329838824909782,
+              0.22911459765938955
+            ],
+            "distance_m": -1.046268122090451e-05
+          }
+        ]
+      }
+    },
+    {
+      "id": "push_0003_original",
+      "episode": "data_collection/push_saltelli_final_20261206T111110Z/episodes/push/push_0003",
+      "corrected": false,
+      "speed_m_s": 0.05084591871127486,
+      "height_H": 0.6132891175802797,
+      "offset_W": -0.1384928997606039,
+      "properties": {
+        "mass_kg": 0.13180744559504093,
+        "keff_N_mm": 0.6226066612638532,
+        "mu_table": 0.5582252596504986
+      },
+      "status": "completed",
+      "phase": "done",
+      "reason": null,
+      "J": 0.6262350897627353,
+      "position_error_mm": 4.364875529491425,
+      "actual_displacement_m": [
+        0.06740383474026757,
+        0.0035088551312517065,
+        7.538820738728358e-06
+      ],
+      "push_seen": true,
+      "push_start_s": 8.866999999999345,
+      "push_end_s": 10.243500000001028,
+      "initial_table_top_m": 0.229119829,
+      "target_pad_center_z_m": 0.2567178392911126,
+      "target_z_mm": 246.25395121439573,
+      "target_y_span_mm": 0.0,
+      "target_z_span_mm": 0.0,
+      "target_pitch_deg": 4.998851454820962,
+      "push_max_x_error_mm": 4.2189241368998935,
+      "push_max_z_error_mm": 2.7659962872459145,
+      "push_worst_signed_z_error_mm": -2.7659962872459145,
+      "push_max_abs_pitch_deg": 4.957064168625615,
+      "push_min_pitch_deg": 3.2162633994386427,
+      "push_max_rotation_error_deg": 3.191648724371032,
+      "push_max_joint5_error_deg": 2.9012228127917234,
+      "push_min_clearance_mm": 3.475540721456671,
+      "min_clearance_mm": 3.4745508679145383,
+      "push_min_command_clearance_mm": 8.728953080250152,
+      "push_min_command_jacobian_sigma": 0.00865449247091493,
+      "push_min_joint_limit_margin_rad": 0.1506731540833234,
+      "push_final_target_travel_mm": null,
+      "observed_push_duration_s": 1.3765,
+      "measured_max_wrist_speed_m_s": 0.053139581063741025,
+      "measured_mean_wrist_vx_m_s": 0.04914474061639403,
+      "hit": null
+    },
+    {
+      "id": "grid_v005_h065",
+      "episode": "validation/push_trajectory_correction_20261207/episodes/grid_v005_h065",
+      "corrected": true,
+      "speed_m_s": 0.05,
+      "height_H": 0.65,
+      "offset_W": -0.1384928997606039,
+      "properties": {
+        "mass_kg": 0.13180744559504093,
+        "keff_N_mm": 0.6226066612638532,
+        "mu_table": 0.10713339019566775
+      },
+      "status": "completed",
+      "phase": "done",
+      "reason": null,
+      "J": 0.9231571383153809,
+      "position_error_mm": 1.4813018462742429,
+      "actual_displacement_m": [
+        0.0694481819560201,
+        0.0013746825110234231,
+        2.1243240568291633e-06
+      ],
+      "push_seen": true,
+      "push_start_s": 10.338000000001143,
+      "push_end_s": 11.738000000002854,
+      "initial_table_top_m": 0.229119829,
+      "target_pad_center_z_m": 0.258369829,
+      "target_z_mm": 258.36981946590447,
+      "target_y_span_mm": 0.0,
+      "target_z_span_mm": 0.0,
+      "target_pitch_deg": 0.0,
+      "push_max_x_error_mm": 4.247586614825661,
+      "push_max_z_error_mm": 4.831493582092339,
+      "push_worst_signed_z_error_mm": -4.831493582092339,
+      "push_max_abs_pitch_deg": 2.6704064180995277,
+      "push_min_pitch_deg": -2.6704064180995277,
+      "push_max_rotation_error_deg": 3.7341145420537796,
+      "push_max_joint5_error_deg": 3.346252553593748,
+      "push_min_clearance_mm": 4.407423682838529,
+      "min_clearance_mm": 4.407423682838529,
+      "push_min_command_clearance_mm": 14.249944997350243,
+      "push_min_command_jacobian_sigma": 0.007870926721477628,
+      "push_min_joint_limit_margin_rad": 0.23042453826419154,
+      "push_final_target_travel_mm": 69.99999999999999,
+      "observed_push_duration_s": 1.4000000000000001,
+      "measured_max_wrist_speed_m_s": 0.05211030748039088,
+      "measured_mean_wrist_vx_m_s": 0.048346719404306966,
+      "hit": null
+    },
+    {
+      "id": "grid_v005_h075",
+      "episode": "validation/push_trajectory_correction_20261207/episodes/grid_v005_h075",
+      "corrected": true,
+      "speed_m_s": 0.05,
+      "height_H": 0.75,
+      "offset_W": -0.1384928997606039,
+      "properties": {
+        "mass_kg": 0.13180744559504093,
+        "keff_N_mm": 0.6226066612638532,
+        "mu_table": 0.10713339019566775
+      },
+      "status": "completed",
+      "phase": "done",
+      "reason": null,
+      "J": 0.8935641804603909,
+      "position_error_mm": 1.8879805591160999,
+      "actual_displacement_m": [
+        0.06937244374491669,
+        0.0017806301520265637,
+        2.3422617824175873e-06
+      ],
+      "push_seen": true,
+      "push_start_s": 10.552000000001405,
+      "push_end_s": 11.952000000003116,
+      "initial_table_top_m": 0.229119829,
+      "target_pad_center_z_m": 0.262869829,
+      "target_z_mm": 262.86981946590447,
+      "target_y_span_mm": 0.0,
+      "target_z_span_mm": 0.0,
+      "target_pitch_deg": 0.0,
+      "push_max_x_error_mm": 4.239408836942404,
+      "push_max_z_error_mm": 4.771423741421755,
+      "push_worst_signed_z_error_mm": -4.771423741421755,
+      "push_max_abs_pitch_deg": 2.6407772378422196,
+      "push_min_pitch_deg": -2.6407772378422196,
+      "push_max_rotation_error_deg": 3.7984625249454167,
+      "push_max_joint5_error_deg": 3.297865479087668,
+      "push_min_clearance_mm": 9.025531614778009,
+      "min_clearance_mm": 9.025531614778009,
+      "push_min_command_clearance_mm": 18.749936647711017,
+      "push_min_command_jacobian_sigma": 0.00791539004497306,
+      "push_min_joint_limit_margin_rad": 0.2484047091239219,
+      "push_final_target_travel_mm": 70.0,
+      "observed_push_duration_s": 1.4000000000000001,
+      "measured_max_wrist_speed_m_s": 0.05206037659678638,
+      "measured_mean_wrist_vx_m_s": 0.04835914507583551,
+      "hit": null
+    },
+    {
+      "id": "grid_v005_h085",
+      "episode": "validation/push_trajectory_correction_20261207/episodes/grid_v005_h085",
+      "corrected": true,
+      "speed_m_s": 0.05,
+      "height_H": 0.85,
+      "offset_W": -0.1384928997606039,
+      "properties": {
+        "mass_kg": 0.13180744559504093,
+        "keff_N_mm": 0.6226066612638532,
+        "mu_table": 0.10713339019566775
+      },
+      "status": "completed",
+      "phase": "done",
+      "reason": null,
+      "J": 0.9124643159941083,
+      "position_error_mm": 1.634831372917121,
+      "actual_displacement_m": [
+        0.06939817257679787,
+        0.001520025450627703,
+        4.0714525377794075e-06
+      ],
+      "push_seen": true,
+      "push_start_s": 10.773000000001675,
+      "push_end_s": 12.173000000003386,
+      "initial_table_top_m": 0.229119829,
+      "target_pad_center_z_m": 0.267369829,
+      "target_z_mm": 267.36981946590447,
+      "target_y_span_mm": 0.0,
+      "target_z_span_mm": 0.0,
+      "target_pitch_deg": 0.0,
+      "push_max_x_error_mm": 4.231532212331857,
+      "push_max_z_error_mm": 4.70014271336594,
+      "push_worst_signed_z_error_mm": -4.70014271336594,
+      "push_max_abs_pitch_deg": 2.605319022946468,
+      "push_min_pitch_deg": -2.605319022946468,
+      "push_max_rotation_error_deg": 3.853109162470889,
+      "push_max_joint5_error_deg": 3.2476609689707203,
+      "push_min_clearance_mm": 13.662138417105702,
+      "min_clearance_mm": 13.662138417105702,
+      "push_min_command_clearance_mm": 23.249951537081483,
+      "push_min_command_jacobian_sigma": 0.007981310603877242,
+      "push_min_joint_limit_margin_rad": 0.2662374599070492,
+      "push_final_target_travel_mm": 69.99999999999999,
+      "observed_push_duration_s": 1.4000000000000001,
+      "measured_max_wrist_speed_m_s": 0.051995847574510076,
+      "measured_mean_wrist_vx_m_s": 0.048370535390744346,
+      "hit": null
+    },
+    {
+      "id": "grid_v010_h065",
+      "episode": "validation/push_trajectory_correction_20261207/episodes/grid_v010_h065",
+      "corrected": true,
+      "speed_m_s": 0.1,
+      "height_H": 0.65,
+      "offset_W": -0.1384928997606039,
+      "properties": {
+        "mass_kg": 0.13180744559504093,
+        "keff_N_mm": 0.6226066612638532,
+        "mu_table": 0.10713339019566775
+      },
+      "status": "completed",
+      "phase": "done",
+      "reason": null,
+      "J": 0.8862178148198289,
+      "position_error_mm": 1.980948069669405,
+      "actual_displacement_m": [
+        0.0704142633376525,
+        0.0019371476819808973,
+        3.7779763794043575e-06
+      ],
+      "push_seen": true,
+      "push_start_s": 10.338000000001143,
+      "push_end_s": 11.038000000001999,
+      "initial_table_top_m": 0.229119829,
+      "target_pad_center_z_m": 0.258369829,
+      "target_z_mm": 258.36981946590447,
+      "target_y_span_mm": 0.0,
+      "target_z_span_mm": 0.0,
+      "target_pitch_deg": 0.0,
+      "push_max_x_error_mm": 7.469931608180158,
+      "push_max_z_error_mm": 6.227871463938106,
+      "push_worst_signed_z_error_mm": -6.227871463938106,
+      "push_max_abs_pitch_deg": 3.547848638110894,
+      "push_min_pitch_deg": -3.547848638110894,
+      "push_max_rotation_error_deg": 4.694842452579136,
+      "push_max_joint5_error_deg": 4.725226867365557,
+      "push_min_clearance_mm": 1.350766274430204,
+      "min_clearance_mm": 1.350766274430204,
+      "push_min_command_clearance_mm": 14.249964163919548,
+      "push_min_command_jacobian_sigma": 0.007874946319873545,
+      "push_min_joint_limit_margin_rad": 0.2304741003214185,
+      "push_final_target_travel_mm": 69.99999999999999,
+      "observed_push_duration_s": 0.7000000000000001,
+      "measured_max_wrist_speed_m_s": 0.1033677863039569,
+      "measured_mean_wrist_vx_m_s": 0.09209203602633553,
+      "hit": null
+    },
+    {
+      "id": "grid_v010_h075",
+      "episode": "validation/push_trajectory_correction_20261207/episodes/grid_v010_h075",
+      "corrected": true,
+      "speed_m_s": 0.1,
+      "height_H": 0.75,
+      "offset_W": -0.1384928997606039,
+      "properties": {
+        "mass_kg": 0.13180744559504093,
+        "keff_N_mm": 0.6226066612638532,
+        "mu_table": 0.10713339019566775
+      },
+      "status": "completed",
+      "phase": "done",
+      "reason": null,
+      "J": 0.9066746731481318,
+      "position_error_mm": 1.7146884902145156,
+      "actual_displacement_m": [
+        0.07039868625649115,
+        0.0016676947824344878,
+        1.1208032218434916e-06
+      ],
+      "push_seen": true,
+      "push_start_s": 10.552000000001405,
+      "push_end_s": 11.25200000000226,
+      "initial_table_top_m": 0.229119829,
+      "target_pad_center_z_m": 0.262869829,
+      "target_z_mm": 262.86981946590447,
+      "target_y_span_mm": 0.0,
+      "target_z_span_mm": 0.0,
+      "target_pitch_deg": 0.0,
+      "push_max_x_error_mm": 7.460749303048936,
+      "push_max_z_error_mm": 6.144279916572682,
+      "push_worst_signed_z_error_mm": -6.144279916572682,
+      "push_max_abs_pitch_deg": 3.491886552510105,
+      "push_min_pitch_deg": -3.491886552510105,
+      "push_max_rotation_error_deg": 4.640460595286934,
+      "push_max_joint5_error_deg": 4.636578830868472,
+      "push_min_clearance_mm": 6.03725651084372,
+      "min_clearance_mm": 6.03725651084372,
+      "push_min_command_clearance_mm": 18.749964170533424,
+      "push_min_command_jacobian_sigma": 0.007921205736692558,
+      "push_min_joint_limit_margin_rad": 0.2486020313007955,
+      "push_final_target_travel_mm": 70.0,
+      "observed_push_duration_s": 0.7000000000000001,
+      "measured_max_wrist_speed_m_s": 0.1037622628608867,
+      "measured_mean_wrist_vx_m_s": 0.09211827393916266,
+      "hit": null
+    },
+    {
+      "id": "grid_v010_h085",
+      "episode": "validation/push_trajectory_correction_20261207/episodes/grid_v010_h085",
+      "corrected": true,
+      "speed_m_s": 0.1,
+      "height_H": 0.85,
+      "offset_W": -0.1384928997606039,
+      "properties": {
+        "mass_kg": 0.13180744559504093,
+        "keff_N_mm": 0.6226066612638532,
+        "mu_table": 0.10713339019566775
+      },
+      "status": "completed",
+      "phase": "done",
+      "reason": null,
+      "J": 0.9184938300579206,
+      "position_error_mm": 1.549270507238975,
+      "actual_displacement_m": [
+        0.07042566767484637,
+        0.0014896463121128454,
+        9.550568621508049e-07
+      ],
+      "push_seen": true,
+      "push_start_s": 10.773000000001675,
+      "push_end_s": 11.47300000000253,
+      "initial_table_top_m": 0.229119829,
+      "target_pad_center_z_m": 0.267369829,
+      "target_z_mm": 267.36981946590447,
+      "target_y_span_mm": 0.0,
+      "target_z_span_mm": 0.0,
+      "target_pitch_deg": 0.0,
+      "push_max_x_error_mm": 7.4520814617329565,
+      "push_max_z_error_mm": 6.041892756253386,
+      "push_worst_signed_z_error_mm": -6.041892756253386,
+      "push_max_abs_pitch_deg": 3.431269559557025,
+      "push_min_pitch_deg": -3.431269559557025,
+      "push_max_rotation_error_deg": 4.689859246717468,
+      "push_max_joint5_error_deg": 4.546807818489089,
+      "push_min_clearance_mm": 10.751028682088243,
+      "min_clearance_mm": 10.751028682088243,
+      "push_min_command_clearance_mm": 23.249945980470088,
+      "push_min_command_jacobian_sigma": 0.007981282776578726,
+      "push_min_joint_limit_margin_rad": 0.26640557145401766,
+      "push_final_target_travel_mm": 69.99999999999999,
+      "observed_push_duration_s": 0.7000000000000001,
+      "measured_max_wrist_speed_m_s": 0.10381131505079369,
+      "measured_mean_wrist_vx_m_s": 0.09214213636740388,
+      "hit": null
+    },
+    {
+      "id": "grid_v020_h065",
+      "episode": "validation/push_trajectory_correction_20261207/episodes/grid_v020_h065",
+      "corrected": true,
+      "speed_m_s": 0.2,
+      "height_H": 0.65,
+      "offset_W": -0.1384928997606039,
+      "properties": {
+        "mass_kg": 0.13180744559504093,
+        "keff_N_mm": 0.6226066612638532,
+        "mu_table": 0.10713339019566775
+      },
+      "status": "physical_stop",
+      "phase": "push",
+      "reason": "robot_environment_contact",
+      "J": null,
+      "position_error_mm": null,
+      "actual_displacement_m": null,
+      "push_seen": true,
+      "push_start_s": 10.338000000001143,
+      "push_end_s": null,
+      "initial_table_top_m": 0.229119829,
+      "target_pad_center_z_m": 0.258369829,
+      "target_z_mm": 258.36981946590447,
+      "target_y_span_mm": 0.0,
+      "target_z_span_mm": 0.0,
+      "target_pitch_deg": 0.0,
+      "push_max_x_error_mm": 13.889345333852388,
+      "push_max_z_error_mm": 6.6705926398421544,
+      "push_worst_signed_z_error_mm": -6.6705926398421544,
+      "push_max_abs_pitch_deg": 3.9651926309143555,
+      "push_min_pitch_deg": -3.9651926309143555,
+      "push_max_rotation_error_deg": 6.478666688307647,
+      "push_max_joint5_error_deg": 6.119430613316549,
+      "push_min_clearance_mm": -0.00393185954439268,
+      "min_clearance_mm": -0.00393185954439268,
+      "push_min_command_clearance_mm": 14.24992770421607,
+      "push_min_command_jacobian_sigma": 0.007883447497741393,
+      "push_min_joint_limit_margin_rad": 0.23057397944156416,
+      "push_final_target_travel_mm": 58.1,
+      "observed_push_duration_s": 0.2905,
+      "measured_max_wrist_speed_m_s": 0.200571208042055,
+      "measured_mean_wrist_vx_m_s": 0.15885092800468117,
+      "hit": {
+        "phase": "push",
+        "time_s": 10.628500000001498,
+        "push_elapsed_s": 0.29050000000035503,
+        "actual_xyz_m": [
+          0.15639635830721474,
+          -0.0016355524388341654,
+          0.25169922682606233
+        ],
+        "target_xyz_m": [
+          0.17028570364106713,
+          -0.004815690220102404,
+          0.2583698194659045
+        ],
+        "actual_R_world": [
+          [
+            -0.07211976940043316,
+            -0.034272862078142424,
+            0.9968069571319217
+          ],
+          [
+            0.07846682166768919,
+            0.9961168860625672,
+            0.03992627203215094
+          ],
+          [
+            -0.9943046297584052,
+            0.08109574727436009,
+            -0.06915043756198294
+          ]
+        ],
+        "target_R_world": [
+          [
+            0.0,
+            0.0,
+            1.0
+          ],
+          [
+            -3.759951154149032e-06,
+            0.9999999999929314,
+            0.0
+          ],
+          [
+            -0.9999999999929314,
+            -3.759951154149032e-06,
+            0.0
+          ]
+        ],
+        "actual_pitch_deg": -3.9651926309143555,
+        "target_pitch_deg": 0.0,
+        "actual_joint_rad": [
+          -0.10029224407614235,
+          0.8453149725100231,
+          -0.2800935014650036,
+          -0.3411872429998683,
+          -0.430152810283122,
+          0.3837898032362766
+        ],
+        "target_joint_rad": [
+          -0.07828190446510777,
+          0.924922154042927,
+          -0.30590336571538074,
+          -0.15348895681857297,
+          -0.5369570228328318,
+          0.132158124539135
+        ],
+        "min_pad_table_distance_mm": -0.00393185954439268,
+        "lowest_pad_plane_distance_mm": -0.00393185954439268,
+        "contact_pairs": [
+          {
+            "geom_names": [
+              "research_table",
+              "link7_collision_1"
+            ],
+            "geom_ids": [
+              0,
+              85
+            ],
+            "position_world_m": [
+              0.26018075517927497,
+              -0.0012507115703712247,
+              0.2291178630702278
+            ],
+            "distance_m": -3.93185954438959e-06
+          }
+        ]
+      }
+    },
+    {
+      "id": "grid_v020_h075",
+      "episode": "validation/push_trajectory_correction_20261207/episodes/grid_v020_h075",
+      "corrected": true,
+      "speed_m_s": 0.2,
+      "height_H": 0.75,
+      "offset_W": -0.1384928997606039,
+      "properties": {
+        "mass_kg": 0.13180744559504093,
+        "keff_N_mm": 0.6226066612638532,
+        "mu_table": 0.10713339019566775
+      },
+      "status": "completed",
+      "phase": "done",
+      "reason": null,
+      "J": 0.09468387957681611,
+      "position_error_mm": 9.689065199341602,
+      "actual_displacement_m": [
+        0.07886367553826179,
+        0.003913213562982756,
+        -1.8051203953262096e-06
+      ],
+      "push_seen": true,
+      "push_start_s": 10.552000000001405,
+      "push_end_s": 10.902000000001832,
+      "initial_table_top_m": 0.229119829,
+      "target_pad_center_z_m": 0.262869829,
+      "target_z_mm": 262.86981946590447,
+      "target_y_span_mm": 0.0,
+      "target_z_span_mm": 0.0,
+      "target_pitch_deg": 0.0,
+      "push_max_x_error_mm": 13.978266482918638,
+      "push_max_z_error_mm": 7.566943474755949,
+      "push_worst_signed_z_error_mm": -7.566943474755949,
+      "push_max_abs_pitch_deg": 4.453359747826425,
+      "push_min_pitch_deg": -4.453359747826425,
+      "push_max_rotation_error_deg": 6.479388774743431,
+      "push_max_joint5_error_deg": 6.448354965254587,
+      "push_min_clearance_mm": 2.7352458538167372,
+      "min_clearance_mm": 2.1255948974280567,
+      "push_min_command_clearance_mm": 18.749928636366874,
+      "push_min_command_jacobian_sigma": 0.007941167023677486,
+      "push_min_joint_limit_margin_rad": 0.24900890089447217,
+      "push_final_target_travel_mm": 70.0,
+      "observed_push_duration_s": 0.35000000000000003,
+      "measured_max_wrist_speed_m_s": 0.20133239702447692,
+      "measured_mean_wrist_vx_m_s": 0.16562122982815883,
+      "hit": null
+    },
+    {
+      "id": "grid_v020_h085",
+      "episode": "validation/push_trajectory_correction_20261207/episodes/grid_v020_h085",
+      "corrected": true,
+      "speed_m_s": 0.2,
+      "height_H": 0.85,
+      "offset_W": -0.1384928997606039,
+      "properties": {
+        "mass_kg": 0.13180744559504093,
+        "keff_N_mm": 0.6226066612638532,
+        "mu_table": 0.10713339019566775
+      },
+      "status": "completed",
+      "phase": "done",
+      "reason": null,
+      "J": 0.11258689041613582,
+      "position_error_mm": 9.306106481181201,
+      "actual_displacement_m": [
+        0.07839310532938137,
+        0.004019875715615202,
+        -3.2714471722705696e-06
+      ],
+      "push_seen": true,
+      "push_start_s": 10.773000000001675,
+      "push_end_s": 11.123000000002103,
+      "initial_table_top_m": 0.229119829,
+      "target_pad_center_z_m": 0.267369829,
+      "target_z_mm": 267.36981946590447,
+      "target_y_span_mm": 0.0,
+      "target_z_span_mm": 0.0,
+      "target_pitch_deg": 0.0,
+      "push_max_x_error_mm": 13.93590843649145,
+      "push_max_z_error_mm": 7.284230175167828,
+      "push_worst_signed_z_error_mm": -7.284230175167828,
+      "push_max_abs_pitch_deg": 4.2823522809306,
+      "push_min_pitch_deg": -4.2823522809306,
+      "push_max_rotation_error_deg": 6.42858574857383,
+      "push_max_joint5_error_deg": 6.235084417688444,
+      "push_min_clearance_mm": 7.820364657009443,
+      "min_clearance_mm": 7.004272417020591,
+      "push_min_command_clearance_mm": 23.249930840699484,
+      "push_min_command_jacobian_sigma": 0.007982419452803934,
+      "push_min_joint_limit_margin_rad": 0.26675046929753166,
+      "push_final_target_travel_mm": 69.99999999999999,
+      "observed_push_duration_s": 0.35000000000000003,
+      "measured_max_wrist_speed_m_s": 0.20183379834862794,
+      "measured_mean_wrist_vx_m_s": 0.1657651166938091,
+      "hit": null
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "pilot_cases": [
+    "I01",
+    "I05",
+    "I13"
+  ],
+  "verified": true,
+  "conditions": "distinct candidates, worker input verification and diagnostics completed; no system errors",
+  "attempts": {
+    "I01": 2,
+    "I05": 2,
+    "I13": 2
+  }
+}

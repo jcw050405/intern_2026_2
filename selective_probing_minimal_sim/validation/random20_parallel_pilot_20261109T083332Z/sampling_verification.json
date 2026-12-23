@@ -1,0 +1,11 @@
+{
+  "seed": 20261109,
+  "numpy": "2.5.3",
+  "bit_generator": "PCG64",
+  "all_generated_inputs_reproduce_exactly": true,
+  "all_inputs_within_approved_bounds": true,
+  "rows": 20,
+  "unique_ids": 20,
+  "unique_mass_stiffness_pairs": 20,
+  "sampling": "independent uniform; not Saltelli; no production dataset inheritance"
+}

@@ -1,0 +1,14 @@
+{
+  "rows": 351,
+  "bytes": 100499,
+  "write_close_seconds": [
+    0.00248490201192908,
+    0.0024600250035291538,
+    0.002439927004161291,
+    0.0024128589866450056,
+    0.0023764189973007888
+  ],
+  "median_seconds": 0.002439927004161291,
+  "fsync": false,
+  "note": "CSV serialization and close to page cache, no read cost, not durable fsync latency"
+}

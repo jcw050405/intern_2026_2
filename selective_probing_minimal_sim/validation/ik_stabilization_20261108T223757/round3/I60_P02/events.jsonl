@@ -1,0 +1,11 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "settle", "time_s": 0.0}
+{"type": "phase_enter", "phase": "preapproach_raise", "time_s": 0.5000000000000003}
+{"type": "motion_settle", "phase": "preapproach_raise", "time_s": 3.0015000000001697, "velocity_max_rad_s": 0.01800810068555746, "settled": true}
+{"type": "phase_enter", "phase": "approach", "time_s": 3.0015000000001697}
+{"type": "phase_enter", "phase": "close", "time_s": 5.578999999999628}
+{"type": "phase_enter", "phase": "grasp_settle", "time_s": 8.022499999998313}
+{"type": "phase_enter", "phase": "rise", "time_s": 9.943500000000661}
+{"type": "target_height_reached", "time_s": 12.494500000003779}
+{"type": "phase_enter", "phase": "hold", "time_s": 13.045500000004452}
+{"type": "phase_enter", "phase": "done", "time_s": 16.49450000000691}

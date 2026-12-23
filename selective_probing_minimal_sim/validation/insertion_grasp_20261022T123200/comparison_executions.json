@@ -1,0 +1,38 @@
+[
+  {
+    "label": "diagnostic_repeat",
+    "status": "executed",
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/grasp_insertion_task.py",
+      "--config",
+      "/home/rllab/selective_probing_minimal_sim/validation/insertion_grasp_20261022T123200/diagnostic_contacts_b.json",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/insertion_grasp_20261022T123200/diagnostic_repeat",
+      "--dt",
+      "0.0005"
+    ],
+    "start_unix": 1792673936.3555002,
+    "returncode": 1,
+    "end_unix": 1792674044.7405703
+  },
+  {
+    "label": "diagnostic_dt025",
+    "status": "executed",
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/grasp_insertion_task.py",
+      "--config",
+      "/home/rllab/selective_probing_minimal_sim/validation/insertion_grasp_20261022T123200/diagnostic_contacts_b.json",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/insertion_grasp_20261022T123200/diagnostic_dt025",
+      "--dt",
+      "0.00025"
+    ],
+    "start_unix": 1792673936.3555207,
+    "returncode": 1,
+    "end_unix": 1792674137.7765825
+  }
+]

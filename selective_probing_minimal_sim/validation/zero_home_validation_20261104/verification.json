@@ -1,0 +1,185 @@
+{
+  "results": {
+    "lift": {
+      "status": "execution_error",
+      "J": null,
+      "initial_qpos": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.035,
+        -0.035
+      ],
+      "initial_ctrl": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.035
+      ],
+      "initial_qvel_max": 0.0,
+      "initial_ee_object_distance_m": 0.11989034737992539,
+      "ee_max_displacement_mm": 0.0,
+      "object_max_displacement_mm": 0.6206942493872328,
+      "final_ee": [
+        0.05495551611359582,
+        0.001416474403102162,
+        0.20341092126615884
+      ],
+      "final_q": [
+        6.369386102509641e-22,
+        3.461149517604384e-18,
+        -5.723501822002814e-18,
+        -3.3766163502703923e-21,
+        1.9611647338425394e-17,
+        -2.3774733376178195e-20
+      ],
+      "warnings": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "inverted": 0,
+      "robot_table_contacts": 0,
+      "phases": [
+        "initial",
+        "settle"
+      ],
+      "error": "IKError('IK target not reached: [0.05495950562628345, 0.0013929966112435543, 0.20341077828928542] err=0.000754153749070563')",
+      "traceback": "Traceback (most recent call last):\n  File \"/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py\", line 337, in _run\n    move(target,Rgrasp,'approach',.02)\n  File \"/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py\", line 271, in move\n    else pose_segment(m,d.qpos[:6],p,R,np.asarray(target),Rtarget,gap,name))\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/rllab/selective_probing_minimal_sim/minimal_scene/grasp_insertion_geometry.py\", line 65, in pose_segment\n    q=solve_pose(m,q,p,R);items.append({'q':q.tolist(),'p':p.tolist(),'R':R.tolist(),'gap_m':gap})\n      ^^^^^^^^^^^^^^^^^^^\n  File \"/home/rllab/selective_probing_minimal_sim/minimal_scene/grasp_insertion_geometry.py\", line 56, in solve_pose\n    raise IKError(f'IK target not reached: {target.tolist()} err={np.linalg.norm(err)}')\nexecution_failures.IKError: IK target not reached: [0.05495950562628345, 0.0013929966112435543, 0.20341077828928542] err=0.000754153749070563\n"
+    },
+    "push": {
+      "status": "execution_error",
+      "J": null,
+      "initial_qpos": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.035,
+        -0.035
+      ],
+      "initial_ctrl": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.035
+      ],
+      "initial_qvel_max": 0.0,
+      "initial_ee_object_distance_m": 0.16359424654651764,
+      "ee_max_displacement_mm": 2.0516060882322666e-06,
+      "object_max_displacement_mm": 0.8877454194885758,
+      "final_ee": [
+        0.054955516113558506,
+        0.001416474404879613,
+        0.203410921266131
+      ],
+      "final_q": [
+        3.2343391598179926e-11,
+        6.14494628052025e-14,
+        5.873148337380537e-14,
+        2.3541169650354798e-12,
+        8.743726120809873e-14,
+        4.81272359453479e-13
+      ],
+      "warnings": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "inverted": 0,
+      "robot_table_contacts": 0,
+      "phases": [
+        "initial",
+        "settle",
+        "close",
+        "contact_height_align"
+      ],
+      "error": "IKError('IK target not reached: [0.054955516113558506, 0.0023164744048796127, 0.203410921266131] err=0.000898634301185746')",
+      "traceback": "Traceback (most recent call last):\n  File \"/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py\", line 294, in _run\n    if a['lateral_offset_ratio']:state=move(p,R,'lateral_align',.02)\n                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py\", line 271, in move\n    else pose_segment(m,d.qpos[:6],p,R,np.asarray(target),Rtarget,gap,name))\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/rllab/selective_probing_minimal_sim/minimal_scene/grasp_insertion_geometry.py\", line 65, in pose_segment\n    q=solve_pose(m,q,p,R);items.append({'q':q.tolist(),'p':p.tolist(),'R':R.tolist(),'gap_m':gap})\n      ^^^^^^^^^^^^^^^^^^^\n  File \"/home/rllab/selective_probing_minimal_sim/minimal_scene/grasp_insertion_geometry.py\", line 56, in solve_pose\n    raise IKError(f'IK target not reached: {target.tolist()} err={np.linalg.norm(err)}')\nexecution_failures.IKError: IK target not reached: [0.054955516113558506, 0.0023164744048796127, 0.203410921266131] err=0.000898634301185746\n"
+    },
+    "insertion": {
+      "status": "execution_error",
+      "J": null,
+      "initial_qpos": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.035,
+        -0.035
+      ],
+      "initial_ctrl": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.035
+      ],
+      "initial_qvel_max": 0.0,
+      "initial_ee_object_distance_m": 0.12076476741738588,
+      "ee_max_displacement_mm": 37.789475043555825,
+      "object_max_displacement_mm": 35.97413326398864,
+      "final_ee": [
+        0.055180412676070933,
+        0.0013693484005235029,
+        0.24119969770498517
+      ],
+      "final_q": [
+        0.0008948825949815517,
+        0.09347913642640922,
+        -0.16949010770479908,
+        -0.006846605399701686,
+        0.1557262400627193,
+        0.005739439451801914
+      ],
+      "warnings": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "inverted": 0,
+      "robot_table_contacts": 0,
+      "phases": [
+        "initial",
+        "settle",
+        "preapproach_raise",
+        "approach",
+        "close",
+        "grasp_settle",
+        "lift"
+      ],
+      "error": "IKError('IK target not reached: [0.07501183902939006, 0.0009885730676522807, 0.24119969770498517] err=9.624829724175479e-05')",
+      "traceback": "Traceback (most recent call last):\n  File \"/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py\", line 403, in _run\n    move(p+[shift[0],shift[1],0],Rgrasp,'transport',.02,True)\n  File \"/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py\", line 271, in move\n    else pose_segment(m,d.qpos[:6],p,R,np.asarray(target),Rtarget,gap,name))\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/rllab/selective_probing_minimal_sim/minimal_scene/grasp_insertion_geometry.py\", line 65, in pose_segment\n    q=solve_pose(m,q,p,R);items.append({'q':q.tolist(),'p':p.tolist(),'R':R.tolist(),'gap_m':gap})\n      ^^^^^^^^^^^^^^^^^^^\n  File \"/home/rllab/selective_probing_minimal_sim/minimal_scene/grasp_insertion_geometry.py\", line 56, in solve_pose\n    raise IKError(f'IK target not reached: {target.tolist()} err={np.linalg.norm(err)}')\nexecution_failures.IKError: IK target not reached: [0.07501183902939006, 0.0009885730676522807, 0.24119969770498517] err=9.624829724175479e-05\n"
+    }
+  },
+  "gate": "failed_minimal",
+  "extreme_pilots_executed": 0,
+  "collection_started": false
+}

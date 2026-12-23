@@ -1,0 +1,302 @@
+{
+  "I01": {
+    "case_id": "I01",
+    "original": {
+      "mass_kg": 0.2,
+      "keff_N_mm": 0.4,
+      "mu_table": 0.1,
+      "grip_force_N": 3.0,
+      "height_ratio": 0.5,
+      "tilt_deg": -15.0
+    },
+    "original_J": null,
+    "original_status": "geometry_blocked",
+    "history": [],
+    "terminal": false
+  },
+  "I02": {
+    "case_id": "I02",
+    "original": {
+      "mass_kg": 0.2,
+      "keff_N_mm": 0.4,
+      "mu_table": 0.1,
+      "grip_force_N": 3.0,
+      "height_ratio": 0.5,
+      "tilt_deg": 15.0
+    },
+    "original_J": null,
+    "original_status": "geometry_blocked",
+    "history": [],
+    "terminal": false
+  },
+  "I03": {
+    "case_id": "I03",
+    "original": {
+      "mass_kg": 0.2,
+      "keff_N_mm": 0.4,
+      "mu_table": 1.0,
+      "grip_force_N": 7.0,
+      "height_ratio": 0.9,
+      "tilt_deg": -15.0
+    },
+    "original_J": null,
+    "original_status": "numerical_invalid",
+    "history": [],
+    "terminal": false
+  },
+  "I04": {
+    "case_id": "I04",
+    "original": {
+      "mass_kg": 0.2,
+      "keff_N_mm": 0.4,
+      "mu_table": 1.0,
+      "grip_force_N": 7.0,
+      "height_ratio": 0.9,
+      "tilt_deg": 15.0
+    },
+    "original_J": null,
+    "original_status": "numerical_invalid",
+    "history": [],
+    "terminal": false
+  },
+  "I05": {
+    "case_id": "I05",
+    "original": {
+      "mass_kg": 0.2,
+      "keff_N_mm": 1.0,
+      "mu_table": 0.1,
+      "grip_force_N": 7.0,
+      "height_ratio": 0.5,
+      "tilt_deg": -15.0
+    },
+    "original_J": null,
+    "original_status": "geometry_blocked",
+    "history": [],
+    "terminal": false
+  },
+  "I06": {
+    "case_id": "I06",
+    "original": {
+      "mass_kg": 0.2,
+      "keff_N_mm": 1.0,
+      "mu_table": 0.1,
+      "grip_force_N": 7.0,
+      "height_ratio": 0.5,
+      "tilt_deg": 15.0
+    },
+    "original_J": null,
+    "original_status": "geometry_blocked",
+    "history": [],
+    "terminal": false
+  },
+  "I07": {
+    "case_id": "I07",
+    "original": {
+      "mass_kg": 0.2,
+      "keff_N_mm": 1.0,
+      "mu_table": 1.0,
+      "grip_force_N": 3.0,
+      "height_ratio": 0.9,
+      "tilt_deg": -15.0
+    },
+    "original_J": null,
+    "original_status": "physical_stop",
+    "history": [],
+    "terminal": false
+  },
+  "I08": {
+    "case_id": "I08",
+    "original": {
+      "mass_kg": 0.2,
+      "keff_N_mm": 1.0,
+      "mu_table": 1.0,
+      "grip_force_N": 3.0,
+      "height_ratio": 0.9,
+      "tilt_deg": 15.0
+    },
+    "original_J": null,
+    "original_status": "physical_stop",
+    "history": [],
+    "terminal": false
+  },
+  "I09": {
+    "case_id": "I09",
+    "original": {
+      "mass_kg": 0.01,
+      "keff_N_mm": 0.4,
+      "mu_table": 0.1,
+      "grip_force_N": 7.0,
+      "height_ratio": 0.9,
+      "tilt_deg": -15.0
+    },
+    "original_J": null,
+    "original_status": "numerical_invalid",
+    "history": [],
+    "terminal": false
+  },
+  "I10": {
+    "case_id": "I10",
+    "original": {
+      "mass_kg": 0.01,
+      "keff_N_mm": 0.4,
+      "mu_table": 0.1,
+      "grip_force_N": 7.0,
+      "height_ratio": 0.9,
+      "tilt_deg": 15.0
+    },
+    "original_J": null,
+    "original_status": "numerical_invalid",
+    "history": [],
+    "terminal": false
+  },
+  "I11": {
+    "case_id": "I11",
+    "original": {
+      "mass_kg": 0.01,
+      "keff_N_mm": 0.4,
+      "mu_table": 1.0,
+      "grip_force_N": 3.0,
+      "height_ratio": 0.5,
+      "tilt_deg": -15.0
+    },
+    "original_J": null,
+    "original_status": "geometry_blocked",
+    "history": [],
+    "terminal": false
+  },
+  "I12": {
+    "case_id": "I12",
+    "original": {
+      "mass_kg": 0.01,
+      "keff_N_mm": 0.4,
+      "mu_table": 1.0,
+      "grip_force_N": 3.0,
+      "height_ratio": 0.5,
+      "tilt_deg": 15.0
+    },
+    "original_J": null,
+    "original_status": "geometry_blocked",
+    "history": [],
+    "terminal": false
+  },
+  "I13": {
+    "case_id": "I13",
+    "original": {
+      "mass_kg": 0.01,
+      "keff_N_mm": 1.0,
+      "mu_table": 0.1,
+      "grip_force_N": 3.0,
+      "height_ratio": 0.9,
+      "tilt_deg": -15.0
+    },
+    "original_J": null,
+    "original_status": "geometry_blocked",
+    "history": [],
+    "terminal": false
+  },
+  "I14": {
+    "case_id": "I14",
+    "original": {
+      "mass_kg": 0.01,
+      "keff_N_mm": 1.0,
+      "mu_table": 0.1,
+      "grip_force_N": 3.0,
+      "height_ratio": 0.9,
+      "tilt_deg": 15.0
+    },
+    "original_J": null,
+    "original_status": "geometry_blocked",
+    "history": [],
+    "terminal": false
+  },
+  "I15": {
+    "case_id": "I15",
+    "original": {
+      "mass_kg": 0.01,
+      "keff_N_mm": 1.0,
+      "mu_table": 1.0,
+      "grip_force_N": 7.0,
+      "height_ratio": 0.5,
+      "tilt_deg": -15.0
+    },
+    "original_J": null,
+    "original_status": "geometry_blocked",
+    "history": [],
+    "terminal": false
+  },
+  "I16": {
+    "case_id": "I16",
+    "original": {
+      "mass_kg": 0.01,
+      "keff_N_mm": 1.0,
+      "mu_table": 1.0,
+      "grip_force_N": 7.0,
+      "height_ratio": 0.5,
+      "tilt_deg": 15.0
+    },
+    "original_J": null,
+    "original_status": "geometry_blocked",
+    "history": [],
+    "terminal": false
+  },
+  "I17": {
+    "case_id": "I17",
+    "original": {
+      "mass_kg": 0.2,
+      "keff_N_mm": 0.4,
+      "mu_table": 1.0,
+      "grip_force_N": 7.0,
+      "height_ratio": 0.5,
+      "tilt_deg": -15.0
+    },
+    "original_J": null,
+    "original_status": "geometry_blocked",
+    "history": [],
+    "terminal": false
+  },
+  "I18": {
+    "case_id": "I18",
+    "original": {
+      "mass_kg": 0.2,
+      "keff_N_mm": 0.4,
+      "mu_table": 1.0,
+      "grip_force_N": 7.0,
+      "height_ratio": 0.5,
+      "tilt_deg": 15.0
+    },
+    "original_J": null,
+    "original_status": "geometry_blocked",
+    "history": [],
+    "terminal": false
+  },
+  "I19": {
+    "case_id": "I19",
+    "original": {
+      "mass_kg": 0.01,
+      "keff_N_mm": 1.0,
+      "mu_table": 0.1,
+      "grip_force_N": 7.0,
+      "height_ratio": 0.9,
+      "tilt_deg": -15.0
+    },
+    "original_J": 0.0,
+    "original_status": "completed",
+    "history": [],
+    "terminal": false
+  },
+  "I20": {
+    "case_id": "I20",
+    "original": {
+      "mass_kg": 0.01,
+      "keff_N_mm": 1.0,
+      "mu_table": 0.1,
+      "grip_force_N": 7.0,
+      "height_ratio": 0.9,
+      "tilt_deg": 15.0
+    },
+    "original_J": null,
+    "original_status": "numerical_invalid",
+    "history": [],
+    "terminal": false
+  }
+}

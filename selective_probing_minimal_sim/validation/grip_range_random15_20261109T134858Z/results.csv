@@ -1,0 +1,16 @@
+sample_id,task,state,status,J,valid_score_row,wall_seconds,worker_pid,error
+lift_random_01,lift,finished,completed_physical_failure,0.0,True,163.58377392799594,586583,
+lift_random_02,lift,finished,completed_physical_failure,0.0,True,146.33404499012977,586586,
+lift_random_03,lift,finished,completed_physical_failure,0.0,True,106.60163050796837,586587,
+lift_random_04,lift,finished,completed_physical_failure,0.0,True,155.59747154219076,586588,
+lift_random_05,lift,finished,completed,1.0,True,105.72376190195791,586589,
+push_random_01,push,finished,numerical_invalid,,False,62.308929986087605,586590,FloatingPointError('Observed tetrahedron inversion')
+push_random_02,push,finished,completed,0.8467932949052775,True,81.64787259884179,586590,
+push_random_03,push,finished,physical_stop,,False,67.87580986204557,586589,
+push_random_04,push,finished,completed,0.722242475844751,True,86.51087542413734,586587,
+push_random_05,push,finished,completed,0.9709859994842861,True,121.9423102280125,586590,
+insertion_random_01,insertion,finished,completed_physical_failure,0.0,True,199.05489041889086,586586,
+insertion_random_02,insertion,finished,completed,0.0,True,378.38333173887804,586588,
+insertion_random_03,insertion,finished,completed_physical_failure,0.0,True,191.132270636037,586583,
+insertion_random_04,insertion,finished,physical_stop,,False,372.2360754478723,586589,
+insertion_random_05,insertion,finished,completed_physical_failure,0.0,True,197.82950384402648,586587,

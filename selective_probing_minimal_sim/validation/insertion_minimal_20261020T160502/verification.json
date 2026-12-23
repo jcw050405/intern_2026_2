@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "mujoco": "3.13.0",
+  "native_episodes": 8,
+  "approved_ceiling": 8,
+  "zero_step_narrow_gate_attempts": 1,
+  "unique_fast_tests_passed": 38,
+  "preserved_original_files": 797,
+  "tracked_original_files": 798,
+  "authorized_existing_file_changes": [
+    "docs/SIMULATION_TECHNICAL_STATUS.md"
+  ],
+  "original_status_backup_verified": true,
+  "robot_git_clean": true,
+  "source_snapshots_match_all_native_insertion_runs": true,
+  "final_native_run_sources_match_current": true,
+  "final_tilt_vs_rotation_definition_verified": true,
+  "analysis_checks": {
+    "five_dt05_trajectories_exactly_equal_including_final_fixes": true,
+    "lift_regression_exact_match": true,
+    "push_regression_exact_match": true,
+    "narrow_gate_zero_steps": true,
+    "original_model_physics_preserved_with_only_three_fixture_geoms_added": true,
+    "data_and_force_time_integrity": true
+  },
+  "observed_physical_outcome": "wide preparation physical_stop; no native slot entry; narrow nominal path geometry_blocked",
+  "not_validated": [
+    "actual dynamic insertion and slot friction",
+    "post-insertion state",
+    "real-world contact physics",
+    "effort control",
+    "research success score and tolerances"
+  ],
+  "sha256": {
+    "REPORT.md": "7fdbe56c815315494b78b1291e718591ff960cf347e6a8843e5fae5aea11e3e3",
+    "analysis.json": "a3100ed54bf4853e9b922274b663f69de1d72391555f473cfd31a6413473771b",
+    "all_executions.json": "aaab9a4ad15183703f573159035a3d6bcfd775514ce17bf1ba4a497a2b4a9e52",
+    "tests_final_geometry.log": "e2e57d6ee587efee3796af8af846f99e7a7e3f94d199bb3b4c82126d126f2ec8",
+    "tests_final_tasks.log": "b952e7c4b67b19cd4ad20851dcdfc16edbc505e5ac3f253da93d99de3b947f0c",
+    "tests_final_observations.log": "a0f8d4b855ce1f25fe026f91b3c6fd8fe8fde1b0ea124a97fecc4fe7ad542b84"
+  }
+}

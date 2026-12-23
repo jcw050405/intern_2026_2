@@ -1,0 +1,4 @@
+sample_id,task,state,status,J,valid_score_row,wall_seconds,worker_pid,ended_at_unix,error
+pilot_01,insertion,finished,completed,0.0,True,387.3858612019976,144796,1797512737.1530383,
+pilot_02,insertion,finished,completed,0.0,True,308.421498109994,144799,1797512658.200813,
+pilot_03,insertion,finished,completed,1.0,True,438.49099936900893,144800,1797512788.280761,

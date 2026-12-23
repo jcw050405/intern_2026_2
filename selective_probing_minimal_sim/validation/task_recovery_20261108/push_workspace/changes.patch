@@ -1,0 +1,76 @@
+--- before/minimal_scene/initial_layout.py
++++ after/minimal_scene/initial_layout.py
+@@ -79,7 +79,8 @@
+         forward=np.asarray(layout['forward_horizontal_world']);dev=material['piper_scene_development_only']
+         shifted_table=np.asarray(dev['table_center_m'])+center-old_center
+         edge=float(shifted_table@forward-np.abs(forward)@np.asarray(dev['table_halfsize_m']))
+-        forward_shift=max(0.,layout['pad_front_projection_m']+clearance-edge,push_working_clearance_m/2)
++        ready_distance=max(dimensions[0]+clearance,push_working_clearance_m/2)
++        forward_shift=max(0.,layout['pad_front_projection_m']+clearance-edge,ready_distance)
+         center+=forward*forward_shift;center[2]+=push_working_clearance_m
+     delta=center-old_center;dev=material['piper_scene_development_only']
+     dev['block_center_m']=center.tolist();dev['table_center_m']=(np.asarray(dev['table_center_m'])+delta).tolist()
+@@ -87,7 +88,7 @@
+     forward=np.asarray(layout['forward_horizontal_world'])
+     layout.update(mode='home_contact_frames',task=task,placement_height_ratio=height_ratio,
+                   push_working_clearance_m=push_working_clearance_m if task=='push' else 0.,
+-                  push_preapproach_m=push_working_clearance_m/2 if task=='push' else 0.,
++                  push_preapproach_m=max(dimensions[0]+clearance,push_working_clearance_m/2) if task=='push' and push_working_clearance_m else 0.,
+                   contact_reference_world_m=pad_target.tolist(),required_grasp_R_world=Rtarget.tolist(),
+                   home_alignment_translation_m=float(np.linalg.norm(pad_target-Rtarget@local-wrist)),
+                   object_center_world_m=center.tolist(),translation_from_legacy_m=delta.tolist(),
+--- before/minimal_scene/test_recovery_ik.py
++++ after/minimal_scene/test_recovery_ik.py
+@@ -29,6 +29,21 @@
+         from research_spec import insertion_slot_width
+         self.assertAlmostEqual(insertion_slot_width(.045),.04275)
+ 
++    def test_push_ready_workspace_has_room_for_the_entire_push(self):
++        from initial_layout import apply_home_contact_layout
++        from build_piper_scene import load_config,ROOT,DEFAULT_ROBOT
++        material=load_config(ROOT/'config/push_scene_development.json')
++        material['initial_arm_qpos']=[0]*6;material['piper_scene_development_only']['block_center_m']=[.47,.0014,.373]
++        fixture=json.loads((ROOT/'config/research_b3_b5.json').read_text())['fixture']
++        layout=apply_home_contact_layout(material,fixture,[.045]*3,.005,DEFAULT_ROBOT,'push',.55,.04)
++        self.assertAlmostEqual(layout['push_preapproach_m'],.05)
++        m,d=mujoco.MjModel.from_xml_path(str(DEFAULT_ROBOT/'piper.xml')),None
++        R=np.asarray(layout['wrist_R_world']);start=np.asarray(layout['wrist_world_m'])+[layout['push_preapproach_m'],.0045,.04]
++        q=solve_pose(m,[0,.5,-.1,0,-.4,0],start,R,5e-6,5e-6)
++        for offset in np.linspace(0,.08,81):
++            q=solve_pose(m,q,start+[offset,0,0],R,5e-6,5e-6)
++            self.assertTrue(np.all((q>=m.jnt_range[:6,0])&(q<=m.jnt_range[:6,1])))
++
+     def test_push_noncontact_approach_crosses_singularity_before_contact(self):
+         from grasp_insertion_geometry import task_pose_segment
+         p=Path(__file__).resolve().parents[1]/'validation/task_recovery_20261108/push'
+--- before/minimal_scene/research_tasks.py
++++ after/minimal_scene/research_tasks.py
+@@ -307,13 +307,15 @@
+                 transition('close')
+                 for _ in range(round(.07/.01/dt)):
+                     gap=max(0.,gap-.01*dt);state=advance(q)
+-                p=obs.s.xpos[wrist].copy();R=Rpush;pad=obs.pads[0]
+-                target=p+[0,0,top+a['height_ratio']*H-obs.s.geom_xpos[pad,2]]
++                kinematics=mujoco.MjData(m);kinematics.qpos[:6]=q;mujoco.mj_fwdPosition(m,kinematics)
++                p=kinematics.xpos[wrist].copy();R=Rpush;pad=obs.pads[0]
++                target=p+[0,0,top+a['height_ratio']*H-kinematics.geom_xpos[pad,2]]
+                 state=move(target,R,'contact_height_align',.02)
+                 if layout.get('push_preapproach_m'):
+-                    p=obs.s.xpos[wrist].copy();R=Rpush
++                    kinematics.qpos[:6]=q;mujoco.mj_fwdPosition(m,kinematics);p=kinematics.xpos[wrist].copy();R=Rpush
+                     state=move(p+[layout['push_preapproach_m'],0,0],R,'push_preapproach',.02)
+-            p=obs.s.xpos[wrist].copy();R=Rpush;p[1]+=a['lateral_offset_ratio']*W
++            kinematics=mujoco.MjData(m);kinematics.qpos[:6]=q;mujoco.mj_fwdPosition(m,kinematics)
++            p=kinematics.xpos[wrist].copy();R=Rpush;p[1]+=a['lateral_offset_ratio']*W
+             if a['lateral_offset_ratio']:state=move(p,R,'lateral_align',.02)
+             transition('approach');kinematics=mujoco.MjData(m);kinematics.qpos[:6]=q;mujoco.mj_fwdPosition(m,kinematics)
+             p=kinematics.xpos[wrist].copy();startp=p.copy();first=None
+@@ -335,7 +337,7 @@
+                 if ready:break  # A full measured .3s absence, never a one-step contact gap.
+             # Withdraw during observation rather than freeze at a transient gap.
+             # Every actual recontact invalidates that candidate release interval.
+-            transition('release');p=obs.s.xpos[wrist].copy()
++            transition('release');kinematics.qpos[:6]=q;mujoco.mj_fwdPosition(m,kinematics);p=kinematics.xpos[wrist].copy()
+             for i in range(0 if ready else round(.04/.02/dt)):
+                 target=p+[-.02*dt*(i+1),0,0];q=solve_offset(m,q,p,R,target[0]-p[0],0.)
+                 state=advance(q,target);previous=release_tracker.time

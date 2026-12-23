@@ -1,0 +1,67 @@
+{
+  "phase": "complete",
+  "updated_at_kst": "2026-12-18T18:20:21+09:00",
+  "planned_rows": 1024,
+  "finished_rows": 1024,
+  "pilot_finished": 3,
+  "main_progress": {
+    "phase": "attempts_finished",
+    "counts": {
+      "planned": 1024,
+      "pending": 0,
+      "running": 0,
+      "finished": 1024,
+      "interrupted": 0,
+      "valid": 896,
+      "failed": 128
+    },
+    "sobol_ready": false,
+    "mlp_dataset_complete": false,
+    "submitted_this_run": 1024,
+    "unscored_rows_are_missing_never_zero": true
+  },
+  "pilot_progress": {
+    "phase": "attempts_finished",
+    "counts": {
+      "planned": 3,
+      "pending": 0,
+      "running": 0,
+      "finished": 3,
+      "interrupted": 0,
+      "valid": 3,
+      "failed": 0
+    },
+    "sobol_ready": true,
+    "mlp_dataset_complete": true,
+    "submitted_this_run": 3,
+    "unscored_rows_are_missing_never_zero": true
+  },
+  "runtime": {
+    "pid": 145447,
+    "start_ticks": 25458138,
+    "started_at_unix": 1797512800.3701425,
+    "workers": 6,
+    "state": "attempts_finished",
+    "heartbeat_at_unix": 1797585519.7504966,
+    "ended_at_unix": 1797585519.750494
+  },
+  "pilot_runtime": {
+    "pid": 144792,
+    "start_ticks": 25413058,
+    "started_at_unix": 1797512349.5694475,
+    "workers": 3,
+    "state": "attempts_finished",
+    "heartbeat_at_unix": 1797512788.4288201,
+    "ended_at_unix": 1797512788.4288192
+  },
+  "mlp_complete": true,
+  "collection_path": "/home/rllab/selective_probing_minimal_sim/data_collection/insertion_saltelli_slot098_20261217",
+  "pilot_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_slot098_pilot_20261217",
+  "analysis_path": "/home/rllab/selective_probing_minimal_sim/analysis/insertion_slot098_20261218",
+  "modified_physics_files": [
+    "source_frozen/minimal_scene/research_spec.py",
+    "source_frozen/minimal_scene/research_tasks.py (message only)",
+    "source_frozen/minimal_scene/config/research_b3_b5.json"
+  ],
+  "next": "완료"
+}

@@ -1,0 +1,11 @@
+{
+  "model_artifacts": 42,
+  "independent_artifacts": 32,
+  "latest_data_inputs": 10,
+  "demo_episode_sealed_files": 6,
+  "original_source_hashes_verified": 168,
+  "new_snapshot_changed_sources": [
+    "minimal_scene/research_spec.py",
+    "minimal_scene/research_tasks.py"
+  ]
+}

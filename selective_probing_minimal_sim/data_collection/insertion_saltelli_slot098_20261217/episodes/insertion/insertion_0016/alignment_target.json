@@ -1,0 +1,10 @@
+{
+  "reference": "frozen nominal lower 15mm footprint; fixed wrist y plane",
+  "selected_vertices": 20,
+  "footprint_center_xy_m": [
+    0.2654642975241076,
+    0.007666331737896704
+  ],
+  "shift_x_m": 5.363018651660667e-05,
+  "nominal_lateral_residual_m": 0.006249982024878596
+}

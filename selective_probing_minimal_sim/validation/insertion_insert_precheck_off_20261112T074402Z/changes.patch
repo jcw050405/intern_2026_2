@@ -1,0 +1,48 @@
+--- before/minimal_scene/research_tasks.py
++++ after/minimal_scene/research_tasks.py
+@@ -302,7 +302,11 @@
+                 except ValueError as exc:raise IKError('Restricted Insertion IK: '+str(exc)) from exc
+             else:seg=task_pose_segment(m,d.qpos[:6],p,R,np.asarray(target),Rtarget,gap,name)
+             if task in ['lift','push','insertion']:
+-                gate=collision_gate(m,d,[seg]);log.write_json('path_'+name+'.json',dict(segment=seg,gate=gate))
++                allow_tool_fixture=task=='insertion' and name=='insert'
++                gate=collision_gate(m,d,[seg],allow_tool_fixture=True) if allow_tool_fixture else collision_gate(m,d,[seg])
++                path_record=dict(segment=seg,gate=gate)
++                if allow_tool_fixture:path_record['tool_fixture_precheck_policy']='record prediction only; do not block tool-slot overlap'
++                log.write_json('path_'+name+'.json',path_record)
+                 if not gate['pass']:raise PhysicalStop('geometry_blocked_'+name)
+                 if task=='lift' and name=='approach' and gate['min_robot_table_distance_m']<.01:
+                     speed=min(speed,.005)
+--- before/minimal_scene/grasp_insertion_geometry.py
++++ after/minimal_scene/grasp_insertion_geometry.py
+@@ -214,12 +214,13 @@
+     return contact.dist>=-32*np.finfo(float).eps*scale
+ 
+ 
+-def collision_gate(m,initial,segments):
++def collision_gate(m,initial,segments,allow_tool_fixture=False):
+     d=mujoco.MjData(m);mujoco.mj_copyData(d,m,initial)
+     fixtures=[i for n in FIXTURE_NAMES if (i:=mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_GEOM,n))>=0]
+     table=mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_GEOM,'research_table')
+     robots=[g for g in range(m.ngeom) if contact_group(m,g) in ['tool','other_robot'] and (m.geom_contype[g] or m.geom_conaffinity[g])]
+-    minfix=1.;mintable=1.;first=None;self_first=None;position_error=0.;rotation_error=0.
++    minfix=1.;blocking_fix=1.;mintable=1.;first=None;self_first=None;position_error=0.;rotation_error=0.
++    allowed_tools={g for g in robots if contact_group(m,g)=='tool'} if allow_tool_fixture else set()
+     wrist=mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_BODY,'link6')
+     pad_fingers={g:i for i in (7,8) for j in (0,1) if (g:=mujoco.mj_name2id(m,mujoco.mjtObj.mjOBJ_GEOM,f'link{i}_collision_{j}'))>=0}
+     for seg in segments:
+@@ -231,12 +232,13 @@
+                 mintable=min(mintable,float(mujoco.mj_geomDistance(m,d,g,table,.2,None)))
+                 for f in fixtures:
+                     dist=float(mujoco.mj_geomDistance(m,d,g,f,.2,None));minfix=min(minfix,dist)
++                    if g not in allowed_tools:blocking_fix=min(blocking_fix,dist)
+                     if dist<0 and first is None:first={'phase':seg['phase'],'robot_geom_id':g,'robot_geom':mujoco.mj_id2name(m,mujoco.mjtObj.mjOBJ_GEOM,g),'fixture':mujoco.mj_id2name(m,mujoco.mjtObj.mjOBJ_GEOM,f),'distance_m':dist}
+             for con in d.contact:
+                 if con.dist>=0 or con.exclude or np.any(con.flex>=0):continue
+                 if closed_pad_roundoff_contact(m,con,item['gap_m'],pad_fingers):continue
+                 if all(int(g) in robots for g in con.geom) and self_first is None:self_first={'phase':seg['phase'],'geom_ids':con.geom.tolist(),'dist_m':float(con.dist)}
+-    return {'pass':minfix>=0 and mintable>=0 and self_first is None and position_error<2e-5 and rotation_error<1e-5,'max_ik_position_error_m':position_error,'max_ik_rotation_error_rad':rotation_error,'min_robot_fixture_distance_m':minfix,'min_robot_table_distance_m':mintable,'first_fixture_collision':first,'first_self_collision':self_first,'scope':'<=1mm/1deg sampled collision geometry, robot geometry only; actual Flex contact and deformation require physics audit'}
++    return {'pass':blocking_fix>=0 and mintable>=0 and self_first is None and position_error<2e-5 and rotation_error<1e-5,'max_ik_position_error_m':position_error,'max_ik_rotation_error_rad':rotation_error,'min_robot_fixture_distance_m':minfix,'min_robot_table_distance_m':mintable,'first_fixture_collision':first,'first_self_collision':self_first,'scope':'<=1mm/1deg sampled collision geometry, robot geometry only; actual Flex contact and deformation require physics audit'}
+ 
+ 
+ def nominal_path(m,d,c):

@@ -1,0 +1,48 @@
+{
+  "columns": [
+    "mass_kg",
+    "keff_N_mm",
+    "mu_table",
+    "speed_m_s",
+    "height_ratio",
+    "lateral_offset_ratio"
+  ],
+  "units": [
+    "kg",
+    "N/mm",
+    "dimensionless",
+    "m/s command",
+    "H ratio",
+    "W ratio"
+  ],
+  "bounds": [
+    [
+      0.01,
+      0.2
+    ],
+    [
+      0.3,
+      1.0
+    ],
+    [
+      0.1,
+      1.0
+    ],
+    [
+      0.05,
+      2.0
+    ],
+    [
+      0.55,
+      0.9
+    ],
+    [
+      -0.15,
+      0.15
+    ]
+  ],
+  "formula": "(physical_input-low)/(high-low)",
+  "stiffness_coordinate": "design target k_eff, not calibrated realized k_eff",
+  "target": "continuous J; approved raw null -> 0 only in derived data",
+  "data_score_version": "Push 0.05\u20132.00 m/s command; unchanged task score"
+}

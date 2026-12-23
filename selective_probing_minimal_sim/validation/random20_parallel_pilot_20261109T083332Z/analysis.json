@@ -1,0 +1,176 @@
+{
+  "seed": 20261109,
+  "workers_requested": 6,
+  "unique_worker_pids": 6,
+  "finished": 20,
+  "planned": 20,
+  "valid_scores": 18,
+  "statuses": {
+    "completed_physical_failure": 11,
+    "completed": 7,
+    "physical_stop": 1,
+    "geometry_blocked": 1
+  },
+  "errors": {
+    "ik_error": 0,
+    "numerical_error": 0,
+    "collision_stop": 1,
+    "system_error": 0
+  },
+  "total_wall_seconds": 614.6777623188682,
+  "attempts_per_hour": 117.13454498236675,
+  "aggregate_worker_busy_seconds": 3069.551964734914,
+  "average_active_workers": 4.993757954013249,
+  "worker_occupancy_fraction": 0.8322929923355417,
+  "cache_hits": 0,
+  "cache_misses": 20,
+  "calibration_work_seconds": 217.49185655731708,
+  "task_stats": {
+    "lift": {
+      "planned": 7,
+      "finished": 7,
+      "valid": 7,
+      "states": {
+        "completed_physical_failure": 6,
+        "completed": 1
+      },
+      "mean_row_wall_seconds": 153.1209732351625,
+      "mean_task_summary_wall_seconds": 140.96931539542442,
+      "mean_calibration_wall_seconds": 10.153006056756047,
+      "mean_episode_bytes": 51463642.14285714,
+      "episode_bytes": 360245495
+    },
+    "push": {
+      "planned": 7,
+      "finished": 7,
+      "valid": 6,
+      "states": {
+        "completed": 6,
+        "physical_stop": 1
+      },
+      "mean_row_wall_seconds": 90.89359091421855,
+      "mean_task_summary_wall_seconds": 78.19606286313918,
+      "mean_calibration_wall_seconds": 11.372589557997085,
+      "mean_episode_bytes": 23605010.285714287,
+      "episode_bytes": 165235072
+    },
+    "insertion": {
+      "planned": 6,
+      "finished": 6,
+      "valid": 5,
+      "states": {
+        "completed_physical_failure": 5,
+        "geometry_blocked": 1
+      },
+      "mean_row_wall_seconds": 226.90833594820774,
+      "mean_task_summary_wall_seconds": 214.12504456083602,
+      "mean_calibration_wall_seconds": 11.135447875674194,
+      "mean_episode_bytes": 41853546.833333336,
+      "episode_bytes": 251121281
+    }
+  },
+  "worker_stats": {
+    "571269": {
+      "attempts": 4,
+      "ids": [
+        "lift_random_01",
+        "push_random_01",
+        "push_random_06",
+        "insertion_random_05"
+      ],
+      "busy_wall_seconds": 500.33542386000045,
+      "peak_parent_rss_kib": 548140,
+      "peak_children_rss_kib": 704308
+    },
+    "571272": {
+      "attempts": 3,
+      "ids": [
+        "lift_random_02",
+        "push_random_05",
+        "insertion_random_03"
+      ],
+      "busy_wall_seconds": 498.498235515086,
+      "peak_parent_rss_kib": 540952,
+      "peak_children_rss_kib": 723800
+    },
+    "571273": {
+      "attempts": 4,
+      "ids": [
+        "lift_random_03",
+        "push_random_03",
+        "push_random_07",
+        "insertion_random_06"
+      ],
+      "busy_wall_seconds": 614.3809000118636,
+      "peak_parent_rss_kib": 533588,
+      "peak_children_rss_kib": 701580
+    },
+    "571274": {
+      "attempts": 3,
+      "ids": [
+        "lift_random_04",
+        "push_random_04",
+        "insertion_random_02"
+      ],
+      "busy_wall_seconds": 493.0783767378889,
+      "peak_parent_rss_kib": 514832,
+      "peak_children_rss_kib": 715856
+    },
+    "571275": {
+      "attempts": 3,
+      "ids": [
+        "lift_random_05",
+        "lift_random_07",
+        "insertion_random_04"
+      ],
+      "busy_wall_seconds": 509.077958736103,
+      "peak_parent_rss_kib": 513780,
+      "peak_children_rss_kib": 667396
+    },
+    "571276": {
+      "attempts": 3,
+      "ids": [
+        "lift_random_06",
+        "push_random_02",
+        "insertion_random_01"
+      ],
+      "busy_wall_seconds": 454.18106987397186,
+      "peak_parent_rss_kib": 521704,
+      "peak_children_rss_kib": 667668
+    }
+  },
+  "episode_total_bytes": 776601848,
+  "mean_episode_bytes": 38830092.4,
+  "pilot_total_bytes": 814084422,
+  "calibration_bytes": 2536610,
+  "peak_sum_rss_bytes": 6677970944,
+  "peak_sum_pss_bytes": 6272906240,
+  "monitor_interval_s": 1,
+  "disk_free_bytes": 318682484736,
+  "estimates": {
+    "naive_pilot_rate_hours": 26.22625119227171,
+    "balanced_tasks_half_calibration_misses_ideal_occupancy_hours": 21.55104608485334,
+    "balanced_tasks_half_calibration_misses_pilot_occupancy_hours": 25.89358108660485,
+    "episode_gib": 111.50569845381237,
+    "calibration_gib": 0.18143248558044434,
+    "total_main_output_gib": 111.68713093939282,
+    "caveat": "Expected time to ATTEMPT rows, not guarantee3072 validJ. Pilot all20cal misses; Saltelli has1536unique keys. Six-worker measured row walls include contention. Small pilot task mix and tail effects limit extrapolation; no reruns imputed."
+  },
+  "max_concurrent_task_children": 6,
+  "full_valid_dataset_ready": false,
+  "blocking_findings": [
+    {
+      "sample_id": "push_random_05",
+      "status": "physical_stop",
+      "reason": "release_not_observed",
+      "J": null
+    },
+    {
+      "sample_id": "insertion_random_06",
+      "status": "geometry_blocked",
+      "reason": "geometry_blocked_insert",
+      "min_robot_fixture_distance_m": -0.0015331128017054803,
+      "J": null
+    }
+  ]
+}

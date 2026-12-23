@@ -1,0 +1,29 @@
+{
+  "results": {
+    "lift": {
+      "status": "execution_error",
+      "J": null,
+      "error": "IKError('IK target not reached: [0.3701237438275871, 0.0013911157816995014, 0.3826509382665914] err=2.199382187331903e-05')",
+      "phase": "settle",
+      "returncode": 1,
+      "wall_seconds": 3.0662631599698216
+    },
+    "push": {
+      "status": "completed",
+      "J": 8.439970586785072e-15,
+      "error": null,
+      "phase": "done",
+      "returncode": 0,
+      "wall_seconds": 44.56819333694875
+    },
+    "insertion": {
+      "status": "completed",
+      "J": 0.02045271119195021,
+      "error": null,
+      "phase": "done",
+      "returncode": 0,
+      "wall_seconds": 212.35605062393006
+    }
+  },
+  "collection_started": false
+}

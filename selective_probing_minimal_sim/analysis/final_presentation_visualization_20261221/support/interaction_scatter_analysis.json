@@ -1,0 +1,38 @@
+{
+  "lift": {
+    "source": "/home/rllab/selective_probing_minimal_sim/analysis/lift_push_final_20261122T112342Z/lift_main",
+    "input_rows": 1024,
+    "valid": 1010,
+    "original_null": 14,
+    "x": "Mass m [g]",
+    "y": "Grip normal force sum F [N]",
+    "color": "Original J, viridis [0,1]",
+    "null_policy": "Gray crosses, no zero imputation",
+    "dpi": 300,
+    "size": [
+      2550,
+      1980
+    ],
+    "output": "/home/rllab/selective_probing_minimal_sim/analysis/final_presentation_visualization_20261221/lift_interaction_scatter.png",
+    "source_results_sha256": "e0504642fe079fc7f792fa7149a215ab09d39611255c57faaa1ad3c4ba51bfc1",
+    "output_sha256": "bebba6bd482ba81eb7c3a172f2d209d964ac74a4f0c9c74388be9e99fc4bd09e"
+  },
+  "push": {
+    "source": "/home/rllab/selective_probing_minimal_sim/data_collection/push_saltelli_compensation8_20261208",
+    "input_rows": 1024,
+    "valid": 772,
+    "original_null": 252,
+    "x": "Contact height h/H [-]",
+    "y": "Lateral offset / W [-]",
+    "color": "Original J, viridis [0,1]",
+    "null_policy": "Gray crosses, no zero imputation",
+    "dpi": 300,
+    "size": [
+      2550,
+      1980
+    ],
+    "output": "/home/rllab/selective_probing_minimal_sim/analysis/final_presentation_visualization_20261221/push_interaction_scatter.png",
+    "source_results_sha256": "a6c26f46db11f8626fe6b94e4c888f69b688fa9bb60c0d0fc8efac9a49358f84",
+    "output_sha256": "e323b21cf3da77e4865bcbb3ed95abf5fd4d0d1cc481507630aab8ffd6781053"
+  }
+}

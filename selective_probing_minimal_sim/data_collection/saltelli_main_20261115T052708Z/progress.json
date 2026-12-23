@@ -1,0 +1,16 @@
+{
+  "phase": "stopped_by_request",
+  "counts": {
+    "planned": 3072,
+    "pending": 350,
+    "running": 0,
+    "finished": 2722,
+    "interrupted": 0,
+    "valid": 2428,
+    "failed": 294
+  },
+  "sobol_ready": false,
+  "mlp_dataset_complete": false,
+  "submitted_this_run": 2722,
+  "unscored_rows_are_missing_never_zero": true
+}

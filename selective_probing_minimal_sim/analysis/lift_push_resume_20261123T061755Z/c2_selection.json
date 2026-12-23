@@ -1,0 +1,24 @@
+{
+  "lift": {
+    "selected_C2_property": "mass_kg",
+    "selection": "property ST point estimate only; action variables excluded",
+    "old_C2": "mass_kg",
+    "changed": false,
+    "uncertainty": [
+      0.2140447297295747,
+      0.5804897893569957
+    ],
+    "existing_model_or_selector_not_modified": true
+  },
+  "push": {
+    "selected_C2_property": "mu_table",
+    "selection": "property ST point estimate only; action variables excluded",
+    "old_C2": "mass_kg",
+    "changed": true,
+    "uncertainty": [
+      -0.07576405363590215,
+      0.36382573144591895
+    ],
+    "existing_model_or_selector_not_modified": true
+  }
+}

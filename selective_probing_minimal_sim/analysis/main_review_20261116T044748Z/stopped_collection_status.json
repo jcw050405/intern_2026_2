@@ -1,0 +1,79 @@
+{
+  "collection": "/home/rllab/selective_probing_minimal_sim/data_collection/saltelli_main_20261115T052708Z",
+  "counts": {
+    "planned": 3072,
+    "finished": 2722,
+    "running": 0,
+    "pending": 350,
+    "interrupted": 0,
+    "errors": 294,
+    "validJ": 2428,
+    "zeroJ": 1277,
+    "nullJ": 294
+  },
+  "tasks": {
+    "lift": {
+      "planned": 1024,
+      "finished": 1024,
+      "running": 0,
+      "pending": 0,
+      "interrupted": 0,
+      "errors": 0,
+      "validJ": 1024,
+      "zeroJ": 690,
+      "nullJ": 0
+    },
+    "push": {
+      "planned": 1024,
+      "finished": 1024,
+      "running": 0,
+      "pending": 0,
+      "interrupted": 0,
+      "errors": 210,
+      "validJ": 814,
+      "zeroJ": 0,
+      "nullJ": 210
+    },
+    "insertion": {
+      "planned": 1024,
+      "finished": 674,
+      "running": 0,
+      "pending": 350,
+      "interrupted": 0,
+      "errors": 84,
+      "validJ": 590,
+      "zeroJ": 587,
+      "nullJ": 84
+    }
+  },
+  "manifest_planned": 3072,
+  "runtime": {
+    "pid": 996533,
+    "start_ticks": 171423405,
+    "started_at_unix": 1794720437.1527622,
+    "workers": 6,
+    "state": "stopped_by_request",
+    "heartbeat_at_unix": 1794803639.0222313,
+    "ended_at_unix": 1794803639.0222282
+  },
+  "coordinator_alive": false,
+  "currently_workers": [],
+  "elapsed_seconds": 84204.7839269638,
+  "run_elapsed_seconds": 84204.79852199554,
+  "recent_finished_per_hour": 36.0,
+  "recent_window_seconds": 3600.0,
+  "eta_seconds": 35000.0,
+  "disk": {
+    "total_bytes": 490577010688,
+    "used_bytes": 294358978560,
+    "free_bytes": 171222814720
+  },
+  "error_categories": {
+    "evaluated_physical_failure": 690,
+    "safety_stop": 135,
+    "numerical": 159
+  },
+  "eta_caveat": "Attempt throughput estimate from recent finished rows; early task mix may not represent remaining tasks.",
+  "warnings": [],
+  "note": "Valid J does not prove physical accuracy. Null means unknown, never zero."
+}

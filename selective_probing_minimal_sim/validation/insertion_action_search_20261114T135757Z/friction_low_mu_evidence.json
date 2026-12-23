@@ -1,0 +1,33 @@
+{
+  "episode": "validation/insertion_joint6_return_extremes20_20261112T084512Z/episodes/insertion/I01",
+  "actual_recorded_contact_mu": {
+    "research_table": [
+      0.1,
+      0.1,
+      0.005,
+      0.0001,
+      0.0001
+    ],
+    "link7_collision_1": [
+      0.5,
+      0.5,
+      0.005,
+      0.0001,
+      0.0001
+    ],
+    "link7_collision_0": [
+      0.5,
+      0.5,
+      0.005,
+      0.0001,
+      0.0001
+    ],
+    "link8_collision_0": [
+      0.5,
+      0.5,
+      0.005,
+      0.0001,
+      0.0001
+    ]
+  }
+}

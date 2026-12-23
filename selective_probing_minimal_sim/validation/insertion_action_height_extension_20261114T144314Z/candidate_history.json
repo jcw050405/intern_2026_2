@@ -1,0 +1,23 @@
+[
+  {
+    "id": "C07",
+    "force": 6.0,
+    "height": 1.0,
+    "tilt": -15.0,
+    "scale": 0.8
+  },
+  {
+    "id": "C08",
+    "force": 4.5,
+    "height": 1.1,
+    "tilt": 15.0,
+    "scale": 0.8
+  },
+  {
+    "id": "C09",
+    "force": 6.0,
+    "height": 1.2,
+    "tilt": -15.0,
+    "scale": 0.8
+  }
+]

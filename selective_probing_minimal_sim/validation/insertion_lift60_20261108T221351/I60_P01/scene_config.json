@@ -1,0 +1,87 @@
+{
+  "status": "\uac1c\ubc1c\uc6a9 \uc784\uc2dc\uac12 \u2014 \ud655\uc7a5 \ucc45\uc0c1 \ubc0f \ubcc0\ud615 \ube14\ub85d, \uc2e4\uc81c \uc2dc\ub8cc \ubcf4\uc815 \uc544\ub2d8",
+  "mujoco_version": "3.13.0",
+  "block_width_m": 0.045,
+  "block_height_m": 0.045,
+  "block_depth_m": 0.045,
+  "block_mass_kg": 0.2,
+  "young_pa": 9894.759633421609,
+  "elasticity_damping_s": 0.01,
+  "poisson_ratio": 0.2,
+  "mesh_grid": [
+    4,
+    4,
+    4
+  ],
+  "block_initial_center_m": [
+    0,
+    0,
+    0.0155
+  ],
+  "timestep_s": 0.0005,
+  "contact_friction_development_only": 0.5,
+  "mu_grip": 0.5,
+  "mu_table": 0.1,
+  "development_motion": {
+    "settle_s": 0.5,
+    "initial_gap_m": 0.042,
+    "target_gap_m": 0.027,
+    "close_gap_speed_m_s": 0.01,
+    "hold_s": 0.5,
+    "open_gap_speed_m_s": 0.02,
+    "recovery_s": 1.5,
+    "record_every_steps": 10
+  },
+  "piper_scene_development_only": {
+    "table_center_m": [
+      0.2745291339014381,
+      1.6179351056874606e-05,
+      0.179119841976488
+    ],
+    "table_halfsize_m": [
+      0.13,
+      0.08,
+      0.01
+    ],
+    "block_center_m": [
+      0.17452913390143815,
+      0.0014161793510568746,
+      0.21211984197648803
+    ],
+    "initial_gripper_joint7_m": 0.035,
+    "settle_s": 0.5,
+    "close_command_joint7_m": 0.013,
+    "close_s": 1.0,
+    "hold_s": 0.5,
+    "reopen_s": 1.0,
+    "gripper_position_kp_N_per_m": 2000
+  },
+  "geometry_profile": {
+    "dimensions_xyz_m": [
+      0.045,
+      0.045,
+      0.045
+    ],
+    "mass_kg": 0.13275,
+    "box_approximation": false,
+    "role": "core",
+    "name": "squishy",
+    "axes": "world x=fore-aft, y=closing width W, z=initial height H",
+    "geometry_note": "nominal rectangular specimen"
+  },
+  "virtual_keff_N_mm": 0.40877550748122754,
+  "contact_model": {
+    "solref": [
+      0.004,
+      1.0
+    ]
+  },
+  "initial_arm_qpos": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}

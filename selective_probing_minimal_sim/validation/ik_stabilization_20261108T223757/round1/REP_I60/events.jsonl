@@ -1,0 +1,127 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "settle", "time_s": 0.0}
+{"type": "phase_enter", "phase": "preapproach_raise", "time_s": 0.49999999999997263}
+{"type": "phase_enter", "phase": "approach", "time_s": 1.5000000000000846}
+{"type": "phase_enter", "phase": "close", "time_s": 4.243999999999441}
+{"type": "phase_enter", "phase": "grasp_settle", "time_s": 6.674250000002411}
+{"type": "phase_enter", "phase": "lift", "time_s": 8.832250000002091}
+{"type": "motion_settle", "phase": "lift", "time_s": 12.935249999992529, "velocity_max_rad_s": 0.01775042011847902, "settled": true}
+{"type": "phase_enter", "phase": "transport", "time_s": 12.935249999992529}
+{"type": "motion_settle", "phase": "transport", "time_s": 15.763499999985937, "velocity_max_rad_s": 0.017977625747621864, "settled": true}
+{"type": "phase_enter", "phase": "tilt", "time_s": 15.763499999985937}
+{"type": "motion_settle", "phase": "tilt", "time_s": 17.091249999990595, "velocity_max_rad_s": 0.017750180729842295, "settled": true}
+{"type": "phase_enter", "phase": "align", "time_s": 17.091249999990595}
+{"type": "motion_settle", "phase": "align", "time_s": 18.142249999995613, "velocity_max_rad_s": 0.017742848381172648, "settled": true}
+{"type": "phase_enter", "phase": "insert", "time_s": 18.142249999995613}
+{"type": "phase_enter", "phase": "release", "time_s": 20.398750000006387}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.292750000010656}
+{"type": "recontact_before_evaluation", "time_s": 21.293000000010657}
+{"type": "phase_enter", "phase": "release", "time_s": 21.293000000010657}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.332250000010845}
+{"type": "recontact_before_evaluation", "time_s": 21.332500000010846}
+{"type": "phase_enter", "phase": "release", "time_s": 21.332500000010846}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.33525000001086}
+{"type": "recontact_before_evaluation", "time_s": 21.33550000001086}
+{"type": "phase_enter", "phase": "release", "time_s": 21.33550000001086}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.337000000010867}
+{"type": "recontact_before_evaluation", "time_s": 21.33725000001087}
+{"type": "phase_enter", "phase": "release", "time_s": 21.33725000001087}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.338750000010876}
+{"type": "recontact_before_evaluation", "time_s": 21.339000000010877}
+{"type": "phase_enter", "phase": "release", "time_s": 21.339000000010877}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.340250000010883}
+{"type": "recontact_before_evaluation", "time_s": 21.340500000010884}
+{"type": "phase_enter", "phase": "release", "time_s": 21.340500000010884}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.342250000010893}
+{"type": "recontact_before_evaluation", "time_s": 21.342500000010894}
+{"type": "phase_enter", "phase": "release", "time_s": 21.342500000010894}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.3437500000109}
+{"type": "recontact_before_evaluation", "time_s": 21.3440000000109}
+{"type": "phase_enter", "phase": "release", "time_s": 21.3440000000109}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.34575000001091}
+{"type": "recontact_before_evaluation", "time_s": 21.34600000001091}
+{"type": "phase_enter", "phase": "release", "time_s": 21.34600000001091}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.347000000010915}
+{"type": "recontact_before_evaluation", "time_s": 21.347250000010916}
+{"type": "phase_enter", "phase": "release", "time_s": 21.347250000010916}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.349000000010925}
+{"type": "recontact_before_evaluation", "time_s": 21.349500000010927}
+{"type": "phase_enter", "phase": "release", "time_s": 21.349500000010927}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.35250000001094}
+{"type": "recontact_before_evaluation", "time_s": 21.352750000010943}
+{"type": "phase_enter", "phase": "release", "time_s": 21.352750000010943}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.353250000010945}
+{"type": "recontact_before_evaluation", "time_s": 21.353500000010946}
+{"type": "phase_enter", "phase": "release", "time_s": 21.353500000010946}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.355500000010956}
+{"type": "recontact_before_evaluation", "time_s": 21.356000000010958}
+{"type": "phase_enter", "phase": "release", "time_s": 21.356000000010958}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.35875000001097}
+{"type": "recontact_before_evaluation", "time_s": 21.359250000010974}
+{"type": "phase_enter", "phase": "release", "time_s": 21.359250000010974}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.361500000010984}
+{"type": "recontact_before_evaluation", "time_s": 21.362000000010987}
+{"type": "phase_enter", "phase": "release", "time_s": 21.362000000010987}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.364250000010998}
+{"type": "recontact_before_evaluation", "time_s": 21.364500000011}
+{"type": "phase_enter", "phase": "release", "time_s": 21.364500000011}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.365000000011}
+{"type": "recontact_before_evaluation", "time_s": 21.365250000011002}
+{"type": "phase_enter", "phase": "release", "time_s": 21.365250000011002}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.36650000001101}
+{"type": "recontact_before_evaluation", "time_s": 21.36675000001101}
+{"type": "phase_enter", "phase": "release", "time_s": 21.36675000001101}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.367750000011014}
+{"type": "recontact_before_evaluation", "time_s": 21.368000000011016}
+{"type": "phase_enter", "phase": "release", "time_s": 21.368000000011016}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.36875000001102}
+{"type": "recontact_before_evaluation", "time_s": 21.36900000001102}
+{"type": "phase_enter", "phase": "release", "time_s": 21.36900000001102}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.370000000011025}
+{"type": "recontact_before_evaluation", "time_s": 21.370500000011027}
+{"type": "phase_enter", "phase": "release", "time_s": 21.370500000011027}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.372250000011036}
+{"type": "recontact_before_evaluation", "time_s": 21.372750000011038}
+{"type": "phase_enter", "phase": "release", "time_s": 21.372750000011038}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.373750000011043}
+{"type": "recontact_before_evaluation", "time_s": 21.374000000011044}
+{"type": "phase_enter", "phase": "release", "time_s": 21.374000000011044}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.374500000011047}
+{"type": "recontact_before_evaluation", "time_s": 21.374750000011048}
+{"type": "phase_enter", "phase": "release", "time_s": 21.374750000011048}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.37525000001105}
+{"type": "recontact_before_evaluation", "time_s": 21.37550000001105}
+{"type": "phase_enter", "phase": "release", "time_s": 21.37550000001105}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.376000000011054}
+{"type": "recontact_before_evaluation", "time_s": 21.376250000011055}
+{"type": "phase_enter", "phase": "release", "time_s": 21.376250000011055}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.37700000001106}
+{"type": "recontact_before_evaluation", "time_s": 21.37750000001106}
+{"type": "phase_enter", "phase": "release", "time_s": 21.37750000001106}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.378250000011064}
+{"type": "recontact_before_evaluation", "time_s": 21.378750000011067}
+{"type": "phase_enter", "phase": "release", "time_s": 21.378750000011067}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.37950000001107}
+{"type": "recontact_before_evaluation", "time_s": 21.380000000011073}
+{"type": "phase_enter", "phase": "release", "time_s": 21.380000000011073}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.380500000011075}
+{"type": "recontact_before_evaluation", "time_s": 21.381000000011078}
+{"type": "phase_enter", "phase": "release", "time_s": 21.381000000011078}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.38150000001108}
+{"type": "recontact_before_evaluation", "time_s": 21.382000000011082}
+{"type": "phase_enter", "phase": "release", "time_s": 21.382000000011082}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.382500000011085}
+{"type": "recontact_before_evaluation", "time_s": 21.38325000001109}
+{"type": "phase_enter", "phase": "release", "time_s": 21.38325000001109}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.38350000001109}
+{"type": "recontact_before_evaluation", "time_s": 21.38375000001109}
+{"type": "phase_enter", "phase": "release", "time_s": 21.38375000001109}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.384000000011092}
+{"type": "recontact_before_evaluation", "time_s": 21.384750000011095}
+{"type": "phase_enter", "phase": "release", "time_s": 21.384750000011095}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.385000000011097}
+{"type": "recontact_before_evaluation", "time_s": 21.386250000011103}
+{"type": "phase_enter", "phase": "release", "time_s": 21.386250000011103}
+{"type": "phase_enter", "phase": "post_release", "time_s": 21.386500000011104}
+{"type": "actual_release", "time_s": 21.386500000011104, "confirmed_at_s": 21.686500000012536}
+{"type": "phase_enter", "phase": "done", "time_s": 21.686500000012536}

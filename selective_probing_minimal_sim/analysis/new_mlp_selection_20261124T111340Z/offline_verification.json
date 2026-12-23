@@ -1,0 +1,38 @@
+{
+  "tasks": {
+    "lift": {
+      "parameters_before": "fed4c9ab47669fced364239973aa0ce40af6158ce7b0d504e49328a8ce72d604",
+      "parameters_after": "fed4c9ab47669fced364239973aa0ce40af6158ce7b0d504e49328a8ce72d604",
+      "weights_readonly": true,
+      "C0_determinism": true,
+      "C0_no_true_properties": true,
+      "C1_all_mock_estimates": true,
+      "C2_only_selected_estimate": true,
+      "c2_property": "mass_kg",
+      "normalization_roundtrip": true,
+      "gradient_checks": 9,
+      "all_starts_same": true,
+      "optimizer_unchanged": true,
+      "new_policy_actual_performance_evaluated": false
+    },
+    "push": {
+      "parameters_before": "3db1710a40c420d744d0fc203e12c43949a06d0212c5d0d7ce3c4b4e3bfc0f08",
+      "parameters_after": "3db1710a40c420d744d0fc203e12c43949a06d0212c5d0d7ce3c4b4e3bfc0f08",
+      "weights_readonly": true,
+      "C0_determinism": true,
+      "C0_no_true_properties": true,
+      "C1_all_mock_estimates": true,
+      "C2_only_selected_estimate": true,
+      "c2_property": "mu_table",
+      "normalization_roundtrip": true,
+      "gradient_checks": 9,
+      "all_starts_same": true,
+      "optimizer_unchanged": true,
+      "new_policy_actual_performance_evaluated": false
+    }
+  },
+  "protected_files_unchanged": 62,
+  "simulations_launched": 0,
+  "independent_new_policy_evaluation": false,
+  "note": "Offline MLP objective optimization is not proof of actual task improvement; old Lift independent J uses a different score/range version"
+}

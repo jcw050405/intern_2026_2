@@ -1,0 +1,7 @@
+sample_id,task,state,status,J,valid_score_row,wall_seconds,worker_pid,ended_at_unix,error
+lift_pilot_00,lift,finished,completed,0.936110887497809,True,96.85128408716992,1447555,1795345424.674202,
+lift_pilot_01,lift,finished,completed,0.9721112577194715,True,105.66725747799501,1447558,1795345433.500286,
+lift_pilot_02,lift,finished,completed_physical_failure,0.0,True,89.41534571396187,1447555,1795345514.1408331,
+lift_pilot_03,lift,finished,completed,0.985535295697855,True,106.91440373985097,1447558,1795345540.4644597,
+lift_pilot_04,lift,finished,numerical_invalid,,False,101.54690480511636,1447555,1795345615.7317274,FloatingPointError('Observed tetrahedron inversion')
+lift_pilot_05,lift,finished,completed_physical_failure,0.7848432820288294,True,111.47936757421121,1447558,1795345651.9914346,

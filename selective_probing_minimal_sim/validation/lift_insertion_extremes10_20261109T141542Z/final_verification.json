@@ -1,0 +1,99 @@
+{
+  "exact_ten_requested_inputs": true,
+  "source_config_design_fingerprints_match": true,
+  "no_push_experiment": true,
+  "no_production_collection_started": true,
+  "all_ten_replayable": true,
+  "episodes": [
+    {
+      "id": "L01",
+      "replay_available": true,
+      "frames": 1245,
+      "initial_arm_zero": true,
+      "input_verified": true,
+      "timestep_s": 0.0005,
+      "keff_N_mm": 0.40877550748122754
+    },
+    {
+      "id": "L02",
+      "replay_available": true,
+      "frames": 1905,
+      "initial_arm_zero": true,
+      "input_verified": true,
+      "timestep_s": 0.0005,
+      "keff_N_mm": 1.0230880605531063
+    },
+    {
+      "id": "L03",
+      "replay_available": true,
+      "frames": 1245,
+      "initial_arm_zero": true,
+      "input_verified": true,
+      "timestep_s": 0.0005,
+      "keff_N_mm": 0.40066365520993996
+    },
+    {
+      "id": "L04",
+      "replay_available": true,
+      "frames": 1721,
+      "initial_arm_zero": true,
+      "input_verified": true,
+      "timestep_s": 0.0005,
+      "keff_N_mm": 1.0128588193494772
+    },
+    {
+      "id": "L05",
+      "replay_available": true,
+      "frames": 1245,
+      "initial_arm_zero": true,
+      "input_verified": true,
+      "timestep_s": 0.0005,
+      "keff_N_mm": 0.40877550748122754
+    },
+    {
+      "id": "I01",
+      "replay_available": true,
+      "frames": 1575,
+      "initial_arm_zero": true,
+      "input_verified": true,
+      "timestep_s": 0.00025,
+      "keff_N_mm": 0.40877550748122754
+    },
+    {
+      "id": "I02",
+      "replay_available": true,
+      "frames": 1921,
+      "initial_arm_zero": true,
+      "input_verified": true,
+      "timestep_s": 0.00025,
+      "keff_N_mm": 1.0230880605531063
+    },
+    {
+      "id": "I03",
+      "replay_available": true,
+      "frames": 2923,
+      "initial_arm_zero": true,
+      "input_verified": true,
+      "timestep_s": 0.00025,
+      "keff_N_mm": 0.40066365520993996
+    },
+    {
+      "id": "I04",
+      "replay_available": true,
+      "frames": 2962,
+      "initial_arm_zero": true,
+      "input_verified": true,
+      "timestep_s": 0.00025,
+      "keff_N_mm": 1.0128588193494772
+    },
+    {
+      "id": "I05",
+      "replay_available": true,
+      "frames": 1781,
+      "initial_arm_zero": true,
+      "input_verified": true,
+      "timestep_s": 0.00025,
+      "keff_N_mm": 0.40877550748122754
+    }
+  ]
+}

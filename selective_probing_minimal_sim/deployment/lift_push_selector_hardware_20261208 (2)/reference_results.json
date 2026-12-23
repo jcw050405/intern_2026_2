@@ -1,0 +1,1680 @@
+{
+  "passed": true,
+  "package_version": "lift_push_selector_hardware_20261208",
+  "package_path": ".",
+  "sha256_files_verified": 18,
+  "python": "3.12.3",
+  "numpy": "2.5.3",
+  "platform": "Linux-6.8.0-151-generic-x86_64-with-glibc2.39",
+  "cases": [
+    {
+      "task": "lift",
+      "condition": "C0",
+      "input_estimates": {},
+      "known_properties": [],
+      "c2_property": "mass_kg",
+      "c2_selection": {
+        "task": "lift",
+        "N": 128,
+        "D": 6,
+        "design_seed": 2026112203,
+        "bootstrap_seed": 20261116,
+        "bootstrap_resamples": 20000,
+        "bootstrap_unit": "128 complete A/AB_0..AB_5/B blocks",
+        "calc_second_order": false,
+        "score_definition": "valid original J; explicitly approved nulls ->0 in derivative only",
+        "estimates": [
+          {
+            "variable": "mass_kg",
+            "S1": 0.23212234536021856,
+            "ST": 0.512396417091801,
+            "S1_CI95": [
+              0.059105943291575494,
+              0.40791250062155465
+            ],
+            "ST_CI95": [
+              0.3652109639783969,
+              0.6727861967323132
+            ]
+          },
+          {
+            "variable": "keff_N_mm",
+            "S1": 0.05706776442447804,
+            "ST": 0.11920330623341927,
+            "S1_CI95": [
+              -0.028297590675922753,
+              0.148462632512921
+            ],
+            "ST_CI95": [
+              0.04675610614428243,
+              0.20577352662820128
+            ]
+          },
+          {
+            "variable": "mu_table",
+            "S1": 0.0034722706224516986,
+            "ST": 0.0004890448659889941,
+            "S1_CI95": [
+              -0.00022456548748551872,
+              0.009735742147278981
+            ],
+            "ST_CI95": [
+              2.744296343525646e-06,
+              0.001455346219931848
+            ]
+          },
+          {
+            "variable": "grip_force_N",
+            "S1": 0.275682195937538,
+            "ST": 0.5855547333620449,
+            "S1_CI95": [
+              0.09228683491110767,
+              0.4628531077045314
+            ],
+            "ST_CI95": [
+              0.4325532933940059,
+              0.7509661959605466
+            ]
+          },
+          {
+            "variable": "height_ratio",
+            "S1": 0.0076508863040393406,
+            "ST": 0.17686126779329145,
+            "S1_CI95": [
+              -0.0983384403745062,
+              0.1127047425457102
+            ],
+            "ST_CI95": [
+              0.0918921563035364,
+              0.27482874128415485
+            ]
+          },
+          {
+            "variable": "acceleration_m_s2",
+            "S1": -0.007182085266445615,
+            "ST": 0.0019236925398371735,
+            "S1_CI95": [
+              -0.020906304812167896,
+              0.0003440518040152754
+            ],
+            "ST_CI95": [
+              1.845990442469713e-05,
+              0.005824745825534403
+            ]
+          }
+        ],
+        "property_ST_rank": [
+          "mass_kg",
+          "keff_N_mm",
+          "mu_table"
+        ],
+        "top_minus_second_ST": 0.3931931108583817,
+        "top_minus_second_CI95": [
+          0.2140447297295747,
+          0.5804897893569957
+        ],
+        "property_top1_bootstrap_fraction": {
+          "mass_kg": 1.0,
+          "keff_N_mm": 0.0,
+          "mu_table": 0.0
+        },
+        "source": "analysis/lift_push_resume_20261123T061755Z/lift_sobol.json",
+        "selected_C2_property": "mass_kg",
+        "score_counts": {
+          "rows": 1024,
+          "complete_blocks": 128,
+          "raw_valid": 1010,
+          "raw_zero": 415,
+          "raw_positive": 595,
+          "raw_one": 44,
+          "raw_partial": 551,
+          "raw_null": 14,
+          "raw_null_causes": {
+            "tetrahedron_inversion": 14
+          },
+          "derived_zero": 429,
+          "derived_positive": 595
+        }
+      },
+      "property_units": {
+        "mass_kg": "kg",
+        "keff_N_mm": "N/mm",
+        "mu_table": "dimensionless"
+      },
+      "property_bounds": {
+        "mass_kg": [
+          0.01,
+          0.2
+        ],
+        "keff_N_mm": [
+          0.3,
+          1.0
+        ],
+        "mu_table": [
+          0.1,
+          1.0
+        ]
+      },
+      "property_combinations": 1000,
+      "grid": {
+        "points_per_unknown": 10,
+        "endpoints_included": true,
+        "weighting": "equal discrete mean",
+        "prior": "independent uniform over each unmeasured property bound"
+      },
+      "action_normalized": {
+        "grip_force_N": 0.7505519501718293,
+        "height_ratio": 0.16405995319599478,
+        "acceleration_m_s2": 0.0
+      },
+      "action_physical": {
+        "grip_force_N": 4.578146115979427,
+        "height_ratio": 0.6238269789381977,
+        "acceleration_m_s2": 0.05
+      },
+      "action_units": {
+        "grip_force_N": "N",
+        "height_ratio": "H ratio",
+        "acceleration_m_s2": "m/s^2"
+      },
+      "action_bounds": {
+        "grip_force_N": [
+          0.3,
+          6.0
+        ],
+        "height_ratio": [
+          0.55,
+          1.0
+        ],
+        "acceleration_m_s2": [
+          0.05,
+          0.2
+        ]
+      },
+      "predicted_expected_score": 0.8290724621868801,
+      "actual_task_score": null,
+      "selected_start": 6,
+      "selected_step": 41,
+      "seed": 20261124,
+      "settings": {
+        "starts": 8,
+        "updates": 50,
+        "learning_rate": 0.03,
+        "beta1": 0.9,
+        "beta2": 0.999,
+        "epsilon": 1e-08
+      },
+      "selection_rule": "Highest score among all visited points, with ties resolved by earliest start and step",
+      "model_name": "B",
+      "model_type": "Hurdle MLP",
+      "model_version": "lift_hurdle_final_20261206T081004Z",
+      "architecture": [
+        6,
+        32,
+        16,
+        1
+      ],
+      "score_version": "Lift F .3–6 N, compression margin 0",
+      "model_path": "lift_hurdle_final.npz",
+      "checkpoint_sha256": "de9cbb48ffaf806fd763a15c8c8bb24ccdf2f3b85c28589a476e8120dc43e56f",
+      "package_version": "lift_push_selector_hardware_20261208",
+      "selector_version": "projected_adam_20261117T112513Z",
+      "source_hashes": {
+        "_lift_push_core/selector.py": "45059e200e58d00e89c3766028922193352b39af01b76ef890da71651038b0fc",
+        "_lift_push_core/mlp.py": "23dad68cb10d37b9945b077d45cc877cd75c6371fdc6710d6b907e51b2179b5e"
+      },
+      "normalization": {
+        "columns": [
+          "mass_kg",
+          "keff_N_mm",
+          "mu_table",
+          "grip_force_N",
+          "height_ratio",
+          "acceleration_m_s2"
+        ],
+        "units": [
+          "kg",
+          "N/mm",
+          "dimensionless",
+          "N",
+          "H ratio",
+          "m/s^2"
+        ],
+        "bounds": [
+          [
+            0.01,
+            0.2
+          ],
+          [
+            0.3,
+            1.0
+          ],
+          [
+            0.1,
+            1.0
+          ],
+          [
+            0.3,
+            6.0
+          ],
+          [
+            0.55,
+            1.0
+          ],
+          [
+            0.05,
+            0.2
+          ]
+        ],
+        "formula": "(physical_input-low)/(high-low)",
+        "stiffness_coordinate": "design target k_eff, not calibrated realized k_eff",
+        "target": "continuous J; approved raw null -> 0 only in derived data",
+        "data_score_version": "Lift F .3–6 N, compression margin 0"
+      },
+      "selector_elapsed_s": 0.6848856470023748,
+      "evaluation_status": "Offline prediction of expected simulation task score J",
+      "expected_gate": 0.9809297753935506,
+      "expected_positive_quality": 0.8341439442571111,
+      "score_formula": "mean(gate * positive_quality) over the property grid",
+      "human_output": "Lift C0\nMeasured estimates   none\nC2 property          mass_kg\nProperty grid        1000 combinations, 10 endpoint-inclusive points per unmeasured property, equal weights\nProperty bounds\n  mass_kg                [0.01, 0.2] kg\n  keff_N_mm              [0.3, 1] N/mm\n  mu_table               [0.1, 1] dimensionless\nSelected action\n  grip_force_N           4.57814611598 N [0.3, 6], normalized 0.750551950172\n  height_ratio           0.623826978938 H ratio [0.55, 1], normalized 0.164059953196\n  acceleration_m_s2      0.05 m/s^2 [0.05, 0.2], normalized 0\nPredicted expected J  0.829072462187\n  Mean gate           0.980929775394\n  Mean positive quality  0.834143944257\n  Objective          mean(gate * positive_quality) over the property grid\nModel                B, Hurdle MLP, lift_hurdle_final_20261206T081004Z\nCheckpoint           lift_hurdle_final.npz (SHA-256 de9cbb48ffaf806fd763a15c8c8bb24ccdf2f3b85c28589a476e8120dc43e56f)\nScore version        Lift F .3–6 N, compression margin 0\nPackage version      lift_push_selector_hardware_20261208\nSelector version     projected_adam_20261117T112513Z\nProjected Adam       seed 20261124, 8 starts, 50 updates, learning rate 0.03, betas 0.9/0.999, epsilon 1e-08\nWinning start / step 6 / 41\nSelector time        0.684886 s\nOffline prediction of expected simulation task score J"
+    },
+    {
+      "task": "lift",
+      "condition": "C1",
+      "input_estimates": {
+        "mass_kg": 0.105,
+        "keff_N_mm": 0.65,
+        "mu_table": 0.55
+      },
+      "known_properties": [
+        "mass_kg",
+        "keff_N_mm",
+        "mu_table"
+      ],
+      "c2_property": "mass_kg",
+      "c2_selection": {
+        "task": "lift",
+        "N": 128,
+        "D": 6,
+        "design_seed": 2026112203,
+        "bootstrap_seed": 20261116,
+        "bootstrap_resamples": 20000,
+        "bootstrap_unit": "128 complete A/AB_0..AB_5/B blocks",
+        "calc_second_order": false,
+        "score_definition": "valid original J; explicitly approved nulls ->0 in derivative only",
+        "estimates": [
+          {
+            "variable": "mass_kg",
+            "S1": 0.23212234536021856,
+            "ST": 0.512396417091801,
+            "S1_CI95": [
+              0.059105943291575494,
+              0.40791250062155465
+            ],
+            "ST_CI95": [
+              0.3652109639783969,
+              0.6727861967323132
+            ]
+          },
+          {
+            "variable": "keff_N_mm",
+            "S1": 0.05706776442447804,
+            "ST": 0.11920330623341927,
+            "S1_CI95": [
+              -0.028297590675922753,
+              0.148462632512921
+            ],
+            "ST_CI95": [
+              0.04675610614428243,
+              0.20577352662820128
+            ]
+          },
+          {
+            "variable": "mu_table",
+            "S1": 0.0034722706224516986,
+            "ST": 0.0004890448659889941,
+            "S1_CI95": [
+              -0.00022456548748551872,
+              0.009735742147278981
+            ],
+            "ST_CI95": [
+              2.744296343525646e-06,
+              0.001455346219931848
+            ]
+          },
+          {
+            "variable": "grip_force_N",
+            "S1": 0.275682195937538,
+            "ST": 0.5855547333620449,
+            "S1_CI95": [
+              0.09228683491110767,
+              0.4628531077045314
+            ],
+            "ST_CI95": [
+              0.4325532933940059,
+              0.7509661959605466
+            ]
+          },
+          {
+            "variable": "height_ratio",
+            "S1": 0.0076508863040393406,
+            "ST": 0.17686126779329145,
+            "S1_CI95": [
+              -0.0983384403745062,
+              0.1127047425457102
+            ],
+            "ST_CI95": [
+              0.0918921563035364,
+              0.27482874128415485
+            ]
+          },
+          {
+            "variable": "acceleration_m_s2",
+            "S1": -0.007182085266445615,
+            "ST": 0.0019236925398371735,
+            "S1_CI95": [
+              -0.020906304812167896,
+              0.0003440518040152754
+            ],
+            "ST_CI95": [
+              1.845990442469713e-05,
+              0.005824745825534403
+            ]
+          }
+        ],
+        "property_ST_rank": [
+          "mass_kg",
+          "keff_N_mm",
+          "mu_table"
+        ],
+        "top_minus_second_ST": 0.3931931108583817,
+        "top_minus_second_CI95": [
+          0.2140447297295747,
+          0.5804897893569957
+        ],
+        "property_top1_bootstrap_fraction": {
+          "mass_kg": 1.0,
+          "keff_N_mm": 0.0,
+          "mu_table": 0.0
+        },
+        "source": "analysis/lift_push_resume_20261123T061755Z/lift_sobol.json",
+        "selected_C2_property": "mass_kg",
+        "score_counts": {
+          "rows": 1024,
+          "complete_blocks": 128,
+          "raw_valid": 1010,
+          "raw_zero": 415,
+          "raw_positive": 595,
+          "raw_one": 44,
+          "raw_partial": 551,
+          "raw_null": 14,
+          "raw_null_causes": {
+            "tetrahedron_inversion": 14
+          },
+          "derived_zero": 429,
+          "derived_positive": 595
+        }
+      },
+      "property_units": {
+        "mass_kg": "kg",
+        "keff_N_mm": "N/mm",
+        "mu_table": "dimensionless"
+      },
+      "property_bounds": {
+        "mass_kg": [
+          0.01,
+          0.2
+        ],
+        "keff_N_mm": [
+          0.3,
+          1.0
+        ],
+        "mu_table": [
+          0.1,
+          1.0
+        ]
+      },
+      "property_combinations": 1,
+      "grid": {
+        "points_per_unknown": 10,
+        "endpoints_included": true,
+        "weighting": "equal discrete mean",
+        "prior": "independent uniform over each unmeasured property bound"
+      },
+      "action_normalized": {
+        "grip_force_N": 0.8446421488309814,
+        "height_ratio": 0.8046628086493895,
+        "acceleration_m_s2": 0.0
+      },
+      "action_physical": {
+        "grip_force_N": 5.114460248336594,
+        "height_ratio": 0.9120982638922253,
+        "acceleration_m_s2": 0.05
+      },
+      "action_units": {
+        "grip_force_N": "N",
+        "height_ratio": "H ratio",
+        "acceleration_m_s2": "m/s^2"
+      },
+      "action_bounds": {
+        "grip_force_N": [
+          0.3,
+          6.0
+        ],
+        "height_ratio": [
+          0.55,
+          1.0
+        ],
+        "acceleration_m_s2": [
+          0.05,
+          0.2
+        ]
+      },
+      "predicted_expected_score": 0.9863095638647164,
+      "actual_task_score": null,
+      "selected_start": 5,
+      "selected_step": 46,
+      "seed": 20261124,
+      "settings": {
+        "starts": 8,
+        "updates": 50,
+        "learning_rate": 0.03,
+        "beta1": 0.9,
+        "beta2": 0.999,
+        "epsilon": 1e-08
+      },
+      "selection_rule": "Highest score among all visited points, with ties resolved by earliest start and step",
+      "model_name": "B",
+      "model_type": "Hurdle MLP",
+      "model_version": "lift_hurdle_final_20261206T081004Z",
+      "architecture": [
+        6,
+        32,
+        16,
+        1
+      ],
+      "score_version": "Lift F .3–6 N, compression margin 0",
+      "model_path": "lift_hurdle_final.npz",
+      "checkpoint_sha256": "de9cbb48ffaf806fd763a15c8c8bb24ccdf2f3b85c28589a476e8120dc43e56f",
+      "package_version": "lift_push_selector_hardware_20261208",
+      "selector_version": "projected_adam_20261117T112513Z",
+      "source_hashes": {
+        "_lift_push_core/selector.py": "45059e200e58d00e89c3766028922193352b39af01b76ef890da71651038b0fc",
+        "_lift_push_core/mlp.py": "23dad68cb10d37b9945b077d45cc877cd75c6371fdc6710d6b907e51b2179b5e"
+      },
+      "normalization": {
+        "columns": [
+          "mass_kg",
+          "keff_N_mm",
+          "mu_table",
+          "grip_force_N",
+          "height_ratio",
+          "acceleration_m_s2"
+        ],
+        "units": [
+          "kg",
+          "N/mm",
+          "dimensionless",
+          "N",
+          "H ratio",
+          "m/s^2"
+        ],
+        "bounds": [
+          [
+            0.01,
+            0.2
+          ],
+          [
+            0.3,
+            1.0
+          ],
+          [
+            0.1,
+            1.0
+          ],
+          [
+            0.3,
+            6.0
+          ],
+          [
+            0.55,
+            1.0
+          ],
+          [
+            0.05,
+            0.2
+          ]
+        ],
+        "formula": "(physical_input-low)/(high-low)",
+        "stiffness_coordinate": "design target k_eff, not calibrated realized k_eff",
+        "target": "continuous J; approved raw null -> 0 only in derived data",
+        "data_score_version": "Lift F .3–6 N, compression margin 0"
+      },
+      "selector_elapsed_s": 0.006704963016090915,
+      "evaluation_status": "Offline prediction of expected simulation task score J",
+      "expected_gate": 0.9996625850459365,
+      "expected_positive_quality": 0.9866424717890121,
+      "score_formula": "mean(gate * positive_quality) over the property grid",
+      "human_output": "Lift C1\nMeasured estimates   mass_kg=0.105 kg, keff_N_mm=0.65 N/mm, mu_table=0.55 dimensionless\nC2 property          mass_kg\nProperty grid        1 combinations, 10 endpoint-inclusive points per unmeasured property, equal weights\nProperty bounds\n  mass_kg                [0.01, 0.2] kg\n  keff_N_mm              [0.3, 1] N/mm\n  mu_table               [0.1, 1] dimensionless\nSelected action\n  grip_force_N           5.11446024834 N [0.3, 6], normalized 0.844642148831\n  height_ratio           0.912098263892 H ratio [0.55, 1], normalized 0.804662808649\n  acceleration_m_s2      0.05 m/s^2 [0.05, 0.2], normalized 0\nPredicted expected J  0.986309563865\n  Mean gate           0.999662585046\n  Mean positive quality  0.986642471789\n  Objective          mean(gate * positive_quality) over the property grid\nModel                B, Hurdle MLP, lift_hurdle_final_20261206T081004Z\nCheckpoint           lift_hurdle_final.npz (SHA-256 de9cbb48ffaf806fd763a15c8c8bb24ccdf2f3b85c28589a476e8120dc43e56f)\nScore version        Lift F .3–6 N, compression margin 0\nPackage version      lift_push_selector_hardware_20261208\nSelector version     projected_adam_20261117T112513Z\nProjected Adam       seed 20261124, 8 starts, 50 updates, learning rate 0.03, betas 0.9/0.999, epsilon 1e-08\nWinning start / step 5 / 46\nSelector time        0.006705 s\nOffline prediction of expected simulation task score J"
+    },
+    {
+      "task": "lift",
+      "condition": "C2",
+      "input_estimates": {
+        "mass_kg": 0.105
+      },
+      "known_properties": [
+        "mass_kg"
+      ],
+      "c2_property": "mass_kg",
+      "c2_selection": {
+        "task": "lift",
+        "N": 128,
+        "D": 6,
+        "design_seed": 2026112203,
+        "bootstrap_seed": 20261116,
+        "bootstrap_resamples": 20000,
+        "bootstrap_unit": "128 complete A/AB_0..AB_5/B blocks",
+        "calc_second_order": false,
+        "score_definition": "valid original J; explicitly approved nulls ->0 in derivative only",
+        "estimates": [
+          {
+            "variable": "mass_kg",
+            "S1": 0.23212234536021856,
+            "ST": 0.512396417091801,
+            "S1_CI95": [
+              0.059105943291575494,
+              0.40791250062155465
+            ],
+            "ST_CI95": [
+              0.3652109639783969,
+              0.6727861967323132
+            ]
+          },
+          {
+            "variable": "keff_N_mm",
+            "S1": 0.05706776442447804,
+            "ST": 0.11920330623341927,
+            "S1_CI95": [
+              -0.028297590675922753,
+              0.148462632512921
+            ],
+            "ST_CI95": [
+              0.04675610614428243,
+              0.20577352662820128
+            ]
+          },
+          {
+            "variable": "mu_table",
+            "S1": 0.0034722706224516986,
+            "ST": 0.0004890448659889941,
+            "S1_CI95": [
+              -0.00022456548748551872,
+              0.009735742147278981
+            ],
+            "ST_CI95": [
+              2.744296343525646e-06,
+              0.001455346219931848
+            ]
+          },
+          {
+            "variable": "grip_force_N",
+            "S1": 0.275682195937538,
+            "ST": 0.5855547333620449,
+            "S1_CI95": [
+              0.09228683491110767,
+              0.4628531077045314
+            ],
+            "ST_CI95": [
+              0.4325532933940059,
+              0.7509661959605466
+            ]
+          },
+          {
+            "variable": "height_ratio",
+            "S1": 0.0076508863040393406,
+            "ST": 0.17686126779329145,
+            "S1_CI95": [
+              -0.0983384403745062,
+              0.1127047425457102
+            ],
+            "ST_CI95": [
+              0.0918921563035364,
+              0.27482874128415485
+            ]
+          },
+          {
+            "variable": "acceleration_m_s2",
+            "S1": -0.007182085266445615,
+            "ST": 0.0019236925398371735,
+            "S1_CI95": [
+              -0.020906304812167896,
+              0.0003440518040152754
+            ],
+            "ST_CI95": [
+              1.845990442469713e-05,
+              0.005824745825534403
+            ]
+          }
+        ],
+        "property_ST_rank": [
+          "mass_kg",
+          "keff_N_mm",
+          "mu_table"
+        ],
+        "top_minus_second_ST": 0.3931931108583817,
+        "top_minus_second_CI95": [
+          0.2140447297295747,
+          0.5804897893569957
+        ],
+        "property_top1_bootstrap_fraction": {
+          "mass_kg": 1.0,
+          "keff_N_mm": 0.0,
+          "mu_table": 0.0
+        },
+        "source": "analysis/lift_push_resume_20261123T061755Z/lift_sobol.json",
+        "selected_C2_property": "mass_kg",
+        "score_counts": {
+          "rows": 1024,
+          "complete_blocks": 128,
+          "raw_valid": 1010,
+          "raw_zero": 415,
+          "raw_positive": 595,
+          "raw_one": 44,
+          "raw_partial": 551,
+          "raw_null": 14,
+          "raw_null_causes": {
+            "tetrahedron_inversion": 14
+          },
+          "derived_zero": 429,
+          "derived_positive": 595
+        }
+      },
+      "property_units": {
+        "mass_kg": "kg",
+        "keff_N_mm": "N/mm",
+        "mu_table": "dimensionless"
+      },
+      "property_bounds": {
+        "mass_kg": [
+          0.01,
+          0.2
+        ],
+        "keff_N_mm": [
+          0.3,
+          1.0
+        ],
+        "mu_table": [
+          0.1,
+          1.0
+        ]
+      },
+      "property_combinations": 100,
+      "grid": {
+        "points_per_unknown": 10,
+        "endpoints_included": true,
+        "weighting": "equal discrete mean",
+        "prior": "independent uniform over each unmeasured property bound"
+      },
+      "action_normalized": {
+        "grip_force_N": 0.5095599120149958,
+        "height_ratio": 0.4068271996805896,
+        "acceleration_m_s2": 0.0
+      },
+      "action_physical": {
+        "grip_force_N": 3.2044914984854764,
+        "height_ratio": 0.7330722398562654,
+        "acceleration_m_s2": 0.05
+      },
+      "action_units": {
+        "grip_force_N": "N",
+        "height_ratio": "H ratio",
+        "acceleration_m_s2": "m/s^2"
+      },
+      "action_bounds": {
+        "grip_force_N": [
+          0.3,
+          6.0
+        ],
+        "height_ratio": [
+          0.55,
+          1.0
+        ],
+        "acceleration_m_s2": [
+          0.05,
+          0.2
+        ]
+      },
+      "predicted_expected_score": 0.9736764605833638,
+      "actual_task_score": null,
+      "selected_start": 6,
+      "selected_step": 40,
+      "seed": 20261124,
+      "settings": {
+        "starts": 8,
+        "updates": 50,
+        "learning_rate": 0.03,
+        "beta1": 0.9,
+        "beta2": 0.999,
+        "epsilon": 1e-08
+      },
+      "selection_rule": "Highest score among all visited points, with ties resolved by earliest start and step",
+      "model_name": "B",
+      "model_type": "Hurdle MLP",
+      "model_version": "lift_hurdle_final_20261206T081004Z",
+      "architecture": [
+        6,
+        32,
+        16,
+        1
+      ],
+      "score_version": "Lift F .3–6 N, compression margin 0",
+      "model_path": "lift_hurdle_final.npz",
+      "checkpoint_sha256": "de9cbb48ffaf806fd763a15c8c8bb24ccdf2f3b85c28589a476e8120dc43e56f",
+      "package_version": "lift_push_selector_hardware_20261208",
+      "selector_version": "projected_adam_20261117T112513Z",
+      "source_hashes": {
+        "_lift_push_core/selector.py": "45059e200e58d00e89c3766028922193352b39af01b76ef890da71651038b0fc",
+        "_lift_push_core/mlp.py": "23dad68cb10d37b9945b077d45cc877cd75c6371fdc6710d6b907e51b2179b5e"
+      },
+      "normalization": {
+        "columns": [
+          "mass_kg",
+          "keff_N_mm",
+          "mu_table",
+          "grip_force_N",
+          "height_ratio",
+          "acceleration_m_s2"
+        ],
+        "units": [
+          "kg",
+          "N/mm",
+          "dimensionless",
+          "N",
+          "H ratio",
+          "m/s^2"
+        ],
+        "bounds": [
+          [
+            0.01,
+            0.2
+          ],
+          [
+            0.3,
+            1.0
+          ],
+          [
+            0.1,
+            1.0
+          ],
+          [
+            0.3,
+            6.0
+          ],
+          [
+            0.55,
+            1.0
+          ],
+          [
+            0.05,
+            0.2
+          ]
+        ],
+        "formula": "(physical_input-low)/(high-low)",
+        "stiffness_coordinate": "design target k_eff, not calibrated realized k_eff",
+        "target": "continuous J; approved raw null -> 0 only in derived data",
+        "data_score_version": "Lift F .3–6 N, compression margin 0"
+      },
+      "selector_elapsed_s": 0.055119500000728294,
+      "evaluation_status": "Offline prediction of expected simulation task score J",
+      "expected_gate": 0.998953165877395,
+      "expected_positive_quality": 0.9746531296391526,
+      "score_formula": "mean(gate * positive_quality) over the property grid",
+      "human_output": "Lift C2\nMeasured estimates   mass_kg=0.105 kg\nC2 property          mass_kg\nProperty grid        100 combinations, 10 endpoint-inclusive points per unmeasured property, equal weights\nProperty bounds\n  mass_kg                [0.01, 0.2] kg\n  keff_N_mm              [0.3, 1] N/mm\n  mu_table               [0.1, 1] dimensionless\nSelected action\n  grip_force_N           3.20449149849 N [0.3, 6], normalized 0.509559912015\n  height_ratio           0.733072239856 H ratio [0.55, 1], normalized 0.406827199681\n  acceleration_m_s2      0.05 m/s^2 [0.05, 0.2], normalized 0\nPredicted expected J  0.973676460583\n  Mean gate           0.998953165877\n  Mean positive quality  0.974653129639\n  Objective          mean(gate * positive_quality) over the property grid\nModel                B, Hurdle MLP, lift_hurdle_final_20261206T081004Z\nCheckpoint           lift_hurdle_final.npz (SHA-256 de9cbb48ffaf806fd763a15c8c8bb24ccdf2f3b85c28589a476e8120dc43e56f)\nScore version        Lift F .3–6 N, compression margin 0\nPackage version      lift_push_selector_hardware_20261208\nSelector version     projected_adam_20261117T112513Z\nProjected Adam       seed 20261124, 8 starts, 50 updates, learning rate 0.03, betas 0.9/0.999, epsilon 1e-08\nWinning start / step 6 / 40\nSelector time        0.055120 s\nOffline prediction of expected simulation task score J"
+    },
+    {
+      "task": "push",
+      "condition": "C0",
+      "input_estimates": {},
+      "known_properties": [],
+      "c2_property": "mu_table",
+      "c2_selection": {
+        "task": "push",
+        "N": 128,
+        "D": 6,
+        "design_seed": 2026112204,
+        "bootstrap_seed": 20261116,
+        "bootstrap_resamples": 20000,
+        "bootstrap_unit": "128 complete A/AB_0..AB_5/B blocks",
+        "calc_second_order": false,
+        "source": "data_collection/push_saltelli_compensation8_20261208",
+        "score_counts": {
+          "rows": 1024,
+          "complete_blocks": 128,
+          "raw_valid": 772,
+          "raw_zero": 0,
+          "raw_positive": 772,
+          "raw_one": 0,
+          "raw_partial": 772,
+          "raw_null": 252,
+          "raw_null_causes": {
+            "tetrahedron_inversion": 175,
+            "robot_environment_contact": 77
+          },
+          "derived_zero": 252,
+          "derived_positive": 772
+        },
+        "score_definition": "Observed J retained. Approved null rows receive zero in the derived array.",
+        "estimator_source": "analysis/lift_revision_resaltelli_20261122T105958Z/analyze_sobol.py",
+        "estimator_sha256": "c82a6bc4de839f7d10793664b528309ea098608dc96b5a1d43b7bd1a9938d1d8",
+        "estimates": [
+          {
+            "variable": "mass_kg",
+            "S1": -0.024961193215291527,
+            "ST": 0.35320475366252974,
+            "S1_CI95": [
+              -0.13418702447369793,
+              0.07349257677390338
+            ],
+            "ST_CI95": [
+              0.19133545783482223,
+              0.5770396061849838
+            ]
+          },
+          {
+            "variable": "keff_N_mm",
+            "S1": 0.06261447990027794,
+            "ST": 0.21223833189397998,
+            "S1_CI95": [
+              -0.03344844854560915,
+              0.17285279988742067
+            ],
+            "ST_CI95": [
+              0.10090616768322605,
+              0.36878811679234275
+            ]
+          },
+          {
+            "variable": "mu_table",
+            "S1": 0.019295778654479654,
+            "ST": 0.827029598426899,
+            "S1_CI95": [
+              -0.1778427309048819,
+              0.20504716949523838
+            ],
+            "ST_CI95": [
+              0.5695901732106677,
+              1.176982083981733
+            ]
+          },
+          {
+            "variable": "speed_m_s",
+            "S1": 0.23150344915896442,
+            "ST": 0.4552726172835924,
+            "S1_CI95": [
+              0.08106322187180395,
+              0.4074024726401363
+            ],
+            "ST_CI95": [
+              0.28409284330059265,
+              0.6711619006616816
+            ]
+          },
+          {
+            "variable": "height_ratio",
+            "S1": -0.005477567694232959,
+            "ST": 0.4212415588237496,
+            "S1_CI95": [
+              -0.12242786063939627,
+              0.10587458566617733
+            ],
+            "ST_CI95": [
+              0.22629349376279193,
+              0.6785060799894775
+            ]
+          },
+          {
+            "variable": "lateral_offset_ratio",
+            "S1": 0.05515963832630083,
+            "ST": 0.36965406206783685,
+            "S1_CI95": [
+              -0.09422309659563433,
+              0.20958869883852263
+            ],
+            "ST_CI95": [
+              0.23097422245416194,
+              0.5485620499534267
+            ]
+          }
+        ],
+        "property_ST_rank": [
+          "mu_table",
+          "mass_kg",
+          "keff_N_mm"
+        ],
+        "selected_C2_property": "mu_table",
+        "top_minus_second_ST": 0.4738248447643693,
+        "top_minus_second_CI95": [
+          0.17700059338008137,
+          0.8147452618524098
+        ],
+        "property_top1_bootstrap_fraction": {
+          "mass_kg": 0.00055,
+          "keff_N_mm": 0.0,
+          "mu_table": 0.99945
+        }
+      },
+      "property_units": {
+        "mass_kg": "kg",
+        "keff_N_mm": "N/mm",
+        "mu_table": "dimensionless"
+      },
+      "property_bounds": {
+        "mass_kg": [
+          0.01,
+          0.2
+        ],
+        "keff_N_mm": [
+          0.3,
+          1.0
+        ],
+        "mu_table": [
+          0.1,
+          1.0
+        ]
+      },
+      "property_combinations": 1000,
+      "grid": {
+        "points_per_unknown": 10,
+        "endpoints_included": true,
+        "weighting": "equal discrete mean",
+        "prior": "independent uniform over each unmeasured property bound"
+      },
+      "action_normalized": {
+        "speed_m_s": 0.0,
+        "height_ratio": 0.36368779349426983,
+        "lateral_offset_ratio": 0.0
+      },
+      "action_physical": {
+        "speed_m_s": 0.05,
+        "height_ratio": 0.6772907277229945,
+        "lateral_offset_ratio": -0.15
+      },
+      "action_units": {
+        "speed_m_s": "m/s",
+        "height_ratio": "H ratio",
+        "lateral_offset_ratio": "W ratio"
+      },
+      "action_bounds": {
+        "speed_m_s": [
+          0.05,
+          2.0
+        ],
+        "height_ratio": [
+          0.55,
+          0.9
+        ],
+        "lateral_offset_ratio": [
+          -0.15,
+          0.15
+        ]
+      },
+      "predicted_expected_score": 0.6602526408070637,
+      "actual_task_score": null,
+      "selected_start": 4,
+      "selected_step": 50,
+      "seed": 20261124,
+      "settings": {
+        "starts": 8,
+        "updates": 50,
+        "learning_rate": 0.03,
+        "beta1": 0.9,
+        "beta2": 0.999,
+        "epsilon": 1e-08
+      },
+      "selection_rule": "Highest score among all visited points, with ties resolved by earliest start and step",
+      "model_name": "M0",
+      "model_type": "single-output MSE MLP",
+      "model_version": "push_compensation8_20261208",
+      "architecture": [
+        6,
+        64,
+        32,
+        1
+      ],
+      "score_version": "Push horizontal orientation, fixed 8 mm terminal rise, unchanged J",
+      "model_path": "push_final.npz",
+      "checkpoint_sha256": "b755d58f512a0b33bfc4f34a8d22a2de294cf70873972732e6e5df03249a6b00",
+      "package_version": "lift_push_selector_hardware_20261208",
+      "selector_version": "projected_adam_20261117T112513Z",
+      "source_hashes": {
+        "_lift_push_core/selector.py": "45059e200e58d00e89c3766028922193352b39af01b76ef890da71651038b0fc",
+        "_lift_push_core/mlp.py": "23dad68cb10d37b9945b077d45cc877cd75c6371fdc6710d6b907e51b2179b5e"
+      },
+      "normalization": {
+        "columns": [
+          "mass_kg",
+          "keff_N_mm",
+          "mu_table",
+          "speed_m_s",
+          "height_ratio",
+          "lateral_offset_ratio"
+        ],
+        "units": [
+          "kg",
+          "N/mm",
+          "dimensionless",
+          "m/s command",
+          "H ratio",
+          "W ratio"
+        ],
+        "bounds": [
+          [
+            0.01,
+            0.2
+          ],
+          [
+            0.3,
+            1.0
+          ],
+          [
+            0.1,
+            1.0
+          ],
+          [
+            0.05,
+            2.0
+          ],
+          [
+            0.55,
+            0.9
+          ],
+          [
+            -0.15,
+            0.15
+          ]
+        ],
+        "formula": "(physical_input-low)/(high-low)",
+        "stiffness_coordinate": "design target k_eff, not calibrated realized k_eff",
+        "target": "continuous J; approved raw null -> 0 only in derived data",
+        "data_score_version": "Push horizontal orientation, fixed 8 mm terminal rise, unchanged J"
+      },
+      "selector_elapsed_s": 0.8201161389879417,
+      "evaluation_status": "Offline prediction of expected simulation task score J",
+      "score_formula": "mean(predicted J) over the property grid",
+      "speed_semantics": "commanded Push speed",
+      "human_output": "Push C0\nMeasured estimates   none\nC2 property          mu_table\nProperty grid        1000 combinations, 10 endpoint-inclusive points per unmeasured property, equal weights\nProperty bounds\n  mass_kg                [0.01, 0.2] kg\n  keff_N_mm              [0.3, 1] N/mm\n  mu_table               [0.1, 1] dimensionless\nSelected action\n  speed_m_s              0.05 m/s commanded [0.05, 2], normalized 0\n  height_ratio           0.677290727723 H ratio [0.55, 0.9], normalized 0.363687793494\n  lateral_offset_ratio   -0.15 W ratio [-0.15, 0.15], normalized 0\nPredicted expected J  0.660252640807\n  Objective          mean(predicted J) over the property grid\nModel                M0, single-output MSE MLP, push_compensation8_20261208\nCheckpoint           push_final.npz (SHA-256 b755d58f512a0b33bfc4f34a8d22a2de294cf70873972732e6e5df03249a6b00)\nScore version        Push horizontal orientation, fixed 8 mm terminal rise, unchanged J\nPackage version      lift_push_selector_hardware_20261208\nSelector version     projected_adam_20261117T112513Z\nProjected Adam       seed 20261124, 8 starts, 50 updates, learning rate 0.03, betas 0.9/0.999, epsilon 1e-08\nWinning start / step 4 / 50\nSelector time        0.820116 s\nOffline prediction of expected simulation task score J"
+    },
+    {
+      "task": "push",
+      "condition": "C1",
+      "input_estimates": {
+        "mass_kg": 0.105,
+        "keff_N_mm": 0.65,
+        "mu_table": 0.55
+      },
+      "known_properties": [
+        "mass_kg",
+        "keff_N_mm",
+        "mu_table"
+      ],
+      "c2_property": "mu_table",
+      "c2_selection": {
+        "task": "push",
+        "N": 128,
+        "D": 6,
+        "design_seed": 2026112204,
+        "bootstrap_seed": 20261116,
+        "bootstrap_resamples": 20000,
+        "bootstrap_unit": "128 complete A/AB_0..AB_5/B blocks",
+        "calc_second_order": false,
+        "source": "data_collection/push_saltelli_compensation8_20261208",
+        "score_counts": {
+          "rows": 1024,
+          "complete_blocks": 128,
+          "raw_valid": 772,
+          "raw_zero": 0,
+          "raw_positive": 772,
+          "raw_one": 0,
+          "raw_partial": 772,
+          "raw_null": 252,
+          "raw_null_causes": {
+            "tetrahedron_inversion": 175,
+            "robot_environment_contact": 77
+          },
+          "derived_zero": 252,
+          "derived_positive": 772
+        },
+        "score_definition": "Observed J retained. Approved null rows receive zero in the derived array.",
+        "estimator_source": "analysis/lift_revision_resaltelli_20261122T105958Z/analyze_sobol.py",
+        "estimator_sha256": "c82a6bc4de839f7d10793664b528309ea098608dc96b5a1d43b7bd1a9938d1d8",
+        "estimates": [
+          {
+            "variable": "mass_kg",
+            "S1": -0.024961193215291527,
+            "ST": 0.35320475366252974,
+            "S1_CI95": [
+              -0.13418702447369793,
+              0.07349257677390338
+            ],
+            "ST_CI95": [
+              0.19133545783482223,
+              0.5770396061849838
+            ]
+          },
+          {
+            "variable": "keff_N_mm",
+            "S1": 0.06261447990027794,
+            "ST": 0.21223833189397998,
+            "S1_CI95": [
+              -0.03344844854560915,
+              0.17285279988742067
+            ],
+            "ST_CI95": [
+              0.10090616768322605,
+              0.36878811679234275
+            ]
+          },
+          {
+            "variable": "mu_table",
+            "S1": 0.019295778654479654,
+            "ST": 0.827029598426899,
+            "S1_CI95": [
+              -0.1778427309048819,
+              0.20504716949523838
+            ],
+            "ST_CI95": [
+              0.5695901732106677,
+              1.176982083981733
+            ]
+          },
+          {
+            "variable": "speed_m_s",
+            "S1": 0.23150344915896442,
+            "ST": 0.4552726172835924,
+            "S1_CI95": [
+              0.08106322187180395,
+              0.4074024726401363
+            ],
+            "ST_CI95": [
+              0.28409284330059265,
+              0.6711619006616816
+            ]
+          },
+          {
+            "variable": "height_ratio",
+            "S1": -0.005477567694232959,
+            "ST": 0.4212415588237496,
+            "S1_CI95": [
+              -0.12242786063939627,
+              0.10587458566617733
+            ],
+            "ST_CI95": [
+              0.22629349376279193,
+              0.6785060799894775
+            ]
+          },
+          {
+            "variable": "lateral_offset_ratio",
+            "S1": 0.05515963832630083,
+            "ST": 0.36965406206783685,
+            "S1_CI95": [
+              -0.09422309659563433,
+              0.20958869883852263
+            ],
+            "ST_CI95": [
+              0.23097422245416194,
+              0.5485620499534267
+            ]
+          }
+        ],
+        "property_ST_rank": [
+          "mu_table",
+          "mass_kg",
+          "keff_N_mm"
+        ],
+        "selected_C2_property": "mu_table",
+        "top_minus_second_ST": 0.4738248447643693,
+        "top_minus_second_CI95": [
+          0.17700059338008137,
+          0.8147452618524098
+        ],
+        "property_top1_bootstrap_fraction": {
+          "mass_kg": 0.00055,
+          "keff_N_mm": 0.0,
+          "mu_table": 0.99945
+        }
+      },
+      "property_units": {
+        "mass_kg": "kg",
+        "keff_N_mm": "N/mm",
+        "mu_table": "dimensionless"
+      },
+      "property_bounds": {
+        "mass_kg": [
+          0.01,
+          0.2
+        ],
+        "keff_N_mm": [
+          0.3,
+          1.0
+        ],
+        "mu_table": [
+          0.1,
+          1.0
+        ]
+      },
+      "property_combinations": 1,
+      "grid": {
+        "points_per_unknown": 10,
+        "endpoints_included": true,
+        "weighting": "equal discrete mean",
+        "prior": "independent uniform over each unmeasured property bound"
+      },
+      "action_normalized": {
+        "speed_m_s": 0.0,
+        "height_ratio": 0.4761420384614297,
+        "lateral_offset_ratio": 0.0
+      },
+      "action_physical": {
+        "speed_m_s": 0.05,
+        "height_ratio": 0.7166497134615004,
+        "lateral_offset_ratio": -0.15
+      },
+      "action_units": {
+        "speed_m_s": "m/s",
+        "height_ratio": "H ratio",
+        "lateral_offset_ratio": "W ratio"
+      },
+      "action_bounds": {
+        "speed_m_s": [
+          0.05,
+          2.0
+        ],
+        "height_ratio": [
+          0.55,
+          0.9
+        ],
+        "lateral_offset_ratio": [
+          -0.15,
+          0.15
+        ]
+      },
+      "predicted_expected_score": 0.8472417848421461,
+      "actual_task_score": null,
+      "selected_start": 1,
+      "selected_step": 46,
+      "seed": 20261124,
+      "settings": {
+        "starts": 8,
+        "updates": 50,
+        "learning_rate": 0.03,
+        "beta1": 0.9,
+        "beta2": 0.999,
+        "epsilon": 1e-08
+      },
+      "selection_rule": "Highest score among all visited points, with ties resolved by earliest start and step",
+      "model_name": "M0",
+      "model_type": "single-output MSE MLP",
+      "model_version": "push_compensation8_20261208",
+      "architecture": [
+        6,
+        64,
+        32,
+        1
+      ],
+      "score_version": "Push horizontal orientation, fixed 8 mm terminal rise, unchanged J",
+      "model_path": "push_final.npz",
+      "checkpoint_sha256": "b755d58f512a0b33bfc4f34a8d22a2de294cf70873972732e6e5df03249a6b00",
+      "package_version": "lift_push_selector_hardware_20261208",
+      "selector_version": "projected_adam_20261117T112513Z",
+      "source_hashes": {
+        "_lift_push_core/selector.py": "45059e200e58d00e89c3766028922193352b39af01b76ef890da71651038b0fc",
+        "_lift_push_core/mlp.py": "23dad68cb10d37b9945b077d45cc877cd75c6371fdc6710d6b907e51b2179b5e"
+      },
+      "normalization": {
+        "columns": [
+          "mass_kg",
+          "keff_N_mm",
+          "mu_table",
+          "speed_m_s",
+          "height_ratio",
+          "lateral_offset_ratio"
+        ],
+        "units": [
+          "kg",
+          "N/mm",
+          "dimensionless",
+          "m/s command",
+          "H ratio",
+          "W ratio"
+        ],
+        "bounds": [
+          [
+            0.01,
+            0.2
+          ],
+          [
+            0.3,
+            1.0
+          ],
+          [
+            0.1,
+            1.0
+          ],
+          [
+            0.05,
+            2.0
+          ],
+          [
+            0.55,
+            0.9
+          ],
+          [
+            -0.15,
+            0.15
+          ]
+        ],
+        "formula": "(physical_input-low)/(high-low)",
+        "stiffness_coordinate": "design target k_eff, not calibrated realized k_eff",
+        "target": "continuous J; approved raw null -> 0 only in derived data",
+        "data_score_version": "Push horizontal orientation, fixed 8 mm terminal rise, unchanged J"
+      },
+      "selector_elapsed_s": 0.0051345220126677305,
+      "evaluation_status": "Offline prediction of expected simulation task score J",
+      "score_formula": "mean(predicted J) over the property grid",
+      "speed_semantics": "commanded Push speed",
+      "human_output": "Push C1\nMeasured estimates   mass_kg=0.105 kg, keff_N_mm=0.65 N/mm, mu_table=0.55 dimensionless\nC2 property          mu_table\nProperty grid        1 combinations, 10 endpoint-inclusive points per unmeasured property, equal weights\nProperty bounds\n  mass_kg                [0.01, 0.2] kg\n  keff_N_mm              [0.3, 1] N/mm\n  mu_table               [0.1, 1] dimensionless\nSelected action\n  speed_m_s              0.05 m/s commanded [0.05, 2], normalized 0\n  height_ratio           0.716649713462 H ratio [0.55, 0.9], normalized 0.476142038461\n  lateral_offset_ratio   -0.15 W ratio [-0.15, 0.15], normalized 0\nPredicted expected J  0.847241784842\n  Objective          mean(predicted J) over the property grid\nModel                M0, single-output MSE MLP, push_compensation8_20261208\nCheckpoint           push_final.npz (SHA-256 b755d58f512a0b33bfc4f34a8d22a2de294cf70873972732e6e5df03249a6b00)\nScore version        Push horizontal orientation, fixed 8 mm terminal rise, unchanged J\nPackage version      lift_push_selector_hardware_20261208\nSelector version     projected_adam_20261117T112513Z\nProjected Adam       seed 20261124, 8 starts, 50 updates, learning rate 0.03, betas 0.9/0.999, epsilon 1e-08\nWinning start / step 1 / 46\nSelector time        0.005135 s\nOffline prediction of expected simulation task score J"
+    },
+    {
+      "task": "push",
+      "condition": "C2",
+      "input_estimates": {
+        "mu_table": 0.55
+      },
+      "known_properties": [
+        "mu_table"
+      ],
+      "c2_property": "mu_table",
+      "c2_selection": {
+        "task": "push",
+        "N": 128,
+        "D": 6,
+        "design_seed": 2026112204,
+        "bootstrap_seed": 20261116,
+        "bootstrap_resamples": 20000,
+        "bootstrap_unit": "128 complete A/AB_0..AB_5/B blocks",
+        "calc_second_order": false,
+        "source": "data_collection/push_saltelli_compensation8_20261208",
+        "score_counts": {
+          "rows": 1024,
+          "complete_blocks": 128,
+          "raw_valid": 772,
+          "raw_zero": 0,
+          "raw_positive": 772,
+          "raw_one": 0,
+          "raw_partial": 772,
+          "raw_null": 252,
+          "raw_null_causes": {
+            "tetrahedron_inversion": 175,
+            "robot_environment_contact": 77
+          },
+          "derived_zero": 252,
+          "derived_positive": 772
+        },
+        "score_definition": "Observed J retained. Approved null rows receive zero in the derived array.",
+        "estimator_source": "analysis/lift_revision_resaltelli_20261122T105958Z/analyze_sobol.py",
+        "estimator_sha256": "c82a6bc4de839f7d10793664b528309ea098608dc96b5a1d43b7bd1a9938d1d8",
+        "estimates": [
+          {
+            "variable": "mass_kg",
+            "S1": -0.024961193215291527,
+            "ST": 0.35320475366252974,
+            "S1_CI95": [
+              -0.13418702447369793,
+              0.07349257677390338
+            ],
+            "ST_CI95": [
+              0.19133545783482223,
+              0.5770396061849838
+            ]
+          },
+          {
+            "variable": "keff_N_mm",
+            "S1": 0.06261447990027794,
+            "ST": 0.21223833189397998,
+            "S1_CI95": [
+              -0.03344844854560915,
+              0.17285279988742067
+            ],
+            "ST_CI95": [
+              0.10090616768322605,
+              0.36878811679234275
+            ]
+          },
+          {
+            "variable": "mu_table",
+            "S1": 0.019295778654479654,
+            "ST": 0.827029598426899,
+            "S1_CI95": [
+              -0.1778427309048819,
+              0.20504716949523838
+            ],
+            "ST_CI95": [
+              0.5695901732106677,
+              1.176982083981733
+            ]
+          },
+          {
+            "variable": "speed_m_s",
+            "S1": 0.23150344915896442,
+            "ST": 0.4552726172835924,
+            "S1_CI95": [
+              0.08106322187180395,
+              0.4074024726401363
+            ],
+            "ST_CI95": [
+              0.28409284330059265,
+              0.6711619006616816
+            ]
+          },
+          {
+            "variable": "height_ratio",
+            "S1": -0.005477567694232959,
+            "ST": 0.4212415588237496,
+            "S1_CI95": [
+              -0.12242786063939627,
+              0.10587458566617733
+            ],
+            "ST_CI95": [
+              0.22629349376279193,
+              0.6785060799894775
+            ]
+          },
+          {
+            "variable": "lateral_offset_ratio",
+            "S1": 0.05515963832630083,
+            "ST": 0.36965406206783685,
+            "S1_CI95": [
+              -0.09422309659563433,
+              0.20958869883852263
+            ],
+            "ST_CI95": [
+              0.23097422245416194,
+              0.5485620499534267
+            ]
+          }
+        ],
+        "property_ST_rank": [
+          "mu_table",
+          "mass_kg",
+          "keff_N_mm"
+        ],
+        "selected_C2_property": "mu_table",
+        "top_minus_second_ST": 0.4738248447643693,
+        "top_minus_second_CI95": [
+          0.17700059338008137,
+          0.8147452618524098
+        ],
+        "property_top1_bootstrap_fraction": {
+          "mass_kg": 0.00055,
+          "keff_N_mm": 0.0,
+          "mu_table": 0.99945
+        }
+      },
+      "property_units": {
+        "mass_kg": "kg",
+        "keff_N_mm": "N/mm",
+        "mu_table": "dimensionless"
+      },
+      "property_bounds": {
+        "mass_kg": [
+          0.01,
+          0.2
+        ],
+        "keff_N_mm": [
+          0.3,
+          1.0
+        ],
+        "mu_table": [
+          0.1,
+          1.0
+        ]
+      },
+      "property_combinations": 100,
+      "grid": {
+        "points_per_unknown": 10,
+        "endpoints_included": true,
+        "weighting": "equal discrete mean",
+        "prior": "independent uniform over each unmeasured property bound"
+      },
+      "action_normalized": {
+        "speed_m_s": 0.0,
+        "height_ratio": 0.5092289360441917,
+        "lateral_offset_ratio": 0.0
+      },
+      "action_physical": {
+        "speed_m_s": 0.05,
+        "height_ratio": 0.7282301276154671,
+        "lateral_offset_ratio": -0.15
+      },
+      "action_units": {
+        "speed_m_s": "m/s",
+        "height_ratio": "H ratio",
+        "lateral_offset_ratio": "W ratio"
+      },
+      "action_bounds": {
+        "speed_m_s": [
+          0.05,
+          2.0
+        ],
+        "height_ratio": [
+          0.55,
+          0.9
+        ],
+        "lateral_offset_ratio": [
+          -0.15,
+          0.15
+        ]
+      },
+      "predicted_expected_score": 0.7352781718042474,
+      "actual_task_score": null,
+      "selected_start": 1,
+      "selected_step": 25,
+      "seed": 20261124,
+      "settings": {
+        "starts": 8,
+        "updates": 50,
+        "learning_rate": 0.03,
+        "beta1": 0.9,
+        "beta2": 0.999,
+        "epsilon": 1e-08
+      },
+      "selection_rule": "Highest score among all visited points, with ties resolved by earliest start and step",
+      "model_name": "M0",
+      "model_type": "single-output MSE MLP",
+      "model_version": "push_compensation8_20261208",
+      "architecture": [
+        6,
+        64,
+        32,
+        1
+      ],
+      "score_version": "Push horizontal orientation, fixed 8 mm terminal rise, unchanged J",
+      "model_path": "push_final.npz",
+      "checkpoint_sha256": "b755d58f512a0b33bfc4f34a8d22a2de294cf70873972732e6e5df03249a6b00",
+      "package_version": "lift_push_selector_hardware_20261208",
+      "selector_version": "projected_adam_20261117T112513Z",
+      "source_hashes": {
+        "_lift_push_core/selector.py": "45059e200e58d00e89c3766028922193352b39af01b76ef890da71651038b0fc",
+        "_lift_push_core/mlp.py": "23dad68cb10d37b9945b077d45cc877cd75c6371fdc6710d6b907e51b2179b5e"
+      },
+      "normalization": {
+        "columns": [
+          "mass_kg",
+          "keff_N_mm",
+          "mu_table",
+          "speed_m_s",
+          "height_ratio",
+          "lateral_offset_ratio"
+        ],
+        "units": [
+          "kg",
+          "N/mm",
+          "dimensionless",
+          "m/s command",
+          "H ratio",
+          "W ratio"
+        ],
+        "bounds": [
+          [
+            0.01,
+            0.2
+          ],
+          [
+            0.3,
+            1.0
+          ],
+          [
+            0.1,
+            1.0
+          ],
+          [
+            0.05,
+            2.0
+          ],
+          [
+            0.55,
+            0.9
+          ],
+          [
+            -0.15,
+            0.15
+          ]
+        ],
+        "formula": "(physical_input-low)/(high-low)",
+        "stiffness_coordinate": "design target k_eff, not calibrated realized k_eff",
+        "target": "continuous J; approved raw null -> 0 only in derived data",
+        "data_score_version": "Push horizontal orientation, fixed 8 mm terminal rise, unchanged J"
+      },
+      "selector_elapsed_s": 0.07456376001937315,
+      "evaluation_status": "Offline prediction of expected simulation task score J",
+      "score_formula": "mean(predicted J) over the property grid",
+      "speed_semantics": "commanded Push speed",
+      "human_output": "Push C2\nMeasured estimates   mu_table=0.55 dimensionless\nC2 property          mu_table\nProperty grid        100 combinations, 10 endpoint-inclusive points per unmeasured property, equal weights\nProperty bounds\n  mass_kg                [0.01, 0.2] kg\n  keff_N_mm              [0.3, 1] N/mm\n  mu_table               [0.1, 1] dimensionless\nSelected action\n  speed_m_s              0.05 m/s commanded [0.05, 2], normalized 0\n  height_ratio           0.728230127615 H ratio [0.55, 0.9], normalized 0.509228936044\n  lateral_offset_ratio   -0.15 W ratio [-0.15, 0.15], normalized 0\nPredicted expected J  0.735278171804\n  Objective          mean(predicted J) over the property grid\nModel                M0, single-output MSE MLP, push_compensation8_20261208\nCheckpoint           push_final.npz (SHA-256 b755d58f512a0b33bfc4f34a8d22a2de294cf70873972732e6e5df03249a6b00)\nScore version        Push horizontal orientation, fixed 8 mm terminal rise, unchanged J\nPackage version      lift_push_selector_hardware_20261208\nSelector version     projected_adam_20261117T112513Z\nProjected Adam       seed 20261124, 8 starts, 50 updates, learning rate 0.03, betas 0.9/0.999, epsilon 1e-08\nWinning start / step 1 / 25\nSelector time        0.074564 s\nOffline prediction of expected simulation task score J"
+    }
+  ],
+  "valid_selections": 6,
+  "normalization_roundtrip": true,
+  "information_barriers": true,
+  "predictions_verified": true,
+  "simulation_runs": 0,
+  "robot_commands": 0,
+  "absent_modules_in_isolated_venv": {
+    "mujoco": true,
+    "rclpy": true,
+    "rospy": true,
+    "can": true
+  },
+  "push_reference_verified": true
+}

@@ -1,0 +1,6 @@
+{
+  "qpos": true,
+  "qvel": true,
+  "ctrl": true,
+  "integration": true
+}

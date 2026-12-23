@@ -1,0 +1,80 @@
+[
+  {
+    "label": "grasp_solver_tight_dt1",
+    "returncode": 0,
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "-u",
+      "validation/physics_20261017T222101/run_diagnostic.py",
+      "--label",
+      "grasp_solver_tight_dt1",
+      "--task",
+      "grasp",
+      "--dt",
+      "0.001",
+      "--iterations",
+      "200",
+      "--tolerance",
+      "1e-10"
+    ]
+  },
+  {
+    "label": "grasp_solver_tight_dt025",
+    "returncode": 0,
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "-u",
+      "validation/physics_20261017T222101/run_diagnostic.py",
+      "--label",
+      "grasp_solver_tight_dt025",
+      "--task",
+      "grasp",
+      "--dt",
+      "0.00025",
+      "--iterations",
+      "200",
+      "--tolerance",
+      "1e-10"
+    ]
+  },
+  {
+    "label": "compression_solver_tight",
+    "returncode": 0,
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "-u",
+      "validation/physics_20261017T222101/run_diagnostic.py",
+      "--label",
+      "compression_solver_tight",
+      "--task",
+      "compression",
+      "--dt",
+      "0.001",
+      "--iterations",
+      "200",
+      "--tolerance",
+      "1e-10"
+    ]
+  },
+  {
+    "label": "arm_loaded_state_no_contact",
+    "returncode": 0,
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "-u",
+      "validation/physics_20261017T222101/run_diagnostic.py",
+      "--label",
+      "arm_loaded_state_no_contact",
+      "--task",
+      "arm_hold",
+      "--dt",
+      "0.001",
+      "--arm-state",
+      "loaded_final"
+    ]
+  }
+]

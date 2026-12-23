@@ -1,0 +1,114 @@
+[
+  {
+    "label": "wide_dt05_a",
+    "status": "executed",
+    "returncode": 0,
+    "origin": "initial single physics episode"
+  },
+  {
+    "label": "wide_dt05_b",
+    "status": "executed",
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/insertion_task.py",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/insertion_minimal_20261020T160502/wide_dt05_b",
+      "--dt",
+      ".0005"
+    ],
+    "start_unix": 1792512698.4438703,
+    "returncode": 0,
+    "end_unix": 1792512731.63182
+  },
+  {
+    "label": "wide_dt05_c",
+    "status": "executed",
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/insertion_task.py",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/insertion_minimal_20261020T160502/wide_dt05_c",
+      "--dt",
+      ".0005"
+    ],
+    "start_unix": 1792512698.4442444,
+    "returncode": 0,
+    "end_unix": 1792512731.3782754
+  },
+  {
+    "label": "wide_dt025",
+    "status": "executed",
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/insertion_task.py",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/insertion_minimal_20261020T160502/wide_dt025",
+      "--dt",
+      ".00025"
+    ],
+    "start_unix": 1792512698.444716,
+    "returncode": 0,
+    "end_unix": 1792512759.9889631
+  },
+  {
+    "label": "lift_regression",
+    "status": "executed",
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/lift_task.py",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/insertion_minimal_20261020T160502/lift_regression"
+    ],
+    "start_unix": 1792512731.3779852,
+    "returncode": 0,
+    "end_unix": 1792512807.648506
+  },
+  {
+    "label": "push_regression",
+    "status": "executed",
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/push_task.py",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/insertion_minimal_20261020T160502/push_regression"
+    ],
+    "start_unix": 1792512731.6316762,
+    "returncode": 0,
+    "end_unix": 1792512765.4631326
+  },
+  {
+    "label": "wide_dt05_final",
+    "purpose": "post-review error-path fixes default-trajectory regression",
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/insertion_task.py",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/insertion_minimal_20261020T160502/wide_dt05_final"
+    ],
+    "start_unix": 1792512835.0700862,
+    "returncode": 0,
+    "end_unix": 1792512866.949195,
+    "status": "executed"
+  },
+  {
+    "label": "wide_dt05_verified",
+    "purpose": "final rotation-vs-tilt observation-definition fix; last approved slot",
+    "start_unix": 1792513228.609537,
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/insertion_task.py",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/insertion_minimal_20261020T160502/wide_dt05_verified"
+    ],
+    "returncode": 0,
+    "status": "executed",
+    "end_unix": 1792513260.1356897
+  }
+]

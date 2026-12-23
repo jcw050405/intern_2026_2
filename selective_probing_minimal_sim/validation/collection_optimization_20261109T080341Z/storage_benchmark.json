@@ -1,0 +1,35 @@
+{
+  "method": "offline lossless conversion of existing contact records; not incremental episode runtime",
+  "contacts": [
+    {
+      "id": "P01",
+      "source_bytes": 85228557,
+      "compressed_bytes": 20267550,
+      "records": 80548,
+      "wall_seconds": 3.9613964459858835,
+      "all_records_equal": true
+    },
+    {
+      "id": "P04",
+      "source_bytes": 65431262,
+      "compressed_bytes": 15062824,
+      "records": 61993,
+      "wall_seconds": 3.029691101051867,
+      "all_records_equal": true
+    },
+    {
+      "id": "P06",
+      "source_bytes": 135277966,
+      "compressed_bytes": 33112625,
+      "records": 125987,
+      "wall_seconds": 6.233,
+      "all_records_equal": true
+    }
+  ],
+  "npz_P06": {
+    "frames": 3317,
+    "keys": 22,
+    "all_arrays_equal": true,
+    "bytes": 35105632
+  }
+}

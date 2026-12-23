@@ -1,0 +1,10 @@
+{
+  "rows": 294,
+  "scenarios": 98,
+  "cached_calibrations": 93,
+  "original_source_hashes": 168,
+  "original_means_verified": true,
+  "same_oracle_inputs": true,
+  "exact_original_selector_reproduction": true,
+  "repeat_baseline_physics": 0
+}

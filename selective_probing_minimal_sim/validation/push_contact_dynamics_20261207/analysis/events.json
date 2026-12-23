@@ -1,0 +1,62 @@
+[
+  {
+    "case": "grid_v005_h075",
+    "J": 0.8935641804603909,
+    "status": "completed",
+    "first_contact_s": 10.552000000001405,
+    "push_start_s": 10.552000000001405,
+    "push_end_s": 11.952000000003116,
+    "retreat_s": 11.952000000003116,
+    "first_environment_contact_s": null,
+    "before_start_s": 10.3020000000011,
+    "last_s": 12.435500000003707,
+    "mesh_timing_max_error_m": 0.0,
+    "step_count": 4268,
+    "contact_points": 4438
+  },
+  {
+    "case": "grid_v010_h075",
+    "J": 0.9066746731481318,
+    "status": "completed",
+    "first_contact_s": 10.552000000001405,
+    "push_start_s": 10.552000000001405,
+    "push_end_s": 11.25200000000226,
+    "retreat_s": 11.25200000000226,
+    "first_environment_contact_s": null,
+    "before_start_s": 10.3020000000011,
+    "last_s": 11.583500000002665,
+    "mesh_timing_max_error_m": 0.0,
+    "step_count": 2564,
+    "contact_points": 2650
+  },
+  {
+    "case": "grid_v020_h065",
+    "J": null,
+    "status": "physical_stop",
+    "first_contact_s": 10.338000000001143,
+    "push_start_s": 10.338000000001143,
+    "push_end_s": 10.628500000001498,
+    "retreat_s": null,
+    "first_environment_contact_s": 10.628500000001498,
+    "before_start_s": 10.088000000000838,
+    "last_s": 10.628000000001498,
+    "mesh_timing_max_error_m": 0.0,
+    "step_count": 1081,
+    "contact_points": 1024
+  },
+  {
+    "case": "grid_v020_h075",
+    "J": 0.09468387957681611,
+    "status": "completed",
+    "first_contact_s": 10.552000000001405,
+    "push_start_s": 10.552000000001405,
+    "push_end_s": 10.902000000001832,
+    "retreat_s": 10.902000000001832,
+    "first_environment_contact_s": null,
+    "before_start_s": 10.3020000000011,
+    "last_s": 11.215000000002215,
+    "mesh_timing_max_error_m": 0.0,
+    "step_count": 1827,
+    "contact_points": 1258
+  }
+]

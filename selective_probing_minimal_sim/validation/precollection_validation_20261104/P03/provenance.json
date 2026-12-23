@@ -1,0 +1,40 @@
+{
+  "mujoco": "3.13.0",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "executable": "/home/rllab/selective_probing_sim/.venv/bin/python",
+  "host": "rllab-pc",
+  "configuration_source": "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/inputs/P03.json",
+  "configuration_sha256": "df2007f0541f6a9476db15c283d2e8e5d9727ccf51976dd84c4ba0eaace5e52d",
+  "calibration_source": "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/calibrations/m200g_k0.4/calibration.json",
+  "calibration_sha256": "185a72524e6033040b0d33bbef8bc235f61d33d20872255a962a3cdf08184955",
+  "sources": {
+    "research_tasks.py": "8a3e2877d371ba0665091b7d3029c78fccee76930d19fe48a828ec97deb7b92c",
+    "research_spec.py": "f6bc2c4997b87ef94455c64829b032ea6d16a01b8d81824871b21b5e3de6cc07",
+    "build_piper_scene.py": "24f405fe267cfd58ddbeb159986c7314a5237d9ab724f211b13d563cadb6a223",
+    "episode_log.py": "15b5373bb136c30c0ba0c524ac975087639ffef4d77fd8f5811edaf13e801f01",
+    "sim_observation.py": "f7971b2727a1bda2d94304d37106c1f2af6c26bbdce31a0495c4617b923341db",
+    "push_observation.py": "cf980ea0a3a3c9d865e92fa213475fe6932920bc42dbecc217fee2fa175dea6b",
+    "insertion_observation.py": "a5042b75002d55463349c66c0c8a086ced0ce6bd4f2cb09a4f0fa673c4157cf8",
+    "grasp_insertion_geometry.py": "c3aa501cefef1d782e45284c49fe002e2103d9c3df2a6cdfac171ff6c3274dfa"
+  },
+  "robot_sha256": "a7b5b5d3b2a68d5c553b2ee9665d54a422bd8bf1fa6f3251bc11834993d37098",
+  "coordinates": {
+    "state": "t after step",
+    "force": "t-dt applied normals",
+    "W": "initial world y closing width",
+    "H": "initial world z height",
+    "EE": "link6 wrist; pad transform from actual robot model",
+    "shape": "max positive whole-object closing-axis width reduction / W",
+    "depth": "mouth minus minimum node z inside finite aperture, not volume fraction"
+  },
+  "real_sensor_data": "not collected; simulator truth initial alignment; D435i integration outside B3\u2013B5",
+  "command": [
+    "/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py",
+    "--task",
+    "lift",
+    "--config",
+    "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/inputs/P03.json",
+    "--output",
+    "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/P03"
+  ]
+}

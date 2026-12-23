@@ -1,0 +1,14 @@
+{
+  "status": "개발용 임시값 — 승인된 Drag 범위 안의 단일 명령, 파지 판정과 평가 계수 미정",
+  "scene_config": "drag_scene_development.json",
+  "final_gap_ratio_W0": 0.9,
+  "grasp_height_ratio_H0": 0.5,
+  "closing_gap_speed_m_s": 0.007,
+  "drag_command_distance_m": 0.07,
+  "drag_speed_m_s": 0.02,
+  "prepose_speed_m_s": 0.02,
+  "release_opening_gap_speed_m_s": 0.04,
+  "post_release_observation_s": 0.3,
+  "settle_s": 0.5,
+  "record_every_steps": 10
+}

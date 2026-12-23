@@ -1,0 +1,37 @@
+<mujoco model="selective_probing_minimal_development">
+  <compiler autolimits="true"/>
+  <option timestep="0.001" integrator="discrete" solver="CG" tolerance="1e-6"/>
+  <size memory="10M"/>
+
+  <worldbody>
+    <light pos="0 0 0.4"/>
+    <geom name="table" type="plane" size="0.3 0.3 0.01" rgba="0.7 0.7 0.7 1" friction="0.5 0.005 0.0001"/>
+
+    <!-- 30 mm development cube; grid coordinates are centered about pos.
+         Keep the lower face 0.5 mm above the table, with no lateral offset. -->
+    <flexcomp name="block" type="grid" dim="3" count="4 4 4"
+              spacing="0.01 0.01 0.01" pos="0 0 0.0155"
+              mass="0.03" radius="0.0003" rgba="0.2 0.65 0.8 0.9">
+      <contact condim="3" friction="0.5 0.005 0.0001" selfcollide="none"
+               solref="0.01 1" solimp="0.95 0.99 0.0001"/>
+      <elasticity young="50000" poisson="0.2" damping="0.01"/>
+    </flexcomp>
+
+    <!-- Simple flat fingers; position controls stay at zero during smoke test. -->
+    <body name="left_finger" pos="-0.024 0 0.015">
+      <joint name="left_slide" type="slide" axis="1 0 0" range="0 0.012" damping="2"/>
+      <geom name="left_pad" type="box" size="0.003 0.018 0.014" mass="0.1"
+            rgba="0.2 0.2 0.2 1" friction="0.5 0.005 0.0001"/>
+    </body>
+    <body name="right_finger" pos="0.024 0 0.015">
+      <joint name="right_slide" type="slide" axis="-1 0 0" range="0 0.012" damping="2"/>
+      <geom name="right_pad" type="box" size="0.003 0.018 0.014" mass="0.1"
+            rgba="0.2 0.2 0.2 1" friction="0.5 0.005 0.0001"/>
+    </body>
+  </worldbody>
+
+  <actuator>
+    <position name="left_close" joint="left_slide" kp="500" ctrlrange="0 0.012"/>
+    <position name="right_close" joint="right_slide" kp="500" ctrlrange="0 0.012"/>
+  </actuator>
+</mujoco>

@@ -1,0 +1,67 @@
+# MuJoCo simulation status / technical handoff
+
+**Source:** `docs/source/MuJoCo_시뮬레이션_구축과_실험_현황_2026-10-07.md` (written 2026-10-07; captures a run halted 2026-10-04). This is *historical test evidence*, not a verified inventory of every file on the current desktop.
+
+## Device separation
+- Simulation desktop host: `rllab-pc`, user home `/home/rllab/`.
+- Real PiPER/CAN/ROS2 Jazzy works on **a different Ubuntu laptop**.
+- Terminal evidence on this desktop, 2026-10-17: `/home/rllab/selective_probing_minimal_sim/` exists and contains `minimal_scene/` and `robot_models/`. There is no `~/agx_arm_ws` on the desktop. Searches did not find local ROS2 workspaces/packages or `/opt/ros` distro installations. This is expected given the two-machine split.
+
+## Paths and versions from original simulation record
+- Project: `~/selective_probing_minimal_sim/minimal_scene`.
+- Python virtual env: `~/selective_probing_sim/.venv` (Python 3.12, MuJoCo 3.13.0 in historical run; recheck locally).
+- MuJoCo Menagerie PiPER model: `robot_models/mujoco_menagerie/agilex_piper`, Git commit `4d038b3feae26ec82b46a4d586379114012a8ac7` (historical pinned revision).
+- A separate execution sandbox used temporary `/tmp/selective_probe_mj_env`; that environment is **not** a persistent user-PC path.
+- Generated scene XMLs contain absolute mesh paths. Rebuild them with the local generation script instead of assuming they are relocatable.
+- Some source edits and all viability checkpoint data were produced in an earlier isolated work session; the original record explicitly warns they may not be present on the user's desktop. Inspect actual local files before assuming otherwise.
+
+## Historically used code and assets
+Main files named in the record (some may be absent from the current local tree):
+- `build_piper_scene.py` — constructs table + 3D flex block into Menagerie PiPER scene.
+- `grasp_development.py`, `push_development.py`, `drag_development.py` — old per-task development episodes.
+- `episode_record.py` — captures per-run configuration, generated XML, truth CSV, summary and hashes.
+- `integrated_material_check.py` — tests integrated material responses.
+- `minimal_viability.py`, `analyze_viability.py` — incomplete early viability sweep and analysis.
+- `config/development.json` — common settings; per-task `piper_visual_demo.json`, `push_scene_development.json`, `drag_scene_development.json` override some values.
+- `config/viability_sweep_development.json` — halted Grasp/Drag sweep settings.
+- `reference_results/recorded_suite/`, `reference_results/integrated_material_check/` — historical packaged example result paths.
+- `minimal_scene/results/minimal_viability/pilot/`, `full/` — results from a **separately saved checkpoint ZIP**; may not exist on current desktop.
+
+## Development model settings — historical, NOT physical measurements
+- Soft block 30×30×30 mm, 30 g, 4×4×4 flex mesh, Poisson ratio 0.2.
+- Grasp sweep E: 10 / 30 / 50 kPa; MuJoCo Young's modulus specified in Pa.
+- Rayleigh damping baseline 0.01 s.
+- Gripper/table friction set on collision geoms; verified independently on selected conditions.
+- Gripper position-drive `kp = 2000 N/m` in demonstration/task scenes; NOT a calibrated PiPER gripper force limitation.
+- Integration discrete, 1 ms time step; penetration and timestep sensitivity unresolved.
+
+## What was actually checked historically
+1. Minimal two-finger compression/release model rendered and deformation was observable. Simplified scene width (settled / held compressed / recovered) about 30.046 / 29.625 / 30.048 mm.
+2. Independent application of gripper/table friction coefficient settings checked at relevant contact pair configurations.
+3. In integrated PiPER compression, E 10→50 kPa reduced width compression ~1.068→0.306 mm; larger damping 0.01→0.1 s slowed initial post-opening recovery. These were one-factor developmental checks, not a physical fitting result.
+4. Simple one-finger table slide: mu_table 0.2 versus 0.8, object displacement ~24 mm in both, mean position servo outputs ~0.0638 versus 0.0888 N. **Position servo output is not an experimentally measured friction/contact force.**
+5. Menagerie PiPER compiled, gripper opened/closed, flex contact/deformation visible; real-pad/contact fidelity is unvalidated.
+6. Old Grasp development execution (width 0.9 W0, height 0.55 H0, closing speed 7 mm/s, lifting 20 mm/s, aim height 50 mm, hold 4 s): object bottom ~49.89 mm at end of rise, ~32.45 mm after hold. Pad also moved down ~6.34 mm; do not label it a successful lift without validity criteria.
+7. Old Push execution: commanded 70 mm at 20 mm/s; object moved 66.63 mm with target-plane error 3.395 mm at 0.3 s after release. Development demonstration only.
+8. Old Drag execution: commanded 70 mm at 20 mm/s; wrist ~68.31 mm/object ~68.60 mm; final error 1.417 mm, grip-maintenance validity not settled.
+9. Gripper friction 0.5→0.1 gave relative displacement ~1.315→28.634 mm with finger-contact diagnostic fraction still 1.0. **Continued contact is not proof of maintained grasp.**
+10. Logging approach captured run config, raw CSV, XML, metrics, summary, hashes; physical camera and real-sensor inputs were `not_collected`.
+
+## Halted viability sweep — do not misreport
+- Config: `config/viability_sweep_development.json`, old Grasp/Drag design.
+- Grasp: 3 E values × 3 mu_grip values × 5 widths (0.80/0.85/0.90/0.95/1.00 W0) = **45 planned / 45 completed**.
+- Drag: 3 mu_grip × 3 mu_table × 5 widths = **45 planned / 0 completed**.
+- Four pilot cases were recorded separately; incomplete Drag directories existed but do NOT count as finished.
+- Full Grasp metric rows: 45; empty warning counters do **not** imply physical validity.
+- Contact maximum penetration across Grasp conditions ~0.727–7.399 mm. Maximum 7.399 mm in E10kPa/mu_grip0.3/0.85W0; very high for 30 mm object, requires model/solver inspection.
+- End-of-hold object-bottom height ranged roughly -2.294–43.631 mm (negative means lower than table); do not assign success labels from this without validity review.
+- 16/45 old conditions once attained nominal 50 mm height; no approved tolerance plus 4 s hold success classification.
+- `analyze_viability.py` aims to compare 9×5 raw metrics but 90-run joint analysis was NOT completed. +2 mm initial-x perturbation was configured but not run.
+- Previous `minimal_viability.py --mode full` would stop if output directory already exists; if old sweep were ever resumed, idempotent/resume logic is needed first. However **do not resume obsolete Drag automatically** because the current task design replaced it with Insertion.
+
+## Consequences for today's work
+- Current source research design is Lift/Push/Insertion, m/k_eff/mu_table; old Grasp/Drag and E/c inputs are engineering history.
+- Current task and property definitions have NOT been implemented in the historical `2026-10-07` simulation record as a complete evaluated pipeline.
+- First inspect what files/code/results actually reside on the desktop; then plan only targeted migration of reusable code (MuJoCo scene, PiPER model, logging, Push) to the new design.
+- Prioritize physical plausibility (penetration, floating/falling below table, gripper and object relative motion, timestep convergence) before major thousands-of-run Sobol generation.
+- Do not run full sweep or rewrite tasks until exact unapproved research parameters are clarified.

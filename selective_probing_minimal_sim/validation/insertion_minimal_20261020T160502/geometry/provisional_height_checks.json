@@ -1,0 +1,130 @@
+{
+  "0.7": {
+    "pass": false,
+    "min_robot_fixture_distance_m": -0.004985932898343071,
+    "max_ik_position_error_m": 4.002926038013873e-06,
+    "first_collision": {
+      "phase": "insert",
+      "robot_geom_id": 87,
+      "robot_geom_name": "link7_collision_0",
+      "fixture": "insertion_wall_left",
+      "signed_distance_m": -0.0007808268572156431,
+      "wrist_world_m": [
+        0.4601179489419837,
+        0.0014146019939394359,
+        0.414185028343168
+      ]
+    },
+    "first_insert_collision": {
+      "phase": "insert",
+      "robot_geom_id": 87,
+      "robot_geom_name": "link7_collision_0",
+      "fixture": "insertion_wall_left",
+      "signed_distance_m": -0.0007808268572156431,
+      "wrist_world_m": [
+        0.4601179489419837,
+        0.0014146019939394359,
+        0.414185028343168
+      ]
+    },
+    "distance_queries": 6138,
+    "resolution_m": 0.001,
+    "scope": "sampled ideal closed-gripper kinematics; no physical grasp guarantee; runtime contact monitoring required"
+  },
+  "0.75": {
+    "pass": false,
+    "min_robot_fixture_distance_m": -0.004985932863621429,
+    "max_ik_position_error_m": 4.061261892948412e-06,
+    "first_collision": {
+      "phase": "insert",
+      "robot_geom_id": 87,
+      "robot_geom_name": "link7_collision_0",
+      "fixture": "insertion_wall_left",
+      "signed_distance_m": -0.00023321414492179742,
+      "wrist_world_m": [
+        0.4601179433798708,
+        0.0014146019613741703,
+        0.4147326411061665
+      ]
+    },
+    "first_insert_collision": {
+      "phase": "insert",
+      "robot_geom_id": 87,
+      "robot_geom_name": "link7_collision_0",
+      "fixture": "insertion_wall_left",
+      "signed_distance_m": -0.00023321414492179742,
+      "wrist_world_m": [
+        0.4601179433798708,
+        0.0014146019613741703,
+        0.4147326411061665
+      ]
+    },
+    "distance_queries": 6171,
+    "resolution_m": 0.001,
+    "scope": "sampled ideal closed-gripper kinematics; no physical grasp guarantee; runtime contact monitoring required"
+  },
+  "0.8": {
+    "pass": false,
+    "min_robot_fixture_distance_m": -0.004985898161880525,
+    "max_ik_position_error_m": 4.122107989606955e-06,
+    "first_collision": {
+      "phase": "insert",
+      "robot_geom_id": 87,
+      "robot_geom_name": "link7_collision_0",
+      "fixture": "insertion_wall_left",
+      "signed_distance_m": -0.0006379713594540826,
+      "wrist_world_m": [
+        0.46011794749832696,
+        0.0014146019853318386,
+        0.41432788385409514
+      ]
+    },
+    "first_insert_collision": {
+      "phase": "insert",
+      "robot_geom_id": 87,
+      "robot_geom_name": "link7_collision_0",
+      "fixture": "insertion_wall_left",
+      "signed_distance_m": -0.0006379713594540826,
+      "wrist_world_m": [
+        0.46011794749832696,
+        0.0014146019853318386,
+        0.41432788385409514
+      ]
+    },
+    "distance_queries": 6237,
+    "resolution_m": 0.001,
+    "scope": "sampled ideal closed-gripper kinematics; no physical grasp guarantee; runtime contact monitoring required"
+  },
+  "0.85": {
+    "pass": false,
+    "min_robot_fixture_distance_m": -0.0038999265969518596,
+    "max_ik_position_error_m": 4.1856295615180294e-06,
+    "first_collision": {
+      "phase": "insert",
+      "robot_geom_id": 87,
+      "robot_geom_name": "link7_collision_0",
+      "fixture": "insertion_wall_left",
+      "signed_distance_m": -9.035866780022586e-05,
+      "wrist_world_m": [
+        0.4601179419163002,
+        0.0014146019530694536,
+        0.41487549659662115
+      ]
+    },
+    "first_insert_collision": {
+      "phase": "insert",
+      "robot_geom_id": 87,
+      "robot_geom_name": "link7_collision_0",
+      "fixture": "insertion_wall_left",
+      "signed_distance_m": -9.035866780022586e-05,
+      "wrist_world_m": [
+        0.4601179419163002,
+        0.0014146019530694536,
+        0.41487549659662115
+      ]
+    },
+    "distance_queries": 6270,
+    "resolution_m": 0.001,
+    "scope": "sampled ideal closed-gripper kinematics; no physical grasp guarantee; runtime contact monitoring required"
+  }
+}

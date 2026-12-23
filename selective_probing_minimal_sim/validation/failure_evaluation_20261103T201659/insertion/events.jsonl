@@ -1,0 +1,120 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "settle", "time_s": 0.0}
+{"type": "phase_enter", "phase": "preapproach_raise", "time_s": 0.49999999999997263}
+{"type": "phase_enter", "phase": "approach", "time_s": 1.5000000000000846}
+{"type": "phase_enter", "phase": "close", "time_s": 2.8382499999997868}
+{"type": "phase_enter", "phase": "grasp_settle", "time_s": 5.268500000000693}
+{"type": "phase_enter", "phase": "lift", "time_s": 7.417250000003319}
+{"type": "phase_enter", "phase": "transport", "time_s": 9.417250000000728}
+{"type": "phase_enter", "phase": "tilt", "time_s": 11.349249999996225}
+{"type": "phase_enter", "phase": "align", "time_s": 11.818499999995131}
+{"type": "phase_enter", "phase": "insert", "time_s": 12.067499999994551}
+{"type": "phase_enter", "phase": "release", "time_s": 13.937999999990192}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.729499999988347}
+{"type": "recontact_before_evaluation", "time_s": 14.729749999988346}
+{"type": "phase_enter", "phase": "release", "time_s": 14.729749999988346}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.781999999988225}
+{"type": "recontact_before_evaluation", "time_s": 14.782249999988224}
+{"type": "phase_enter", "phase": "release", "time_s": 14.782249999988224}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.853749999988057}
+{"type": "recontact_before_evaluation", "time_s": 14.853999999988057}
+{"type": "phase_enter", "phase": "release", "time_s": 14.853999999988057}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.86124999998804}
+{"type": "recontact_before_evaluation", "time_s": 14.86149999998804}
+{"type": "phase_enter", "phase": "release", "time_s": 14.86149999998804}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.862749999988036}
+{"type": "recontact_before_evaluation", "time_s": 14.862999999988036}
+{"type": "phase_enter", "phase": "release", "time_s": 14.862999999988036}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.863999999988033}
+{"type": "recontact_before_evaluation", "time_s": 14.864249999988033}
+{"type": "phase_enter", "phase": "release", "time_s": 14.864249999988033}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.86524999998803}
+{"type": "recontact_before_evaluation", "time_s": 14.86549999998803}
+{"type": "phase_enter", "phase": "release", "time_s": 14.86549999998803}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.866499999988028}
+{"type": "recontact_before_evaluation", "time_s": 14.866749999988027}
+{"type": "phase_enter", "phase": "release", "time_s": 14.866749999988027}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.867999999988024}
+{"type": "recontact_before_evaluation", "time_s": 14.868249999988024}
+{"type": "phase_enter", "phase": "release", "time_s": 14.868249999988024}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.870249999988019}
+{"type": "recontact_before_evaluation", "time_s": 14.870749999988018}
+{"type": "phase_enter", "phase": "release", "time_s": 14.870749999988018}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.872749999988013}
+{"type": "recontact_before_evaluation", "time_s": 14.873249999988012}
+{"type": "phase_enter", "phase": "release", "time_s": 14.873249999988012}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.874999999988008}
+{"type": "recontact_before_evaluation", "time_s": 14.875499999988007}
+{"type": "phase_enter", "phase": "release", "time_s": 14.875499999988007}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.877499999988002}
+{"type": "recontact_before_evaluation", "time_s": 14.877999999988}
+{"type": "phase_enter", "phase": "release", "time_s": 14.877999999988}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.879499999987997}
+{"type": "recontact_before_evaluation", "time_s": 14.879999999987996}
+{"type": "phase_enter", "phase": "release", "time_s": 14.879999999987996}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.881999999987992}
+{"type": "recontact_before_evaluation", "time_s": 14.88249999998799}
+{"type": "phase_enter", "phase": "release", "time_s": 14.88249999998799}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.883749999987987}
+{"type": "recontact_before_evaluation", "time_s": 14.883999999987987}
+{"type": "phase_enter", "phase": "release", "time_s": 14.883999999987987}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.884499999987986}
+{"type": "recontact_before_evaluation", "time_s": 14.884749999987985}
+{"type": "phase_enter", "phase": "release", "time_s": 14.884749999987985}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.885749999987983}
+{"type": "recontact_before_evaluation", "time_s": 14.885999999987982}
+{"type": "phase_enter", "phase": "release", "time_s": 14.885999999987982}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.88674999998798}
+{"type": "recontact_before_evaluation", "time_s": 14.88724999998798}
+{"type": "phase_enter", "phase": "release", "time_s": 14.88724999998798}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.888999999987975}
+{"type": "recontact_before_evaluation", "time_s": 14.889749999987973}
+{"type": "phase_enter", "phase": "release", "time_s": 14.889749999987973}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.89149999998797}
+{"type": "recontact_before_evaluation", "time_s": 14.892249999987968}
+{"type": "phase_enter", "phase": "release", "time_s": 14.892249999987968}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.893749999987964}
+{"type": "recontact_before_evaluation", "time_s": 14.894249999987963}
+{"type": "phase_enter", "phase": "release", "time_s": 14.894249999987963}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.894999999987961}
+{"type": "recontact_before_evaluation", "time_s": 14.89549999998796}
+{"type": "phase_enter", "phase": "release", "time_s": 14.89549999998796}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.896499999987958}
+{"type": "recontact_before_evaluation", "time_s": 14.896999999987957}
+{"type": "phase_enter", "phase": "release", "time_s": 14.896999999987957}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.897499999987955}
+{"type": "recontact_before_evaluation", "time_s": 14.897749999987955}
+{"type": "phase_enter", "phase": "release", "time_s": 14.897749999987955}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.898249999987954}
+{"type": "recontact_before_evaluation", "time_s": 14.898749999987952}
+{"type": "phase_enter", "phase": "release", "time_s": 14.898749999987952}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.89949999998795}
+{"type": "recontact_before_evaluation", "time_s": 14.89999999998795}
+{"type": "phase_enter", "phase": "release", "time_s": 14.89999999998795}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.900749999987948}
+{"type": "recontact_before_evaluation", "time_s": 14.901499999987946}
+{"type": "phase_enter", "phase": "release", "time_s": 14.901499999987946}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.902249999987944}
+{"type": "recontact_before_evaluation", "time_s": 14.902999999987943}
+{"type": "phase_enter", "phase": "release", "time_s": 14.902999999987943}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.90374999998794}
+{"type": "recontact_before_evaluation", "time_s": 14.904749999987938}
+{"type": "phase_enter", "phase": "release", "time_s": 14.904749999987938}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.905499999987937}
+{"type": "recontact_before_evaluation", "time_s": 14.906499999987934}
+{"type": "phase_enter", "phase": "release", "time_s": 14.906499999987934}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.906749999987934}
+{"type": "recontact_before_evaluation", "time_s": 14.906999999987933}
+{"type": "phase_enter", "phase": "release", "time_s": 14.906999999987933}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.907249999987933}
+{"type": "recontact_before_evaluation", "time_s": 14.907999999987931}
+{"type": "phase_enter", "phase": "release", "time_s": 14.907999999987931}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.90824999998793}
+{"type": "recontact_before_evaluation", "time_s": 14.90874999998793}
+{"type": "phase_enter", "phase": "release", "time_s": 14.90874999998793}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.908999999987929}
+{"type": "recontact_before_evaluation", "time_s": 14.910499999987925}
+{"type": "phase_enter", "phase": "release", "time_s": 14.910499999987925}
+{"type": "phase_enter", "phase": "post_release", "time_s": 14.910749999987924}
+{"type": "actual_release", "time_s": 14.910749999987924, "confirmed_at_s": 15.210749999987225}
+{"type": "phase_enter", "phase": "done", "time_s": 15.210749999987225}

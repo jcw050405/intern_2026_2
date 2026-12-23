@@ -1,0 +1,17 @@
+{
+  "finished": 588,
+  "task_executed_and_input_verified": 588,
+  "initial_equal_triples": 196,
+  "pilot_18_unchanged_record_hashes": 72,
+  "protected_files_unchanged": 127,
+  "guard_accounted_unique_rows": 588,
+  "all_group_means_std_and_paired_means_recomputed": true,
+  "original_valid_scores_unchanged": true,
+  "raw_null_by_task": {
+    "push": 11,
+    "lift": 3
+  },
+  "null_type": "all14 Observed tetrahedron inversion",
+  "additional_simulations": 0,
+  "verifier_sha256": "2c812379178bd96300d91f13e0b6ba645dc4acdf60abd12b90bc1dd7f854fc3c"
+}

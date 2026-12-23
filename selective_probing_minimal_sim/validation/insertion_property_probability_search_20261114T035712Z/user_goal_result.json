@@ -1,0 +1,51 @@
+{
+  "empirical_goal_met": true,
+  "confirmation": {
+    "batch": 6,
+    "phase": "confirmation",
+    "width": 0.1875,
+    "property_bounds": [
+      [
+        0.164375,
+        0.2
+      ],
+      [
+        0.4,
+        0.5125
+      ],
+      [
+        0.83125,
+        1.0
+      ]
+    ],
+    "seed": 2026117455,
+    "planned": 40,
+    "completed": 40,
+    "summary": {
+      "n": 40,
+      "J1_count": 22,
+      "normal_J1_count": 22,
+      "J0_count": 0,
+      "null_count": 13,
+      "valid_count": 27,
+      "normal_paths": 27,
+      "J1_fraction_all": 0.55,
+      "normal_J1_fraction_all": 0.55,
+      "J1_wilson95": [
+        0.39829091798932054,
+        0.6929469218909508
+      ],
+      "normal_J1_wilson95": [
+        0.39829091798932054,
+        0.6929469218909508
+      ]
+    },
+    "stopped": true,
+    "stop_reason": null,
+    "batch_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_property_probability_search_20261114T035712Z/batches/B006_confirmation"
+  },
+  "independent_of_discovery": true,
+  "denominator": "All 40 planned trials including null/errors; normal grasp/carry required for physical success",
+  "caveat": "Report null/error rate separately; no claim of stable complete research dataset or guaranteed true probability",
+  "recorded_unix": 1794639704.516853
+}

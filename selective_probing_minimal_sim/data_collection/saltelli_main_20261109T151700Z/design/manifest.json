@@ -1,0 +1,128 @@
+{
+  "lift": {
+    "seed": 20261103,
+    "rows": 1024,
+    "columns": [
+      "mass_kg",
+      "keff_N_mm",
+      "mu_table",
+      "grip_force_N",
+      "height_ratio",
+      "acceleration_m_s2"
+    ],
+    "bounds": [
+      [
+        0.01,
+        0.2
+      ],
+      [
+        0.4,
+        1.0
+      ],
+      [
+        0.1,
+        1.0
+      ],
+      [
+        0.3,
+        3.0
+      ],
+      [
+        0.55,
+        1.0
+      ],
+      [
+        0.05,
+        0.2
+      ]
+    ],
+    "npz_sha256": "686d390d0c28df5d0ac06434cdbe88f2088a65f10663488857aa1d52ee985092"
+  },
+  "push": {
+    "seed": 20261104,
+    "rows": 1024,
+    "columns": [
+      "mass_kg",
+      "keff_N_mm",
+      "mu_table",
+      "speed_m_s",
+      "height_ratio",
+      "lateral_offset_ratio"
+    ],
+    "bounds": [
+      [
+        0.01,
+        0.2
+      ],
+      [
+        0.4,
+        1.0
+      ],
+      [
+        0.1,
+        1.0
+      ],
+      [
+        0.01,
+        0.05
+      ],
+      [
+        0.5,
+        0.9
+      ],
+      [
+        -0.15,
+        0.15
+      ]
+    ],
+    "npz_sha256": "30e5336fe17f1fea7af7042eea7871884a7ff17793462055cae04248ee2c1a20"
+  },
+  "insertion": {
+    "seed": 20261105,
+    "rows": 1024,
+    "columns": [
+      "mass_kg",
+      "keff_N_mm",
+      "mu_table",
+      "grip_force_N",
+      "height_ratio",
+      "tilt_deg"
+    ],
+    "bounds": [
+      [
+        0.01,
+        0.2
+      ],
+      [
+        0.4,
+        1.0
+      ],
+      [
+        0.1,
+        1.0
+      ],
+      [
+        1.0,
+        5.0
+      ],
+      [
+        0.5,
+        0.9
+      ],
+      [
+        -10.0,
+        10.0
+      ]
+    ],
+    "npz_sha256": "3f314f475ab95dd1e46b67d92bab6ccbe7dc4754fe4dda6b3f0969ff8276cea8"
+  },
+  "N": 128,
+  "D": 6,
+  "calc_second_order": false,
+  "order": "per base row: A,AB_0..AB_5,B; AB_i=A with column i from B",
+  "distribution": "independent uniform input coordinates",
+  "generator": "explicit remapping of original frozen normalized A/B/AB",
+  "original_design": "/home/rllab/selective_probing_minimal_sim/data_collection/saltelli_20261103T205659/design",
+  "original_samples_sha256": "bb70f165f10c9c505f12da38abe7b91e31979a4d399919d758cc24784ff16a9c",
+  "samples_sha256": "97b2ad929056b45386b3c1b3f48fdf0ce7edc5a9122e3e166547ded98c1d2be9"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "push_20261206_v2",
+  "action_bounds": {
+    "speed_m_s": [0.05, 2.0],
+    "height_ratio": [0.55, 0.90],
+    "lateral_offset_ratio": [-0.15, 0.15]
+  },
+  "pilot_candidate_speeds_m_s": [0.05, 0.1, 0.2, 0.5, 1.0, 2.0],
+  "pilot_status": "proposal_pending_execution_approval",
+  "collection_status": "configuration_approved_execution_pending",
+  "saltelli": {"N": 128, "D": 6, "calc_second_order": false}
+}

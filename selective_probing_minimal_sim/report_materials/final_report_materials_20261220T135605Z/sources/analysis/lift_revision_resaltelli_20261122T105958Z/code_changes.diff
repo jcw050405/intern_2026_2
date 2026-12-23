@@ -1,0 +1,76 @@
+--- minimal_scene/test_research_spec.py (before)
++++ minimal_scene/test_research_spec.py (after)
+@@ -40,7 +40,7 @@
+     def test_scores_use_measured_shape_and_mm_position(self):
+         self.assertEqual(r.shape_score(.10),1.)
+         self.assertLess(r.shape_score(.20),r.shape_score(.15))
+-        self.assertEqual(r.lift_score(.5,.10),.5)
++        self.assertAlmostEqual(r.lift_score(.5,.10),.5*r.lift_shape_score(.10))
+         self.assertAlmostEqual(r.push_score(.005), (1+np.exp(-2.5))/2)
+         self.assertEqual(r.push_score(0.,fallen=True),0.)
+         self.assertEqual(r.insertion_score(.0075,.10),.5)
+--- minimal_scene/research_spec.py (before)
++++ minimal_scene/research_spec.py (after)
+@@ -27,7 +27,7 @@
+ }
+ PROPERTY_BOUNDS=np.array([[.010,.200],[.3,1.],[.1,1.]])  # uniform kg, N/mm, dimensionless
+ ACTION_BOUNDS={
+- 'lift':{'grip_force_N':(.3,3.),'height_ratio':(.55,1.),'acceleration_m_s2':(.05,.20)},
++ 'lift':{'grip_force_N':(3.,6.),'height_ratio':(.55,1.),'acceleration_m_s2':(.05,.20)},
+  'push':{'speed_m_s':(.01,.05),'height_ratio':(.55,.9),'lateral_offset_ratio':(-.15,.15)},
+  'insertion':{'grip_force_N':(3.,6.),'height_ratio':(.50,.90),'tilt_deg':(-15.,15.)},
+ }
+@@ -110,7 +110,12 @@
+     delta=max(0.,compression-.10)
+     return min(1.,(1+math.exp(-.08/.03))/(1+math.exp(min(700.,(delta-.08)/.03))))
+ 
+-def lift_score(hold_fraction,max_compression):return float(np.clip(hold_fraction,0,1))*shape_score(max_compression)
++def lift_shape_score(compression):
++    """Lift-only revision: remove the 10% allowance; preserve Insertion score."""
++    delta=max(0.,compression)
++    return min(1.,(1+math.exp(-.08/.03))/(1+math.exp(min(700.,(delta-.08)/.03))))
++
++def lift_score(hold_fraction,max_compression):return float(np.clip(hold_fraction,0,1))*lift_shape_score(max_compression)
+ def push_score(error_m,fallen=False):
+     return 0. if fallen else (1+math.exp(-5/2))/(1+math.exp(min(700.,(error_m*1000-5)/2)))
+ def insertion_score(depth_m,max_compression,fully_out=False):
+--- minimal_scene/research_tasks.py (before)
++++ minimal_scene/research_tasks.py (after)
+@@ -16,7 +16,7 @@
+ from grasp_insertion_geometry import grasp_target,pose_segment,tilt_target,collision_gate,solve_pose,joint_tilt_segment
+ from grasp_development import solve_vertical_pose
+ from push_development import solve_offset
+-from research_spec import object_profile,validate_action,NormalForceServo,force_measure,grip_target_reached,vertical_profile,shape_score,lift_score,push_score,insertion_score,LiftHeightTracker,ContactReleaseTracker,validate_fixed_stiffness_probe
++from research_spec import object_profile,validate_action,NormalForceServo,force_measure,grip_target_reached,vertical_profile,shape_score,lift_shape_score,lift_score,push_score,insertion_score,LiftHeightTracker,ContactReleaseTracker,validate_fixed_stiffness_probe
+ from viewer_lifecycle import finish_passive_viewer
+ from execution_failures import ExpectedTaskError, IKError, TaskInitializationError
+ from research_spec import mass_matches, mass_verification
+@@ -278,7 +278,7 @@
+                         log.event(dict(type='target_height_reached',time_s=reached,during_failure_observation=True))
+                 record(state);fraction=hold_good/4. if reached is not None else 0.
+                 score=observed_failure_score('lift',dict(numerically_valid=True,evaluation_complete=True,hold_fraction=fraction,compression=max_compression))
+-                summary.update(J=score,raw_score=score,R_hold=fraction,Q_shape=shape_score(max_compression),
++                summary.update(J=score,raw_score=score,R_hold=fraction,Q_shape=lift_shape_score(max_compression),
+                     target_reached_s=reached,hold_window_start_s=reached,hold_elapsed_s=hold_elapsed,
+                     final_bottom_m=state['envelope_height_m'])
+             elif task=='insertion':
+@@ -503,7 +503,7 @@
+                 record(state)
+                 fraction=hold_good/4. if reached is not None else 0.
+                 summary.update(raw_score=lift_score(fraction,max_compression),J=lift_score(fraction,max_compression),R_hold=fraction,
+-                    Q_shape=shape_score(max_compression),target_reached_s=reached,engineering_result='evaluated',final_bottom_m=obs.state(d)['envelope_height_m'],
++                    Q_shape=lift_shape_score(max_compression),target_reached_s=reached,engineering_result='evaluated',final_bottom_m=obs.state(d)['envelope_height_m'],
+                     height_tracking_extra_m=tracker.reference-tracking_origin[2],control_clearance_m=clearance,
+                     hold_window_start_s=reached,hold_elapsed_s=hold_elapsed)
+             else:
+--- minimal_scene/config/research_b3_b5.json (before)
++++ minimal_scene/config/research_b3_b5.json (after)
+@@ -11,7 +11,7 @@
+   "calibration": null,
+   "properties": {"mass_kg": null, "keff_N_mm": 0.5, "mu_table": 0.5},
+   "actions": {
+-    "lift": {"grip_force_N": 1.2, "height_ratio": 0.55, "acceleration_m_s2": 0.1},
++    "lift": {"grip_force_N": 4.5, "height_ratio": 0.55, "acceleration_m_s2": 0.1},
+     "push": {"speed_m_s": 0.02, "height_ratio": 0.55, "lateral_offset_ratio": 0.1},
+     "insertion": {"grip_force_N": 3.0, "height_ratio": 0.8, "tilt_deg": 5.0}
+   },

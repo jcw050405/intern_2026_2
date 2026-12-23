@@ -1,0 +1,16 @@
+{
+  "training_property_and_input_overlap": 0,
+  "protected_files": 127,
+  "pilot_ids": [
+    "S011",
+    "S041",
+    "S029"
+  ],
+  "pilot_episodes": 18,
+  "frozen_episodes": 588,
+  "disk_free_bytes": 99927474176,
+  "expected_required_bytes": 60062433280,
+  "model_weights_unchanged": true,
+  "all_conditions_same_seed": 20261124,
+  "oracle_not_probing": true
+}

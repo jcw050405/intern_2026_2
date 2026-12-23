@@ -1,0 +1,26 @@
+{
+  "sample_id": "push_0617",
+  "task": "push",
+  "status": "completed",
+  "ended_at_unix": 1796715073.5331874,
+  "replayable": true,
+  "missing_files": [],
+  "files": {
+    "scene.xml": {
+      "sha256": "d9165946038478b1aaebfd528c1c66aca5d8a10810edadf8301cfa0e43c965b3",
+      "size_bytes": 15920
+    },
+    "summary.json": {
+      "sha256": "603497b1084738a2abbce78ca262fa924eb3be65b6b921d4b8b604d101c5620c",
+      "size_bytes": 52723
+    },
+    "trajectory.npz": {
+      "sha256": "74e5884a0900aedcae963c467e26e66db3922c707e1d26f6db5e384265308666",
+      "size_bytes": 10210245
+    },
+    "push_step_diagnostics.json": {
+      "sha256": "86dbb75f76c74e8678e164c99b36c6429f30657c07c998570e8620223c69ab30",
+      "size_bytes": 1070
+    }
+  }
+}

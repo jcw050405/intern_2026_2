@@ -1,0 +1,381 @@
+{
+  "lift": {
+    "task": "lift",
+    "N": 128,
+    "D": 6,
+    "design_seed": 2026112203,
+    "bootstrap_seed": 20261116,
+    "bootstrap_resamples": 20000,
+    "bootstrap_unit": "128 complete A/AB_0..AB_5/B blocks",
+    "calc_second_order": false,
+    "score_definition": "valid original J; explicitly approved nulls ->0 in derivative only",
+    "estimates": [
+      {
+        "variable": "mass_kg",
+        "S1": 0.23212234536021856,
+        "ST": 0.512396417091801,
+        "S1_CI95": [
+          0.059105943291575494,
+          0.40791250062155465
+        ],
+        "ST_CI95": [
+          0.3652109639783969,
+          0.6727861967323132
+        ]
+      },
+      {
+        "variable": "keff_N_mm",
+        "S1": 0.05706776442447804,
+        "ST": 0.11920330623341927,
+        "S1_CI95": [
+          -0.028297590675922753,
+          0.148462632512921
+        ],
+        "ST_CI95": [
+          0.04675610614428243,
+          0.20577352662820128
+        ]
+      },
+      {
+        "variable": "mu_table",
+        "S1": 0.0034722706224516986,
+        "ST": 0.0004890448659889941,
+        "S1_CI95": [
+          -0.00022456548748551872,
+          0.009735742147278981
+        ],
+        "ST_CI95": [
+          2.744296343525646e-06,
+          0.001455346219931848
+        ]
+      },
+      {
+        "variable": "grip_force_N",
+        "S1": 0.275682195937538,
+        "ST": 0.5855547333620449,
+        "S1_CI95": [
+          0.09228683491110767,
+          0.4628531077045314
+        ],
+        "ST_CI95": [
+          0.4325532933940059,
+          0.7509661959605466
+        ]
+      },
+      {
+        "variable": "height_ratio",
+        "S1": 0.0076508863040393406,
+        "ST": 0.17686126779329145,
+        "S1_CI95": [
+          -0.0983384403745062,
+          0.1127047425457102
+        ],
+        "ST_CI95": [
+          0.0918921563035364,
+          0.27482874128415485
+        ]
+      },
+      {
+        "variable": "acceleration_m_s2",
+        "S1": -0.007182085266445615,
+        "ST": 0.0019236925398371735,
+        "S1_CI95": [
+          -0.020906304812167896,
+          0.0003440518040152754
+        ],
+        "ST_CI95": [
+          1.845990442469713e-05,
+          0.005824745825534403
+        ]
+      }
+    ],
+    "property_ST_rank": [
+      "mass_kg",
+      "keff_N_mm",
+      "mu_table"
+    ],
+    "top_minus_second_ST": 0.3931931108583817,
+    "top_minus_second_CI95": [
+      0.2140447297295747,
+      0.5804897893569957
+    ],
+    "property_top1_bootstrap_fraction": {
+      "mass_kg": 1.0,
+      "keff_N_mm": 0.0,
+      "mu_table": 0.0
+    },
+    "source": "analysis/lift_push_resume_20261123T061755Z/lift_sobol.json",
+    "selected_C2_property": "mass_kg",
+    "score_counts": {
+      "rows": 1024,
+      "complete_blocks": 128,
+      "raw_valid": 1010,
+      "raw_zero": 415,
+      "raw_positive": 595,
+      "raw_one": 44,
+      "raw_partial": 551,
+      "raw_null": 14,
+      "raw_null_causes": {
+        "tetrahedron_inversion": 14
+      },
+      "derived_zero": 429,
+      "derived_positive": 595
+    }
+  },
+  "push": {
+    "task": "push",
+    "N": 128,
+    "D": 6,
+    "design_seed": 2026112204,
+    "bootstrap_seed": 20261116,
+    "bootstrap_resamples": 20000,
+    "bootstrap_unit": "128 complete A/AB_0..AB_5/B blocks",
+    "calc_second_order": false,
+    "source": "data_collection/push_saltelli_compensation8_20261208",
+    "score_counts": {
+      "rows": 1024,
+      "complete_blocks": 128,
+      "raw_valid": 772,
+      "raw_zero": 0,
+      "raw_positive": 772,
+      "raw_one": 0,
+      "raw_partial": 772,
+      "raw_null": 252,
+      "raw_null_causes": {
+        "tetrahedron_inversion": 175,
+        "robot_environment_contact": 77
+      },
+      "derived_zero": 252,
+      "derived_positive": 772
+    },
+    "score_definition": "Observed J retained. Approved null rows receive zero in the derived array.",
+    "estimator_source": "analysis/lift_revision_resaltelli_20261122T105958Z/analyze_sobol.py",
+    "estimator_sha256": "c82a6bc4de839f7d10793664b528309ea098608dc96b5a1d43b7bd1a9938d1d8",
+    "estimates": [
+      {
+        "variable": "mass_kg",
+        "S1": -0.024961193215291527,
+        "ST": 0.35320475366252974,
+        "S1_CI95": [
+          -0.13418702447369793,
+          0.07349257677390338
+        ],
+        "ST_CI95": [
+          0.19133545783482223,
+          0.5770396061849838
+        ]
+      },
+      {
+        "variable": "keff_N_mm",
+        "S1": 0.06261447990027794,
+        "ST": 0.21223833189397998,
+        "S1_CI95": [
+          -0.03344844854560915,
+          0.17285279988742067
+        ],
+        "ST_CI95": [
+          0.10090616768322605,
+          0.36878811679234275
+        ]
+      },
+      {
+        "variable": "mu_table",
+        "S1": 0.019295778654479654,
+        "ST": 0.827029598426899,
+        "S1_CI95": [
+          -0.1778427309048819,
+          0.20504716949523838
+        ],
+        "ST_CI95": [
+          0.5695901732106677,
+          1.176982083981733
+        ]
+      },
+      {
+        "variable": "speed_m_s",
+        "S1": 0.23150344915896442,
+        "ST": 0.4552726172835924,
+        "S1_CI95": [
+          0.08106322187180395,
+          0.4074024726401363
+        ],
+        "ST_CI95": [
+          0.28409284330059265,
+          0.6711619006616816
+        ]
+      },
+      {
+        "variable": "height_ratio",
+        "S1": -0.005477567694232959,
+        "ST": 0.4212415588237496,
+        "S1_CI95": [
+          -0.12242786063939627,
+          0.10587458566617733
+        ],
+        "ST_CI95": [
+          0.22629349376279193,
+          0.6785060799894775
+        ]
+      },
+      {
+        "variable": "lateral_offset_ratio",
+        "S1": 0.05515963832630083,
+        "ST": 0.36965406206783685,
+        "S1_CI95": [
+          -0.09422309659563433,
+          0.20958869883852263
+        ],
+        "ST_CI95": [
+          0.23097422245416194,
+          0.5485620499534267
+        ]
+      }
+    ],
+    "property_ST_rank": [
+      "mu_table",
+      "mass_kg",
+      "keff_N_mm"
+    ],
+    "selected_C2_property": "mu_table",
+    "top_minus_second_ST": 0.4738248447643693,
+    "top_minus_second_CI95": [
+      0.17700059338008137,
+      0.8147452618524098
+    ],
+    "property_top1_bootstrap_fraction": {
+      "mass_kg": 0.00055,
+      "keff_N_mm": 0.0,
+      "mu_table": 0.99945
+    }
+  },
+  "insertion": {
+    "task": "insertion",
+    "N": 128,
+    "D": 6,
+    "calc_second_order": false,
+    "design_seed": 20261105,
+    "source": "/home/rllab/selective_probing_minimal_sim/data_collection/insertion_saltelli_slot098_20261217",
+    "score_counts": {
+      "finished": 1024,
+      "raw_valid": 896,
+      "raw_null": 128,
+      "zero": 868,
+      "partial": 6,
+      "one": 22,
+      "positive": 28,
+      "failure_reasons": {
+        "tetrahedron_inversion": 111,
+        "release_not_observed": 16,
+        "early_fixture_contact_transport": 1
+      },
+      "failure_phases": {
+        "insert": 31,
+        "lift": 40,
+        "transport": 18,
+        "tilt": 13,
+        "release": 19,
+        "tilt_return": 7
+      }
+    },
+    "score_definition": "Observed J and approved derived null zeros",
+    "bootstrap_seed": 20261116,
+    "bootstrap_resamples": 20000,
+    "estimator_source": "/home/rllab/selective_probing_minimal_sim/analysis/lift_revision_resaltelli_20261122T105958Z/analyze_sobol.py",
+    "estimator_sha256": "c82a6bc4de839f7d10793664b528309ea098608dc96b5a1d43b7bd1a9938d1d8",
+    "selected_C2_property": "mass_kg",
+    "estimates": [
+      {
+        "variable": "mass_kg",
+        "S1": -0.011895381114652699,
+        "ST": 1.053325894358014,
+        "S1_CI95": [
+          -0.15351577132292318,
+          0.026809034602433446
+        ],
+        "ST_CI95": [
+          0.29423324839133,
+          3.850666026360994
+        ]
+      },
+      {
+        "variable": "keff_N_mm",
+        "S1": -0.010225092176215212,
+        "ST": 0.2147312614173279,
+        "S1_CI95": [
+          -0.05848733173923923,
+          0.002184213815498639
+        ],
+        "ST_CI95": [
+          0.0,
+          1.19429544231648
+        ]
+      },
+      {
+        "variable": "mu_table",
+        "S1": -0.010786345816022763,
+        "ST": 0.21367967500444973,
+        "S1_CI95": [
+          -0.0653882279767171,
+          0.0006806057873764188
+        ],
+        "ST_CI95": [
+          0.0,
+          1.295353917025971
+        ]
+      },
+      {
+        "variable": "grip_force_N",
+        "S1": -0.015697393016474045,
+        "ST": 0.6632747764497261,
+        "S1_CI95": [
+          -0.12088616325088314,
+          0.017745308646157854
+        ],
+        "ST_CI95": [
+          0.028441225883786527,
+          2.590472965467633
+        ]
+      },
+      {
+        "variable": "height_ratio",
+        "S1": -0.00863482758999552,
+        "ST": 1.3272294886338316,
+        "S1_CI95": [
+          -0.1647839910063605,
+          0.03349381647734796
+        ],
+        "ST_CI95": [
+          0.512,
+          4.252807894749768
+        ]
+      },
+      {
+        "variable": "tilt_deg",
+        "S1": 0.00972199263367738,
+        "ST": 0.5927386042493182,
+        "S1_CI95": [
+          -0.05210238469810891,
+          0.04170626772443389
+        ],
+        "ST_CI95": [
+          0.0,
+          2.007843137254902
+        ]
+      }
+    ],
+    "status": "complete",
+    "undefined_bootstrap_draws": 0,
+    "property_ST_rank": [
+      "mass_kg",
+      "keff_N_mm",
+      "mu_table"
+    ],
+    "top_minus_second_ST": 0.838594632940686,
+    "top_minus_second_CI95": [
+      -0.04165557363804395,
+      2.9822045637028083
+    ],
+    "point_estimate_tie": false,
+    "uncertain_order": true
+  }
+}

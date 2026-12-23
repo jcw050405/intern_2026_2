@@ -1,0 +1,39 @@
+{
+  "lift": {
+    "reference": "/home/rllab/selective_probing_minimal_sim/validation/physical_operation_20261103T145607/lift_clearance",
+    "reference_configuration_sha256": "f3e4a77b8604e96768c954d1378e31e41ccbcbd8affbb17fd69b5819bf9ed045",
+    "config": "/home/rllab/selective_probing_minimal_sim/validation/soft_material_20261103T190152/lift_config.json",
+    "actual_timestep_s": 0.0005,
+    "mass_kg": 0.08,
+    "action": {
+      "grip_force_N": 2.0,
+      "height_ratio": 0.55,
+      "acceleration_m_s2": 0.1
+    }
+  },
+  "push": {
+    "reference": "/home/rllab/selective_probing_minimal_sim/validation/physical_operation_20261103T145607/push_release",
+    "reference_configuration_sha256": "a839f4953c56b6c1c99211d2996bcd96c3fd578d27c5c71a38de4e1de16ae3c5",
+    "config": "/home/rllab/selective_probing_minimal_sim/validation/soft_material_20261103T190152/push_config.json",
+    "actual_timestep_s": 0.0005,
+    "mass_kg": 0.13275,
+    "action": {
+      "speed_m_s": 0.02,
+      "height_ratio": 0.55,
+      "lateral_offset_ratio": 0.1
+    }
+  },
+  "insertion": {
+    "reference": "/home/rllab/selective_probing_minimal_sim/validation/physical_operation_20261103T145607/insertion_dt025",
+    "reference_configuration_sha256": "f3e4a77b8604e96768c954d1378e31e41ccbcbd8affbb17fd69b5819bf9ed045",
+    "config": "/home/rllab/selective_probing_minimal_sim/validation/soft_material_20261103T190152/insertion_config.json",
+    "actual_timestep_s": 0.00025,
+    "mass_kg": 0.08,
+    "action": {
+      "grip_force_N": 3.0,
+      "height_ratio": 0.8,
+      "tilt_deg": 5.0
+    }
+  },
+  "unchanged_controller_matches_prior_final_source": true
+}

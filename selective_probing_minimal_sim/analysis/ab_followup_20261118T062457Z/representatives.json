@@ -1,0 +1,1576 @@
+{
+  "lift": [
+    {
+      "task": "lift",
+      "scenario_id": "S011",
+      "properties": {
+        "mass_kg": 0.09392066087968984,
+        "keff_N_mm": 0.7346184314728144,
+        "mu_table": 0.746069104120814
+      },
+      "differences": {
+        "D10": -0.021624999999881434,
+        "D20": 0.0,
+        "D12": -0.021624999999881434
+      },
+      "C1_C2_action_distance": 0.0188129964155781,
+      "large_action_similar_observed_score": false,
+      "small_action_large_observed_score": false,
+      "conditions": {
+        "C0": {
+          "sample_id": "lift_S011_C0",
+          "task": "lift",
+          "scenario_id": "S011",
+          "condition": "C0",
+          "stratum": "uniform",
+          "state": "finished",
+          "task_executed": true,
+          "original_J": 1.0,
+          "J": 1.0,
+          "push_null_to_zero": false,
+          "status": "completed",
+          "failure_reason": null,
+          "error_kind": null,
+          "error": null,
+          "point_prediction": 0.9999998237205852,
+          "selection_expected_prediction": 0.6953782214718801,
+          "properties": {
+            "mass_kg": 0.09392066087968984,
+            "keff_N_mm": 0.7346184314728144,
+            "mu_table": 0.746069104120814
+          },
+          "action": {
+            "grip_force_N": 3.0,
+            "height_ratio": 0.55,
+            "acceleration_m_s2": 0.05
+          },
+          "previous_analysis_J": 1.0,
+          "original_null": false,
+          "new_null_to_zero": false,
+          "score_policy": "both tasks: preserve valid original J, otherwise derived zero",
+          "action_normalized": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "episode_diagnostics": {
+            "R_hold": 1.0000000000001257,
+            "Q_shape": 1.0,
+            "position_error_m": null,
+            "final_bottom_m": 0.05397047569577615,
+            "max_compression_fraction": 0.01883633368093767,
+            "max_applied_penetration_m": 0.00016390383941083456,
+            "min_observed_volume_ratio": 0.9696071024038343
+          }
+        },
+        "C1": {
+          "sample_id": "lift_S011_C1",
+          "task": "lift",
+          "scenario_id": "S011",
+          "condition": "C1",
+          "stratum": "uniform",
+          "state": "finished",
+          "task_executed": true,
+          "original_J": 0.9783750000001186,
+          "J": 0.9783750000001186,
+          "push_null_to_zero": false,
+          "status": "completed",
+          "failure_reason": null,
+          "error_kind": null,
+          "error": null,
+          "point_prediction": 0.9999995049823129,
+          "selection_expected_prediction": 0.9999995049823129,
+          "properties": {
+            "mass_kg": 0.09392066087968984,
+            "keff_N_mm": 0.7346184314728144,
+            "mu_table": 0.746069104120814
+          },
+          "action": {
+            "grip_force_N": 2.9088295788311322,
+            "height_ratio": 0.578827423230521,
+            "acceleration_m_s2": 0.06245080762886018
+          },
+          "previous_analysis_J": 0.9783750000001186,
+          "original_null": false,
+          "new_null_to_zero": false,
+          "score_policy": "both tasks: preserve valid original J, otherwise derived zero",
+          "action_normalized": [
+            0.9662331773448638,
+            0.06406094051226892,
+            0.0830053841924012
+          ],
+          "episode_diagnostics": {
+            "R_hold": 0.9783750000001186,
+            "Q_shape": 1.0,
+            "position_error_m": null,
+            "final_bottom_m": 0.053170714290917104,
+            "max_compression_fraction": 0.01555803884821177,
+            "max_applied_penetration_m": 0.0001752198935269733,
+            "min_observed_volume_ratio": 0.9696352646657259
+          }
+        },
+        "C2": {
+          "sample_id": "lift_S011_C2",
+          "task": "lift",
+          "scenario_id": "S011",
+          "condition": "C2",
+          "stratum": "uniform",
+          "state": "finished",
+          "task_executed": true,
+          "original_J": 1.0,
+          "J": 1.0,
+          "push_null_to_zero": false,
+          "status": "completed",
+          "failure_reason": null,
+          "error_kind": null,
+          "error": null,
+          "point_prediction": 0.9999997068487547,
+          "selection_expected_prediction": 0.9999996275839622,
+          "properties": {
+            "mass_kg": 0.09392066087968984,
+            "keff_N_mm": 0.7346184314728144,
+            "mu_table": 0.746069104120814
+          },
+          "action": {
+            "grip_force_N": 2.9595443225327576,
+            "height_ratio": 0.5703615748435109,
+            "acceleration_m_s2": 0.05992995601716934
+          },
+          "previous_analysis_J": 1.0,
+          "original_null": false,
+          "new_null_to_zero": false,
+          "score_policy": "both tasks: preserve valid original J, otherwise derived zero",
+          "action_normalized": [
+            0.9850164157528731,
+            0.04524794409669082,
+            0.06619970678112892
+          ],
+          "episode_diagnostics": {
+            "R_hold": 1.0000000000001257,
+            "Q_shape": 1.0,
+            "position_error_m": null,
+            "final_bottom_m": 0.05330622417390904,
+            "max_compression_fraction": 0.016405892504736366,
+            "max_applied_penetration_m": 0.00017323060540146628,
+            "min_observed_volume_ratio": 0.9693983980833578
+          }
+        }
+      }
+    },
+    {
+      "task": "lift",
+      "scenario_id": "S046",
+      "properties": {
+        "mass_kg": 0.09639618084795717,
+        "keff_N_mm": 0.564610567548449,
+        "mu_table": 0.9459599463774562
+      },
+      "differences": {
+        "D10": 0.036874999999886526,
+        "D20": -0.02137500000000714,
+        "D12": 0.058249999999893665
+      },
+      "C1_C2_action_distance": 0.007201490115980451,
+      "large_action_similar_observed_score": false,
+      "small_action_large_observed_score": false,
+      "conditions": {
+        "C0": {
+          "sample_id": "lift_S046_C0",
+          "task": "lift",
+          "scenario_id": "S046",
+          "condition": "C0",
+          "stratum": "uniform",
+          "state": "finished",
+          "task_executed": true,
+          "original_J": 0.9631250000001135,
+          "J": 0.9631250000001135,
+          "push_null_to_zero": false,
+          "status": "completed",
+          "failure_reason": null,
+          "error_kind": null,
+          "error": null,
+          "point_prediction": 0.999999595318122,
+          "selection_expected_prediction": 0.6953782214718801,
+          "properties": {
+            "mass_kg": 0.09639618084795717,
+            "keff_N_mm": 0.564610567548449,
+            "mu_table": 0.9459599463774562
+          },
+          "action": {
+            "grip_force_N": 3.0,
+            "height_ratio": 0.55,
+            "acceleration_m_s2": 0.05
+          },
+          "previous_analysis_J": 0.9631250000001135,
+          "original_null": false,
+          "new_null_to_zero": false,
+          "score_policy": "both tasks: preserve valid original J, otherwise derived zero",
+          "action_normalized": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "episode_diagnostics": {
+            "R_hold": 0.9631250000001135,
+            "Q_shape": 1.0,
+            "position_error_m": null,
+            "final_bottom_m": 0.05393995625117562,
+            "max_compression_fraction": 0.025565706310987556,
+            "max_applied_penetration_m": 0.00016509310947867794,
+            "min_observed_volume_ratio": 0.956715026284645
+          }
+        },
+        "C1": {
+          "sample_id": "lift_S046_C1",
+          "task": "lift",
+          "scenario_id": "S046",
+          "condition": "C1",
+          "stratum": "uniform",
+          "state": "finished",
+          "task_executed": true,
+          "original_J": 1.0,
+          "J": 1.0,
+          "push_null_to_zero": false,
+          "status": "completed",
+          "failure_reason": null,
+          "error_kind": null,
+          "error": null,
+          "point_prediction": 0.9999995135399424,
+          "selection_expected_prediction": 0.9999995135399424,
+          "properties": {
+            "mass_kg": 0.09639618084795717,
+            "keff_N_mm": 0.564610567548449,
+            "mu_table": 0.9459599463774562
+          },
+          "action": {
+            "grip_force_N": 2.994932019047779,
+            "height_ratio": 0.5652219118642247,
+            "acceleration_m_s2": 0.05927501394186722
+          },
+          "previous_analysis_J": 1.0,
+          "original_null": false,
+          "new_null_to_zero": false,
+          "score_policy": "both tasks: preserve valid original J, otherwise derived zero",
+          "action_normalized": [
+            0.9981229700176959,
+            0.03382647080938803,
+            0.061833426279114756
+          ],
+          "episode_diagnostics": {
+            "R_hold": 1.0000000000001257,
+            "Q_shape": 1.0,
+            "position_error_m": null,
+            "final_bottom_m": 0.05333648224068291,
+            "max_compression_fraction": 0.022550036401127675,
+            "max_applied_penetration_m": 0.00018410702500520817,
+            "min_observed_volume_ratio": 0.9583206996187856
+          }
+        },
+        "C2": {
+          "sample_id": "lift_S046_C2",
+          "task": "lift",
+          "scenario_id": "S046",
+          "condition": "C2",
+          "stratum": "uniform",
+          "state": "finished",
+          "task_executed": true,
+          "original_J": 0.9417500000001063,
+          "J": 0.9417500000001063,
+          "push_null_to_zero": false,
+          "status": "completed",
+          "failure_reason": null,
+          "error_kind": null,
+          "error": null,
+          "point_prediction": 0.9999995478221123,
+          "selection_expected_prediction": 0.9999995949850353,
+          "properties": {
+            "mass_kg": 0.09639618084795717,
+            "keff_N_mm": 0.564610567548449,
+            "mu_table": 0.9459599463774562
+          },
+          "action": {
+            "grip_force_N": 3.0,
+            "height_ratio": 0.5621484668980598,
+            "acceleration_m_s2": 0.05819479042447015
+          },
+          "previous_analysis_J": 0.9417500000001063,
+          "original_null": false,
+          "new_null_to_zero": false,
+          "score_policy": "both tasks: preserve valid original J, otherwise derived zero",
+          "action_normalized": [
+            1.0,
+            0.02699659310679935,
+            0.054631936163134304
+          ],
+          "episode_diagnostics": {
+            "R_hold": 0.9417500000001063,
+            "Q_shape": 1.0,
+            "position_error_m": null,
+            "final_bottom_m": 0.053379657705675404,
+            "max_compression_fraction": 0.023280878742320175,
+            "max_applied_penetration_m": 0.00018212802274251714,
+            "min_observed_volume_ratio": 0.9584913321297749
+          }
+        }
+      }
+    },
+    {
+      "task": "lift",
+      "scenario_id": "S070",
+      "properties": {
+        "mass_kg": 0.01,
+        "keff_N_mm": 1.0,
+        "mu_table": 0.1
+      },
+      "differences": {
+        "D10": 0.0,
+        "D20": 0.0,
+        "D12": 0.0
+      },
+      "C1_C2_action_distance": 0.28929246632474453,
+      "large_action_similar_observed_score": true,
+      "small_action_large_observed_score": false,
+      "conditions": {
+        "C0": {
+          "sample_id": "lift_S070_C0",
+          "task": "lift",
+          "scenario_id": "S070",
+          "condition": "C0",
+          "stratum": "boundary",
+          "state": "finished",
+          "task_executed": true,
+          "original_J": 1.0,
+          "J": 1.0,
+          "push_null_to_zero": false,
+          "status": "completed",
+          "failure_reason": null,
+          "error_kind": null,
+          "error": null,
+          "point_prediction": 0.9999999997498272,
+          "selection_expected_prediction": 0.6953782214718801,
+          "properties": {
+            "mass_kg": 0.01,
+            "keff_N_mm": 1.0,
+            "mu_table": 0.1
+          },
+          "action": {
+            "grip_force_N": 3.0,
+            "height_ratio": 0.55,
+            "acceleration_m_s2": 0.05
+          },
+          "previous_analysis_J": 1.0,
+          "original_null": false,
+          "new_null_to_zero": false,
+          "score_policy": "both tasks: preserve valid original J, otherwise derived zero",
+          "action_normalized": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "episode_diagnostics": {
+            "R_hold": 1.0000000000001257,
+            "Q_shape": 1.0,
+            "position_error_m": null,
+            "final_bottom_m": 0.05403513789027456,
+            "max_compression_fraction": 0.00684147618253278,
+            "max_applied_penetration_m": 0.0006099477835740924,
+            "min_observed_volume_ratio": 0.9816637141355693
+          }
+        },
+        "C1": {
+          "sample_id": "lift_S070_C1",
+          "task": "lift",
+          "scenario_id": "S070",
+          "condition": "C1",
+          "stratum": "boundary",
+          "state": "finished",
+          "task_executed": true,
+          "original_J": 1.0,
+          "J": 1.0,
+          "push_null_to_zero": false,
+          "status": "completed",
+          "failure_reason": null,
+          "error_kind": null,
+          "error": null,
+          "point_prediction": 0.9999999997092922,
+          "selection_expected_prediction": 0.9999999997092922,
+          "properties": {
+            "mass_kg": 0.01,
+            "keff_N_mm": 1.0,
+            "mu_table": 0.1
+          },
+          "action": {
+            "grip_force_N": 2.9847147657557014,
+            "height_ratio": 0.7042438396956315,
+            "acceleration_m_s2": 0.0898211323139777
+          },
+          "previous_analysis_J": 1.0,
+          "original_null": false,
+          "new_null_to_zero": false,
+          "score_policy": "both tasks: preserve valid original J, otherwise derived zero",
+          "action_normalized": [
+            0.9943388021317413,
+            0.3427640882125145,
+            0.26547421542651795
+          ],
+          "episode_diagnostics": {
+            "R_hold": 1.0000000000001257,
+            "Q_shape": 1.0,
+            "position_error_m": null,
+            "final_bottom_m": 0.05228083771234812,
+            "max_compression_fraction": 0.0038794219285357796,
+            "max_applied_penetration_m": 0.0006927342845026849,
+            "min_observed_volume_ratio": 0.9755829559343361
+          }
+        },
+        "C2": {
+          "sample_id": "lift_S070_C2",
+          "task": "lift",
+          "scenario_id": "S070",
+          "condition": "C2",
+          "stratum": "boundary",
+          "state": "finished",
+          "task_executed": true,
+          "original_J": 1.0,
+          "J": 1.0,
+          "push_null_to_zero": false,
+          "status": "completed",
+          "failure_reason": null,
+          "error_kind": null,
+          "error": null,
+          "point_prediction": 0.9999999997188977,
+          "selection_expected_prediction": 0.9999999997001037,
+          "properties": {
+            "mass_kg": 0.01,
+            "keff_N_mm": 1.0,
+            "mu_table": 0.1
+          },
+          "action": {
+            "grip_force_N": 2.9082101390497153,
+            "height_ratio": 0.5740622298494965,
+            "acceleration_m_s2": 0.10274987723385745
+          },
+          "previous_analysis_J": 1.0,
+          "original_null": false,
+          "new_null_to_zero": false,
+          "score_policy": "both tasks: preserve valid original J, otherwise derived zero",
+          "action_normalized": [
+            0.9660037552035983,
+            0.053471621887769924,
+            0.3516658482257163
+          ],
+          "episode_diagnostics": {
+            "R_hold": 1.0000000000001257,
+            "Q_shape": 1.0,
+            "position_error_m": null,
+            "final_bottom_m": 0.05201385139717837,
+            "max_compression_fraction": 0.006918613846878468,
+            "max_applied_penetration_m": 0.000629854955318166,
+            "min_observed_volume_ratio": 0.9814934119274965
+          }
+        }
+      }
+    },
+    {
+      "task": "lift",
+      "scenario_id": "S073",
+      "properties": {
+        "mass_kg": 0.105,
+        "keff_N_mm": 1.0,
+        "mu_table": 0.55
+      },
+      "differences": {
+        "D10": 0.0448749999998892,
+        "D20": 0.0,
+        "D12": 0.0448749999998892
+      },
+      "C1_C2_action_distance": 0.05295077231959053,
+      "large_action_similar_observed_score": false,
+      "small_action_large_observed_score": false,
+      "conditions": {
+        "C0": {
+          "sample_id": "lift_S073_C0",
+          "task": "lift",
+          "scenario_id": "S073",
+          "condition": "C0",
+          "stratum": "boundary",
+          "state": "finished",
+          "task_executed": true,
+          "original_J": 0.9551250000001108,
+          "J": 0.9551250000001108,
+          "push_null_to_zero": false,
+          "status": "completed",
+          "failure_reason": null,
+          "error_kind": null,
+          "error": null,
+          "point_prediction": 0.9999989002179488,
+          "selection_expected_prediction": 0.6953782214718801,
+          "properties": {
+            "mass_kg": 0.105,
+            "keff_N_mm": 1.0,
+            "mu_table": 0.55
+          },
+          "action": {
+            "grip_force_N": 3.0,
+            "height_ratio": 0.55,
+            "acceleration_m_s2": 0.05
+          },
+          "previous_analysis_J": 0.9551250000001108,
+          "original_null": false,
+          "new_null_to_zero": false,
+          "score_policy": "both tasks: preserve valid original J, otherwise derived zero",
+          "action_normalized": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "episode_diagnostics": {
+            "R_hold": 0.9551250000001108,
+            "Q_shape": 1.0,
+            "position_error_m": null,
+            "final_bottom_m": 0.053952571806364175,
+            "max_compression_fraction": 0.013286869233614107,
+            "max_applied_penetration_m": 0.000158613534844504,
+            "min_observed_volume_ratio": 0.9780670606507703
+          }
+        },
+        "C1": {
+          "sample_id": "lift_S073_C1",
+          "task": "lift",
+          "scenario_id": "S073",
+          "condition": "C1",
+          "stratum": "boundary",
+          "state": "finished",
+          "task_executed": true,
+          "original_J": 1.0,
+          "J": 1.0,
+          "push_null_to_zero": false,
+          "status": "completed",
+          "failure_reason": null,
+          "error_kind": null,
+          "error": null,
+          "point_prediction": 0.999998871563248,
+          "selection_expected_prediction": 0.999998871563248,
+          "properties": {
+            "mass_kg": 0.105,
+            "keff_N_mm": 1.0,
+            "mu_table": 0.55
+          },
+          "action": {
+            "grip_force_N": 3.0,
+            "height_ratio": 0.5510793370157254,
+            "acceleration_m_s2": 0.05794261584793858
+          },
+          "previous_analysis_J": 1.0,
+          "original_null": false,
+          "new_null_to_zero": false,
+          "score_policy": "both tasks: preserve valid original J, otherwise derived zero",
+          "action_normalized": [
+            1.0,
+            0.0023985267016119536,
+            0.05295077231959053
+          ],
+          "episode_diagnostics": {
+            "R_hold": 1.0000000000001257,
+            "Q_shape": 1.0,
+            "position_error_m": null,
+            "final_bottom_m": 0.05346186747264001,
+            "max_compression_fraction": 0.013257642385430042,
+            "max_applied_penetration_m": 0.000158613534844504,
+            "min_observed_volume_ratio": 0.9780286022068206
+          }
+        },
+        "C2": {
+          "sample_id": "lift_S073_C2",
+          "task": "lift",
+          "scenario_id": "S073",
+          "condition": "C2",
+          "stratum": "boundary",
+          "state": "finished",
+          "task_executed": true,
+          "original_J": 0.9551250000001108,
+          "J": 0.9551250000001108,
+          "push_null_to_zero": false,
+          "status": "completed",
+          "failure_reason": null,
+          "error_kind": null,
+          "error": null,
+          "point_prediction": 0.9999989002179488,
+          "selection_expected_prediction": 0.9999974344552883,
+          "properties": {
+            "mass_kg": 0.105,
+            "keff_N_mm": 1.0,
+            "mu_table": 0.55
+          },
+          "action": {
+            "grip_force_N": 3.0,
+            "height_ratio": 0.55,
+            "acceleration_m_s2": 0.05
+          },
+          "previous_analysis_J": 0.9551250000001108,
+          "original_null": false,
+          "new_null_to_zero": false,
+          "score_policy": "both tasks: preserve valid original J, otherwise derived zero",
+          "action_normalized": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "episode_diagnostics": {
+            "R_hold": 0.9551250000001108,
+            "Q_shape": 1.0,
+            "position_error_m": null,
+            "final_bottom_m": 0.053952571806364175,
+            "max_compression_fraction": 0.013286869233614107,
+            "max_applied_penetration_m": 0.000158613534844504,
+            "min_observed_volume_ratio": 0.9780670606507703
+          }
+        }
+      }
+    }
+  ],
+  "push": [
+    {
+      "task": "push",
+      "scenario_id": "S018",
+      "properties": {
+        "mass_kg": 0.105,
+        "keff_N_mm": 0.6499999999999999,
+        "mu_table": 0.1
+      },
+      "differences": {
+        "D10": -0.0015712894672085254,
+        "D20": 0.0017224676894519453,
+        "D12": -0.0032937571566604706
+      },
+      "C1_C2_action_distance": 0.8147162077893617,
+      "large_action_similar_observed_score": true,
+      "small_action_large_observed_score": false,
+      "conditions": {
+        "C0": {
+          "sample_id": "push_S018_C0",
+          "task": "push",
+          "scenario_id": "S018",
+          "condition": "C0",
+          "stratum": "boundary",
+          "state": "finished",
+          "task_executed": true,
+          "original_J": 0.9826976406333848,
+          "J": 0.9826976406333848,
+          "push_null_to_zero": false,
+          "status": "completed",
+          "failure_reason": null,
+          "error_kind": null,
+          "error": null,
+          "point_prediction": 0.9557922186723904,
+          "selection_expected_prediction": 0.8491814894826929,
+          "properties": {
+            "mass_kg": 0.105,
+            "keff_N_mm": 0.6499999999999999,
+            "mu_table": 0.1
+          },
+          "action": {
+            "speed_m_s": 0.02760882796818572,
+            "height_ratio": 0.6207029600919584,
+            "lateral_offset_ratio": 0.030024450570670713
+          },
+          "previous_analysis_J": 0.9826976406333848,
+          "original_null": false,
+          "new_null_to_zero": false,
+          "score_policy": "both tasks: preserve valid original J, otherwise derived zero",
+          "action_normalized": [
+            0.44022069920464296,
+            0.2020084574055952,
+            0.6000815019022357
+          ],
+          "episode_diagnostics": {
+            "R_hold": null,
+            "Q_shape": null,
+            "position_error_m": 0.0004174468758335217,
+            "final_bottom_m": null,
+            "max_compression_fraction": 0.0,
+            "max_applied_penetration_m": 0.00015336507653955568,
+            "min_observed_volume_ratio": 0.9770112280694431
+          }
+        },
+        "C1": {
+          "sample_id": "push_S018_C1",
+          "task": "push",
+          "scenario_id": "S018",
+          "condition": "C1",
+          "stratum": "boundary",
+          "state": "finished",
+          "task_executed": true,
+          "original_J": 0.9811263511661763,
+          "J": 0.9811263511661763,
+          "push_null_to_zero": false,
+          "status": "completed",
+          "failure_reason": null,
+          "error_kind": null,
+          "error": null,
+          "point_prediction": 0.9809989921338089,
+          "selection_expected_prediction": 0.9809989921338089,
+          "properties": {
+            "mass_kg": 0.105,
+            "keff_N_mm": 0.6499999999999999,
+            "mu_table": 0.1
+          },
+          "action": {
+            "speed_m_s": 0.05,
+            "height_ratio": 0.9,
+            "lateral_offset_ratio": -0.006263214535551481
+          },
+          "previous_analysis_J": 0.9811263511661763,
+          "original_null": false,
+          "new_null_to_zero": false,
+          "score_policy": "both tasks: preserve valid original J, otherwise derived zero",
+          "action_normalized": [
+            1.0,
+            1.0,
+            0.4791226182148284
+          ],
+          "episode_diagnostics": {
+            "R_hold": null,
+            "Q_shape": null,
+            "position_error_m": 0.0004520195045673898,
+            "final_bottom_m": null,
+            "max_compression_fraction": 0.0,
+            "max_applied_penetration_m": 0.00015336507653955568,
+            "min_observed_volume_ratio": 0.9811659883904976
+          }
+        },
+        "C2": {
+          "sample_id": "push_S018_C2",
+          "task": "push",
+          "scenario_id": "S018",
+          "condition": "C2",
+          "stratum": "boundary",
+          "state": "finished",
+          "task_executed": true,
+          "original_J": 0.9844201083228368,
+          "J": 0.9844201083228368,
+          "push_null_to_zero": false,
+          "status": "completed",
+          "failure_reason": null,
+          "error_kind": null,
+          "error": null,
+          "point_prediction": 0.9535797115288607,
+          "selection_expected_prediction": 0.8916489652628171,
+          "properties": {
+            "mass_kg": 0.105,
+            "keff_N_mm": 0.6499999999999999,
+            "mu_table": 0.1
+          },
+          "action": {
+            "speed_m_s": 0.02494978491415919,
+            "height_ratio": 0.6148493272737234,
+            "lateral_offset_ratio": 0.02942591982685755
+          },
+          "previous_analysis_J": 0.9844201083228368,
+          "original_null": false,
+          "new_null_to_zero": false,
+          "score_policy": "both tasks: preserve valid original J, otherwise derived zero",
+          "action_normalized": [
+            0.3737446228539797,
+            0.18528379221063826,
+            0.5980863994228585
+          ],
+          "episode_diagnostics": {
+            "R_hold": null,
+            "Q_shape": null,
+            "position_error_m": 0.00037897877369552293,
+            "final_bottom_m": null,
+            "max_compression_fraction": 0.0,
+            "max_applied_penetration_m": 0.00015336507653955568,
+            "min_observed_volume_ratio": 0.9772185739643463
+          }
+        }
+      }
+    },
+    {
+      "task": "push",
+      "scenario_id": "S037",
+      "properties": {
+        "mass_kg": 0.17778551821996053,
+        "keff_N_mm": 0.39693482274424274,
+        "mu_table": 0.5642493432496227
+      },
+      "differences": {
+        "D10": -0.07398622399538135,
+        "D20": -0.004079446410795273,
+        "D12": -0.06990677758458608
+      },
+      "C1_C2_action_distance": 0.39775691253590356,
+      "large_action_similar_observed_score": false,
+      "small_action_large_observed_score": false,
+      "conditions": {
+        "C0": {
+          "sample_id": "push_S037_C0",
+          "task": "push",
+          "scenario_id": "S037",
+          "condition": "C0",
+          "stratum": "uniform",
+          "state": "finished",
+          "task_executed": true,
+          "original_J": 0.6985497916257155,
+          "J": 0.6985497916257155,
+          "push_null_to_zero": false,
+          "status": "completed",
+          "failure_reason": null,
+          "error_kind": null,
+          "error": null,
+          "point_prediction": 0.5397660732729,
+          "selection_expected_prediction": 0.8491814894826929,
+          "properties": {
+            "mass_kg": 0.17778551821996053,
+            "keff_N_mm": 0.39693482274424274,
+            "mu_table": 0.5642493432496227
+          },
+          "action": {
+            "speed_m_s": 0.02760882796818572,
+            "height_ratio": 0.6207029600919584,
+            "lateral_offset_ratio": 0.030024450570670713
+          },
+          "previous_analysis_J": 0.6985497916257155,
+          "original_null": false,
+          "new_null_to_zero": false,
+          "score_policy": "both tasks: preserve valid original J, otherwise derived zero",
+          "action_normalized": [
+            0.44022069920464296,
+            0.2020084574055952,
+            0.6000815019022357
+          ],
+          "episode_diagnostics": {
+            "R_hold": null,
+            "Q_shape": null,
+            "position_error_m": 0.003800849922441311,
+            "final_bottom_m": null,
+            "max_compression_fraction": 0.0,
+            "max_applied_penetration_m": 0.00035592572927764483,
+            "min_observed_volume_ratio": 0.8569213136763086
+          }
+        },
+        "C1": {
+          "sample_id": "push_S037_C1",
+          "task": "push",
+          "scenario_id": "S037",
+          "condition": "C1",
+          "stratum": "uniform",
+          "state": "finished",
+          "task_executed": true,
+          "original_J": 0.6245635676303342,
+          "J": 0.6245635676303342,
+          "push_null_to_zero": false,
+          "status": "completed",
+          "failure_reason": null,
+          "error_kind": null,
+          "error": null,
+          "point_prediction": 0.8351391542174396,
+          "selection_expected_prediction": 0.8351391542174396,
+          "properties": {
+            "mass_kg": 0.17778551821996053,
+            "keff_N_mm": 0.39693482274424274,
+            "mu_table": 0.5642493432496227
+          },
+          "action": {
+            "speed_m_s": 0.05,
+            "height_ratio": 0.6248263268730744,
+            "lateral_offset_ratio": -0.014920198199052548
+          },
+          "previous_analysis_J": 0.6245635676303342,
+          "original_null": false,
+          "new_null_to_zero": false,
+          "score_policy": "both tasks: preserve valid original J, otherwise derived zero",
+          "action_normalized": [
+            1.0,
+            0.21378950535164096,
+            0.4502660060031582
+          ],
+          "episode_diagnostics": {
+            "R_hold": null,
+            "Q_shape": null,
+            "position_error_m": 0.0043775412265891185,
+            "final_bottom_m": null,
+            "max_compression_fraction": 0.0,
+            "max_applied_penetration_m": 0.00038631865770716,
+            "min_observed_volume_ratio": 0.8272726222475085
+          }
+        },
+        "C2": {
+          "sample_id": "push_S037_C2",
+          "task": "push",
+          "scenario_id": "S037",
+          "condition": "C2",
+          "stratum": "uniform",
+          "state": "finished",
+          "task_executed": true,
+          "original_J": 0.6944703452149202,
+          "J": 0.6944703452149202,
+          "push_null_to_zero": false,
+          "status": "completed",
+          "failure_reason": null,
+          "error_kind": null,
+          "error": null,
+          "point_prediction": 0.673263261195779,
+          "selection_expected_prediction": 0.727480563440512,
+          "properties": {
+            "mass_kg": 0.17778551821996053,
+            "keff_N_mm": 0.39693482274424274,
+            "mu_table": 0.5642493432496227
+          },
+          "action": {
+            "speed_m_s": 0.03408972349856386,
+            "height_ratio": 0.618254634564634,
+            "lateral_offset_ratio": 0.029396572438674662
+          },
+          "previous_analysis_J": 0.6944703452149202,
+          "original_null": false,
+          "new_null_to_zero": false,
+          "score_policy": "both tasks: preserve valid original J, otherwise derived zero",
+          "action_normalized": [
+            0.6022430874640964,
+            0.19501324161323996,
+            0.5979885747955822
+          ],
+          "episode_diagnostics": {
+            "R_hold": null,
+            "Q_shape": null,
+            "position_error_m": 0.003833724445973058,
+            "final_bottom_m": null,
+            "max_compression_fraction": 0.0,
+            "max_applied_penetration_m": 0.00036544394090501765,
+            "min_observed_volume_ratio": 0.8509188947240813
+          }
+        }
+      }
+    },
+    {
+      "task": "push",
+      "scenario_id": "S042",
+      "properties": {
+        "mass_kg": 0.12735694898529593,
+        "keff_N_mm": 0.47360363081926515,
+        "mu_table": 0.568961039981508
+      },
+      "differences": {
+        "D10": -0.09580654101493802,
+        "D20": -0.0003551098109029205,
+        "D12": -0.0954514312040351
+      },
+      "C1_C2_action_distance": 0.4105988856018098,
+      "large_action_similar_observed_score": false,
+      "small_action_large_observed_score": false,
+      "conditions": {
+        "C0": {
+          "sample_id": "push_S042_C0",
+          "task": "push",
+          "scenario_id": "S042",
+          "condition": "C0",
+          "stratum": "uniform",
+          "state": "finished",
+          "task_executed": true,
+          "original_J": 0.8864597956877375,
+          "J": 0.8864597956877375,
+          "push_null_to_zero": false,
+          "status": "completed",
+          "failure_reason": null,
+          "error_kind": null,
+          "error": null,
+          "point_prediction": 0.829565428197088,
+          "selection_expected_prediction": 0.8491814894826929,
+          "properties": {
+            "mass_kg": 0.12735694898529593,
+            "keff_N_mm": 0.47360363081926515,
+            "mu_table": 0.568961039981508
+          },
+          "action": {
+            "speed_m_s": 0.02760882796818572,
+            "height_ratio": 0.6207029600919584,
+            "lateral_offset_ratio": 0.030024450570670713
+          },
+          "previous_analysis_J": 0.8864597956877375,
+          "original_null": false,
+          "new_null_to_zero": false,
+          "score_policy": "both tasks: preserve valid original J, otherwise derived zero",
+          "action_normalized": [
+            0.44022069920464296,
+            0.2020084574055952,
+            0.6000815019022357
+          ],
+          "episode_diagnostics": {
+            "R_hold": null,
+            "Q_shape": null,
+            "position_error_m": 0.0019779296518309336,
+            "final_bottom_m": null,
+            "max_compression_fraction": 0.0,
+            "max_applied_penetration_m": 0.00031144196157483216,
+            "min_observed_volume_ratio": 0.9149977974492872
+          }
+        },
+        "C1": {
+          "sample_id": "push_S042_C1",
+          "task": "push",
+          "scenario_id": "S042",
+          "condition": "C1",
+          "stratum": "uniform",
+          "state": "finished",
+          "task_executed": true,
+          "original_J": 0.7906532546727995,
+          "J": 0.7906532546727995,
+          "push_null_to_zero": false,
+          "status": "completed",
+          "failure_reason": null,
+          "error_kind": null,
+          "error": null,
+          "point_prediction": 0.9122657392425236,
+          "selection_expected_prediction": 0.9122657392425237,
+          "properties": {
+            "mass_kg": 0.12735694898529593,
+            "keff_N_mm": 0.47360363081926515,
+            "mu_table": 0.568961039981508
+          },
+          "action": {
+            "speed_m_s": 0.01960696261715095,
+            "height_ratio": 0.7578302969657329,
+            "lateral_offset_ratio": 0.04434494392044497
+          },
+          "previous_analysis_J": 0.7906532546727995,
+          "original_null": false,
+          "new_null_to_zero": false,
+          "score_policy": "both tasks: preserve valid original J, otherwise derived zero",
+          "action_normalized": [
+            0.24017406542877376,
+            0.5938008484735224,
+            0.6478164797348166
+          ],
+          "episode_diagnostics": {
+            "R_hold": null,
+            "Q_shape": null,
+            "position_error_m": 0.003003892630835047,
+            "final_bottom_m": null,
+            "max_compression_fraction": 0.0,
+            "max_applied_penetration_m": 0.0003098754962099587,
+            "min_observed_volume_ratio": 0.9217503965177988
+          }
+        },
+        "C2": {
+          "sample_id": "push_S042_C2",
+          "task": "push",
+          "scenario_id": "S042",
+          "condition": "C2",
+          "stratum": "uniform",
+          "state": "finished",
+          "task_executed": true,
+          "original_J": 0.8861046858768346,
+          "J": 0.8861046858768346,
+          "push_null_to_zero": false,
+          "status": "completed",
+          "failure_reason": null,
+          "error_kind": null,
+          "error": null,
+          "point_prediction": 0.857267664132144,
+          "selection_expected_prediction": 0.8483580749079593,
+          "properties": {
+            "mass_kg": 0.12735694898529593,
+            "keff_N_mm": 0.47360363081926515,
+            "mu_table": 0.568961039981508
+          },
+          "action": {
+            "speed_m_s": 0.027802098443270015,
+            "height_ratio": 0.6141206870050995,
+            "lateral_offset_ratio": 0.031230649561875906
+          },
+          "previous_analysis_J": 0.8861046858768346,
+          "original_null": false,
+          "new_null_to_zero": false,
+          "score_policy": "both tasks: preserve valid original J, otherwise derived zero",
+          "action_normalized": [
+            0.44505246108175034,
+            0.18320196287171267,
+            0.604102165206253
+          ],
+          "episode_diagnostics": {
+            "R_hold": null,
+            "Q_shape": null,
+            "position_error_m": 0.0019823582195501455,
+            "final_bottom_m": null,
+            "max_compression_fraction": 0.0,
+            "max_applied_penetration_m": 0.00030930474083268837,
+            "min_observed_volume_ratio": 0.915849872858092
+          }
+        }
+      }
+    },
+    {
+      "task": "push",
+      "scenario_id": "S052",
+      "properties": {
+        "mass_kg": 0.045588614705463396,
+        "keff_N_mm": 0.33290275027060445,
+        "mu_table": 0.7452749745511212
+      },
+      "differences": {
+        "D10": 0.0005636000331378233,
+        "D20": 0.003852486588736048,
+        "D12": -0.003288886555598225
+      },
+      "C1_C2_action_distance": 0.040066816388565185,
+      "large_action_similar_observed_score": false,
+      "small_action_large_observed_score": false,
+      "conditions": {
+        "C0": {
+          "sample_id": "push_S052_C0",
+          "task": "push",
+          "scenario_id": "S052",
+          "condition": "C0",
+          "stratum": "uniform",
+          "state": "finished",
+          "task_executed": true,
+          "original_J": 0.9381479105608362,
+          "J": 0.9381479105608362,
+          "push_null_to_zero": false,
+          "status": "completed",
+          "failure_reason": null,
+          "error_kind": null,
+          "error": null,
+          "point_prediction": 0.9202931002198611,
+          "selection_expected_prediction": 0.8491814894826929,
+          "properties": {
+            "mass_kg": 0.045588614705463396,
+            "keff_N_mm": 0.33290275027060445,
+            "mu_table": 0.7452749745511212
+          },
+          "action": {
+            "speed_m_s": 0.02760882796818572,
+            "height_ratio": 0.6207029600919584,
+            "lateral_offset_ratio": 0.030024450570670713
+          },
+          "previous_analysis_J": 0.9381479105608362,
+          "original_null": false,
+          "new_null_to_zero": false,
+          "score_policy": "both tasks: preserve valid original J, otherwise derived zero",
+          "action_normalized": [
+            0.44022069920464296,
+            0.2020084574055952,
+            0.6000815019022357
+          ],
+          "episode_diagnostics": {
+            "R_hold": null,
+            "Q_shape": null,
+            "position_error_m": 0.0012509373838429996,
+            "final_bottom_m": null,
+            "max_compression_fraction": 0.0,
+            "max_applied_penetration_m": 0.0003970365358922364,
+            "min_observed_volume_ratio": 0.9359703209534842
+          }
+        },
+        "C1": {
+          "sample_id": "push_S052_C1",
+          "task": "push",
+          "scenario_id": "S052",
+          "condition": "C1",
+          "stratum": "uniform",
+          "state": "finished",
+          "task_executed": true,
+          "original_J": 0.9387115105939741,
+          "J": 0.9387115105939741,
+          "push_null_to_zero": false,
+          "status": "completed",
+          "failure_reason": null,
+          "error_kind": null,
+          "error": null,
+          "point_prediction": 0.9701039421797053,
+          "selection_expected_prediction": 0.9701039421797053,
+          "properties": {
+            "mass_kg": 0.045588614705463396,
+            "keff_N_mm": 0.33290275027060445,
+            "mu_table": 0.7452749745511212
+          },
+          "action": {
+            "speed_m_s": 0.011462277457573175,
+            "height_ratio": 0.7358175809407353,
+            "lateral_offset_ratio": 0.04114342755778849
+          },
+          "previous_analysis_J": 0.9387115105939741,
+          "original_null": false,
+          "new_null_to_zero": false,
+          "score_policy": "both tasks: preserve valid original J, otherwise derived zero",
+          "action_normalized": [
+            0.03655693643932938,
+            0.5309073741163867,
+            0.6371447585259616
+          ],
+          "episode_diagnostics": {
+            "R_hold": null,
+            "Q_shape": null,
+            "position_error_m": 0.0012418896565842084,
+            "final_bottom_m": null,
+            "max_compression_fraction": 0.0,
+            "max_applied_penetration_m": 0.00024724088155748415,
+            "min_observed_volume_ratio": 0.9495627143733422
+          }
+        },
+        "C2": {
+          "sample_id": "push_S052_C2",
+          "task": "push",
+          "scenario_id": "S052",
+          "condition": "C2",
+          "stratum": "uniform",
+          "state": "finished",
+          "task_executed": true,
+          "original_J": 0.9420003971495723,
+          "J": 0.9420003971495723,
+          "push_null_to_zero": false,
+          "status": "completed",
+          "failure_reason": null,
+          "error_kind": null,
+          "error": null,
+          "point_prediction": 0.9689523138586543,
+          "selection_expected_prediction": 0.9562779821074586,
+          "properties": {
+            "mass_kg": 0.045588614705463396,
+            "keff_N_mm": 0.33290275027060445,
+            "mu_table": 0.7452749745511212
+          },
+          "action": {
+            "speed_m_s": 0.013064950113115783,
+            "height_ratio": 0.7263471094048095,
+            "lateral_offset_ratio": 0.032109618099917525
+          },
+          "previous_analysis_J": 0.9420003971495723,
+          "original_null": false,
+          "new_null_to_zero": false,
+          "score_policy": "both tasks: preserve valid original J, otherwise derived zero",
+          "action_normalized": [
+            0.07662375282789456,
+            0.5038488840137414,
+            0.6070320603330585
+          ],
+          "episode_diagnostics": {
+            "R_hold": null,
+            "Q_shape": null,
+            "position_error_m": 0.001188481680324499,
+            "final_bottom_m": null,
+            "max_compression_fraction": 0.0,
+            "max_applied_penetration_m": 0.0002648444877267923,
+            "min_observed_volume_ratio": 0.9503544271919068
+          }
+        }
+      }
+    },
+    {
+      "task": "push",
+      "scenario_id": "S093",
+      "properties": {
+        "mass_kg": 0.08293919669039752,
+        "keff_N_mm": 0.6274495190590144,
+        "mu_table": 0.6185332926790688
+      },
+      "differences": {
+        "D10": -0.056672393428408796,
+        "D20": 0.016271089843828968,
+        "D12": -0.07294348327223776
+      },
+      "C1_C2_action_distance": 0.8546332253672545,
+      "large_action_similar_observed_score": false,
+      "small_action_large_observed_score": false,
+      "conditions": {
+        "C0": {
+          "sample_id": "push_S093_C0",
+          "task": "push",
+          "scenario_id": "S093",
+          "condition": "C0",
+          "stratum": "uniform",
+          "state": "finished",
+          "task_executed": true,
+          "original_J": 0.9493750141225189,
+          "J": 0.9493750141225189,
+          "push_null_to_zero": false,
+          "status": "completed",
+          "failure_reason": null,
+          "error_kind": null,
+          "error": null,
+          "point_prediction": 0.9279054614033733,
+          "selection_expected_prediction": 0.8491814894826929,
+          "properties": {
+            "mass_kg": 0.08293919669039752,
+            "keff_N_mm": 0.6274495190590144,
+            "mu_table": 0.6185332926790688
+          },
+          "action": {
+            "speed_m_s": 0.02760882796818572,
+            "height_ratio": 0.6207029600919584,
+            "lateral_offset_ratio": 0.030024450570670713
+          },
+          "previous_analysis_J": 0.9493750141225189,
+          "original_null": false,
+          "new_null_to_zero": false,
+          "score_policy": "both tasks: preserve valid original J, otherwise derived zero",
+          "action_normalized": [
+            0.44022069920464296,
+            0.2020084574055952,
+            0.6000815019022357
+          ],
+          "episode_diagnostics": {
+            "R_hold": null,
+            "Q_shape": null,
+            "position_error_m": 0.001064724582875788,
+            "final_bottom_m": null,
+            "max_compression_fraction": 0.0,
+            "max_applied_penetration_m": 0.00030569883344917423,
+            "min_observed_volume_ratio": 0.9523276818746899
+          }
+        },
+        "C1": {
+          "sample_id": "push_S093_C1",
+          "task": "push",
+          "scenario_id": "S093",
+          "condition": "C1",
+          "stratum": "uniform",
+          "state": "finished",
+          "task_executed": true,
+          "original_J": 0.8927026206941101,
+          "J": 0.8927026206941101,
+          "push_null_to_zero": false,
+          "status": "completed",
+          "failure_reason": null,
+          "error_kind": null,
+          "error": null,
+          "point_prediction": 0.9608628220134112,
+          "selection_expected_prediction": 0.9608628220134112,
+          "properties": {
+            "mass_kg": 0.08293919669039752,
+            "keff_N_mm": 0.6274495190590144,
+            "mu_table": 0.6185332926790688
+          },
+          "action": {
+            "speed_m_s": 0.04934549286394277,
+            "height_ratio": 0.7859698645216373,
+            "lateral_offset_ratio": 0.01974777570905689
+          },
+          "previous_analysis_J": 0.8927026206941101,
+          "original_null": false,
+          "new_null_to_zero": false,
+          "score_policy": "both tasks: preserve valid original J, otherwise derived zero",
+          "action_normalized": [
+            0.9836373215985692,
+            0.6741996129189637,
+            0.5658259190301896
+          ],
+          "episode_diagnostics": {
+            "R_hold": null,
+            "Q_shape": null,
+            "position_error_m": 0.0018990292419897303,
+            "final_bottom_m": null,
+            "max_compression_fraction": 0.0,
+            "max_applied_penetration_m": 0.0003283126931107786,
+            "min_observed_volume_ratio": 0.9465333102153713
+          }
+        },
+        "C2": {
+          "sample_id": "push_S093_C2",
+          "task": "push",
+          "scenario_id": "S093",
+          "condition": "C2",
+          "stratum": "uniform",
+          "state": "finished",
+          "task_executed": true,
+          "original_J": 0.9656461039663479,
+          "J": 0.9656461039663479,
+          "push_null_to_zero": false,
+          "status": "completed",
+          "failure_reason": null,
+          "error_kind": null,
+          "error": null,
+          "point_prediction": 0.9256059064780414,
+          "selection_expected_prediction": 0.9239646550443906,
+          "properties": {
+            "mass_kg": 0.08293919669039752,
+            "keff_N_mm": 0.6274495190590144,
+            "mu_table": 0.6185332926790688
+          },
+          "action": {
+            "speed_m_s": 0.015160163849252593,
+            "height_ratio": 0.6145018514643662,
+            "lateral_offset_ratio": 0.03634977258799599
+          },
+          "previous_analysis_J": 0.9656461039663479,
+          "original_null": false,
+          "new_null_to_zero": false,
+          "score_policy": "both tasks: preserve valid original J, otherwise derived zero",
+          "action_normalized": [
+            0.1290040962313148,
+            0.18429100418390332,
+            0.6211659086266533
+          ],
+          "episode_diagnostics": {
+            "R_hold": null,
+            "Q_shape": null,
+            "position_error_m": 0.00076913842187566,
+            "final_bottom_m": null,
+            "max_compression_fraction": 0.0,
+            "max_applied_penetration_m": 0.00026490671016914905,
+            "min_observed_volume_ratio": 0.958428316398482
+          }
+        }
+      }
+    },
+    {
+      "task": "push",
+      "scenario_id": "S095",
+      "properties": {
+        "mass_kg": 0.01,
+        "keff_N_mm": 0.3,
+        "mu_table": 1.0
+      },
+      "differences": {
+        "D10": 0.012085661853831642,
+        "D20": -0.014705529611924062,
+        "D12": 0.026791191465755704
+      },
+      "C1_C2_action_distance": 0.30284734018593285,
+      "large_action_similar_observed_score": false,
+      "small_action_large_observed_score": false,
+      "conditions": {
+        "C0": {
+          "sample_id": "push_S095_C0",
+          "task": "push",
+          "scenario_id": "S095",
+          "condition": "C0",
+          "stratum": "boundary",
+          "state": "finished",
+          "task_executed": true,
+          "original_J": 0.9753803984892226,
+          "J": 0.9753803984892226,
+          "push_null_to_zero": false,
+          "status": "completed",
+          "failure_reason": null,
+          "error_kind": null,
+          "error": null,
+          "point_prediction": 0.9126560354890494,
+          "selection_expected_prediction": 0.8491814894826929,
+          "properties": {
+            "mass_kg": 0.01,
+            "keff_N_mm": 0.3,
+            "mu_table": 1.0
+          },
+          "action": {
+            "speed_m_s": 0.02760882796818572,
+            "height_ratio": 0.6207029600919584,
+            "lateral_offset_ratio": 0.030024450570670713
+          },
+          "previous_analysis_J": 0.9753803984892226,
+          "original_null": false,
+          "new_null_to_zero": false,
+          "score_policy": "both tasks: preserve valid original J, otherwise derived zero",
+          "action_normalized": [
+            0.44022069920464296,
+            0.2020084574055952,
+            0.6000815019022357
+          ],
+          "episode_diagnostics": {
+            "R_hold": null,
+            "Q_shape": null,
+            "position_error_m": 0.0005744734459267019,
+            "final_bottom_m": null,
+            "max_compression_fraction": 0.0,
+            "max_applied_penetration_m": 0.0004740505343829557,
+            "min_observed_volume_ratio": 0.9798980161758366
+          }
+        },
+        "C1": {
+          "sample_id": "push_S095_C1",
+          "task": "push",
+          "scenario_id": "S095",
+          "condition": "C1",
+          "stratum": "boundary",
+          "state": "finished",
+          "task_executed": true,
+          "original_J": 0.9874660603430543,
+          "J": 0.9874660603430543,
+          "push_null_to_zero": false,
+          "status": "completed",
+          "failure_reason": null,
+          "error_kind": null,
+          "error": null,
+          "point_prediction": 0.9714437119332107,
+          "selection_expected_prediction": 0.9714437119332107,
+          "properties": {
+            "mass_kg": 0.01,
+            "keff_N_mm": 0.3,
+            "mu_table": 1.0
+          },
+          "action": {
+            "speed_m_s": 0.01566341491842168,
+            "height_ratio": 0.6693808959046712,
+            "lateral_offset_ratio": 0.03293802332589876
+          },
+          "previous_analysis_J": 0.9874660603430543,
+          "original_null": false,
+          "new_null_to_zero": false,
+          "score_policy": "both tasks: preserve valid original J, otherwise derived zero",
+          "action_normalized": [
+            0.14158537296054197,
+            0.3410882740133462,
+            0.6097934110863292
+          ],
+          "episode_diagnostics": {
+            "R_hold": null,
+            "Q_shape": null,
+            "position_error_m": 0.00030943104470731005,
+            "final_bottom_m": null,
+            "max_compression_fraction": 0.0,
+            "max_applied_penetration_m": 0.0004936330655258291,
+            "min_observed_volume_ratio": 0.9786480997288064
+          }
+        },
+        "C2": {
+          "sample_id": "push_S095_C2",
+          "task": "push",
+          "scenario_id": "S095",
+          "condition": "C2",
+          "stratum": "boundary",
+          "state": "finished",
+          "task_executed": true,
+          "original_J": 0.9606748688772986,
+          "J": 0.9606748688772986,
+          "push_null_to_zero": false,
+          "status": "completed",
+          "failure_reason": null,
+          "error_kind": null,
+          "error": null,
+          "point_prediction": 0.8005655867474639,
+          "selection_expected_prediction": 0.9776536895807776,
+          "properties": {
+            "mass_kg": 0.01,
+            "keff_N_mm": 0.3,
+            "mu_table": 1.0
+          },
+          "action": {
+            "speed_m_s": 0.018121143033010385,
+            "height_ratio": 0.7753774649697477,
+            "lateral_offset_ratio": 0.025035857975020864
+          },
+          "previous_analysis_J": 0.9606748688772986,
+          "original_null": false,
+          "new_null_to_zero": false,
+          "score_policy": "both tasks: preserve valid original J, otherwise derived zero",
+          "action_normalized": [
+            0.20302857582525963,
+            0.643935614199279,
+            0.5834528599167362
+          ],
+          "episode_diagnostics": {
+            "R_hold": null,
+            "Q_shape": null,
+            "position_error_m": 0.0008630765806500934,
+            "final_bottom_m": null,
+            "max_compression_fraction": 0.0,
+            "max_applied_penetration_m": 0.0005907278150170682,
+            "min_observed_volume_ratio": 0.9742265311591398
+          }
+        }
+      }
+    }
+  ]
+}

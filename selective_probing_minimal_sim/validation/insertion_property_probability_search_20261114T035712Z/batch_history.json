@@ -1,0 +1,266 @@
+[
+  {
+    "batch": 1,
+    "phase": "discovery",
+    "width": 0.5,
+    "property_bounds": [
+      [
+        0.10500000000000001,
+        0.2
+      ],
+      [
+        0.4,
+        0.7
+      ],
+      [
+        0.55,
+        1.0
+      ]
+    ],
+    "seed": 2026112410,
+    "planned": 12,
+    "completed": 12,
+    "summary": {
+      "n": 12,
+      "J1_count": 2,
+      "normal_J1_count": 2,
+      "J0_count": 0,
+      "null_count": 9,
+      "valid_count": 3,
+      "normal_paths": 3,
+      "J1_fraction_all": 0.16666666666666666,
+      "normal_J1_fraction_all": 0.16666666666666666,
+      "J1_wilson95": [
+        0.04696514218385378,
+        0.4480308622529734
+      ],
+      "normal_J1_wilson95": [
+        0.04696514218385378,
+        0.4480308622529734
+      ]
+    },
+    "stopped": false,
+    "stop_reason": null,
+    "batch_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_property_probability_search_20261114T035712Z/batches/B001_discovery"
+  },
+  {
+    "batch": 2,
+    "phase": "discovery",
+    "width": 0.25,
+    "property_bounds": [
+      [
+        0.15250000000000002,
+        0.2
+      ],
+      [
+        0.4,
+        0.55
+      ],
+      [
+        0.775,
+        1.0
+      ]
+    ],
+    "seed": 2026113419,
+    "planned": 12,
+    "completed": 12,
+    "summary": {
+      "n": 12,
+      "J1_count": 6,
+      "normal_J1_count": 6,
+      "J0_count": 0,
+      "null_count": 4,
+      "valid_count": 8,
+      "normal_paths": 8,
+      "J1_fraction_all": 0.5,
+      "normal_J1_fraction_all": 0.5,
+      "J1_wilson95": [
+        0.2537815976337061,
+        0.7462184023662939
+      ],
+      "normal_J1_wilson95": [
+        0.2537815976337061,
+        0.7462184023662939
+      ]
+    },
+    "stopped": false,
+    "stop_reason": null,
+    "batch_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_property_probability_search_20261114T035712Z/batches/B002_discovery"
+  },
+  {
+    "batch": 3,
+    "phase": "confirmation",
+    "width": 0.25,
+    "property_bounds": [
+      [
+        0.15250000000000002,
+        0.2
+      ],
+      [
+        0.4,
+        0.55
+      ],
+      [
+        0.775,
+        1.0
+      ]
+    ],
+    "seed": 2026114428,
+    "planned": 40,
+    "completed": 40,
+    "summary": {
+      "n": 40,
+      "J1_count": 11,
+      "normal_J1_count": 11,
+      "J0_count": 0,
+      "null_count": 22,
+      "valid_count": 18,
+      "normal_paths": 18,
+      "J1_fraction_all": 0.275,
+      "normal_J1_fraction_all": 0.275,
+      "J1_wilson95": [
+        0.16108016247667337,
+        0.42834955806210573
+      ],
+      "normal_J1_wilson95": [
+        0.16108016247667337,
+        0.42834955806210573
+      ]
+    },
+    "stopped": false,
+    "stop_reason": null,
+    "batch_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_property_probability_search_20261114T035712Z/batches/B003_confirmation"
+  },
+  {
+    "batch": 4,
+    "phase": "discovery",
+    "width": 0.125,
+    "property_bounds": [
+      [
+        0.17625000000000002,
+        0.2
+      ],
+      [
+        0.4,
+        0.47500000000000003
+      ],
+      [
+        0.8875,
+        1.0
+      ]
+    ],
+    "seed": 2026115437,
+    "planned": 12,
+    "completed": 12,
+    "summary": {
+      "n": 12,
+      "J1_count": 11,
+      "normal_J1_count": 11,
+      "J0_count": 0,
+      "null_count": 0,
+      "valid_count": 12,
+      "normal_paths": 12,
+      "J1_fraction_all": 0.9166666666666666,
+      "normal_J1_fraction_all": 0.9166666666666666,
+      "J1_wilson95": [
+        0.646120088858883,
+        0.9851349055950829
+      ],
+      "normal_J1_wilson95": [
+        0.646120088858883,
+        0.9851349055950829
+      ]
+    },
+    "stopped": false,
+    "stop_reason": null,
+    "batch_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_property_probability_search_20261114T035712Z/batches/B004_discovery"
+  },
+  {
+    "batch": 5,
+    "phase": "discovery",
+    "width": 0.1875,
+    "property_bounds": [
+      [
+        0.164375,
+        0.2
+      ],
+      [
+        0.4,
+        0.5125
+      ],
+      [
+        0.83125,
+        1.0
+      ]
+    ],
+    "seed": 2026116446,
+    "planned": 12,
+    "completed": 12,
+    "summary": {
+      "n": 12,
+      "J1_count": 7,
+      "normal_J1_count": 7,
+      "J0_count": 0,
+      "null_count": 3,
+      "valid_count": 9,
+      "normal_paths": 9,
+      "J1_fraction_all": 0.5833333333333334,
+      "normal_J1_fraction_all": 0.5833333333333334,
+      "J1_wilson95": [
+        0.31951131254954973,
+        0.8067396863412435
+      ],
+      "normal_J1_wilson95": [
+        0.31951131254954973,
+        0.8067396863412435
+      ]
+    },
+    "stopped": false,
+    "stop_reason": null,
+    "batch_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_property_probability_search_20261114T035712Z/batches/B005_discovery"
+  },
+  {
+    "batch": 6,
+    "phase": "confirmation",
+    "width": 0.1875,
+    "property_bounds": [
+      [
+        0.164375,
+        0.2
+      ],
+      [
+        0.4,
+        0.5125
+      ],
+      [
+        0.83125,
+        1.0
+      ]
+    ],
+    "seed": 2026117455,
+    "planned": 40,
+    "completed": 40,
+    "summary": {
+      "n": 40,
+      "J1_count": 22,
+      "normal_J1_count": 22,
+      "J0_count": 0,
+      "null_count": 13,
+      "valid_count": 27,
+      "normal_paths": 27,
+      "J1_fraction_all": 0.55,
+      "normal_J1_fraction_all": 0.55,
+      "J1_wilson95": [
+        0.39829091798932054,
+        0.6929469218909508
+      ],
+      "normal_J1_wilson95": [
+        0.39829091798932054,
+        0.6929469218909508
+      ]
+    },
+    "stopped": true,
+    "stop_reason": null,
+    "batch_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_property_probability_search_20261114T035712Z/batches/B006_confirmation"
+  }
+]

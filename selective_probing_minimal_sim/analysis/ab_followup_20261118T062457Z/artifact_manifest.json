@@ -1,0 +1,70 @@
+{
+  "REPORT.md": {
+    "sha256": "39c363d59a713da4801a03fa71c1f723d02ce2af12dbc393380944b5b77d469a",
+    "bytes": 14179
+  },
+  "analysis_config.json": {
+    "sha256": "115fddeeacaa79fad3bb7c6a0cf8a7ed1df61ef855b66698cbca4c2087e727b3",
+    "bytes": 1202
+  },
+  "analyze.py": {
+    "sha256": "7f16df780e5bfd7117076ecc97fefb6c202ab644a69df3e9643b288565b0a16e",
+    "bytes": 14516
+  },
+  "bootstrap.npz": {
+    "sha256": "91b25833bd90b63c2e3fff68d46e4c6b457439f42e69d71ee409fe8f0764c71c",
+    "bytes": 1345493
+  },
+  "derived_scores.csv": {
+    "sha256": "6eb93e50d79a0d3c411261e83abcf22972ded9344bf4069a869fb7dbce40392f",
+    "bytes": 52669
+  },
+  "derived_scores.json": {
+    "sha256": "9301ff908801a539e1c65f47c3c4bf8350f02215e5b2441f8587cc4617c75931",
+    "bytes": 550916
+  },
+  "interpretation.json": {
+    "sha256": "4ae2c3565752b203c4506941c6522b95523b606657eb4638a37a2f6f3348cb15",
+    "bytes": 422
+  },
+  "mean_changes.csv": {
+    "sha256": "0c1da8d3fb69fa95c8f7a730059b24d7686fefd318e66fd916718c29a12add17",
+    "bytes": 492
+  },
+  "paired_scenarios.csv": {
+    "sha256": "8796aa27ad3fd5730240790b0bd6160e1db4b83c6b91ca51ff068322c27a8aa7",
+    "bytes": 38271
+  },
+  "regions.csv": {
+    "sha256": "fdaaa0bd6c4d344d86826bdddb8d66bad87bcb2d58a707bc64564f8ff111703d",
+    "bytes": 3347
+  },
+  "representatives.json": {
+    "sha256": "108593242c30eb3489efa03696cd1674ca6a928b8e5ae77c1316bc84ad3a517b",
+    "bytes": 54515
+  },
+  "results.json": {
+    "sha256": "c02ea3aa58bc54933cbff6c0dbcd64522f5bf361a8303044d20d5ab7deded871",
+    "bytes": 8652
+  },
+  "run.log": {
+    "sha256": "d4145dd56c4981fa51f515acec54e70659b46eb40eef10a95444a1134aae614b",
+    "bytes": 8653
+  },
+  "source_preservation.json": {
+    "sha256": "9368bd3a43a8b506e6c70027b60cd06497602b56fdd3b104683f536b1c34e2f4",
+    "bytes": 20912
+  },
+  "test_analysis.py": {
+    "sha256": "def8eb66212cb1779cc2fdb7ed056b6a6a86339219123e82d4b550e890d33b78",
+    "bytes": 1910
+  },
+  "verification.json": {
+    "sha256": "4043163b04cd0611fe02b787642156b948789fb0f974a40d9ab53ebc8d043606",
+    "bytes": 343
+  },
+  "write_report.py": {
+    "sha256": "8eb21a322a11f0e388dda9efe6a5aeebf035c875a73b4499297df6889229637b",
+    "bytes": 13397
+  }
+}

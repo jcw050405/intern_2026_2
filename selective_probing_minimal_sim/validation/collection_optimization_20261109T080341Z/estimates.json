@@ -1,0 +1,41 @@
+{
+  "method": "Scale historical seven-case per-task means by bounded measured end-to-end runtime/size ratios; not a measured Saltelli distribution",
+  "task_seconds_before": {
+    "lift": 93.63370934105478,
+    "push": 109.44615101790987,
+    "insertion": 423.892665903084
+  },
+  "task_seconds_after": {
+    "lift": 76.50748784397729,
+    "push": 62.60185684915632,
+    "insertion": 354.984903852921
+  },
+  "estimated_mean_seconds": {
+    "lift": 90.34550455841547,
+    "push": 48.20057895815599,
+    "insertion": 229.54739326958753
+  },
+  "task_only_hours": 104.702144508063,
+  "calibration_hours": [
+    4.030107800314823,
+    7.633403459787369
+  ],
+  "sequential_hours": [
+    108.73225230837782,
+    112.33554796785037
+  ],
+  "parallel_speedup_short_workload": 5.106030551071315,
+  "parallel_hours_if_all_work_scales": [
+    21.294869120116076,
+    22.00056322504393
+  ],
+  "parallel_hours_if_calibration_serial": [
+    24.535693002129776,
+    28.13898866160232
+  ],
+  "estimated_output_gib": 104.86141753312043,
+  "disk_budget_gib": 202,
+  "available_disk_gib": 297.571720123291,
+  "worker_rss_mib_short": 469.5625,
+  "all_parallel_states_equal": true
+}

@@ -1,0 +1,20 @@
+{
+  "episodes_executed": 0,
+  "original_design": "/home/rllab/selective_probing_minimal_sim/analysis/lift_push_final_20261122T112342Z/push_main/design",
+  "normalized_arrays_exact": [
+    "A_unit",
+    "B_unit",
+    "AB_unit"
+  ],
+  "non_speed_inputs_exact": true,
+  "non_speed_config_exact": true,
+  "archived_calibrations_verified": 512,
+  "physically_changed_sample_input": "commanded speed",
+  "archived_source_differences": [
+    "minimal_scene/collect_parallel.py",
+    "minimal_scene/collect_saltelli.py",
+    "minimal_scene/research_tasks.py"
+  ],
+  "score_provider_sha256": "88bd465c406b2de91de7da4c1cc736e84eb6822acd55b3d6fca090578021d7e2",
+  "prepared_design_source_sha256": "cd2cdd0455a33805cb3c4aa2d62e7f1c087b202d92f6ded0b32b45d28e747e96"
+}

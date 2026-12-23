@@ -1,0 +1,43 @@
+{
+  "finished": 6,
+  "numerical_total": 1,
+  "consecutive_numerical": 0,
+  "events": [
+    {
+      "sample_id": "lift_pilot_00",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795346922.8776507
+    },
+    {
+      "sample_id": "lift_pilot_01",
+      "status": "completed",
+      "error": null,
+      "time": 1795346939.0312777
+    },
+    {
+      "sample_id": "lift_pilot_02",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795347010.2657971
+    },
+    {
+      "sample_id": "lift_pilot_03",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795347074.0949745
+    },
+    {
+      "sample_id": "lift_pilot_04",
+      "status": "numerical_invalid",
+      "error": "FloatingPointError('Observed tetrahedron inversion')",
+      "time": 1795347108.2003272
+    },
+    {
+      "sample_id": "lift_pilot_05",
+      "status": "completed_physical_failure",
+      "error": null,
+      "time": 1795347180.4594603
+    }
+  ]
+}

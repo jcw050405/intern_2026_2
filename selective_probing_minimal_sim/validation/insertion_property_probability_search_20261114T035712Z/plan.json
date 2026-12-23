@@ -1,0 +1,17 @@
+{
+  "scope": "Insertion exploration only; previous raw data, source controls and official property/action bounds unchanged",
+  "tasks": [
+    "Check quota fail-closed and all-trial success denominator with unit tests",
+    "Freeze each batch inputs/source/config; use existing 6-worker engine and full trajectories",
+    "Adapt independent uniform physical-property boxes with fixed action and 60% descent",
+    "Confirm candidate with 40 fresh independent samples; report Wilson 95% interval and all null/errors",
+    "Stop new scheduling at remaining 5-hour allowance <=20%, preserve active episode outputs"
+  ],
+  "assumption": "No answer to optional sampling question yet; properties only, action 6N/.50H/-15deg, scale .6",
+  "minimum_confirm_count": 40,
+  "confirmation_success_band": [
+    0.4,
+    0.6
+  ],
+  "max_confirmation_null_fraction": 0.1
+}

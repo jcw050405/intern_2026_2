@@ -1,0 +1,11 @@
+{
+  "reason": "review fixes: safe receipt/pilot recovery, archived partial reports, fixed-stratum bootstrap",
+  "prior_source_preserved": "evaluation_source_frozen_pre_execution_v1",
+  "task_episodes_before_revision": 0,
+  "selected_design_unchanged": "5b5d5edf0f1ffe7c1872ddf6f387539e41fb4ebd5ab001f86be646c2e531ff05",
+  "source_hashes": {
+    "evaluate.py": "5ef8c3b58996ac97408318ab89a8f21195c2a1ecba3bcb9ae191ab6b34e0c541",
+    "analyze.py": "dd7aa77cee03381b108cfdf7d67cc632f6d60b249c97a04c39085f8c41ba401b",
+    "test_evaluate.py": "af588d0e7cefd775536a517608bad0289db4879ef516c8b8cf7e57e68d18ac71"
+  }
+}

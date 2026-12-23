@@ -1,0 +1,16 @@
+{
+  "pass": false,
+  "max_ik_position_error_m": 1.9908046117777057e-05,
+  "max_ik_rotation_error_rad": 7.924954016419736e-06,
+  "min_robot_fixture_distance_m": -0.0015000356021323547,
+  "min_robot_table_distance_m": 0.002685037580699212,
+  "first_fixture_collision": {
+    "phase": "insert",
+    "robot_geom_id": 88,
+    "robot_geom": "link7_collision_1",
+    "fixture": "insertion_wall_left",
+    "distance_m": -0.0005161711242377146
+  },
+  "first_self_collision": null,
+  "scope": "<=1mm/1deg sampled collision geometry, nominal ideal carried object only; actual physics still required"
+}

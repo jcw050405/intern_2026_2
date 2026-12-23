@@ -1,0 +1,6 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "settle", "time_s": 0.0}
+{"type": "contact_state", "time_s": 0.0005, "phase": "settle", "tool": false, "robot_fixture": false}
+{"type": "actual_start_path_gate", "phase": "approach", "time_s": 0.5000000000000003, "gate": {"pass": true, "max_ik_position_error_m": 3.871501739413397e-06, "max_ik_rotation_error_rad": 3.729694986468147e-06, "min_robot_fixture_distance_m": 0.016485769309140662, "min_robot_table_distance_m": 0.002685037580699212, "first_fixture_collision": null, "first_self_collision": null, "scope": "<=1mm/1deg sampled collision geometry, nominal ideal carried object only; actual physics still required"}}
+{"type": "phase_enter", "phase": "approach", "time_s": 0.5000000000000003}
+{"type": "physical_stop", "phase": "approach", "time_s": 0.6834999999999801, "reason": "robot_table_interference_raw"}

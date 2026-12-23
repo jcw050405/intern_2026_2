@@ -1,0 +1,44 @@
+{
+  "wide": {
+    "pass": true,
+    "min_robot_fixture_distance_m": 0.0024854231126008345,
+    "max_ik_position_error_m": 4.122107989606955e-06,
+    "first_collision": null,
+    "first_insert_collision": null,
+    "distance_queries": 6237,
+    "resolution_m": 0.001,
+    "scope": "sampled ideal closed-gripper kinematics; no physical grasp guarantee; runtime contact monitoring required"
+  },
+  "narrow": {
+    "pass": false,
+    "min_robot_fixture_distance_m": -0.004985898161880525,
+    "max_ik_position_error_m": 4.122107989606955e-06,
+    "first_collision": {
+      "phase": "insert",
+      "robot_geom_id": 87,
+      "robot_geom_name": "link7_collision_0",
+      "fixture": "insertion_wall_left",
+      "signed_distance_m": -0.0006379713594540826,
+      "wrist_world_m": [
+        0.46011794749832696,
+        0.0014146019853318386,
+        0.41432788385409514
+      ]
+    },
+    "first_insert_collision": {
+      "phase": "insert",
+      "robot_geom_id": 87,
+      "robot_geom_name": "link7_collision_0",
+      "fixture": "insertion_wall_left",
+      "signed_distance_m": -0.0006379713594540826,
+      "wrist_world_m": [
+        0.46011794749832696,
+        0.0014146019853318386,
+        0.41432788385409514
+      ]
+    },
+    "distance_queries": 6237,
+    "resolution_m": 0.001,
+    "scope": "sampled ideal closed-gripper kinematics; no physical grasp guarantee; runtime contact monitoring required"
+  }
+}

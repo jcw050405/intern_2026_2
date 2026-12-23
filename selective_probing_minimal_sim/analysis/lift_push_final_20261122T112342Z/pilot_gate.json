@@ -1,0 +1,16 @@
+{
+  "checks": {
+    "all_six_finished": true,
+    "completed_without_system_error": false,
+    "not_repeated_numerical": true,
+    "no_unapproved_null": true,
+    "force_6N_established": true,
+    "low_force_command_recorded": true,
+    "shape_penalty_observed": true,
+    "shape_arithmetic_matches": true,
+    "score_matches": true
+  },
+  "passed": false,
+  "numerical_count": 1,
+  "policy": "latest user approval allows isolated mesh inversion as derived0; never treated as valid deformation"
+}

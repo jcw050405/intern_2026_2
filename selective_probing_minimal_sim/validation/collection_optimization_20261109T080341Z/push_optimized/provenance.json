@@ -1,0 +1,41 @@
+{
+  "mujoco": "3.13.0",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "executable": "/home/rllab/selective_probing_sim/.venv/bin/python",
+  "host": "rllab-pc",
+  "configuration_source": "/home/rllab/selective_probing_minimal_sim/validation/action_depth_7cases_20261109T054038Z/P04/configuration.json",
+  "configuration_sha256": "9d3d6ee8e1f44db5708090ac42fadf043c903182ef5b12510e3f18dedcb20f56",
+  "calibration_source": "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/calibrations/m010g_k1.0/calibration.json",
+  "calibration_sha256": "eb48cae11aa137428b4e045666bb854f6b4e5ffc3e6c75ea9721deb093497569",
+  "sources": {
+    "research_tasks.py": "a4f398f2ef3929716c0f97bf56c81bfffa434d9aa4d3516d1fc0c56154f84b3b",
+    "research_spec.py": "e2343277f1b86fc1de93fa9f892c6ace65dc0086011a1b834a5df0413da53b72",
+    "build_piper_scene.py": "220a43a4239dc9e1a5c8804699fccb6a53ec3c2e37841df0cfc2821f4828a9f8",
+    "episode_log.py": "f012f325eb19dadcd477e99df6ad1f91fb687fd9c2fe2b707cb30f93e74acef7",
+    "sim_observation.py": "4f989f612a9893dfb1e1a263209c02535a83265f26610bba4b81e62b028ef0fa",
+    "push_observation.py": "f81fc546adb202d1c2999d9982170f9754e76f1440c86771cd1d28124c004ef2",
+    "insertion_observation.py": "99f5aca2af96935072c8eecf3e469daeece9f0655559fffd001ab1ac11eec397",
+    "insertion_geometry.py": "a9fd2a0bdab47ab13473c949464163a6a8bf245e403faa78c41d93ac554746ae",
+    "grasp_insertion_geometry.py": "07e0f3fbe7980091bd05584427863b1e440aaf0983ac0760af8c859eba69eb92"
+  },
+  "robot_sha256": "a7b5b5d3b2a68d5c553b2ee9665d54a422bd8bf1fa6f3251bc11834993d37098",
+  "coordinates": {
+    "state": "t after step",
+    "force": "t-dt applied normals",
+    "W": "initial world y closing width",
+    "H": "initial world z height",
+    "EE": "link6 wrist; pad transform from actual robot model",
+    "shape": "max positive whole-object closing-axis width reduction / W",
+    "depth": "min(left,right) along world -z; fixed initial bottom x-end edges, shallowest vertex per edge; legacy leading depth retained"
+  },
+  "real_sensor_data": "not collected; simulator truth initial alignment; D435i integration outside B3\u2013B5",
+  "command": [
+    "/home/rllab/selective_probing_minimal_sim/validation/collection_optimization_20261109T080341Z/source_frozen/research_tasks.py",
+    "--task",
+    "push",
+    "--config",
+    "/home/rllab/selective_probing_minimal_sim/validation/action_depth_7cases_20261109T054038Z/P04/configuration.json",
+    "--output",
+    "/home/rllab/selective_probing_minimal_sim/validation/collection_optimization_20261109T080341Z/push_optimized"
+  ]
+}

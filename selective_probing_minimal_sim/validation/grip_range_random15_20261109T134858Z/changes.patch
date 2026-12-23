@@ -1,0 +1,14 @@
+--- source_before/research_spec.py
++++ minimal_scene/research_spec.py
+@@ -27,9 +27,9 @@
+ }
+ PROPERTY_BOUNDS=np.array([[.010,.200],[.4,1.],[.1,1.]])  # uniform kg, N/mm, dimensionless
+ ACTION_BOUNDS={
+- 'lift':{'grip_force_N':(.3,2.),'height_ratio':(.5,.9),'acceleration_m_s2':(.05,.20)},
++ 'lift':{'grip_force_N':(.3,3.),'height_ratio':(.5,.9),'acceleration_m_s2':(.05,.20)},
+  'push':{'speed_m_s':(.01,.05),'height_ratio':(.5,.9),'lateral_offset_ratio':(-.15,.15)},
+- 'insertion':{'grip_force_N':(.3,3.),'height_ratio':(.50,.90),'tilt_deg':(-10.,10.)},
++ 'insertion':{'grip_force_N':(1.,5.),'height_ratio':(.50,.90),'tilt_deg':(-10.,10.)},
+ }
+ 
+ def object_profile(name):

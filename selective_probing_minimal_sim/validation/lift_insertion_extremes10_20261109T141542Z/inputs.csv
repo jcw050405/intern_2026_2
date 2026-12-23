@@ -1,0 +1,11 @@
+task,sample_id,mass_kg,mass_g,keff_N_mm,mu_table,action1_name,action1,action2_name,action2,action3_name,action3
+lift,L01,0.2,200.0,0.4,0.1,grip_force_N,0.3,height_ratio,0.5,acceleration_m_s2,0.2
+lift,L02,0.2,200.0,1.0,1.0,grip_force_N,3.0,height_ratio,0.9,acceleration_m_s2,0.05
+lift,L03,0.01,10.0,0.4,1.0,grip_force_N,3.0,height_ratio,0.5,acceleration_m_s2,0.2
+lift,L04,0.01,10.0,1.0,0.1,grip_force_N,0.3,height_ratio,0.9,acceleration_m_s2,0.05
+lift,L05,0.2,200.0,0.4,1.0,grip_force_N,3.0,height_ratio,0.5,acceleration_m_s2,0.2
+insertion,I01,0.2,200.0,0.4,1.0,grip_force_N,1.0,height_ratio,0.5,tilt_deg,-10.0
+insertion,I02,0.2,200.0,1.0,0.1,grip_force_N,5.0,height_ratio,0.9,tilt_deg,10.0
+insertion,I03,0.01,10.0,0.4,0.1,grip_force_N,5.0,height_ratio,0.5,tilt_deg,10.0
+insertion,I04,0.01,10.0,1.0,1.0,grip_force_N,1.0,height_ratio,0.9,tilt_deg,-10.0
+insertion,I05,0.2,200.0,0.4,0.1,grip_force_N,5.0,height_ratio,0.9,tilt_deg,0.0

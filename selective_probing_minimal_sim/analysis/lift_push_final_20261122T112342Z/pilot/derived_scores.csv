@@ -1,0 +1,7 @@
+task,sample_id,base_index,matrix,swap_index,mass_kg,keff_N_mm,mu_table,grip_force_N,height_ratio,acceleration_m_s2,original_J,original_null,J_derived,null_to_zero,valid_score_row,status,error,failure_reason,force_settled,grasp_force_sum_N,max_compression_fraction,Q_shape,R_hold
+lift,lift_pilot_00,,pilot,,0.02,0.3,0.5,0.3,0.7,0.1,0.0,False,0.0,False,True,completed_physical_failure,,grip_force_target_not_settled,False,0.28645567615278983,0.00028853155050529496,0.9993725243058691,0.0
+lift,lift_pilot_01,,pilot,,0.02,1.0,0.5,6.0,0.7,0.1,0.9721112577194715,False,0.9721112577194715,False,True,completed,,,True,5.777701880318583,0.010972112649776378,0.9721112577194715,1.0000000000001257
+lift,lift_pilot_02,,pilot,,0.105,0.3,0.5,6.0,0.7,0.1,0.0,False,0.0,False,True,completed_physical_failure,,grip_force_target_not_settled,False,5.39680350018077,0.04500536398604883,0.8154913928214113,0.0
+lift,lift_pilot_03,,pilot,,0.105,1.0,0.5,0.3,0.7,0.1,0.0,False,0.0,False,True,completed_physical_failure,,bilateral_contact_lost_rise,True,0.28731416651960995,0.0,1.0,0.0
+lift,lift_pilot_04,,pilot,,0.19,0.3,0.5,3.0,0.7,0.1,,True,0.0,True,False,numerical_invalid,FloatingPointError('Observed tetrahedron inversion'),bilateral_contact_lost_rise,True,2.8665922041771754,0.011267681441312011,,
+lift,lift_pilot_05,,pilot,,0.19,1.0,0.5,6.0,0.7,0.1,0.7848432820288294,False,0.7848432820288294,False,True,completed_physical_failure,,height_tracking_travel_limit,True,5.759006924552322,0.013892496882710666,0.9631456137797426,0.814875000000064

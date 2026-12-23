@@ -1,0 +1,102 @@
+--- baseline/push_development.py
++++ working/push_development.py
+@@ -8,6 +8,7 @@
+ from pathlib import Path
+ 
+ import mujoco
++from physics_measurements import current_observation
+ import numpy as np
+ 
+ from build_piper_scene import DEFAULT_ROBOT, ROOT, build_scene, load_config
+@@ -65,6 +66,7 @@
+     scene = build_scene(robot, scene_config, ROOT / "model/generated_push_development.xml")
+     model = mujoco.MjModel.from_xml_path(str(scene))
+     data = mujoco.MjData(model)
++    observation_scratch = mujoco.MjData(model)
+     mujoco.mj_resetDataKeyframe(model, data,
+         mujoco.mj_name2id(model, mujoco.mjtObj.mjOBJ_KEY, "development_open"))
+     mujoco.mj_forward(model, data)
+@@ -119,12 +121,13 @@
+ 
+     def capture(phase, command_x, contact_distance=float("nan"), force=False):
+         nonlocal counter
+-        vert = np.asarray(data.flexvert_xpos)
++        observed = current_observation(model, data, observation_scratch)
++        vert = np.asarray(observed.flexvert_xpos)
+         object_center = np.mean(vert, axis=0)
+         finger_count = table_count = robot_count = 0
+         least = math.inf
+-        for i in range(data.ncon):
+-            c = data.contact[i]
++        for i in range(observed.ncon):
++            c = observed.contact[i]
+             pair = {c.geom1, c.geom2}
+             # A small positive contact distance can be within flex margin;
+             # use penetration/touch for first-contact and release timing.
+@@ -137,15 +140,15 @@
+         if phase == "push":
+             extrema["min_table_flex_contacts_during_push"] = min(
+                 extrema["min_table_flex_contacts_during_push"], table_count)
+-        if data.ncon:
++        if observed.ncon:
+             extrema["max_penetration_m"] = max(extrema["max_penetration_m"], -least)
+         if force or counter % stride == 0:
+-            vals = [phase, data.time, wrist_origin[0]+command_x, data.xpos[wrist, 0],
++            vals = [phase, observed.time, wrist_origin[0]+command_x, observed.xpos[wrist, 0],
+                     contact_distance, *object_center, float(np.min(vert[:, 2]))-table_top,
+-                    data.geom_xpos[pad, 2]-table_top, data.qpos[j7]-data.qpos[j8],
++                    observed.geom_xpos[pad, 2]-table_top, observed.qpos[j7]-observed.qpos[j8],
+                     finger_count, table_count, robot_count,
+-                    least if data.ncon else float("nan"),
+-                    np.max(np.abs(data.qpos[:6]-data.ctrl[:6]))]
++                    least if observed.ncon else float("nan"),
++                    np.max(np.abs(observed.qpos[:6]-observed.ctrl[:6]))]
+             rows.append(dict(zip(columns, vals)))
+         return finger_count
+ 
+@@ -172,7 +175,7 @@
+         settle_steps = round(float(action["settle_s"])/dt)
+         for i in range(settle_steps):
+             step("settle", start_x, viewer=viewer, last=i==settle_steps-1)
+-        initial_after_settle = np.mean(data.flexvert_xpos, axis=0).copy()
++        initial_after_settle = np.mean(current_observation(model, data, observation_scratch).flexvert_xpos, axis=0).copy()
+         limit = float(action["approach_limit_m"])
+         approach_steps = round(limit/float(action["approach_speed_m_s"])/dt)
+         for i in range(approach_steps):
+@@ -181,7 +184,7 @@
+             if n:
+                 first_contact_time = float(data.time)
+                 contact_command_offset = dx
+-                contact_actual_x = float(data.xpos[wrist, 0])
++                contact_actual_x = float(current_observation(model, data, observation_scratch).xpos[wrist, 0])
+                 capture("first_contact", dx, 0., True)
+                 break
+         if first_contact_time is None:
+@@ -190,7 +193,7 @@
+         for i in range(push_steps):
+             moved = distance*(i+1)/push_steps
+             step("push", contact_command_offset+moved, moved, viewer, i==push_steps-1)
+-        push_end_actual_x = float(data.xpos[wrist, 0])
++        push_end_actual_x = float(current_observation(model, data, observation_scratch).xpos[wrist, 0])
+         retract = float(action["release_retract_m"])
+         retract_steps = round(retract/float(action["release_speed_m_s"])/dt)
+         for i in range(retract_steps):
+@@ -226,7 +229,8 @@
+         writer = csv.DictWriter(stream, columns)
+         writer.writeheader()
+         writer.writerows(rows)
+-    final_center = np.mean(data.flexvert_xpos, axis=0)
++    observed = current_observation(model, data, observation_scratch)
++    final_center = np.mean(observed.flexvert_xpos, axis=0)
+     goal_xy = initial_x[:2] + np.array([TARGET_TRANSLATION_M, 0.])
+     error = np.linalg.norm(goal_xy-final_center[:2])
+     summary = {"status": "development Push; r_pos and s_pos unresolved",
+@@ -239,7 +243,7 @@
+                "release_time_s": release_time,
+                "post_release_observation_s": float(data.time-release_time),
+                "object_displacement_x_m": float(final_center[0]-initial_x[0]),
+-               "object_bottom_above_table_m": float(np.min(data.flexvert_xpos[:,2])-table_top),
++               "object_bottom_above_table_m": float(np.min(observed.flexvert_xpos[:,2])-table_top),
+                "target_planar_error_m": float(error),
+                "Q_pos": None, "score_pending": "r_pos and s_pos, off-table/tipping judgment",
+                "simulated_seconds": float(data.time), "wall_seconds": time.perf_counter()-wall_start,

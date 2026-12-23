@@ -1,0 +1,134 @@
+{
+  "physics_steps": 0,
+  "pad_shapes_at_nominal_grasp": [
+    {
+      "name": "link7_collision_0",
+      "halfsize_local_m": [
+        0.012,
+        0.015,
+        0.0025
+      ],
+      "center_world_m": [
+        0.4890678331429886,
+        -0.014585937561054049,
+        0.37399971026977097
+      ],
+      "world_extent_m": [
+        0.01647123297642196,
+        0.002500040714836772,
+        0.01389978218905301
+      ],
+      "bottom_above_nominal_object_bottom_m": 0.009599928080717968
+    },
+    {
+      "name": "link7_collision_1",
+      "halfsize_local_m": [
+        0.015,
+        0.015,
+        0.0025
+      ],
+      "center_world_m": [
+        0.4593377874156656,
+        -0.014585966182561829,
+        0.3780152278018539
+      ],
+      "world_extent_m": [
+        0.016872784729623225,
+        0.00250004731585929,
+        0.016872786761780303
+      ],
+      "bottom_above_nominal_object_bottom_m": 0.010642441040073669
+    },
+    {
+      "name": "link8_collision_0",
+      "halfsize_local_m": [
+        0.012,
+        0.015,
+        0.0025
+      ],
+      "center_world_m": [
+        0.48906792800681836,
+        0.01741418971767866,
+        0.3739996264063613
+      ],
+      "world_extent_m": [
+        0.01647124779845855,
+        0.0025001393725304554,
+        0.013899785028119517
+      ],
+      "bottom_above_nominal_object_bottom_m": 0.009599841378241825
+    },
+    {
+      "name": "link8_collision_1",
+      "halfsize_local_m": [
+        0.015,
+        0.015,
+        0.0025
+      ],
+      "center_world_m": [
+        0.45933788228024985,
+        0.017414415654713328,
+        0.37801514393777547
+      ],
+      "world_extent_m": [
+        0.01687279955165965,
+        0.002500145973552974,
+        0.016872789600846833
+      ],
+      "bottom_above_nominal_object_bottom_m": 0.010642354336928672
+    }
+  ],
+  "wide_gap_m": 0.042,
+  "wide_gap_derivation": {
+    "external_y_limits_m": [
+      -0.01848601349842112,
+      0.018514561628266302
+    ],
+    "minimum_each_side_margin_m": 0.002,
+    "rounding": "up to 1mm"
+  },
+  "cases": {
+    "wide": {
+      "pass": true,
+      "min_robot_fixture_distance_m": 0.0024854231126008345,
+      "max_ik_position_error_m": 4.122107989606955e-06,
+      "first_collision": null,
+      "first_insert_collision": null,
+      "distance_queries": 5412,
+      "resolution_m": 0.001,
+      "scope": "sampled ideal closed-gripper kinematics; no physical grasp guarantee; runtime contact monitoring required"
+    },
+    "narrow": {
+      "pass": false,
+      "min_robot_fixture_distance_m": -0.004985898161880525,
+      "max_ik_position_error_m": 4.122107989606955e-06,
+      "first_collision": {
+        "phase": "insert",
+        "robot_geom_id": 87,
+        "robot_geom_name": "link7_collision_0",
+        "fixture": "insertion_wall_left",
+        "signed_distance_m": -0.0006379713594540826,
+        "wrist_world_m": [
+          0.46011794749832696,
+          0.0014146019853318386,
+          0.41432788385409514
+        ]
+      },
+      "first_insert_collision": {
+        "phase": "insert",
+        "robot_geom_id": 87,
+        "robot_geom_name": "link7_collision_0",
+        "fixture": "insertion_wall_left",
+        "signed_distance_m": -0.0006379713594540826,
+        "wrist_world_m": [
+          0.46011794749832696,
+          0.0014146019853318386,
+          0.41432788385409514
+        ]
+      },
+      "distance_queries": 5412,
+      "resolution_m": 0.001,
+      "scope": "sampled ideal closed-gripper kinematics; no physical grasp guarantee; runtime contact monitoring required"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "episodes": 20,
+  "exact_input_action_summary_correspondence": true,
+  "current_source_config_design_fingerprints_match": true,
+  "original_record_files_size_mtime_unchanged": 113476,
+  "trajectory_crc_pass": 20,
+  "viewer_command_episode_counts": [
+    10,
+    10
+  ],
+  "extra_Push_or_main_runs": false,
+  "summary_sha256": "71c41b50a8c94c34f9a3e59fa23967bd5a64ad5165bfeaf7045a32f537c578d6"
+}

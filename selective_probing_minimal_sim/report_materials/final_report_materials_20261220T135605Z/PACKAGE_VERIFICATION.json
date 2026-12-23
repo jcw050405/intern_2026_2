@@ -1,0 +1,16 @@
+{
+  "copied_files": 11980,
+  "all_original_and_copy_hashes_match": true,
+  "final_csv_rows": {
+    "lift": 1024,
+    "push": 1024,
+    "insertion": 1024
+  },
+  "ranking_candidate_rows": 312,
+  "saved_holdout_metrics_recomputed_and_match": true,
+  "lift_push_metric_swap_in_checked_originals": false,
+  "new_simulations": 0,
+  "new_training": 0,
+  "new_figures": 0,
+  "scope": "This material collection only; existing source artifacts may themselves document past simulations/training."
+}

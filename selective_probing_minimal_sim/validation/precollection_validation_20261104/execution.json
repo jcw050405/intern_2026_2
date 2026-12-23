@@ -1,0 +1,180 @@
+[
+  {
+    "name": "C01",
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/material_calibration.py",
+      "--object",
+      "squishy",
+      "--mass-kg",
+      "0.01",
+      "--keff",
+      "0.4",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/C01"
+    ],
+    "returncode": 0,
+    "wall_seconds": 17.39385117299389,
+    "log": "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/logs/C01.log"
+  },
+  {
+    "name": "C02",
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/material_calibration.py",
+      "--object",
+      "squishy",
+      "--mass-kg",
+      "0.2",
+      "--keff",
+      "1.0",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/C02"
+    ],
+    "returncode": 0,
+    "wall_seconds": 9.058455724967644,
+    "log": "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/logs/C02.log"
+  },
+  {
+    "name": "P01",
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py",
+      "--task",
+      "lift",
+      "--config",
+      "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/inputs/P01.json",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/P01"
+    ],
+    "returncode": 0,
+    "wall_seconds": 95.99238228006288,
+    "log": "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/logs/P01.log"
+  },
+  {
+    "name": "P02",
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py",
+      "--task",
+      "lift",
+      "--config",
+      "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/inputs/P02.json",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/P02"
+    ],
+    "returncode": 0,
+    "wall_seconds": 79.11987729708198,
+    "log": "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/logs/P02.log"
+  },
+  {
+    "name": "m200g_k0.4",
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/material_calibration.py",
+      "--object",
+      "squishy",
+      "--mass-kg",
+      "0.2",
+      "--keff",
+      "0.4",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/calibrations/m200g_k0.4"
+    ],
+    "returncode": 0,
+    "wall_seconds": 9.77320273697842,
+    "log": "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/logs/m200g_k0.4.log"
+  },
+  {
+    "name": "P03",
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py",
+      "--task",
+      "lift",
+      "--config",
+      "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/inputs/P03.json",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/P03"
+    ],
+    "returncode": 0,
+    "wall_seconds": 84.21997711702716,
+    "log": "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/logs/P03.log"
+  },
+  {
+    "name": "m010g_k1.0",
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/material_calibration.py",
+      "--object",
+      "squishy",
+      "--mass-kg",
+      "0.01",
+      "--keff",
+      "1.0",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/calibrations/m010g_k1.0"
+    ],
+    "returncode": 0,
+    "wall_seconds": 17.49000549002085,
+    "log": "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/logs/m010g_k1.0.log"
+  },
+  {
+    "name": "P04",
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py",
+      "--task",
+      "push",
+      "--config",
+      "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/inputs/P04.json",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/P04"
+    ],
+    "returncode": 0,
+    "wall_seconds": 85.35666176700033,
+    "log": "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/logs/P04.log"
+  },
+  {
+    "name": "P05",
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py",
+      "--task",
+      "push",
+      "--config",
+      "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/inputs/P05.json",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/P05"
+    ],
+    "returncode": 0,
+    "wall_seconds": 17.28929246205371,
+    "log": "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/logs/P05.log"
+  },
+  {
+    "name": "P06",
+    "command": [
+      "/home/rllab/selective_probing_sim/.venv/bin/python",
+      "-B",
+      "/home/rllab/selective_probing_minimal_sim/minimal_scene/research_tasks.py",
+      "--task",
+      "insertion",
+      "--config",
+      "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/inputs/P06.json",
+      "--output",
+      "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/P06"
+    ],
+    "returncode": 1,
+    "wall_seconds": 118.97378426603973,
+    "log": "/home/rllab/selective_probing_minimal_sim/validation/precollection_validation_20261104/logs/P06.log"
+  }
+]

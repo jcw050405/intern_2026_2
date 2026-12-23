@@ -1,0 +1,10 @@
+{
+  "shape_score": true,
+  "insertion_score": true,
+  "push_score": true,
+  "force_measure": true,
+  "grip_target_reached": true,
+  "config_only_lift_default_changed": true,
+  "runtime_only_lift_helper_import_and_two_Q_fields": true,
+  "Sobol_estimators_and_20000_bootstrap_exactly_match_existing_Push_artifact": true
+}

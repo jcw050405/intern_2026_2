@@ -1,0 +1,29 @@
+{
+  "original": {
+    "fps": 59.85470196069906,
+    "median_frame_ms": 16.666557,
+    "p95_frame_ms": 16.753387999999998,
+    "framebuffer": [
+      2560,
+      1440
+    ]
+  },
+  "restored_lift": {
+    "fps": 59.99448103760234,
+    "median_frame_ms": 16.666941,
+    "p95_frame_ms": 16.6975966,
+    "framebuffer": [
+      2560,
+      1440
+    ]
+  },
+  "restored_push": {
+    "fps": 59.99361454319138,
+    "median_frame_ms": 16.6674645,
+    "p95_frame_ms": 16.71601775,
+    "framebuffer": [
+      2560,
+      1440
+    ]
+  }
+}

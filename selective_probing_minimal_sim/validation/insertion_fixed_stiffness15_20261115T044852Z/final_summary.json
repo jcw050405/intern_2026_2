@@ -1,0 +1,192 @@
+{
+  "planned": 15,
+  "finished": 15,
+  "task_episodes_started": 15,
+  "wall_seconds": 545.9377453799825,
+  "stopped": false,
+  "matrix": [
+    {
+      "level": "K1",
+      "target_keff_N_mm": 0.4,
+      "actual_calibrated_keff_N_mm": 0.4087357271360173,
+      "actions": {
+        "A2": {
+          "J": null,
+          "status": "physical_stop",
+          "error_kind": "physical_stop",
+          "phase": "transport",
+          "reason": "early_fixture_contact_transport",
+          "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_fixed_stiffness15_20261115T044852Z/episodes/insertion/K1_A2",
+          "task_executed": true
+        },
+        "A3": {
+          "J": 0.0,
+          "status": "completed",
+          "error_kind": "physical_failure",
+          "phase": null,
+          "reason": "established_grasp_lost_during_carry_or_insert",
+          "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_fixed_stiffness15_20261115T044852Z/episodes/insertion/K1_A3",
+          "task_executed": true
+        },
+        "A1": {
+          "J": 1.0,
+          "status": "completed",
+          "error_kind": null,
+          "phase": null,
+          "reason": null,
+          "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_fixed_stiffness15_20261115T044852Z/episodes/insertion/K1_A1",
+          "task_executed": true
+        }
+      }
+    },
+    {
+      "level": "K2",
+      "target_keff_N_mm": 0.3,
+      "actual_calibrated_keff_N_mm": 0.30627687637894263,
+      "actions": {
+        "A1": {
+          "J": null,
+          "status": "numerical_invalid",
+          "error_kind": "numerical",
+          "phase": "lift",
+          "reason": "FloatingPointError('Observed tetrahedron inversion')",
+          "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_fixed_stiffness15_20261115T044852Z/episodes/insertion/K2_A1",
+          "task_executed": true
+        },
+        "A2": {
+          "J": 0.0,
+          "status": "completed",
+          "error_kind": "physical_failure",
+          "phase": null,
+          "reason": "established_grasp_lost_during_carry_or_insert",
+          "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_fixed_stiffness15_20261115T044852Z/episodes/insertion/K2_A2",
+          "task_executed": true
+        },
+        "A3": {
+          "J": 0.0,
+          "status": "completed",
+          "error_kind": "physical_failure",
+          "phase": null,
+          "reason": "established_grasp_lost_during_carry_or_insert",
+          "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_fixed_stiffness15_20261115T044852Z/episodes/insertion/K2_A3",
+          "task_executed": true
+        }
+      }
+    },
+    {
+      "level": "K3",
+      "target_keff_N_mm": 0.2,
+      "actual_calibrated_keff_N_mm": 0.2051412679262574,
+      "actions": {
+        "A1": {
+          "J": null,
+          "status": "numerical_invalid",
+          "error_kind": "numerical",
+          "phase": "grasp_settle",
+          "reason": "FloatingPointError('Observed tetrahedron inversion')",
+          "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_fixed_stiffness15_20261115T044852Z/episodes/insertion/K3_A1",
+          "task_executed": true
+        },
+        "A2": {
+          "J": null,
+          "status": "numerical_invalid",
+          "error_kind": "numerical",
+          "phase": "lift",
+          "reason": "FloatingPointError('Observed tetrahedron inversion')",
+          "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_fixed_stiffness15_20261115T044852Z/episodes/insertion/K3_A2",
+          "task_executed": true
+        },
+        "A3": {
+          "J": null,
+          "status": "numerical_invalid",
+          "error_kind": "numerical",
+          "phase": "lift",
+          "reason": "FloatingPointError('Observed tetrahedron inversion')",
+          "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_fixed_stiffness15_20261115T044852Z/episodes/insertion/K3_A3",
+          "task_executed": true
+        }
+      }
+    },
+    {
+      "level": "K4",
+      "target_keff_N_mm": 0.1,
+      "actual_calibrated_keff_N_mm": 0.10290636429891746,
+      "actions": {
+        "A1": {
+          "J": null,
+          "status": "numerical_invalid",
+          "error_kind": "numerical",
+          "phase": "settle",
+          "reason": "FloatingPointError('Observed tetrahedron inversion')",
+          "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_fixed_stiffness15_20261115T044852Z/episodes/insertion/K4_A1",
+          "task_executed": true
+        },
+        "A2": {
+          "J": null,
+          "status": "numerical_invalid",
+          "error_kind": "numerical",
+          "phase": "settle",
+          "reason": "FloatingPointError('Observed tetrahedron inversion')",
+          "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_fixed_stiffness15_20261115T044852Z/episodes/insertion/K4_A2",
+          "task_executed": true
+        },
+        "A3": {
+          "J": null,
+          "status": "numerical_invalid",
+          "error_kind": "numerical",
+          "phase": "settle",
+          "reason": "FloatingPointError('Observed tetrahedron inversion')",
+          "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_fixed_stiffness15_20261115T044852Z/episodes/insertion/K4_A3",
+          "task_executed": true
+        }
+      }
+    },
+    {
+      "level": "K5",
+      "target_keff_N_mm": 0.05,
+      "actual_calibrated_keff_N_mm": 0.05111188545664095,
+      "actions": {
+        "A2": {
+          "J": null,
+          "status": "numerical_invalid",
+          "error_kind": "numerical",
+          "phase": "settle",
+          "reason": "FloatingPointError('Observed tetrahedron inversion')",
+          "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_fixed_stiffness15_20261115T044852Z/episodes/insertion/K5_A2",
+          "task_executed": true
+        },
+        "A1": {
+          "J": null,
+          "status": "numerical_invalid",
+          "error_kind": "numerical",
+          "phase": "settle",
+          "reason": "FloatingPointError('Observed tetrahedron inversion')",
+          "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_fixed_stiffness15_20261115T044852Z/episodes/insertion/K5_A1",
+          "task_executed": true
+        },
+        "A3": {
+          "J": null,
+          "status": "numerical_invalid",
+          "error_kind": "numerical",
+          "phase": "settle",
+          "reason": "FloatingPointError('Observed tetrahedron inversion')",
+          "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_fixed_stiffness15_20261115T044852Z/episodes/insertion/K5_A3",
+          "task_executed": true
+        }
+      }
+    }
+  ],
+  "quota": {
+    "known": true,
+    "remaining_percent": 88.0,
+    "used_percent": 12.0,
+    "reset_unix": 1794734412,
+    "recorded_at": "2026-11-15T05:01:14.404Z"
+  },
+  "source_unchanged": true,
+  "formal_stiffness_bounds": [
+    0.4,
+    1.0
+  ],
+  "main_collection_started": false
+}

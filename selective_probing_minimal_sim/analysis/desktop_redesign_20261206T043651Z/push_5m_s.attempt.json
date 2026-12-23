@@ -1,0 +1,11 @@
+{
+  "seed": 2026112204,
+  "seed_role": "baseline design row provenance; runner uses no RNG",
+  "source_sample": "push_0480",
+  "baseline_config": "/home/rllab/selective_probing_minimal_sim/analysis/lift_push_final_20261122T112342Z/push_main/inputs/push_0480.json",
+  "baseline_config_sha256": "f69718d30b35eaa49ed31a8fbac1b75877f1eb49e866d9e649578c530ea0f867",
+  "calibration": "/home/rllab/selective_probing_minimal_sim/analysis/lift_push_final_20261122T112342Z/push_main/calibrations/4d3cd37bd29cf17f6e3d6ef763609c83478559009184553d26b24a0a424b6a72/calibration.json",
+  "calibration_sha256": "7803fc3a723d7e5e7e4819a2fe95a10a0aec272052a1605c3f3e42c5290ac026",
+  "requested_speed_m_s": 5,
+  "nominal_push_steps": 28
+}

@@ -1,0 +1,29 @@
+{
+  "results": {
+    "lift": {
+      "status": "execution_error",
+      "J": null,
+      "error": "IKError('IK target not reached: [0.05495950562628345, 0.0013929966112435543, 0.20341077828928542] err=0.000754153749070563')",
+      "phase": "settle",
+      "returncode": 1,
+      "wall_seconds": 2.9648578410269693
+    },
+    "push": {
+      "status": "execution_error",
+      "J": null,
+      "error": "IKError('IK target not reached: [0.054955516113558506, 0.0023164744048796127, 0.203410921266131] err=0.000898634301185746')",
+      "phase": "contact_height_align",
+      "returncode": 1,
+      "wall_seconds": 34.15049552603159
+    },
+    "insertion": {
+      "status": "execution_error",
+      "J": null,
+      "error": "IKError('IK target not reached: [0.07501183902939006, 0.0009885730676522807, 0.24119969770498517] err=9.624829724175479e-05')",
+      "phase": "lift",
+      "returncode": 1,
+      "wall_seconds": 116.11732896999456
+    }
+  },
+  "collection_started": false
+}

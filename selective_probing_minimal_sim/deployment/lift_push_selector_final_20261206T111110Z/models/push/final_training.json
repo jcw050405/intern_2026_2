@@ -1,0 +1,151 @@
+{
+  "checkpoint": "push_final.npz",
+  "sha256": "7ae2fd6dc3573072ef9b1284adc0bb9c6c14a61f5421051a2c8a512aa4b344bc",
+  "version": "push_final_20261206T111110Z",
+  "model": "M0",
+  "architecture": [
+    6,
+    64,
+    32,
+    1
+  ],
+  "networks": 1,
+  "parameters": 2561,
+  "lr": 0.003,
+  "epochs": {
+    "score": 120
+  },
+  "seed": 20262124,
+  "common": {
+    "batch_size": 64,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "epsilon": 1e-08,
+    "l2": 0.0001,
+    "max_epochs": 2000,
+    "eval_every": 10,
+    "patience": 150,
+    "min_improvement": 1e-08
+  },
+  "source_sha256": "1ff16d78c529a066b31bda78d582ccdc73cde8c05723f7aaa710fcc9343b4d58",
+  "training_rows": 1024,
+  "null_to_zero": 799,
+  "positive_rows": 225,
+  "training_metrics": {
+    "overall": {
+      "n": 1024,
+      "R2": 0.40070980040004867,
+      "MAE": 0.09300195775612291,
+      "RMSE": 0.178219102126145,
+      "bias": 0.009112131399958841
+    },
+    "subgroups": {
+      "high_J_ge_0p90": {
+        "n": 13,
+        "R2": -422.85208185204357,
+        "MAE": 0.2444589167429833,
+        "RMSE": 0.342198056925888,
+        "bias": -0.2417042859990331
+      },
+      "null_to_zero": {
+        "n": 799,
+        "R2": null,
+        "MAE": 0.052934719223068936,
+        "RMSE": 0.08924261816385239,
+        "bias": 0.052934719223068936
+      },
+      "valid_zero": {
+        "n": 0,
+        "R2": null,
+        "MAE": null,
+        "RMSE": null,
+        "bias": null
+      },
+      "positive": {
+        "n": 225,
+        "R2": 0.11707294498623777,
+        "MAE": 0.23528517370239016,
+        "RMSE": 0.3409848862786756,
+        "bias": -0.1465067471363299
+      }
+    }
+  },
+  "branches": {
+    "score": {
+      "train_rows": 1024,
+      "validation_rows": null,
+      "parameter_count": 2561,
+      "seed": 20262124,
+      "epochs_run": 120,
+      "selected_epoch": 120,
+      "best_validation_mse": null,
+      "history": [
+        {
+          "epoch": 10,
+          "train_loss": 0.04250433319275803,
+          "validation_loss": null
+        },
+        {
+          "epoch": 20,
+          "train_loss": 0.03768272663878608,
+          "validation_loss": null
+        },
+        {
+          "epoch": 30,
+          "train_loss": 0.036667599038378844,
+          "validation_loss": null
+        },
+        {
+          "epoch": 40,
+          "train_loss": 0.036004850445411435,
+          "validation_loss": null
+        },
+        {
+          "epoch": 50,
+          "train_loss": 0.035905065772967495,
+          "validation_loss": null
+        },
+        {
+          "epoch": 60,
+          "train_loss": 0.03473940321637957,
+          "validation_loss": null
+        },
+        {
+          "epoch": 70,
+          "train_loss": 0.034414825758814604,
+          "validation_loss": null
+        },
+        {
+          "epoch": 80,
+          "train_loss": 0.034686062086089646,
+          "validation_loss": null
+        },
+        {
+          "epoch": 90,
+          "train_loss": 0.033671885327952844,
+          "validation_loss": null
+        },
+        {
+          "epoch": 100,
+          "train_loss": 0.032382521051219255,
+          "validation_loss": null
+        },
+        {
+          "epoch": 110,
+          "train_loss": 0.031800433341761164,
+          "validation_loss": null
+        },
+        {
+          "epoch": 120,
+          "train_loss": 0.0317620483626493,
+          "validation_loss": null
+        }
+      ]
+    }
+  },
+  "elapsed_s": 0.4592854360016645,
+  "total_elapsed_s": 22.66716582599838,
+  "independent_evaluation": false,
+  "c2": "mass_kg",
+  "selection_rule": "Lowest heldout mean Top-1 regret, then highest heldout pairwise accuracy, lowest heldout RMSE and lowest summed C0/C1/C2 time on ties"
+}

@@ -1,0 +1,33 @@
+{
+  "run_id": "diagnostic_dt025",
+  "mujoco": "3.13.0",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "executable": "/home/rllab/selective_probing_sim/.venv/bin/python",
+  "host": "rllab-pc",
+  "started_unix": 1792673936.4932778,
+  "randomness": "none",
+  "config_source_sha256": "f403ad16508b8c41002a1b5f307951d0ba50089b03d5542577eb678f408ff12e",
+  "sources": {
+    "grasp_insertion_task.py": "6d7f0905403059c20e7888389d1640a95638fd44f4fa9925f51307e1615b69e5",
+    "grasp_insertion_geometry.py": "6d6b258bac4b7f1d1dacdc3ccb1212c206eed40dfb6f8b1efb2498e4cadbc418",
+    "grasp_insertion_observation.py": "86950141d38d895b3668cfca0c1e80d6e85c06aa13f5e7b74a68e55dd66aa698",
+    "insertion_observation.py": "a5042b75002d55463349c66c0c8a086ced0ce6bd4f2cb09a4f0fa673c4157cf8",
+    "insertion_scene.py": "ed0a4b1d0cdce83ca5d60221515e0a4e36a0264f48031ebc566f4adfd5d13945",
+    "sim_observation.py": "f7971b2727a1bda2d94304d37106c1f2af6c26bbdce31a0495c4617b923341db",
+    "push_observation.py": "cf980ea0a3a3c9d865e92fa213475fe6932920bc42dbecc217fee2fa175dea6b",
+    "episode_log.py": "15b5373bb136c30c0ba0c524ac975087639ffef4d77fd8f5811edaf13e801f01",
+    "build_piper_scene.py": "f95933c76f02efe2592955085e8a7748b6657c9d8e36d27f18ce38fdc38f43ae"
+  },
+  "robot_source_sha256": "a7b5b5d3b2a68d5c553b2ee9665d54a422bd8bf1fa6f3251bc11834993d37098",
+  "coordinate_definitions": {
+    "slot": "world aligned x length/y gap/z up; mouth origin",
+    "depth": "mouth_z minus minimum flex-node z within finite aperture with radius margin; raw measure, not full-volume success",
+    "tilt": "right-handed about measured joint7 axis with positive world-y sign, applied about measured object center; nominal geometry uses world y",
+    "grasp_height": "command .03*ratio above settled object node bottom",
+    "precompression": "command .03*(1-fraction) gap, actual material compression logged separately",
+    "state": "t",
+    "applied_force": "t-dt",
+    "contact_height": "applied contact t-dt relative to pre-step node bottom",
+    "units": "m,s,N,rad/explicit deg"
+  }
+}

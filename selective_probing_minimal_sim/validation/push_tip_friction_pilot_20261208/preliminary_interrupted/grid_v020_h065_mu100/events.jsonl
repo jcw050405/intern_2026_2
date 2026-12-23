@@ -1,0 +1,9 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "settle", "time_s": 0.0}
+{"type": "phase_enter", "phase": "preapproach_raise", "time_s": 0.5000000000000003}
+{"type": "motion_settle", "phase": "preapproach_raise", "time_s": 3.0015000000001697, "velocity_max_rad_s": 0.018008181994297847, "settled": true}
+{"type": "phase_enter", "phase": "contact_height_align", "time_s": 3.0015000000001697}
+{"type": "motion_settle", "phase": "contact_height_align", "time_s": 4.656500000000139, "velocity_max_rad_s": 0.01800588153011185, "settled": true}
+{"type": "phase_enter", "phase": "push_preapproach", "time_s": 4.656500000000139}
+{"type": "motion_settle", "phase": "push_preapproach", "time_s": 8.048499999998345, "velocity_max_rad_s": 0.018004446313805215, "settled": true}
+{"type": "phase_enter", "phase": "lateral_align", "time_s": 8.048499999998345}

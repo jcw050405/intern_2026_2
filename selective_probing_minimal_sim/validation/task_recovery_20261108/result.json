@@ -1,0 +1,32 @@
+{
+  "results": {
+    "lift": {
+      "returncode": 0,
+      "status": "completed",
+      "J": 1.0,
+      "valid": true,
+      "error": null,
+      "phase": "done",
+      "wall_seconds": 97.1498329739552
+    },
+    "push": {
+      "returncode": 1,
+      "status": "execution_error",
+      "J": null,
+      "valid": false,
+      "error": "IKError('Push IK failed for dx=0.0098, dz=0.0000')",
+      "phase": "approach",
+      "wall_seconds": 52.07162119192071
+    },
+    "insertion": {
+      "returncode": 1,
+      "status": "execution_error",
+      "J": null,
+      "valid": false,
+      "error": "IKError('IK target not reached: [0.09535275540405788, -0.0017646807532179197, 0.24349237703186452] err=0.00022723090270837374')",
+      "phase": "tilt",
+      "wall_seconds": 191.62279687193222
+    }
+  },
+  "collection_started": false
+}

@@ -1,0 +1,85 @@
+{
+  "verified_episodes": 15,
+  "unique_calibrations": 5,
+  "cache_hits": 10,
+  "cache_misses": 5,
+  "input_checks": true,
+  "calibration_tolerance_and_protocol_checks": true,
+  "all_trajectories_crc_finite_and_completion_hash_verified": true,
+  "replay_frames": {
+    "K1_A1": {
+      "count": 3612,
+      "last_time_s": 35.99725000008087
+    },
+    "K1_A2": {
+      "count": 2285,
+      "last_time_s": 22.783500000017774
+    },
+    "K1_A3": {
+      "count": 3386,
+      "last_time_s": 33.73975000007009
+    },
+    "K2_A1": {
+      "count": 2033,
+      "last_time_s": 20.28000000000582
+    },
+    "K2_A2": {
+      "count": 2968,
+      "last_time_s": 29.55950000005013
+    },
+    "K2_A3": {
+      "count": 3399,
+      "last_time_s": 33.860250000070664
+    },
+    "K3_A1": {
+      "count": 1672,
+      "last_time_s": 16.67999999998863
+    },
+    "K3_A2": {
+      "count": 1681,
+      "last_time_s": 16.759999999989013
+    },
+    "K3_A3": {
+      "count": 1701,
+      "last_time_s": 16.959999999989968
+    },
+    "K4_A1": {
+      "count": 11,
+      "last_time_s": 0.10000000000000007
+    },
+    "K4_A2": {
+      "count": 11,
+      "last_time_s": 0.10000000000000007
+    },
+    "K4_A3": {
+      "count": 11,
+      "last_time_s": 0.10000000000000007
+    },
+    "K5_A1": {
+      "count": 9,
+      "last_time_s": 0.08000000000000006
+    },
+    "K5_A2": {
+      "count": 9,
+      "last_time_s": 0.08000000000000006
+    },
+    "K5_A3": {
+      "count": 9,
+      "last_time_s": 0.08000000000000006
+    }
+  },
+  "score_ast_unchanged": true,
+  "task_path_and_physics_ast_unchanged_after_removing_scope_check": true,
+  "compression_protocol_ast_unchanged": true,
+  "formal_stiffness_bounds": [
+    0.4,
+    1.0
+  ],
+  "targeted_unit_tests_passed": 50,
+  "positive_ids": [
+    "K1_A1"
+  ],
+  "runtime_source_fingerprints_unchanged": true
+}
+MATRIX [{"level": "K1", "target_keff_N_mm": 0.4, "actual_calibrated_keff_N_mm": 0.4087357271360173, "actions": {"A2": {"J": null, "status": "physical_stop", "error_kind": "physical_stop", "phase": "transport", "reason": "early_fixture_contact_transport", "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_fixed_stiffness15_20261115T044852Z/episodes/insertion/K1_A2", "task_executed": true}, "A3": {"J": 0.0, "status": "completed", "error_kind": "physical_failure", "phase": null, "reason": "established_grasp_lost_during_carry_or_insert", "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_fixed_stiffness15_20261115T044852Z/episodes/insertion/K1_A3", "task_executed": true}, "A1": {"J": 1.0, "status": "completed", "error_kind": null, "phase": null, "reason": null, "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_fixed_stiffness15_20261115T044852Z/episodes/insertion/K1_A1", "task_executed": true}}}, {"level": "K2", "target_keff_N_mm": 0.3, "actual_calibrated_keff_N_mm": 0.30627687637894263, "actions": {"A1": {"J": null, "status": "numerical_invalid", "error_kind": "numerical", "phase": "lift", "reason": "FloatingPointError('Observed tetrahedron inversion')", "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_fixed_stiffness15_20261115T044852Z/episodes/insertion/K2_A1", "task_executed": true}, "A2": {"J": 0.0, "status": "completed", "error_kind": "physical_failure", "phase": null, "reason": "established_grasp_lost_during_carry_or_insert", "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_fixed_stiffness15_20261115T044852Z/episodes/insertion/K2_A2", "task_executed": true}, "A3": {"J": 0.0, "status": "completed", "error_kind": "physical_failure", "phase": null, "reason": "established_grasp_lost_during_carry_or_insert", "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_fixed_stiffness15_20261115T044852Z/episodes/insertion/K2_A3", "task_executed": true}}}, {"level": "K3", "target_keff_N_mm": 0.2, "actual_calibrated_keff_N_mm": 0.2051412679262574, "actions": {"A1": {"J": null, "status": "numerical_invalid", "error_kind": "numerical", "phase": "grasp_settle", "reason": "FloatingPointError('Observed tetrahedron inversion')", "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_fixed_stiffness15_20261115T044852Z/episodes/insertion/K3_A1", "task_executed": true}, "A2": {"J": null, "status": "numerical_invalid", "error_kind": "numerical", "phase": "lift", "reason": "FloatingPointError('Observed tetrahedron inversion')", "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_fixed_stiffness15_20261115T044852Z/episodes/insertion/K3_A2", "task_executed": true}, "A3": {"J": null, "status": "numerical_invalid", "error_kind": "numerical", "phase": "lift", "reason": "FloatingPointError('Observed tetrahedron inversion')", "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_fixed_stiffness15_20261115T044852Z/episodes/insertion/K3_A3", "task_executed": true}}}, {"level": "K4", "target_keff_N_mm": 0.1, "actual_calibrated_keff_N_mm": 0.10290636429891746, "actions": {"A1": {"J": null, "status": "numerical_invalid", "error_kind": "numerical", "phase": "settle", "reason": "FloatingPointError('Observed tetrahedron inversion')", "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_fixed_stiffness15_20261115T044852Z/episodes/insertion/K4_A1", "task_executed": true}, "A2": {"J": null, "status": "numerical_invalid", "error_kind": "numerical", "phase": "settle", "reason": "FloatingPointError('Observed tetrahedron inversion')", "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_fixed_stiffness15_20261115T044852Z/episodes/insertion/K4_A2", "task_executed": true}, "A3": {"J": null, "status": "numerical_invalid", "error_kind": "numerical", "phase": "settle", "reason": "FloatingPointError('Observed tetrahedron inversion')", "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_fixed_stiffness15_20261115T044852Z/episodes/insertion/K4_A3", "task_executed": true}}}, {"level": "K5", "target_keff_N_mm": 0.05, "actual_calibrated_keff_N_mm": 0.05111188545664095, "actions": {"A2": {"J": null, "status": "numerical_invalid", "error_kind": "numerical", "phase": "settle", "reason": "FloatingPointError('Observed tetrahedron inversion')", "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_fixed_stiffness15_20261115T044852Z/episodes/insertion/K5_A2", "task_executed": true}, "A1": {"J": null, "status": "numerical_invalid", "error_kind": "numerical", "phase": "settle", "reason": "FloatingPointError('Observed tetrahedron inversion')", "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_fixed_stiffness15_20261115T044852Z/episodes/insertion/K5_A1", "task_executed": true}, "A3": {"J": null, "status": "numerical_invalid", "error_kind": "numerical", "phase": "settle", "reason": "FloatingPointError('Observed tetrahedron inversion')", "episode_path": "/home/rllab/selective_probing_minimal_sim/validation/insertion_fixed_stiffness15_20261115T044852Z/episodes/insertion/K5_A3", "task_executed": true}}}]
+K1_A1_SCORE_EVIDENCE {'J': 1.0, 'Q_depth': 1.0, 'Q_shape': 1.0, 'evaluated_left_depth_m': 0.019723822418505843, 'evaluated_right_depth_m': 0.020037915374041426, 'max_compression_fraction': 0.09735924675010209, 'max_penetration_m': None, 'min_volume_ratio': None, 'fully_out': False, 'recontact': False}

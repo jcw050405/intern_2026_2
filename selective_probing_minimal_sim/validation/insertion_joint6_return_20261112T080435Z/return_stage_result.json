@@ -1,0 +1,79 @@
+{
+  "status": "numerical_invalid",
+  "J": null,
+  "error": "FloatingPointError('Observed tetrahedron inversion')",
+  "error_kind": "numerical",
+  "stop_phase": "insert",
+  "stop_time_s": 32.51000000006422,
+  "joint6_return": {
+    "target_rad": 0.0,
+    "status": "not_reached",
+    "actual_start_rad": null,
+    "actual_end_rad": null,
+    "held_position_joint_reference_rad": null
+  },
+  "return_observations": {
+    "frames": 0,
+    "target_rad": 0.0,
+    "actual_angles_rad": [],
+    "time_s": [],
+    "held_position_joints_commands": null,
+    "first_return_joint6_deg": null,
+    "last_return_joint6_deg": null
+  },
+  "stages": {
+    "approach_clearance": {
+      "entered": true,
+      "motion_settled": true
+    },
+    "approach": {
+      "entered": true,
+      "motion_settled": true
+    },
+    "close": {
+      "entered": true
+    },
+    "grasp_settle": {
+      "entered": true
+    },
+    "lift": {
+      "entered": true,
+      "motion_settled": true
+    },
+    "transport": {
+      "entered": true,
+      "motion_settled": true
+    },
+    "tilt": {
+      "entered": true,
+      "motion_settled": true
+    },
+    "align": {
+      "entered": true,
+      "motion_settled": true
+    },
+    "insert": {
+      "entered": true
+    },
+    "tilt_return": {
+      "entered": false
+    },
+    "release": {
+      "entered": false
+    },
+    "post_release": {
+      "entered": false
+    },
+    "done": {
+      "entered": false
+    }
+  },
+  "final_actual_joint6_deg": 10.088459533532083,
+  "whole_trajectory_bitwise_equal_to_previous": {
+    "time_s": true,
+    "phase": true,
+    "qpos": true,
+    "vertices": true,
+    "arm_reference_qpos": true
+  }
+}

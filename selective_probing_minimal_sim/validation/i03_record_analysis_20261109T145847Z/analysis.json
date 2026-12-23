@@ -1,0 +1,87 @@
+{
+  "setting_changes": {
+    "lift_height_ratio": [
+      0.55,
+      1.0
+    ],
+    "insertion_relative_lift_m": 0.078,
+    "only_requested_two_settings_changed": true,
+    "no_new_simulation": true
+  },
+  "original_episode": "validation/lift_insertion_extremes10_20261109T141542Z/episodes/insertion/I03",
+  "original_episode_lift_m": 0.06,
+  "status": "physical_stop",
+  "J": null,
+  "termination_phase": "insert",
+  "time_s": 29.13700000004811,
+  "failure_reason": "robot_environment_contact",
+  "ik_error_recorded": false,
+  "traceback_present": false,
+  "plan_gate": {
+    "pass": true,
+    "max_ik_position_error_m": 8.90106406086431e-06,
+    "max_ik_rotation_error_rad": 9.656485968505555e-06,
+    "min_robot_fixture_distance_m": 0.00011700296611273448,
+    "min_robot_table_distance_m": 0.021375304458529556,
+    "first_fixture_collision": null,
+    "first_self_collision": null,
+    "scope": "<=1mm/1deg sampled collision geometry, robot geometry only; actual Flex contact and deformation require physics audit"
+  },
+  "current_state_geometry": {
+    "method": "mj_setState + mj_fwdPosition on saved final state; no mj_step/time integration",
+    "time_s": 29.13700000004811,
+    "robot_fixture_contacts": [
+      {
+        "geoms": [
+          "insertion_wall_left",
+          "link7_collision_0"
+        ],
+        "dist_m": -1.8242149692916638e-06,
+        "position_world_m": [
+          0.27910390063776963,
+          -0.021543985062702196,
+          0.27211000889251535
+        ],
+        "exclude": 0,
+        "flex": [
+          -1,
+          -1
+        ]
+      }
+    ]
+  },
+  "last_command": {
+    "wrist_target_world_m": [
+      0.14996230080919815,
+      0.0005461478396984224,
+      0.31340253512765903
+    ],
+    "insertion_speed_m_s": 0.01,
+    "grip_force_N": 5.0,
+    "jaw_gap_command_m": 0.030041146807795842
+  },
+  "planned_insert_end_world_m": [
+    0.14996230080919815,
+    0.0005461478396984224,
+    0.3037599573590832
+  ],
+  "plan_gate_jaw_gap_m": 0.03012251332766146,
+  "actual_joint_gap_m": 0.03813619512420663,
+  "actual_current_contacts": {
+    "finger7": 27,
+    "finger8": 30,
+    "object_slot_left": 0,
+    "object_slot_right": 4,
+    "object_slot_floor": 0,
+    "robot_fixture": 1,
+    "robot_table": 0
+  },
+  "last_applied_force_time_s": 29.13675000004811,
+  "last_applied_pad_normals_N": [
+    2.518648959981785,
+    2.4734594766375615
+  ],
+  "confirmed_cause": "Runtime guard raises PhysicalStop on first current robot-fixture contact; runner archives final state and returns; no wait phase",
+  "inference": "Actual jaw opening/EE tracking differ from nominal gated path and may contribute; contributions not isolated; new78mm effect untested",
+  "contact_force_limitation": "No robot_fixture applied-force record at final step: first newly detected current contact occurs after preceding integration force sample"
+}

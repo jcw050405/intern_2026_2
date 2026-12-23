@@ -1,0 +1,12 @@
+{
+  "reference": "actual lower 15mm vertex footprint center",
+  "selected_vertices": 17,
+  "footprint_center_xy_m": [
+    0.2635625720485002,
+    0.001167458360336996
+  ],
+  "shift_xy_m": [
+    0.0019553556621240142,
+    0.00024889135268111196
+  ]
+}

@@ -1,0 +1,24 @@
+{"type": "phase_enter", "phase": "initial", "time_s": 0.0}
+{"type": "phase_enter", "phase": "settle", "time_s": 0.0}
+{"type": "phase_enter", "phase": "preapproach_raise", "time_s": 0.5000000000000003}
+{"type": "motion_settle", "phase": "preapproach_raise", "time_s": 3.0015000000001697, "velocity_max_rad_s": 0.018008185547804877, "settled": true}
+{"type": "phase_enter", "phase": "close", "time_s": 3.0015000000001697}
+{"type": "phase_enter", "phase": "contact_height_align", "time_s": 10.001500000000732}
+{"type": "motion_settle", "phase": "contact_height_align", "time_s": 10.102000000000855, "velocity_max_rad_s": 1.0562762632145333e-05, "settled": true}
+{"type": "phase_enter", "phase": "push_preapproach", "time_s": 10.102000000000855}
+{"type": "motion_settle", "phase": "push_preapproach", "time_s": 13.521500000005034, "velocity_max_rad_s": 0.01800240893582535, "settled": true}
+{"type": "phase_enter", "phase": "lateral_align", "time_s": 13.521500000005034}
+{"type": "motion_settle", "phase": "lateral_align", "time_s": 15.226000000007117, "velocity_max_rad_s": 0.017829355740554616, "settled": true}
+{"type": "phase_enter", "phase": "approach", "time_s": 15.226000000007117}
+{"type": "first_contact", "time_s": 15.560000000007525}
+{"type": "phase_enter", "phase": "push", "time_s": 15.560000000007525}
+{"type": "phase_enter", "phase": "release", "time_s": 19.06000000000093}
+{"type": "phase_enter", "phase": "post_release", "time_s": 19.385000000000172}
+{"type": "recontact_before_evaluation", "time_s": 19.38600000000017}
+{"type": "phase_enter", "phase": "release", "time_s": 19.38600000000017}
+{"type": "phase_enter", "phase": "post_release", "time_s": 19.388000000000165}
+{"type": "recontact_before_evaluation", "time_s": 19.38950000000016}
+{"type": "phase_enter", "phase": "release", "time_s": 19.38950000000016}
+{"type": "phase_enter", "phase": "post_release", "time_s": 19.391000000000158}
+{"type": "actual_release", "time_s": 19.391000000000158, "confirmed_at_s": 19.69099999999946}
+{"type": "phase_enter", "phase": "done", "time_s": 19.69099999999946}

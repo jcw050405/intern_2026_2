@@ -1,0 +1,11 @@
+--- before/material_calibration.py
++++ after/material_calibration.py
+@@ -103,7 +103,7 @@
+                 protocol=dict(axis='world y closing direction',force='normal force per finger (mean of two)',
+                               displacement='actual y width reduction of material nodes initially inside pad x/z face; not actuator travel or whole-object bulged envelope',gravity_m_s2=[0,0,0],
+                               speed_m_s=.002,fit_strain=[.02,.10],pad_face_xz_m=[.030,.024],
+-                              contact_solref_s=.02,mu_pad=.5,poisson=.2,damping_s=.01,
++                              contact_solref_s=.004,mu_pad=.5,poisson=.2,damping_s=.01,
+                               meaning='virtual standard compression; not real specimen calibration; not invariant to grasp height/contact'),
+                 wall_seconds=time.monotonic()-start,source_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest())
+     (out/'calibration.json').write_text(json.dumps(report,indent=2));return report
